@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" role="img" aria-labelledby="dbtlTitle">
+  <title id="dbtlTitle">Design Build Test Learn with human review</title>
+  <rect width="960" height="460" rx="24" fill="#fffdf8"/>
+  <text x="32" y="42" fill="#1a2421" font-family="Palatino, Songti SC, serif" font-size="22">DBTL stops when a person says so</text>
+  <text x="32" y="68" fill="#5c6762" font-family="PingFang SC, sans-serif" font-size="15">设计—构建—测试—学习。停、改、或进入下一轮，由人来判断</text>
+  <defs>
+    <marker id="arr3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1.4 L8.2 5 L0 8.6 Z" fill="#0e6b66"/>
+    </marker>
+  </defs>
+  <line x1="250" y1="168" x2="470" y2="168" stroke="#0e6b66" stroke-width="1.7" marker-end="url(#arr3)"/>
+  <line x1="622" y1="230" x2="622" y2="292" stroke="#0e6b66" stroke-width="1.7" marker-end="url(#arr3)"/>
+  <line x1="470" y1="354" x2="250" y2="354" stroke="#0e6b66" stroke-width="1.7" marker-end="url(#arr3)"/>
+  <line x1="98" y1="292" x2="98" y2="230" stroke="#0e6b66" stroke-width="1.7" marker-end="url(#arr3)"/>
+
+  <g font-family="PingFang SC, Songti SC, sans-serif" text-anchor="middle">
+    <rect x="32" y="118" width="218" height="100" rx="16" fill="#f3efe6" stroke="#0e6b66"/>
+    <text x="141" y="158" fill="#1a2421" font-size="22" font-family="Palatino, Songti SC, serif">Design</text>
+    <text x="141" y="184" fill="#5c6762" font-size="15">设计 · 假说与干预</text>
+    <rect x="510" y="118" width="218" height="100" rx="16" fill="#f3efe6" stroke="#0e6b66"/>
+    <text x="619" y="158" fill="#1a2421" font-size="22" font-family="Palatino, Songti SC, serif">Build</text>
+    <text x="619" y="184" fill="#5c6762" font-size="15">构建 · 菌株与过程</text>
+    <rect x="510" y="292" width="218" height="100" rx="16" fill="#f3efe6" stroke="#0e6b66"/>
+    <text x="619" y="332" fill="#1a2421" font-size="22" font-family="Palatino, Songti SC, serif">Test</text>
+    <text x="619" y="358" fill="#5c6762" font-size="15">测试 · 测到通量与产物</text>
+    <rect x="32" y="292" width="218" height="100" rx="16" fill="#f3efe6" stroke="#0e6b66"/>
+    <text x="141" y="332" fill="#1a2421" font-size="22" font-family="Palatino, Songti SC, serif">Learn</text>
+    <text x="141" y="358" fill="#5c6762" font-size="15">学习 · 改约束或改设计</text>
+    <circle cx="380" cy="262" r="78" fill="#0e6b66"/>
+    <text x="380" y="254" fill="#fffdf8" font-size="16">Human audit</text>
+    <text x="380" y="278" fill="#d7efe9" font-size="15">人类审核</text>
+  </g>
+  <text x="760" y="250" fill="#5c6762" font-family="PingFang SC, sans-serif" font-size="14">Keep the</text>
+  <text x="760" y="270" fill="#5c6762" font-family="PingFang SC, sans-serif" font-size="14">prompt, the</text>
+  <text x="760" y="290" fill="#5c6762" font-family="PingFang SC, sans-serif" font-size="14">source, and</text>
+  <text x="760" y="310" fill="#5c6762" font-family="PingFang SC, sans-serif" font-size="14">the reason</text>
+  <text x="760" y="330" fill="#5c6762" font-family="PingFang SC, sans-serif" font-size="14">you accepted</text>
+  <text x="760" y="350" fill="#5c6762" font-family="PingFang SC, sans-serif" font-size="14">or rejected it.</text>
+</svg>

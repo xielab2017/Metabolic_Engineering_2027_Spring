@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 300" role="img" aria-labelledby="omicsTitle">
+  <title id="omicsTitle">Omics measure different things</title>
+  <rect width="980" height="300" rx="24" fill="#fffdf8"/>
+  <text x="32" y="40" fill="#1a2421" font-family="Palatino, Songti SC, serif" font-size="22">Each layer measures something else</text>
+  <text x="32" y="66" fill="#5c6762" font-family="PingFang SC, sans-serif" font-size="15">每一层组学量到的东西都不一样</text>
+  <defs>
+    <marker id="arr4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1.4 L8.2 5 L0 8.6 Z" fill="#c24b3a"/>
+    </marker>
+  </defs>
+  <g font-family="PingFang SC, Songti SC, sans-serif" text-anchor="middle">
+    <rect x="28" y="96" width="150" height="92" rx="14" fill="#f3efe6" stroke="#0e6b66"/>
+    <text x="103" y="132" fill="#1a2421" font-size="16">Genome</text>
+    <text x="103" y="154" fill="#5c6762" font-size="13">基因组 · 潜能</text>
+    <rect x="198" y="96" width="150" height="92" rx="14" fill="#f3efe6" stroke="#0e6b66"/>
+    <text x="273" y="132" fill="#1a2421" font-size="16">RNA</text>
+    <text x="273" y="154" fill="#5c6762" font-size="13">转录 · 正在转录</text>
+    <rect x="368" y="96" width="150" height="92" rx="14" fill="#f3efe6" stroke="#0e6b66"/>
+    <text x="443" y="132" fill="#1a2421" font-size="16">Protein</text>
+    <text x="443" y="154" fill="#5c6762" font-size="13">蛋白 · 有多少酶</text>
+    <rect x="538" y="96" width="170" height="92" rx="14" fill="#f3efe6" stroke="#0e6b66"/>
+    <text x="623" y="132" fill="#1a2421" font-size="16">Metabolite</text>
+    <text x="623" y="154" fill="#5c6762" font-size="13">代谢物 · 池的大小</text>
+    <rect x="728" y="96" width="220" height="92" rx="14" fill="#f8ebe4" stroke="#c24b3a" stroke-width="1.8"/>
+    <text x="838" y="132" fill="#1a2421" font-size="16">Flux</text>
+    <text x="838" y="154" fill="#c24b3a" font-size="13">通量 · 实际在流</text>
+  </g>
+  <line x1="40" y1="230" x2="900" y2="230" stroke="#c24b3a" stroke-width="1.7" marker-end="url(#arr4)"/>
+  <text x="32" y="268" fill="#1a2421" font-family="PingFang SC, sans-serif" font-size="16">Abundance is not flux. 丰度不是通量。</text>
+</svg>

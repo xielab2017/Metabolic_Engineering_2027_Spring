@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" role="img" aria-labelledby="tryTitle">
+  <title id="tryTitle">Titer, rate and yield</title>
+  <rect width="960" height="390" rx="24" fill="#fffdf8"/>
+  <text x="32" y="42" fill="#1a2421" font-family="Palatino, Songti SC, serif" font-size="22">Titer, rate, yield answer different questions</text>
+  <text x="32" y="68" fill="#5c6762" font-family="PingFang SC, sans-serif" font-size="15">产量、速率、产率回答的不是同一个问题</text>
+
+  <g font-family="PingFang SC, Songti SC, sans-serif">
+    <rect x="32" y="96" width="284" height="176" rx="16" fill="#f3efe6" stroke="#0e6b66"/>
+    <text x="52" y="132" fill="#0e6b66" font-size="14">01</text>
+    <text x="52" y="164" fill="#1a2421" font-size="26" font-family="Palatino, Songti SC, serif">Titer</text>
+    <text x="52" y="190" fill="#5c6762" font-size="16">产量 · how much</text>
+    <text x="52" y="226" fill="#1a2421" font-size="18">g · L⁻¹</text>
+    <text x="52" y="250" fill="#5c6762" font-size="13">产物在体积里有多少</text>
+
+    <rect x="338" y="96" width="284" height="176" rx="16" fill="#f8f1e4" stroke="#c9842a"/>
+    <text x="358" y="132" fill="#c9842a" font-size="14">02</text>
+    <text x="358" y="164" fill="#1a2421" font-size="26" font-family="Palatino, Songti SC, serif">Rate</text>
+    <text x="358" y="190" fill="#5c6762" font-size="16">速率 · how fast</text>
+    <text x="358" y="226" fill="#1a2421" font-size="18">g · L⁻¹ · h⁻¹</text>
+    <text x="358" y="250" fill="#5c6762" font-size="13">单位时间做出多少</text>
+
+    <rect x="644" y="96" width="284" height="176" rx="16" fill="#f8ebe4" stroke="#c24b3a"/>
+    <text x="664" y="132" fill="#c24b3a" font-size="14">03</text>
+    <text x="664" y="164" fill="#1a2421" font-size="26" font-family="Palatino, Songti SC, serif">Yield</text>
+    <text x="664" y="190" fill="#5c6762" font-size="16">产率 · how costly</text>
+    <text x="664" y="226" fill="#1a2421" font-size="18">g · g⁻¹</text>
+    <text x="664" y="250" fill="#5c6762" font-size="13">每消耗一份底物得到多少</text>
+  </g>
+
+  <text x="32" y="322" fill="#1a2421" font-family="PingFang SC, sans-serif" font-size="15">Same volume, higher titer and more sugar consumed does not tell you which strain has the higher yield.</text>
+  <text x="32" y="348" fill="#5c6762" font-family="PingFang SC, sans-serif" font-size="15">体积相同、产量更高、糖耗更多，并不能直接判断哪一株产率更高。比较产率要先对齐底物、边界和单位。</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" role="img" aria-labelledby="sdaTitle">
+  <title id="sdaTitle">Sense, decide, act</title>
+  <rect width="960" height="340" rx="24" fill="#fffdf8"/>
+  <text x="32" y="42" fill="#1a2421" font-family="Palatino, Songti SC, serif" font-size="22">Dynamic control is a loop, not a stronger promoter</text>
+  <text x="32" y="68" fill="#5c6762" font-family="PingFang SC, sans-serif" font-size="15">动态调控是一个回路，不是把启动子再加强一点</text>
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1.4 L8.2 5 L0 8.6 Z" fill="#0e6b66"/>
+    </marker>
+  </defs>
+  <line x1="300" y1="168" x2="348" y2="168" stroke="#0e6b66" stroke-width="1.7" marker-end="url(#arr2)"/>
+  <line x1="612" y1="168" x2="660" y2="168" stroke="#0e6b66" stroke-width="1.7" marker-end="url(#arr2)"/>
+  <path d="M792 214 C792 268 168 268 168 214" fill="none" stroke="#c9842a" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arr2)"/>
+  <text x="400" y="258" fill="#8a5a16" font-family="PingFang SC, sans-serif" font-size="13">measurement comes back late  测量会迟到</text>
+
+  <g font-family="PingFang SC, Songti SC, sans-serif" text-anchor="middle">
+    <rect x="36" y="112" width="264" height="102" rx="16" fill="#f3efe6" stroke="#0e6b66"/>
+    <text x="168" y="150" fill="#0e6b66" font-size="13">SENSE</text>
+    <text x="168" y="176" fill="#1a2421" font-size="20" font-family="Palatino, Songti SC, serif">Sensor 传感器</text>
+    <text x="168" y="198" fill="#5c6762" font-size="13">what state is the cell in</text>
+    <rect x="348" y="112" width="264" height="102" rx="16" fill="#f8f1e4" stroke="#c9842a"/>
+    <text x="480" y="150" fill="#c9842a" font-size="13">DECIDE</text>
+    <text x="480" y="176" fill="#1a2421" font-size="20" font-family="Palatino, Songti SC, serif">Logic 决策</text>
+    <text x="480" y="198" fill="#5c6762" font-size="13">when to turn production on</text>
+    <rect x="660" y="112" width="264" height="102" rx="16" fill="#f8ebe4" stroke="#c24b3a"/>
+    <text x="792" y="150" fill="#c24b3a" font-size="13">ACT</text>
+    <text x="792" y="176" fill="#1a2421" font-size="20" font-family="Palatino, Songti SC, serif">Actuator 执行</text>
+    <text x="792" y="198" fill="#5c6762" font-size="13">enzyme, pump, pathway</text>
+  </g>
+  <text x="32" y="312" fill="#5c6762" font-family="PingFang SC, sans-serif" font-size="14">A reporter that changes is not yet a change in flux. Keep a static-expression control. 报告信号变了，不等于通量变了；要留静态表达对照。</text>
+</svg>
