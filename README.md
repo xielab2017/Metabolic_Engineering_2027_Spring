@@ -53,22 +53,20 @@ The grade has three parts: five individual assignments, five in-class quizzes an
 
 ## 阅读 Reading
 
-英文 16 章是课程讲义，可以在 [`reading/en`](reading/en) 下载。中文阅读使用正版教材，本仓库不提供全文：
+英文 16 章在 [`reading/en`](reading/en)。中文第 0–14 章在 [`reading/zh`](reading/zh)。
 
-王智文，陈涛，赵学明 主编。《代谢工程与合成生物学》（第 2 版）。北京：高等教育出版社，2023。ISBN 978-7-04-059940-4。
-
-| 周 | 英文讲义 | 中文教材小节 |
+| 周 | 英文讲义 | 中文正文 |
 | --- | --- | --- |
-| 1 | [Ch 1 From Metabolism to Cell Factories](reading/en/Chapter_01_Reading_Material_Equations_Revised.docx) · [Ch 2 Carbon, Energy and Electron Flow](reading/en/Chapter_02_Reading_Material_Equations_Revised.docx) | 第 1 章 §1.1–1.3；第 2 章 §2.2、§2.3.3 |
-| 2 | [Ch 3 Stoichiometry and Production Metrics](reading/en/Chapter_03_Reading_Material_Equations_Revised.docx) · [Ch 4 Controllable Genetic Designs](reading/en/Chapter_04_Reading_Material_Equations_Revised.docx) | 第 9 章 §9.1、§9.3；第 10 章 §10.3.1、§10.3.3 |
-| 3 | [Ch 5 Metabolic Bottlenecks](reading/en/Chapter_05_Reading_Material_Equations_Revised.docx) · [Ch 6 Cofactor and Resource Engineering](reading/en/Chapter_06_Reading_Material_Equations_Revised.docx) | 第 3 章 §3.1、§3.3；第 6 章 §6.4.1；第 8 章 §8.3 |
-| 4 | [Ch 7 Two-Stage Bioprocesses](reading/en/Chapter_07_Reading_Material_Equations_Revised.docx) · [Ch 8 Dynamic Control and Biosensors](reading/en/Chapter_08_Reading_Material_Equations_Revised.docx) | 第 10 章 §10.3.4；第 2 章 §2.3 |
-| 5 | [Ch 9 Chassis Selection](reading/en/Chapter_09_Reading_Material_Equations_Revised.docx) · [Ch 10 Cell-Free and Compartmentalization](reading/en/Chapter_10_Reading_Material_Equations_Revised.docx) | 第 9 章 §9.3.4–9.3.5；第 12 章 §12.2–12.4 |
-| 6 | [Ch 11 From Maps to Models](reading/en/Chapter_11_Reading_Material_Equations_Revised.docx) · [Ch 12 FBA and Genome-Scale Models](reading/en/Chapter_12_Reading_Material_Equations_Revised.docx) | 第 4 章 §4.2–4.3、§4.6；第 3 章 §3.2.2 |
-| 7 | [Ch 13 Multi-Omics](reading/en/Chapter_13_Reading_Material_Equations_Revised.docx) · [Ch 14 AI for Metabolic Engineering](reading/en/Chapter_14_Reading_Material_Equations_Revised.docx) | §5.6、§6.4、§7.5、§8.3，读应用与案例 |
-| 8 | [Ch 15 AI Agents and DBTL](reading/en/Chapter_15_Reading_Material_Equations_Revised.docx) · [Ch 16 Cell Factory Challenge](reading/en/Chapter_16_Reading_Material_Equations_Revised.docx) | 第 1 章作整合；第 11–13 章作前沿拓展 |
+| 1 | [Ch 1](reading/en/Chapter_01_Reading_Material_Equations_Revised.docx) · [Ch 2](reading/en/Chapter_02_Reading_Material_Equations_Revised.docx) | [第1章 绪论](<reading/zh/第01章 绪论.docx>) §1.1–1.3；[第2章 细胞代谢反应与黑箱模型](<reading/zh/第02章 细胞代谢反应与黑箱模型.docx>) §2.2、§2.3.3 |
+| 2 | [Ch 3](reading/en/Chapter_03_Reading_Material_Equations_Revised.docx) · [Ch 4](reading/en/Chapter_04_Reading_Material_Equations_Revised.docx) | [第9章 基因组编辑与途径组装](<reading/zh/第09章 基因组编辑与途径组装.docx>) §9.1、§9.3；[第10章 基因表达调控与优化](<reading/zh/第10章 基因表达调控与优化.docx>) §10.3.1、§10.3.3 |
+| 3 | [Ch 5](reading/en/Chapter_05_Reading_Material_Equations_Revised.docx) · [Ch 6](reading/en/Chapter_06_Reading_Material_Equations_Revised.docx) | [第3章 代谢通量分析与代谢控制分析](<reading/zh/第03章 代谢通量分析与代谢控制分析.docx>) §3.1、§3.3；[第6章 蛋白质组学](<reading/zh/第06章 蛋白质组学.docx>) §6.4.1；[第8章 代谢组学](<reading/zh/第08章 代谢组学.docx>) §8.3 |
+| 4 | [Ch 7](reading/en/Chapter_07_Reading_Material_Equations_Revised.docx) · [Ch 8](reading/en/Chapter_08_Reading_Material_Equations_Revised.docx) | [第10章](<reading/zh/第10章 基因表达调控与优化.docx>) §10.3.4；[第2章](<reading/zh/第02章 细胞代谢反应与黑箱模型.docx>) §2.3 |
+| 5 | [Ch 9](reading/en/Chapter_09_Reading_Material_Equations_Revised.docx) · [Ch 10](reading/en/Chapter_10_Reading_Material_Equations_Revised.docx) | [第9章](<reading/zh/第09章 基因组编辑与途径组装.docx>) §9.3.4–9.3.5；[第12章 人工混菌体系](<reading/zh/第12章 人工混菌体系.docx>) §12.2–12.4 |
+| 6 | [Ch 11](reading/en/Chapter_11_Reading_Material_Equations_Revised.docx) · [Ch 12](reading/en/Chapter_12_Reading_Material_Equations_Revised.docx) | [第4章 基因组学与基因组尺度代谢网络模型](<reading/zh/第04章 基因组学与基因组尺度代谢网络模型.docx>) §4.2–4.3、§4.6；[第3章](<reading/zh/第03章 代谢通量分析与代谢控制分析.docx>) §3.2.2 |
+| 7 | [Ch 13](reading/en/Chapter_13_Reading_Material_Equations_Revised.docx) · [Ch 14](reading/en/Chapter_14_Reading_Material_Equations_Revised.docx) | [第5章 转录组学](<reading/zh/第05章 转录组学.docx>) §5.6；[第6章](<reading/zh/第06章 蛋白质组学.docx>) §6.4；[第7章 代谢通量组学](<reading/zh/第07章 代谢通量组学.docx>) §7.5；[第8章](<reading/zh/第08章 代谢组学.docx>) §8.3 |
+| 8 | [Ch 15](reading/en/Chapter_15_Reading_Material_Equations_Revised.docx) · [Ch 16](reading/en/Chapter_16_Reading_Material_Equations_Revised.docx) | [第1章](<reading/zh/第01章 绪论.docx>)；[第11章 人工合成基因组](<reading/zh/第11章 人工合成基因组.docx>)；[第12章](<reading/zh/第12章 人工混菌体系.docx>)；[第13章 进化工程](<reading/zh/第13章 进化工程.docx>) |
 
-更细的中文小节列表见 [reading/zh/GUIDE.md](reading/zh/GUIDE.md)。
+全书入口：[前置部分](<reading/zh/第00章 前置部分（封面·版权·序言·目录）.docx>) · [索引](<reading/zh/第14章 索引.docx>)。按周整理的小节见 [reading/zh/GUIDE.md](reading/zh/GUIDE.md)。
 
 ## 图 Figures
 
@@ -108,6 +106,6 @@ On a first visit, if this browser has no saved choice, the page asks a public co
 
 ## 许可 License
 
-网站代码沿用仓库中的 [MIT License](LICENSE)。`reading/en` 里的讲义是课程材料，不因网站代码的 MIT 许可而可以当作教材再版。高等教育出版社教材的全文不在本仓库中。
+网站代码沿用仓库中的 [MIT License](LICENSE)。`reading/en` 与 `reading/zh` 里的 docx 是课程阅读材料，不因网站代码的 MIT 许可而可以当作教材再版。
 
-The website code remains under the [MIT License](LICENSE). The notes in `reading/en` are course materials; that license does not make them a book you can republish. The Higher Education Press textbook is not redistributed here.
+The website code remains under the [MIT License](LICENSE). The docx files in `reading/en` and `reading/zh` are course readings. That license does not relicense them for republication as a textbook.
