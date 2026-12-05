@@ -31,29 +31,9 @@
     sync();
   }
 
-  function countryFrom(url, pick) {
-    var controller = new AbortController();
-    var timer = setTimeout(function () { controller.abort(); }, 3500);
-    return fetch(url, { signal: controller.signal, cache: "no-store" })
-      .then(function (response) {
-        if (!response.ok) throw new Error(String(response.status));
-        return response.json();
-      })
-      .then(function (data) {
-        var code = String(pick(data) || "").trim().toUpperCase();
-        if (!/^[A-Z]{2}$/.test(code)) throw new Error("code");
-        return code;
-      })
-      .finally(function () { clearTimeout(timer); });
-  }
-
   function detectCountry() {
-    var jobs = [
-      countryFrom("https://api.country.is/", function (data) { return data.country; }),
-      countryFrom("https://get.geojs.io/v1/ip/country.json", function (data) { return data.country; }),
-      countryFrom("https://ipwho.is/", function (data) { return data.country_code; })
-    ];
-    return Promise.any(jobs).catch(function () { return ""; });
+    if (window.__meCountry && typeof window.__meCountry.then === "function") return window.__meCountry;
+    return Promise.resolve("");
   }
 
   var buttons = document.querySelectorAll("[data-set-lang]");
