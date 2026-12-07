@@ -1,3 +1,4 @@
+import {classroomUrl} from './classroom-entry.js';
 import {createLearningTutor,markTutorActivity} from './learning-tutor.js';
 import {mountFocusLesson} from './focus-lesson.js';
 import {flipCard,cardsOf,mountFlipCards,legacyActivity,recordObservation} from './learning-cards.js';
@@ -37,7 +38,7 @@ function questionUrl(q){return `${q.id.startsWith('w')?'week'+q.week+'.html':'la
 function sourceText(q){return typeof q.source==='string'?q.source:q.source?.label||[q.source?.book,q.source?.chapter,q.source?.section].filter(Boolean).join(' · ');}
 function statusLabel(q){return q.status==='pending'?t('pending'):t(entryFor(state(),q).status);}
 function makeHeader(){
-  $('#header').innerHTML=`<div class="container header-inner"><a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true">f</span><span><strong>FLUXLAB</strong><small>METABOLIC ENGINEERING STUDIO</small></span></a><nav class="global-nav" aria-label="${h(b('主导航','Main navigation'))}"><a href="index.html" class="${page==='home'?'current':''}">${t('home')}</a><a href="index.html#faculty">${b('授课准备','For instructors')}</a><a href="lab.html" class="${page==='lab'?'current':''}">${t('lab')}</a><a href="https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/">${t('course')}</a></nav><div class="header-actions">${page==='week'?'<button type="button" data-projector></button>':''}<button type="button" data-tutor-launch></button><span class="header-note">SUAT / XIE LAB<br>SPRING 2027</span><div class="language-switch" aria-label="Language"><button type="button" data-language="zh" aria-pressed="${lang==='zh'}">中文</button><button type="button" data-language="en" aria-pressed="${lang==='en'}">EN</button></div></div></div>`;
+  $('#header').innerHTML=`<div class="container header-inner"><a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true">f</span><span><strong>FLUXLAB</strong><small>METABOLIC ENGINEERING STUDIO</small></span></a><nav class="global-nav" aria-label="${h(b('主导航','Main navigation'))}"><a href="index.html" class="${page==='home'?'current':''}">${t('home')}</a><a href="${h(classroomUrl())}">${b('我的班级','My class')}</a><a href="index.html#faculty">${b('授课准备','For instructors')}</a><a href="lab.html" class="${page==='lab'?'current':''}">${t('lab')}</a><a href="https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/">${t('course')}</a></nav><div class="header-actions">${page==='week'?'<button type="button" data-projector></button>':''}<button type="button" data-tutor-launch></button><span class="header-note">SUAT / XIE LAB<br>SPRING 2027</span><div class="language-switch" aria-label="Language"><button type="button" data-language="zh" aria-pressed="${lang==='zh'}">中文</button><button type="button" data-language="en" aria-pressed="${lang==='en'}">EN</button></div></div></div>`;
   document.querySelectorAll('[data-language]').forEach(btn=>btn.onclick=()=>{
     const y=scrollY;lang=btn.dataset.language;
     try{storage?.setItem('me2027-lang',lang);}catch{}
@@ -46,7 +47,7 @@ function makeHeader(){
   });
 }
 function makeFooter(){
-  $('#footer').innerHTML=`<div class="container footer-inner"><div><strong>FLUXLAB COMPANION V1.0.0</strong> / SUAT · Xie Lab<br>${h(b('先预测，再操作，用证据修正设计。','Predict, explore, and revise the design with evidence.'))}</div><div class="toolbar"><span>${t('localOnly')}</span><button class="small ghost" data-export>${t('export')}</button><button class="small ghost" data-import>${t('import')}</button><input class="sr-only" type="file" accept="application/json,.json" id="progress-file" aria-label="${t('import')}"></div></div>`;
+  $('#footer').innerHTML=`<div class="container footer-inner"><div><strong>FLUXLAB COMPANION V2.0.0</strong> / SUAT · Xie Lab<br>${h(b('先预测，再操作，用证据修正设计。','Predict, explore, and revise the design with evidence.'))}</div><div class="toolbar"><span>${t('localOnly')}</span><button class="small ghost" data-export>${t('export')}</button><button class="small ghost" data-import>${t('import')}</button><input class="sr-only" type="file" accept="application/json,.json" id="progress-file" aria-label="${t('import')}"></div></div>`;
   document.querySelectorAll('[data-export]').forEach(el=>el.onclick=()=>download('fluxlab-progress-v8.json',store.export()));
   document.querySelectorAll('[data-import]').forEach(el=>el.onclick=()=>$('#progress-file').click());
   $('#progress-file').onchange=async e=>{const file=e.target.files[0];if(!file)return;try{if(file.size>2_000_000)throw Error('size');const data=JSON.parse(await file.text());store.import(data);toast(t('importSuccess'));}catch{toast(t('importError'));}e.target.value='';};
@@ -281,6 +282,13 @@ function mountWorkbench(){const host=$('#workbench-host');const w=curriculum.wee
     evidence.className='chapter-evidence';
     evidence.innerHTML=`<h4>${b('已带入的教材观察','Saved chapter observations')}</h4><ol>${saved.chapterEvidence.map(note=>`<li><b>W${h(note.week)} · ${h(v(note.chapter))}</b><br>${h(v(note.observation))}</li>`).join('')}</ol>`;
     host.querySelector('.bench-grid').before(evidence);
+  }
+  if(a.id==='A2') {
+    const entry=document.createElement('a');
+    entry.className='button primary';
+    entry.href=classroomUrl();
+    entry.textContent=b('进入我的班级，提交 A2','Open my class to submit A2');
+    host.querySelector('.bench-footer .actions').prepend(entry);
   }
   if(a.id==='A1')mountA1Map(host);
   if(a.id==='TEAM'){const links=document.createElement('div');links.className='notice';links.innerHTML=`${h(b('导出团队档案时，将同时附上本机 A1–A5 的工作台记录。','The team dossier export includes this browser’s A1–A5 workbench records.'))}<div class="actions" style="margin-top:10px">${curriculum.assignments.filter(x=>x.id!=='TEAM').map(x=>`<a href="week${x.release}.html#workbench">${x.id} · ${h(v(x.title))}</a>`).join('')}</div>`;host.querySelector('.bench-grid').before(links);}

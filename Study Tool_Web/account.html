@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
+<meta name="theme-color" content="#102b25"><title>我的班级 · FluxLab</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="./css/site.css"><link rel="stylesheet" href="./css/classroom.css">
+<script type="module" src="./js/classroom.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#workspace" data-copy="skip"></a>
+<header class="class-header">
+  <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true">ƒ</span><strong>FluxLab</strong></a>
+  <nav><a href="index.html" data-copy="overview"></a><div class="language-switch" aria-label="Language / 语言"><button type="button" data-lang="zh">中文</button><button type="button" data-lang="en">EN</button></div></nav>
+</header>
+<main id="workspace" tabindex="-1">
+  <aside class="class-scene"><div><p>SUAT / XIE LAB</p><h1 data-copy="title"></h1><p data-copy="course"></p></div></aside>
+  <section class="class-body">
+    <p id="status" role="status" aria-live="polite"></p>
+    <p id="demo" class="demo" data-copy="demo" hidden></p>
+    <section id="guest" hidden>
+      <h2 data-copy="join"></h2><p data-copy="joinDesc"></p>
+      <a id="login" class="button primary" data-copy="login"></a>
+      <p id="unavailable" data-copy="unavailable" hidden></p>
+      <a href="index.html" class="text-link" data-copy="guest"></a>
+    </section>
+    <section id="enrolment" hidden>
+      <div class="title-line"><h2 data-copy="enrol"></h2><button type="button" class="quiet" data-logout data-copy="logout"></button></div>
+      <p id="registration-intro" data-copy="enrolDesc"></p>
+      <form id="student-form" autocomplete="off">
+        <div class="form-grid">
+          <label><span data-copy="name"></span><input name="name" required maxlength="80"></label>
+          <label><span data-copy="studentId"></span><input name="studentId" required maxlength="40" autocapitalize="off" spellcheck="false"></label>
+          <label><span data-copy="email"></span><input name="email" type="email" required maxlength="254" autocapitalize="off" spellcheck="false"></label>
+          <label><span data-copy="phone"></span><input name="phone" type="tel" required maxlength="32"></label>
+        </div>
+        <label><span data-copy="invite"></span><input name="inviteCode" required maxlength="150" autocapitalize="off" spellcheck="false"></label>
+        <small data-copy="inviteHelp"></small>
+        <p class="privacy" data-copy="privacy"></p>
+        <button type="submit" class="primary" data-copy="enrolButton"></button>
+      </form>
+      <button type="button" class="quiet" id="switch-link" data-copy="showLink"></button>
+      <form id="link-form" autocomplete="off" hidden>
+        <p data-copy="linkHelp"></p>
+        <label><span data-copy="studentId"></span><input name="studentId" required maxlength="40" autocapitalize="off" spellcheck="false"></label>
+        <label><span data-copy="linkCode"></span><input name="inviteCode" required maxlength="150" autocapitalize="off" spellcheck="false"></label>
+        <button type="submit" class="primary" data-copy="linkButton"></button>
+      </form>
+    </section>
+    <section id="registered" hidden>
+      <div class="title-line"><h2 id="welcome"></h2><button type="button" class="quiet" data-logout data-copy="logout"></button></div>
+      <p id="receipt" class="receipt" hidden></p>
+      <h3 data-copy="assignment"></h3><p data-copy="task"></p>
+      <a class="text-link" href="week2.html#workbench" data-copy="workbench"></a>
+      <details id="transfer">
+        <summary data-copy="importTitle"></summary>
+        <p data-copy="importInfo"></p><button id="preview-device" type="button" data-copy="preview"></button>
+        <label for="import-file" data-copy="chooseFile"></label><input id="import-file" type="file" accept=".json,application/json">
+        <p id="import-message" role="status"></p>
+        <div id="preview-panel" hidden><pre id="preview-text"></pre><button type="button" id="insert" data-copy="insert"></button></div>
+      </details>
+      <label for="answer" data-copy="answer"></label><textarea id="answer" rows="8" maxlength="20000"></textarea>
+      <p id="conflict" hidden><span data-copy="conflict"></span><button type="button" id="compare" data-copy="compare"></button></p>
+      <div id="remote-panel" hidden><pre id="remote-text"></pre><button id="use-remote" type="button" data-copy="useRemote"></button><button id="keep-local" type="button" data-copy="keepLocal"></button></div>
+      <p id="draft-state" role="status"></p>
+      <div class="class-actions"><button id="save" type="button" data-copy="save"></button><button id="submit" type="button" class="primary" data-copy="submit"></button><button id="retry-load" type="button" data-copy="retry" hidden></button></div>
+    </section>
+    <noscript>请启用 JavaScript 后打开我的班级。 Enable JavaScript to open your class.</noscript>
+  </section>
+</main>
+</body></html>

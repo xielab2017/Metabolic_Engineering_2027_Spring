@@ -11,7 +11,7 @@ const reading = path.resolve(site, '../reading');
 const siteName = path.basename(site);
 const sitePath = '/' + siteName + '/';
 const siteUrl = '/' + encodeURIComponent(siteName) + '/';
-const pages = /^(?:index|lab|example|experiment|figure|sources|week[1-8])\.html$/;
+const pages = /^(?:index|account|lab|example|experiment|figure|sources|week[1-8])\.html$/;
 const assetFolders = new Set(['assets', 'css', 'data', 'js', 'materials', 'vendor']);
 
 const args = process.argv.slice(2);
@@ -62,6 +62,10 @@ const server = http.createServer(async (req, res) => {
       res.writeHead(400); return res.end('Invalid path');
     }
     if (pathname === '/' || pathname === '/' + siteName) { res.writeHead(302, {Location: siteUrl}); return res.end(); }
+    if (pathname === '/api/classroom/session') {
+      res.writeHead(200, {'Content-Type':'application/json','Cache-Control':'no-store'});
+      return res.end(req.method === 'HEAD' ? undefined : JSON.stringify({status:'guest',ready:false}));
+    }
     if (pathname === sitePath + 'tutor-runtime.json') {
       res.writeHead(200, {'Content-Type':'application/json','Cache-Control':'no-store'});
       return res.end(req.method === 'HEAD' ? undefined : JSON.stringify({api:true,modelConfigured:Boolean(model)}));

@@ -17,13 +17,17 @@ Being able to make a molecule is not the same as being able to manufacture it. T
 
 课堂不把矩阵推导当主线。TRY、物料守恒、辅因子收支、稳态 `S·v = 0` 和目标函数要会用。Matrix derivation is not the spine of class.
 
-## 网页学习工具 · Web study tool V1.0.0
+## 网页学习工具 · FluxLab Companion V2.0.0
 
-[打开学习工具 · Launch FluxLab Companion](https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/Study%20Tool_Web/) · [第一周 · Week 1](https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/Study%20Tool_Web/week1.html) · [使用说明 · User guide](Study%20Tool_Web/README.md)
+[公开课程入口 · Public study tool](https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/Study%20Tool_Web/) · [第一周 · Week 1](https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/Study%20Tool_Web/week1.html) · [使用说明 · User guide](Study%20Tool_Web/README.md) · [V2 班级试点 · Classroom setup](docs/班级登记与A2试点.md)
 
 八周共 16 章。课前可从教材原图和双语选段入手，课堂中先预测、再改变工况，把观察存入作业工作台。课后可在习题实验室自测，按错题回到对应知识点。学习进度保存在当前浏览器，可导出备份。
 
 Each week pairs two chapters with an interactive case. Read the figure, predict an outcome, change a condition and save the evidence to your assignment. The online study guide recommends textbook passages using your practice record. The user guide also explains how to enable optional local AI reading selection.
+
+本分支提供「我的班级」。学生首次用微信登录后，凭个人选课邀请码登记姓名、学号、电子邮件和联系电话。第二周起可保存 A2 草稿、跨设备续写，并获取正式提交回执。公开课程入口指向当前发布的 GitHub Pages，班级试点可在本机或学校配置的服务上使用。
+
+In this branch, students enrol once with their personal invitation code after WeChat sign-in. They can save an A2 draft and retrieve their submission receipt across devices. Use the classroom setup guide to try the local demo or connect a school-hosted service.
 
 ## 八周 Eight weeks
 

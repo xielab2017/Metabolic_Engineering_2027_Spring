@@ -1,7 +1,7 @@
 {
   "application": "FluxLab Companion",
-  "version": "1.0.0",
-  "builtAt": "2026-12-07T12:01:10.597Z",
+  "version": "2.0.0",
+  "builtAt": "2026-12-07T15:46:25.404Z",
   "mode": "course-subdirectory",
   "runtimeExternalDependencies": [],
   "course": "Metabolic Engineering 2027 Spring",
