@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img">
+<title>W3 teaching simulation: resource trade-offs</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="14" fill="#203044">
+<text x="90" y="30" font-size="18">W3 teaching simulation: resource trade-offs</text>
+<path d="M 90 405.769231 H 810" stroke="#e5e8ee"/><text x="78" y="410.769231" text-anchor="end">-4</text>
+<path d="M 90 318.589744 H 810" stroke="#e5e8ee"/><text x="78" y="323.589744" text-anchor="end">-2</text>
+<path d="M 90 231.410256 H 810" stroke="#e5e8ee"/><text x="78" y="236.410256" text-anchor="end">0</text>
+<path d="M 90 144.230769 H 810" stroke="#e5e8ee"/><text x="78" y="149.230769" text-anchor="end">2</text>
+<rect x="129.000" y="144.231" width="40.500" height="87.179" fill="#11a68a"/>
+<rect x="174.000" y="231.410" width="40.500" height="87.179" fill="#d79b36"/>
+<text transform="translate(174.000 470) rotate(35)" text-anchor="start">reference</text>
+<rect x="267.000" y="231.410" width="40.500" height="0.000" fill="#11a68a"/>
+<rect x="312.000" y="187.821" width="40.500" height="43.590" fill="#d79b36"/>
+<text transform="translate(312.000 470) rotate(35)" text-anchor="start">candidate_A</text>
+<rect x="405.000" y="231.410" width="40.500" height="87.179" fill="#11a68a"/>
+<rect x="450.000" y="187.821" width="40.500" height="43.590" fill="#d79b36"/>
+<text transform="translate(450.000 470) rotate(35)" text-anchor="start">candidate_B</text>
+<rect x="543.000" y="187.821" width="40.500" height="43.590" fill="#11a68a"/>
+<rect x="588.000" y="231.410" width="40.500" height="0.000" fill="#d79b36"/>
+<text transform="translate(588.000 470) rotate(35)" text-anchor="start">candidate_C</text>
+<rect x="681.000" y="231.410" width="40.500" height="174.359" fill="#11a68a"/>
+<rect x="726.000" y="231.410" width="40.500" height="174.359" fill="#d79b36"/>
+<text transform="translate(726.000 470) rotate(35)" text-anchor="start">stress</text>
+<rect x="100" y="55" width="13" height="13" fill="#11a68a"/><text x="120" y="67">ATP</text>
+<rect x="280" y="55" width="13" height="13" fill="#d79b36"/><text x="300" y="67">NADPH</text>
+<path d="M 90 231.410 H 810" stroke="#203044" stroke-dasharray="5 4"/>
+<text transform="translate(24 285) rotate(-90)" text-anchor="middle">Supply minus demand (teaching units / time)</text>
+</g></svg>

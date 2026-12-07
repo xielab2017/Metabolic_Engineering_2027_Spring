@@ -1,0 +1,7 @@
+scenario,objective,objective_value
+baseline,biomass,7
+baseline,product,9
+baseline,sum,10
+restricted,biomass,7
+restricted,product,8
+restricted,sum,8

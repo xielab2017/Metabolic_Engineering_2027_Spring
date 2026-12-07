@@ -1,0 +1,546 @@
+[
+  {
+    "chapter": 1,
+    "passages": [
+      {
+        "sourceChapter": 1,
+        "section": "1.1.3",
+        "text": {
+          "zh": "活细胞的代谢活动是通过一个调控的、由高度耦合的上千个酶催化反应组成的网络及选择性膜运输系统进行的。",
+          "en": "Metabolism in a living cell operates through a regulated network of thousands of tightly coupled enzyme-catalysed reactions and a selective membrane transport system."
+        }
+      },
+      {
+        "sourceChapter": 1,
+        "section": "1.2.3",
+        "text": {
+          "zh": "2005 年，Endy 在《自然》杂志上发表了题为 “工程生物学的基础” 综述论文，明确提出工程中常用的 “标准化” “复杂系统解耦” “概念抽象化” 方法，并清楚地将合成生物学涉及的生物系统分成 DNA、零件、装置、系统这 4 个层次。",
+          "en": "In his 2005 Nature review “Foundations for engineering biology,” Endy introduced three approaches familiar to engineers: standardization, decoupling complex systems and abstraction. He distinguished four levels of biological organization in synthetic biology: DNA, parts, devices and systems."
+        }
+      },
+      {
+        "sourceChapter": 2,
+        "section": "2.4.1",
+        "text": {
+          "zh": "对于一个生物反应过程而言，我们可以将细胞看成一个不可观察的黑箱，不必了解细胞内部的反应情况，只需测定在某一时刻输入细胞的反应速率（所有底物的消耗速率）和输出细胞的反应速率（所有产物的合成速率），根据质量守恒原理，就可以用一个总的化学方程式表示该时刻的生物反应过程，该方程式表示所有的底物通过细胞被转化为代谢产物和新的生物量，被称为黑箱模型（black box model）（Villadsen et al. 2011）。",
+          "en": "In a bioprocess, cells can be treated as a black box. Measure the rates at which they consume each substrate and form each product at a given time. Mass conservation then gives one overall equation describing how the substrates become metabolites and new biomass. This is a black-box model (Villadsen et al., 2011)."
+        }
+      },
+      {
+        "sourceChapter": 2,
+        "section": "2.4.2",
+        "text": {
+          "zh": "一个完整、准确的黑箱模型应该满足元素平衡（elemental balance）和还原度平衡（degree of reduction balance），一般黑箱模型中的代谢物只考虑 C、H、O、N 四种元素，根据黑箱模型的化学方程式可以建立四个元素平衡方程。因此一旦根据实验数据初步建立黑箱模型后，就应该通过元素平衡和还原度平衡的检测来确定模型的准确性。",
+          "en": "A complete, accurate black-box model must balance both elements and degree of reduction. Such models usually track carbon, hydrogen, oxygen and nitrogen, yielding four elemental balances. Once an initial model has been built from experimental data, these balances and the degree-of-reduction balance should be used to check it."
+        }
+      },
+      {
+        "sourceChapter": 2,
+        "section": "2.3.3",
+        "text": {
+          "zh": "对于生物加工过程的设计而言，无论是菌种改进还是发酵过程优化，得率系数均代表了一组非常重要的设计参数，尤其是产物相对于底物的得率系数，该参数直接决定生物加工过程中底物转化为产物的效率。",
+          "en": "Yield coefficients are important design parameters in both strain improvement and fermentation optimization. Product yield on substrate is particularly important because it directly expresses how efficiently the process converts substrate into product."
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "passages": [
+      {
+        "sourceChapter": 2,
+        "section": "2.2.1",
+        "text": {
+          "zh": "主动运输，其允许物质逆浓度梯度方向进行运输，但需要吉布斯自由能的参与。与促进扩散相似，主动运输也需要特定的膜蛋白参与运输过程。",
+          "en": "Active transport can carry a substance against its concentration gradient and requires an input of Gibbs free energy. Like facilitated diffusion, it also depends on specific membrane proteins."
+        }
+      },
+      {
+        "sourceChapter": 2,
+        "section": "2.2.2",
+        "text": {
+          "zh": "分解代谢通常将复杂的分子或较大的分子分解成简单或较小的分子，并在此过程中产生细胞生长所需要的能量、还原力和基本的碳骨架。",
+          "en": "Catabolism typically breaks complex or large molecules into simpler or smaller ones. In doing so, it supplies the energy, reducing power and basic carbon skeletons needed for growth."
+        }
+      },
+      {
+        "sourceChapter": 2,
+        "section": "2.2.3",
+        "text": {
+          "zh": "聚合反应是指结构单元聚合成生物大分子的反应，细胞中的大分子主要有 RNA、DNA、蛋白质、糖类（主要为糖原）、氨基糖（肽聚糖）和脂类。在不同的生物种类中，大分子物质在细胞中的含量是不同的，即使对同一个细胞而言，其大分子组成也会随着比生长速率和培养环境的变化而改变。",
+          "en": "Polymerization joins building blocks to form biological macromolecules. Major cellular constituents include RNA, DNA, proteins, carbohydrates such as glycogen, amino sugars in peptidoglycan, and lipids. Their proportions differ among organisms and can also change with specific growth rate and culture conditions in the same organism."
+        }
+      },
+      {
+        "sourceChapter": 2,
+        "section": "2.2.4",
+        "text": {
+          "zh": "流通代谢物主要是指可在细胞全局范围内流通的代谢物，这些代谢物参与细胞内的许多反应，其中最重要的是传递能量的ATP和传递还原力的NADH和NADPH。它们的作用主要在于协调细胞的代谢通量和反应方向，使受它们控制的途径成为代谢网络整体的一部分。",
+          "en": "Currency metabolites circulate throughout the cell and take part in many reactions. Among the most important are ATP, which transfers energy, and NADH and NADPH, which transfer reducing power. They help coordinate fluxes and reaction directions, linking the pathways they regulate to the wider metabolic network."
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "passages": [
+      {
+        "sourceChapter": 9,
+        "section": "9.3.1",
+        "text": {
+          "zh": "BioBrick标准不仅有利于基因组装的工程化操作，而且有利于实现DNA元件在整个研究群体中的资源共享，避免了重新构建的麻烦。",
+          "en": "The BioBrick standard facilitates engineering assembly and allows researchers to share DNA parts across the community, saving them from having to reconstruct the same parts."
+        }
+      },
+      {
+        "sourceChapter": 9,
+        "section": "9.3.4",
+        "text": {
+          "zh": "基于支架的酶组装技术通过共定位途径酶来调节其化学计量数、距离和空间取向，达到改善代谢通量的目的，在实际应用过程中已取得了一定研究进展，但仍存在颇多挑战。",
+          "en": "Scaffold-based enzyme assembly brings pathway enzymes together to control their relative amounts, spacing and orientation, with the aim of improving flux. Applications have progressed, although substantial challenges remain."
+        }
+      },
+      {
+        "sourceChapter": 9,
+        "section": "9.4.2",
+        "text": {
+          "zh": "天然产物或人工构建的化合物合成途径通常是由多个基因产物构成的，随着目标合成产物的结构日渐复杂，在构建多基因的从头合成途径过程中，一些问题也随之而来。例如途径代谢物被内源性反应转移或通过分泌而丧失，中间产物的快速扩散和降解或对宿主自身有毒害作用，底物利用率低，宿主代谢失衡等，最终导致目标产物产量降低。",
+          "en": "Biosynthetic pathways for natural products and engineered compounds typically involve several gene products. Building longer, multigene pathways raises several problems. Host reactions can divert intermediates, or secretion can remove them. Intermediates may also diffuse away, degrade or harm the host. Poor substrate use and imbalance in host metabolism can further reduce final product output."
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "passages": [
+      {
+        "sourceChapter": 10,
+        "section": "10.2.1",
+        "text": {
+          "zh": "转录水平的调控主要是指通过改变转录速率进而改变基因表达的水平，其调控机制包括顺式作用元件（cis-acting element）和反式作用因子（trans-acting factor）控制。",
+          "en": "Transcriptional regulation changes gene expression by changing the transcription rate. Its mechanisms include control by cis-acting elements and trans-acting factors."
+        }
+      },
+      {
+        "sourceChapter": 10,
+        "section": "10.2.2",
+        "text": {
+          "zh": "翻译水平的调控是指控制从 mRNA 合成的蛋白质水平。与转录调节相比，它直接调节蛋白质浓度导致更直接的细胞调节。相应的机制主要针对核糖体募集、起始因子、延伸因子和终止因子等的控制。",
+          "en": "Translational regulation controls how much protein is made from an mRNA. It acts on protein concentration more directly than transcriptional regulation does. The mechanisms include control of ribosome recruitment and of factors involved in initiation, elongation and termination."
+        }
+      },
+      {
+        "sourceChapter": 10,
+        "section": "10.3.1",
+        "text": {
+          "zh": "基因表达的控制对于代谢工程工作至关重要，关键酶（异源或天然）的精确控制有助于最大限度地合成目标产品。",
+          "en": "Control of gene expression is central to metabolic engineering. Precise control of key enzymes, whether native or introduced, can help maximize the synthesis of a target product."
+        }
+      },
+      {
+        "sourceChapter": 9,
+        "section": "9.2.2",
+        "text": {
+          "zh": "有效地将编码区或启动子区的 DNA 突变同表型影响联系起来，有利于微生物基因功能的全面分析，DNA 合成和测序技术的进步为此奠定了基础。",
+          "en": "Linking changes in coding or promoter DNA to their effects on the phenotype enables a fuller analysis of microbial gene function. Advances in DNA synthesis and sequencing have laid the groundwork for making these links."
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "passages": [
+      {
+        "sourceChapter": 3,
+        "section": "3.1.1",
+        "text": {
+          "zh": "解:图3-2所示的简单代谢网络中，有1种底物，3种产物，3种无运输通量的胞内代谢物，6个胞内反应，不用考虑生物量的合成，因此有4个运输通量和6个胞内通量。",
+          "en": "The simple network in Fig. 3-2 has one substrate, three products, three intracellular metabolites with no transport flux, and six intracellular reactions. Since biomass synthesis is excluded, the network has four transport fluxes and six intracellular fluxes."
+        }
+      },
+      {
+        "sourceChapter": 3,
+        "section": "3.3.1",
+        "text": {
+          "zh": "在代谢控制分析中，系统参数影响系统变量的程度可由一组系数概括地描述，其中最重要的是通量控制系数（flux control coefficient, FCC）。它的定义可由式3-23表示:由代谢途径中一个酶活的无穷小变化所引起的通量的相对变化与这个酶活的相对变化之比。",
+          "en": "In metabolic control analysis, coefficients describe how strongly a system parameter affects a system variable. A central one is the flux control coefficient. As defined in Eq. 3-23, for an infinitesimal change in one enzyme’s activity, it is the fractional change in pathway flux divided by the fractional change in that activity."
+        }
+      },
+      {
+        "sourceChapter": 3,
+        "section": "3.3.2",
+        "text": {
+          "zh": "这些系数说明了当第 i 个酶活性无穷小变化所引起的第 j 个中间代谢物浓度的相对变化与酶活相对变化之比。",
+          "en": "These coefficients describe the ratio of the fractional change in the concentration of intermediate j to the fractional change in the activity of enzyme i when that activity changes by an infinitesimal amount."
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "passages": [
+      {
+        "sourceChapter": 3,
+        "section": "3.1.1",
+        "text": {
+          "zh": "矩阵中第 i 行元素为该行所代表的代谢物参与 J 个胞内反应的化学计量系数（共 J 个）。",
+          "en": "Each entry in row i of the matrix is the stoichiometric coefficient of that row’s metabolite in one of the J intracellular reactions. The row contains J entries in all."
+        }
+      },
+      {
+        "sourceChapter": 8,
+        "section": "8.2.2",
+        "text": {
+          "zh": "灭活，又称淬灭，即迅速降低细胞内的代谢酶活性，使代谢反应停止，尽量使胞内代谢物保持取样时的状态。",
+          "en": "Quenching rapidly lowers the activity of intracellular metabolic enzymes so that reactions stop, preserving intracellular metabolites as closely as possible in the state they had at sampling."
+        }
+      },
+      {
+        "sourceChapter": 6,
+        "section": "6.1.2",
+        "text": {
+          "zh": "如果要确定生物样品中蛋白质的浓度，就需要对蛋白质进行量化，即采用定量蛋白质组学技术。定量蛋白质组学还可进一步区分为相对定量蛋白质组学（relative quantitative proteomics）和绝对定量蛋白质组学（absolute quantitative proteomics）。",
+          "en": "Determining protein concentrations in a biological sample requires quantitative proteomics. It can be divided into relative and absolute quantitative proteomics."
+        }
+      },
+      {
+        "sourceChapter": 8,
+        "section": "8.3.1",
+        "text": {
+          "zh": "代谢组学分析发现，在大肠杆菌 JCL299F 的 1-丁醇途径中，含 CoA 中间体（如乙酰 CoA、3-羟基丁酰 CoA 和丁酰 CoA）的含量积累，游离 CoA 的含量降低（图 8-8a）。",
+          "en": "Metabolomics showed that CoA-bound intermediates, including acetyl-CoA, 3-hydroxybutyryl-CoA and butyryl-CoA, accumulated in the 1-butanol pathway of E. coli JCL299F, while the amount of free CoA fell (Fig. 8-8a)."
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "passages": [
+      {
+        "sourceChapter": 2,
+        "section": "2.1.1",
+        "text": {
+          "zh": "细胞生长是指细胞吸收环境中的营养物质（也称为底物），并将其转化成新的细胞成分即生物量（biomass）的过程。细胞生长导致微生物质量的增加，是细胞长大和繁殖的双重结果。",
+          "en": "Cell growth is the process by which cells take up nutrients, also called substrates, from their surroundings and turn them into new cell material, or biomass. The increase in microbial mass reflects both enlargement of cells and reproduction."
+        }
+      },
+      {
+        "sourceChapter": 2,
+        "section": "2.3.1",
+        "text": {
+          "zh": "即对于间歇培养，可以通过作该物质浓度  ci  - 发酵时间 t 的曲线图，然后通过求曲线的斜率来得到体积反应速率 q。",
+          "en": "In batch cultivation, the volumetric reaction rate q can be obtained from the slope of the curve of concentration cᵢ against fermentation time t."
+        }
+      },
+      {
+        "sourceChapter": 2,
+        "section": "2.3.3",
+        "text": {
+          "zh": "ri  表征的是单个细胞（或单位质量细胞）生产或利用某种物质的性能，即细胞的代谢通量。而  qi  表征整个培养体系生产或利用某种物质的性能，它的大小不仅和单细胞的生产性能有关，还和细胞生长情况即菌体浓度  cx  有关。",
+          "en": "The specific rate rᵢ describes an individual cell’s, or a unit mass of cells’, capacity to produce or consume a substance. It represents cellular metabolic flux. The volumetric rate qᵢ describes the performance of the culture as a whole and therefore depends on both cellular performance and the biomass concentration cₓ."
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "passages": [
+      {
+        "sourceChapter": 10,
+        "section": "10.3.4",
+        "text": {
+          "zh": "生物传感器是构建设计基因回路的关键元件，依据其响应输入信号的差异，生物传感器可以分为以下几个类别:①响应发酵环境（温度、pH、光、金属离子等）；②响应胞内代谢物（丙酮酸、6-磷酸氨基葡萄糖等）；③响应微生物细胞密度。",
+          "en": "Biosensors are central to gene circuits. They can be grouped by input: fermentation conditions such as temperature, pH, light or metal ions, intracellular metabolites such as pyruvate or glucosamine 6-phosphate, or microbial population density."
+        }
+      },
+      {
+        "sourceChapter": 10,
+        "section": "10.3.4",
+        "text": {
+          "zh": "完整的基因回路包括三个部分:传感器、内部逻辑回路和执行器。",
+          "en": "A complete gene circuit has three parts: a sensor, an internal logic circuit and an actuator."
+        }
+      },
+      {
+        "sourceChapter": 10,
+        "section": "10.2.2",
+        "text": {
+          "zh": "蛋白质的降解在维持细胞生命活动方面同样起到了至关重要的作用。蛋白质的主要降解途径有两种:泛素化依赖途径和泛素化非依赖途径。泛素化是蛋白质靶向蛋白酶体的核心机制。",
+          "en": "Protein degradation is essential to cellular function. Its main pathways include ubiquitin-dependent and ubiquitin-independent degradation. Ubiquitination is a central mechanism for targeting proteins to the proteasome."
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "passages": [
+      {
+        "sourceChapter": 12,
+        "section": "12.1.2",
+        "text": {
+          "zh": "劳动分工可以通过将不同的代谢步骤划分给混菌体系中的不同微生物成员，从而实现路径的合理设计与规划。",
+          "en": "Division of labour allows different metabolic steps to be allocated to different members of a mixed culture, making it possible to plan the pathway across the community."
+        }
+      },
+      {
+        "sourceChapter": 12,
+        "section": "12.2.1",
+        "text": {
+          "zh": "竞争关系（competition）是指微生物菌群在共同生存时，为获得能源、空间或有限的生长因子而发生的争夺现象。",
+          "en": "Competition arises when microorganisms that live together contend for energy, space or a limiting growth factor."
+        }
+      },
+      {
+        "sourceChapter": 12,
+        "section": "12.3.3",
+        "text": {
+          "zh": "Luxmy等人（2000）使用荧光原位杂交技术通过五种rRNA靶向组特异性寡核苷酸探针对污水喂养的膜分离生物反应器中的细菌群落进行分析。并报道了变形菌的 α 和 β 亚类是优势类群。",
+          "en": "Luxmy and colleagues (2000) used fluorescence in situ hybridization with five group-specific rRNA probes to examine the bacterial community of a wastewater-fed membrane bioreactor. They reported that the alpha and beta subdivisions of Proteobacteria were dominant."
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "passages": [
+      {
+        "sourceChapter": 9,
+        "section": "9.3.4",
+        "text": {
+          "zh": "在自然界中，蛋白支架通常以固定或包埋途径酶的方式，参与级联催化反应，为各种途径酶提供对接位点，以提高整体催化效率。",
+          "en": "In nature, protein scaffolds often immobilize or embed pathway enzymes in catalytic cascades. They provide docking sites for the different enzymes, improving the overall efficiency of catalysis."
+        }
+      },
+      {
+        "sourceChapter": 9,
+        "section": "9.3.5",
+        "text": {
+          "zh": "区室化能够在细胞内形成一个稳定的生理生化环境，有利于代谢的组织和优化。将代谢通路中的途径酶共定位到细胞区室不仅可以有效提高反应速率，而且能有效降低有毒中间代谢产物对细胞的毒害作用。",
+          "en": "Compartmentalization can create a stable local physiological and biochemical environment that helps organize metabolism. Locating pathway enzymes together in one compartment can increase reaction rates and reduce harm to the cell from toxic intermediates."
+        }
+      },
+      {
+        "sourceChapter": 9,
+        "section": "9.4.2",
+        "text": {
+          "zh": "为解决这些问题，研究人员模仿自然代谢控制机制，将途径酶在空间上组织形成多酶复合体，通过将途径酶共定位来提高途径酶和代谢物的局部浓度，形成底物通道，从而提高途径酶转化效率，减少中间产物的积累，降低与宿主生物中其它组分的交叉反应等（Yin et al. 2019）。",
+          "en": "Researchers have emulated natural metabolic control by organizing pathway enzymes into multienzyme complexes. Bringing the enzymes together raises local enzyme and metabolite concentrations and can channel substrate between steps, improving conversion while reducing intermediate accumulation and competing reactions with other host components (Yin et al., 2019)."
+        }
+      },
+      {
+        "sourceChapter": 9,
+        "section": "9.3.4",
+        "text": {
+          "zh": "Wilner 等（2009）以共价连接的方式将存在特异序列互补的 DNA 寡核苷酸分别连接至葡萄糖氧化酶（glucose oxidase）和辣根过氧化物酶（horseradish peroxidase, HRP），然后依照碱基互补配对原则使葡萄糖氧化酶和 HRP 共定位至特异序列的单链 DNA 支架上，成功激活了双酶级联的催化反应。",
+          "en": "Wilner and colleagues (2009) attached complementary DNA oligonucleotides to glucose oxidase and horseradish peroxidase (HRP). Base pairing positioned both enzymes on a single-stranded DNA scaffold with the corresponding sequence, enabling the two-enzyme catalytic cascade."
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "passages": [
+      {
+        "sourceChapter": 4,
+        "section": "4.3.1",
+        "text": {
+          "zh": "关系模型就是将上一步提取到的各种数据关联在一起，如基因与蛋白质、蛋白质与反应、反应与代谢物之间的关联。",
+          "en": "A relational model connects the different kinds of data collected in the preceding step, linking genes to proteins, proteins to reactions, and reactions to metabolites."
+        }
+      },
+      {
+        "sourceChapter": 4,
+        "section": "4.3.2",
+        "text": {
+          "zh": "计量系数矩阵是将前面得到的反应列表中各个反应方程式代谢物的系数汇总在一起构成的一个多维矩阵。通常用 S 表示。",
+          "en": "The stoichiometric matrix collects the coefficients of metabolites from all the reaction equations in the reaction list. It is usually denoted by S."
+        }
+      },
+      {
+        "sourceChapter": 3,
+        "section": "3.1.2",
+        "text": {
+          "zh": "一种常用的简化处理方法是:仅考虑 NADH、NADPH、ATP 以及 12 种前体代谢物参与生物量合成，即除了这些代谢物之外，式 3-6 中其它代谢物的化学计量系数  β  均为 0。",
+          "en": "A common simplification is to count only NADH, NADPH, ATP and twelve metabolic precursors as inputs to biomass synthesis. In Eq. 3-6, the stoichiometric coefficients β of all other metabolites are then set to zero."
+        }
+      },
+      {
+        "sourceChapter": 4,
+        "section": "4.3.4",
+        "text": {
+          "zh": "想要解决这个问题，可以通过使用一组与目标生物体相关的任务功能来评估基因组尺度代谢网络模型的质量，该功能可以由软件程序 Memote 实现。",
+          "en": "One way to assess a genome-scale metabolic model is to test a set of functions relevant to the target organism. The software Memote can be used for this assessment."
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "passages": [
+      {
+        "sourceChapter": 3,
+        "section": "3.2.2",
+        "text": {
+          "zh": "这些模拟方法中以线性规划为主，其最基本的组成部分为:约束条件、决策变量和目标函数，基于线性规划的算法也称为通量平衡分析（flux balance analysis, FBA）。该算法假设系统处于拟稳态，即中间代谢物的生成速率与消耗速率相同，在这种假设下设置一定的约束条件和目标函数，来研究胞内相应状态下的通量分布情况。",
+          "en": "Many of these simulations use linear programming, with three basic components: constraints, decision variables and an objective function. The linear-programming approach described here is flux balance analysis (FBA). It assumes a quasi-steady state in which intermediates are produced and consumed at equal rates. Under that assumption, the specified constraints and objective are used to study intracellular flux distributions."
+        }
+      },
+      {
+        "sourceChapter": 4,
+        "section": "4.3.3",
+        "text": {
+          "zh": "交换反应（绿色列）用于表示代谢物在细胞内外的流通，例如葡萄糖和氧吸收。",
+          "en": "Exchange reactions, shown as green columns, represent metabolite movement between the cell and its surroundings, such as the uptake of glucose and oxygen."
+        }
+      },
+      {
+        "sourceChapter": 4,
+        "section": "4.4.2",
+        "text": {
+          "zh": "此外在计算酶的总浓度时，MOMENT直接将实验测得的大肠杆菌细胞内蛋白质的质量分数 [0.56g·g−1(DCW)] 作为酶浓度总量上限。而实际细胞内的蛋白质不仅包括催化代谢反应的酶还包括一些结构蛋白、转运蛋白以及用于转录翻译等大分子生成过程的蛋白质。因此其酶浓度总量上限偏高。",
+          "en": "MOMENT uses the measured protein mass fraction of E. coli, 0.56 g per g dry cell weight, as its upper bound on total enzyme concentration. Actual cellular protein also includes structural and transport proteins and the machinery for transcription, translation and other processes of macromolecule production. This makes the bound on metabolic enzymes too high."
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 13,
+    "passages": [
+      {
+        "sourceChapter": 5,
+        "section": "5.1.1",
+        "text": {
+          "zh": "与基因组相比，转录组是动态的，同一细胞的转录组在不同的生长时期和生长环境下是不完全相同的。",
+          "en": "The transcriptome is dynamic compared with the genome. Even the same cell can have different transcript profiles at different growth stages or in different growth environments."
+        }
+      },
+      {
+        "sourceChapter": 6,
+        "section": "6.2.3",
+        "text": {
+          "zh": "实验中蛋白质的量化一般可经过两类方法测量:第一类是离子强度（例如肽信号色谱峰面积或峰高）变化的测量；第二类是基于MS/MS分析后所识别的蛋白质的质谱计数。",
+          "en": "Proteins can generally be quantified in two ways: by measuring a change in ion intensity, such as the peak area or height of a peptide signal, or by counting spectra assigned to the protein in MS/MS analysis."
+        }
+      },
+      {
+        "sourceChapter": 8,
+        "section": "8.2.3",
+        "text": {
+          "zh": "作者利用建立的CE-MS方法，分析了枯草芽孢杆菌孢子形成之前和形成过程中的胞内代谢物谱情况。在孢子的形成过程中，首次发现L-高瓜氨酸和 β− 丙氨酰-L-赖氨酸等代谢物的浓度显著升高，而7-磷酸景天庚酮糖等代谢物浓度急剧降低，推测这些代谢物可能与孢子的形成具有潜在联系。",
+          "en": "The authors used capillary electrophoresis–mass spectrometry to examine intracellular metabolites in Bacillus subtilis before and during spore formation. During formation, they observed for the first time a significant rise in metabolites such as L-homocitrulline and β-alanyl-L-lysine and a sharp fall in others, including sedoheptulose 7-phosphate. They proposed that these metabolites might be associated with spore formation."
+        }
+      },
+      {
+        "sourceChapter": 7,
+        "section": "7.3.2",
+        "text": {
+          "zh": "代谢通量比率分析是直接利用测量得到的质谱或 NMR 数据来推导代谢途径的通量比率。由于不同代谢反应或途径合成同一代谢物时通常存在不同的原子转移路径，因而在 13 C 标记实验中会使该代谢物出现不同的 13 C 标记模式，进而结合该代谢物同位素标记异构体分布的实测值，能够解析这些代谢途径的通量比例。",
+          "en": "Flux-ratio analysis infers relative pathway contributions from measured mass spectrometry or NMR data. When different routes make the same metabolite, they can transfer atoms in different ways and thus produce different ¹³C labelling patterns. The observed distribution of labelled forms can then help resolve the relative fluxes through those routes."
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 14,
+    "passages": [
+      {
+        "sourceChapter": 5,
+        "section": "5.6.1",
+        "text": {
+          "zh": "微生物的代谢途径容易受到多种因素的影响，例如光照、pH值、金属离子、无机盐离子、碳源、氮源等，这些因素可以在不同程度上促进、抑制甚至沉默某些基因的表达。",
+          "en": "Microbial metabolic pathways respond to many factors, including light, pH, metal ions, inorganic salt ions and carbon and nitrogen sources. These factors can enhance, suppress or even silence the expression of particular genes."
+        }
+      },
+      {
+        "sourceChapter": 8,
+        "section": "8.2.4",
+        "text": {
+          "zh": "前处理主要用于排除与生物问题无关因素对色谱的影响，并通过校正，对数据集进行标准化或调整处理。主要的数据预处理包括滤噪、基线校准、峰对齐、峰识别和重叠峰解析等。",
+          "en": "Preprocessing reduces the effects of factors unrelated to the biological question on chromatograms and adjusts or standardizes the data. Main steps include noise filtering, baseline correction, peak alignment, peak detection and the resolution of overlapping peaks."
+        }
+      },
+      {
+        "sourceChapter": 6,
+        "section": "6.2.4",
+        "text": {
+          "zh": "与传统的鸟枪蛋白质组学研究相比，SRM 测量是严格针对预定的一组肽的定量分析，并依赖于特定的 SRM 前体离子-产物离子对（precursor ion-product ion pair，其被称为“transition”）。",
+          "en": "In contrast to shotgun proteomics, selected reaction monitoring (SRM) specifically quantifies a predefined set of peptides. It monitors particular precursor–product ion pairs, known as transitions."
+        }
+      },
+      {
+        "sourceChapter": 7,
+        "section": "7.5.3",
+        "text": {
+          "zh": "Okahashi 等人（2017）借助 ​13C 代谢通量分析对产异丙醇的大肠杆菌进行了研究，结果表明 NADPH 的再生不足限制了异丙醇的合成。",
+          "en": "Okahashi and colleagues (2017) used ¹³C metabolic flux analysis to study isopropanol-producing E. coli. Their results indicated that insufficient NADPH regeneration limited isopropanol synthesis."
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 15,
+    "passages": [
+      {
+        "sourceChapter": 11,
+        "section": "11.3",
+        "text": {
+          "zh": "合成型基因组的检验是指对合成型菌株的基因型和表型进行系统性检测，以确保天然基因组被合成型基因组所取代，并且合成型基因组可以维持细胞的正常功能。",
+          "en": "Testing a synthetic genome involves systematically examining both the genotype and the phenotype of the strain. This checks that the designed genome has replaced the natural genome and that it can support normal cellular function."
+        }
+      },
+      {
+        "sourceChapter": 13,
+        "section": "13.1.1",
+        "text": {
+          "zh": "群体中基因型的改变通常以点突变或基因组重排的形式出现，其中某些变异导致表型的变化而使生物逐步地适应一定的环境条件。进化过程中有利表型逐步增加的过程，可以用适应度景观图（fitness landscape）来描述（Sauer 2001, Smolke 2010）（图 13-1）。",
+          "en": "Genotypic changes in a population often take the form of point mutations or genome rearrangements. Some alter the phenotype and allow gradual adaptation to a particular environment. The accumulation of favourable phenotypes can be represented by a fitness landscape (Sauer, 2001 and Smolke, 2010, Fig. 13-1)."
+        }
+      },
+      {
+        "sourceChapter": 13,
+        "section": "13.2.2",
+        "text": {
+          "zh": "选择的本质是不同基因型的有差别的延续，是随机变异的非随机淘汰与保存，是由不同基因型组成的种群与环境相互作用，导致种群内不同基因型具有差异适应度的过程。",
+          "en": "Selection is the differential persistence of genotypes. Random variants are retained or lost in a nonrandom way as a population interacts with its environment and its genotypes differ in fitness."
+        }
+      },
+      {
+        "sourceChapter": 13,
+        "section": "13.2.3",
+        "text": {
+          "zh": "筛选就是将进化菌群中的个体分离开来，利用建立的目标性状分析检测系统，评价不同进化菌株的目标表型情况，筛选出最优的目标表型菌株。",
+          "en": "Screening separates individuals from an evolved population and evaluates their target phenotypes with a defined assay, allowing strains with the best observed target phenotype to be identified."
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 16,
+    "passages": [
+      {
+        "sourceChapter": 1,
+        "section": "1.1.4",
+        "text": {
+          "zh": "途径的设计，一般通过数据库查询和文献检索等进行，选择目标产品得率高、反应步骤短、辅因子（如 ATP、NADH 等）需求少等的合成途径。",
+          "en": "Pathway design generally draws on database and literature searches to identify routes with high target-product yields, few reaction steps and low requirements for cofactors such as ATP and NADH."
+        }
+      },
+      {
+        "sourceChapter": 12,
+        "section": "12.4.1",
+        "text": {
+          "zh": "而人工混菌体系可通过理性设计，选取不同的宿主细胞，将代谢路径分配到多个宿主细胞中，有效减轻各个单菌的代谢负担，并通过各个模块间的设计与优化，探寻各模块间的最佳组合，有效提高复杂代谢路径生物基化学品的合成效率，显著提高生产水平，甚至实现更复杂生物基化学品的合成。",
+          "en": "In a designed mixed culture, a pathway can be divided among different host cells. This can reduce the metabolic burden on each strain. Choosing compatible modules and improving how they work together can raise production efficiency and even make more complex biobased chemicals accessible."
+        }
+      },
+      {
+        "sourceChapter": 13,
+        "section": "13.4.1",
+        "text": {
+          "zh": "此外，由于碳分解代谢物阻遏（carbon catabolite repression, CCR, 又称葡萄糖抑制）等原因，纤维素水解液在生物质转化过程中，存在戊糖利用不完全和吸收速率慢等问题，从而造成生物质转化效率低，产品成本高。因此，微生物对戊糖的有效利用是以木质纤维素（特别是半纤维素）为原料进行生物转化合成化学品的重要环节。",
+          "en": "Because of carbon catabolite repression, also called glucose repression, and other factors, pentoses in cellulose hydrolysates can be taken up slowly and incompletely. This reduces conversion efficiency and raises product cost. Effective microbial use of pentoses therefore matters when converting lignocellulose, especially hemicellulose, into chemicals."
+        }
+      }
+    ]
+  }
+]

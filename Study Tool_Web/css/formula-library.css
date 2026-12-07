@@ -1,0 +1,48 @@
+.formula-library, #worked-example { scroll-margin-top: 1rem; }
+.formula-library { border-bottom: 1px solid #bcc8bb; padding-bottom: 1rem; margin-bottom: 2rem; }
+.formula-library header small, .formula-group-title small, .catalog-inventory { color: #48624e; font-size: .86rem; }
+.formula-library header h2 { margin: .35rem 0; color: #1e382c; font: 650 clamp(1.75rem,3.5vw,2.65rem)/1.17 Georgia,"Songti SC",serif; }
+.formula-library header p { max-width: 72ch; margin: .65rem 0 .25rem; }
+.formula-library a { color: #124481; font-weight: 700; text-underline-offset: .2em; }
+.formula-topic, .original-expressions label { display: grid; gap: .3rem; font-weight: 650; color: #33483a; margin: 1.1rem 0; }
+.formula-library select { max-width: 100%; min-width: 0; min-height: 42px; background: #fffdf6; color: #263e30; border: 1px solid #869987; border-radius: 5px; padding: .5rem; font: inherit; }
+.formula-library :is(button,select,summary,a,[tabindex]):focus-visible { outline: 3px solid #245b96; outline-offset: 2px; }
+.formula-group-title { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: baseline; margin: 1.15rem 0 .65rem; }
+.formula-group-title h3 { margin: 0; font-size: clamp(1.1rem,2.2vw,1.55rem); color: #273e30; }
+.formula-scenario { margin: .75rem 0 1rem; padding: clamp(14px,2.4vw,25px); background: #19392f; border-radius: 7px; color: #f2f3e6; }
+.formula-scenario figcaption { font-size: 1.15rem; font-weight: 700; }
+.formula-scenario > small { color: #cedcd0; font-size: .84rem; }
+.scenario-choice { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem; margin-top: .7rem; font-size: .9rem; }
+.scenario-readings { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+.scenario-readings li { flex: 1 1 100px; border: 1px solid #85a595; border-top: 3px solid #d6b479; background: #264a3e; padding: .45rem .7rem; }
+.scenario-readings .future-stage { background: transparent; border-style: dashed; }
+.scenario-readings small, .scenario-readings b { display: block; }
+.scenario-readings small { color: #d0dfd0; }
+.formula-scenario output { color: #ffe3a6; font-weight: 650; }
+.formula-scenario p { margin: .4rem 0 0; color: #e5ecdf; }
+.formula-entry { border-top: 1px solid #bec8b7; }
+.formula-entry summary { color: #254331; cursor: pointer; padding: .6rem 0; }
+.entry-caption { display: inline-flex; flex-wrap: wrap; gap: .5rem; }
+.entry-caption small { color: #4c6051; }
+.formula-entry dl { margin: .4rem 0; padding: .5rem 1rem; background: #e8ede3; }
+.formula-entry dt { margin-top: .4rem; font-size: .83rem; font-weight: 700; color: #3e5843; }
+.formula-entry dd { margin: .1rem 0 .65rem; line-height: 1.55; }
+.formula-source { font-size: .87rem; margin: .65rem 0 1rem; }
+.formula-source button { background: transparent; color: #124481; font: inherit; font-weight: 700; border: 0; text-decoration: underline; padding: .3rem; cursor: pointer; }
+.original-expressions { border-block: 1px solid #bbc4b7; padding: .75rem 0; }
+.original-expressions summary { color: #243c2c; font-weight: 700; cursor: pointer; }
+.original-expressions > p { margin: .45rem 0; }
+.original-scroll { max-width: 100%; overflow-x: auto; background: #fffdf6; padding: .9rem; margin: .4rem 0; color: #1d3024; border: 1px solid #c5ccbd; }
+.original-scroll > div { width: max-content; min-width: 100%; }
+.original-expressions small { color: #4a5c4f; }
+.catalog-inventory { margin-top: .65rem; }
+
+.entry-original { display: block; max-width: 100%; overflow-x: auto; padding: .35rem .15rem; }
+.entry-original > span { display: inline-block; min-width: min-content; color: #1d3428; font-size: 1.18rem; }
+.entry-original math { margin: 0; }
+.related-equation { padding: .35rem .35rem .35rem 1rem; border-inline-start: 2px solid #9aaf9e; }
+.related-equation small { font-weight: 650; color: #455e4a; }
+
+.entry-original math { font-size: 1.04em; }
+
+.original-guide { display: block; padding: .5rem 0; border: 0; background: transparent; color: #124481; font: inherit; font-weight: 700; text-align: start; text-decoration: underline; text-underline-offset: .18em; cursor: pointer; }

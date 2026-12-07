@@ -1,0 +1,342 @@
+{
+  "chapter": 5,
+  "week": 3,
+  "title": {
+    "zh": "通路瓶颈会随工况转移",
+    "en": "How pathway control shifts"
+  },
+  "sourceTitle": "Pathway Engineering and Metabolic Bottlenecks",
+  "question": {
+    "zh": "一个中间体积累时，怎样判断改上游、改下游，还是先检查输出边界？",
+    "en": "When an intermediate accumulates, should we investigate supply, downstream conversion or the product outlet?"
+  },
+  "concepts": [
+    {
+      "term": {
+        "zh": "积累只是诊断的起点",
+        "en": "Accumulation starts the diagnosis"
+      },
+      "body": {
+        "zh": "一个中间体上升，说明该时段进入池的净速率大于离开池的净速率。可能是供给上升，也可能是后续反应、辅因子供应或跨膜转运受限。\n\n为两种候选解释分别预测胞内中间体、胞内产品和胞外产品的变化。若两种解释预期不同，那个读数才有判别力。",
+        "en": "A rising intermediate means net entry exceeds net exit during that window. Faster supply, slower downstream conversion, limited cofactor support or transport can each contribute.\n\nPredict intracellular intermediate, intracellular product and extracellular product under two competing explanations. A readout is discriminating when their predictions diverge."
+      }
+    },
+    {
+      "term": {
+        "zh": "小扰动下控制可以共享",
+        "en": "Control can be shared under a small perturbation"
+      },
+      "body": {
+        "zh": "通量控制系数描述某一稳态附近，一个反应活性小幅改变时系统通量的相对响应。在给定两步线性模型中，两步都能控制通量，即使稳态时它们的反应速率相等。\n\n把“这个酶限速”改写成“在这组边界和活性下，这个小扰动使通量怎样变化”，就明确了比较对象。",
+        "en": "A flux control coefficient describes the relative response of system flux to a small activity change near a particular steady state. Both steps can control flux in this two-step model even though their steady rates are equal.\n\nState the boundary, starting activities and perturbation when attributing control to an enzyme. This makes the comparison reproducible."
+      }
+    },
+    {
+      "term": {
+        "zh": "大幅改变后需要重新求解",
+        "en": "Recalculate after a large change"
+      },
+      "body": {
+        "zh": "一旦大幅提高上游能力，中间体会重新分布，下游的控制可能随之增大。基线斜率只近似很小的改动。\n\n比较两个相距较远的设定，应在相同边界下分别求稳态通量，再核对活性是否真达到了设定值。",
+        "en": "A large gain in upstream capacity redistributes the intermediate and can shift control downstream. The baseline slope approximates only a small change.\n\nFor widely separated settings, solve each steady state under the same boundary, then check whether the intended activity change was actually achieved."
+      }
+    }
+  ],
+  "figure": {
+    "number": "5.2",
+    "caption": {
+      "zh": "提高第一步活性后，通量响应逐渐变小",
+      "en": "Diminishing flux response as first-step activity increases"
+    },
+    "guide": {
+      "zh": "在 k₁ = k₂ 处同时读两条控制系数。沿增大 k₁ 的方向移动：第一步的系数下降，第二步的系数上升。通量曲线和控制系数曲线描述的是不同的量。",
+      "en": "At k₁ = k₂ read both control coefficients. As k₁ increases, first-step control falls and second-step control rises. Distinguish the flux response curve from the two coefficient curves."
+    }
+  },
+  "example": {
+    "title": {
+      "zh": "两步模型的基线和一次加倍",
+      "en": "Baseline and one doubling in a two-step model"
+    },
+    "inputs": {
+      "zh": "固定外部底物 S₀ = 10 个浓度单位，产品持续移走。两步速率为 v₁ = k₁(S₀−X) 与 v₂ = k₂X，基线 k₁ = k₂ = 1 h⁻¹。只把 k₁ 加到 2 h⁻¹。",
+      "en": "Hold external substrate S₀ at 10 concentration units and maintain a product sink. The rates are v₁ = k₁(S₀−X) and v₂ = k₂X. Start at k₁ = k₂ = 1 h⁻¹, then set k₁ alone to 2 h⁻¹."
+    },
+    "reasoning": {
+      "zh": "令两步速率相等，得 J = S₀k₁k₂/(k₁+k₂)。基线 J = 5 个浓度单位/h，两步控制系数各为 0.5。加倍后 J = 20/3 ≈ 6.67 个浓度单位/h，增加 33.3%。",
+      "en": "Equating the rates gives J = S₀k₁k₂/(k₁+k₂). Baseline flux is 5 concentration units/h, with coefficients of 0.5 for both steps. After doubling k₁, J = 20/3 ≈ 6.67 concentration units/h, a 33.3% gain."
+    },
+    "interpretation": {
+      "zh": "加倍后的新工况中，第一步的控制系数是 1/3，第二步是 2/3。若直接把基线 0.5 乘以 100% 当作预测，就会高估这次有限改变的效果。",
+      "en": "At the new setting the coefficients are 1/3 for step one and 2/3 for step two. Applying the baseline coefficient of 0.5 to a 100% activity increase overestimates the finite response."
+    },
+    "source": {
+      "zh": "英文第 5 章 §5，Worked clinic “Local control and a finite expression change”；图 5.1–5.2",
+      "en": "English Ch 5 §5, worked clinic on local control and a finite expression change; Figs 5.1–5.2"
+    }
+  },
+  "pause": {
+    "prompt": {
+      "zh": "同事认为稳态两步通量相等，所以调哪一步效果都一样。在哪个工况可以推翻这句话？",
+      "en": "A colleague argues that equal steady rates imply equal leverage at either step. Which setting tests that claim?"
+    },
+    "feedback": {
+      "zh": "用加倍后的稳态 k₁ = 2、k₂ = 1。在这个点两步仍传递相同的通量，但小幅提高第二步活性的相对效果更大。比较时保持相同的相对扰动和外部边界。",
+      "en": "Use the post-doubling state at k₁ = 2 and k₂ = 1. Both steps carry the same flux there, yet a small relative increase in step two has greater leverage. Match the fractional perturbations and external boundaries."
+    }
+  },
+  "chinese": {
+    "chapter": 3,
+    "section": "§3.3.1",
+    "note": {
+      "zh": "中文教材给出通量控制系数与加和定理的定义。先辨认“被改变的酶活性”和“被观测的系统通量”，再对照英文两步算例的基线与新稳态。",
+      "en": "Use the Chinese definition and summation theorem to identify the perturbed activity and observed system flux. Then distinguish the baseline and new steady state in the English model."
+    }
+  },
+  "connection": {
+    "zh": "A3 诊断矩阵至少保留两个竞争假说。第 6 章将辅因子再生列为其中一个可独立检查的限制。",
+    "en": "Retain at least two competing explanations in the A3 diagnostic matrix. Chapter 6 introduces cofactor regeneration as one independently testable constraint."
+  },
+  "foundations": {
+    "overview": {
+      "zh": "中间体积累可能来自下游容量、反应驱动力或运输限制。对照池量和出口通量在一次扰动后的变化，才能判断哪种解释符合当前工况。",
+      "en": "An intermediate can accumulate because of downstream capacity, driving force or transport. Comparing the pool and outlet flux after a perturbation helps distinguish these explanations under the current conditions."
+    },
+    "topics": [
+      {
+        "book": "en",
+        "chapter": 5,
+        "section": "Thermodynamic feasibility and enzyme capacity answer different questions",
+        "term": {
+          "zh": "反应的方向与快慢",
+          "en": "Direction and capacity"
+        },
+        "body": {
+          "zh": "底物和产物的相对水平会改变反应驱动力。接近平衡时，正逆反应可以都很活跃，而净向前流量依然小。",
+          "en": "Relative substrate and product levels affect driving force. Near equilibrium, forward and reverse reactions can both be active while net forward flux stays small."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 5,
+        "section": "Diagnose transport with compartment aware measurements",
+        "term": {
+          "zh": "产品何时到达培养液",
+          "en": "Where product appears"
+        },
+        "body": {
+          "zh": "胞内产品增加、培养液中产品增加缓慢时，可以提出外排受限的假说。还要考虑胞内结合或滞留，并对照两处的时间曲线。",
+          "en": "If intracellular product rises faster than broth product, limited export is one hypothesis. Binding or retention inside the cell can produce a similar pattern."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 5,
+        "section": "Toxicity and cofactor sequestration can mimic an inactive enzyme",
+        "term": {
+          "zh": "中间体占用共享资源",
+          "en": "Intermediates can tie up shared resources"
+        },
+        "body": {
+          "zh": "中间体积累还可能占用辅酶 A 或抑制生长。这样的资源变化会同时影响其他反应，让整条通路的产出下降。",
+          "en": "An accumulating intermediate may bind coenzyme A or inhibit growth. Other reactions then lose access to shared resources, lowering pathway output."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 3,
+        "section": "3.1.2",
+        "term": {
+          "zh": "生长也是物料去向",
+          "en": "Biomass is a material sink"
+        },
+        "body": {
+          "zh": "生长中的细胞持续抽取前体来合成新生物量。解释产品下降时，把生物量积累也放进同一份收支记录。",
+          "en": "Growing cells withdraw precursors to make new biomass. Include this sink when interpreting a fall in product output."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 3,
+        "section": "3.2.3",
+        "term": {
+          "zh": "示踪区分支路",
+          "en": "Isotope patterns distinguish routes"
+        },
+        "body": {
+          "zh": "相同的外部耗糖量可能对应不同的内部分流。跟踪标记碳进入哪些分子，可在给定网络假设下约束支路流量。",
+          "en": "Identical extracellular sugar uptake can hide different internal splits. Tracking label into products constrains route use within the assumed network."
+        }
+      }
+    ],
+    "numeracy": {
+      "zh": "第一步能力加倍后，稳态通量从 5 升到约 6.67 个浓度单位/h。读出相对增幅约 33%。",
+      "en": "Doubling first-step capacity raises steady flux from 5 to about 6.67 concentration units/h, a gain of about 33%."
+    },
+    "takeaway": {
+      "zh": "在这套两步模型中，下游容量限制了继续加大第一步的收益。改变工况后需要重新判断控制分配。",
+      "en": "In the two-step model, downstream capacity limits the gain from further increases in the first step. Reassess control at the new operating point."
+    },
+    "support": [
+      {
+        "book": "zh",
+        "chapter": 3,
+        "section": "3.3.3",
+        "term": {
+          "zh": "局部弹性与系统通量",
+          "en": "Local elasticity and system flux"
+        },
+        "body": {
+          "zh": "圈出被改变的量和被观察的量。单个反应对底物的局部响应，与整个系统对酶活变化的响应有不同的参照点。",
+          "en": "Identify the perturbed quantity and the response being measured. A reaction responding to substrate and a system responding to enzyme activity have different reference points."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 5,
+        "section": "Worked clinic Local control and a finite expression change",
+        "term": {
+          "zh": "小扰动与整段变化",
+          "en": "Small perturbations and finite changes"
+        },
+        "body": {
+          "zh": "局部灵敏度描述基线附近的斜率。跨越较大的参数变化时，比较两个稳态端点，再检查斜率是否改变。",
+          "en": "Local sensitivity describes a slope near the baseline. For larger changes, compare the two steady endpoints and check whether the slope changes."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 5,
+        "section": "Derivation 5.C Branched Pathway Flux Control Coefficients",
+        "term": {
+          "zh": "支路对产品流的影响",
+          "en": "Influence of a competing branch"
+        },
+        "body": {
+          "zh": "在分叉口分别写出两条去向。判断某支路的控制方向时，保持边界一致并观察目标产物流的响应。",
+          "en": "Write both fates at the branch point. Keep boundaries fixed and follow the target product flux when assessing the sign of branch control."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 5,
+        "section": "Case 1 Controlled malonyl CoA supply separates precursor availability from enzyme selectivity",
+        "term": {
+          "zh": "前体供应与酶选择性",
+          "en": "Precursor supply and enzyme selectivity"
+        },
+        "body": {
+          "zh": "比较两个解释时，一组证据反映底物可用性，另一组反映同一底物条件下的催化性能。不要把两种因素混为一个参数。",
+          "en": "Distinguish substrate availability from catalytic performance at matched substrate conditions. Each explanation needs its own observation."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 5,
+        "section": "Case 2 A precursor fermentation and a downstream enzyme cascade expose different bottlenecks",
+        "term": {
+          "zh": "跨阶段的产物核算",
+          "en": "Product accounting between stages"
+        },
+        "body": {
+          "zh": "沿流程记录前体总量、后续转化和回收。最值得检查的阶段取决于同一批物料在哪一段损失，以及各段读数的误差。",
+          "en": "Track precursor amount, downstream conversion and recovery through the same batch. Stage losses and measurement uncertainty guide which stage to investigate."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 5,
+        "section": "Case 3 Spatial recruitment tests whether local chemistry rather than total enzyme amount limits a pathway",
+        "term": {
+          "zh": "共定位与中间体传递",
+          "en": "Co-location and intermediate transfer"
+        },
+        "body": {
+          "zh": "空间靠近证实局部组织发生改变；判断中间体如何移动，还需能区分扩散和定向传递的独立读数。",
+          "en": "Proximity establishes a change in spatial organization. Distinguishing diffusion from directed transfer calls for an independent readout of intermediate movement."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 5,
+        "section": "Case 4 Cofactor exchange changes theoretical capacity and may move ATP or enzyme constraints",
+        "term": {
+          "zh": "核对伴随的资源收支",
+          "en": "Check the coupled resource budget"
+        },
+        "body": {
+          "zh": "改变辅因子标签和更换一条实际反应的含义不同。比较前后反应的 ATP、碳和还原力，并列出新酶造成的资源需求。",
+          "en": "A changed model label and a different biochemical reaction have different implications. Compare ATP, carbon, redox and protein demands across alternatives."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 5,
+        "section": "Design a perturbation sequence that reveals changing control",
+        "term": {
+          "zh": "每次变化后重新定位瓶颈",
+          "en": "Reassess the bottleneck after a change"
+        },
+        "body": {
+          "zh": "将基线与一次改变配成对照。取得新稳态后重新检查前体、产品和生长，再选择能区分下一组解释的观察。",
+          "en": "Pair the baseline with a single change. At the new steady state, revisit precursor, product and growth before choosing the next discriminating observation."
+        }
+      }
+    ]
+  },
+  "application": {
+    "site": {
+      "zh": "通量监测台 · 图 5.2 的两步稳态模型，第二步保持相同",
+      "en": "Flux monitor · two-step steady-state model from Fig. 5.2 with fixed second step"
+    },
+    "readings": [
+      {
+        "station": {
+          "zh": "基线通量记录",
+          "en": "Baseline flux record"
+        },
+        "value": {
+          "zh": "5.00 浓度单位/h",
+          "en": "5.00 concentration units/h"
+        }
+      },
+      {
+        "station": {
+          "zh": "第一步能力加倍后的通量",
+          "en": "Flux after doubling first-step capacity"
+        },
+        "value": {
+          "zh": "6.67 浓度单位/h",
+          "en": "6.67 concentration units/h"
+        }
+      }
+    ],
+    "formula": {
+      "zh": "相对增幅 = (6.67 − 5.00) ÷ 5.00",
+      "en": "Relative gain = (6.67 − 5.00) ÷ 5.00"
+    },
+    "result": {
+      "zh": "约 33%",
+      "en": "About 33%"
+    },
+    "decision": {
+      "zh": "第一步加倍仅带来部分增益。在模型中检查下游能力对新工况的影响。",
+      "en": "Doubling step one gives a partial gain. Check the influence of downstream capacity at the new operating point."
+    }
+  },
+  "questionCards": {
+    "EN05-Q05": 1,
+    "EN05-Q03": 2,
+    "w3core1": 2,
+    "EN05-Q01": 5,
+    "EN05-Q02": 6,
+    "w3q1": 6,
+    "EN05-Q04": 7,
+    "EN05-Q06": 8,
+    "EN05-Q07": 9,
+    "EN05-Q08": 10,
+    "EN05-Q09": 11,
+    "EN05-Q10": 12,
+    "w3core4": 12
+  }
+}

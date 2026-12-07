@@ -1,0 +1,377 @@
+{
+  "groups": [
+    {
+      "id": "diagnosis",
+      "level": "core",
+      "title": {
+        "zh": "分清局部控制与实际增幅",
+        "en": "Local control and observed change"
+      },
+      "entries": [
+        {
+          "id": "local-control",
+          "label": {
+            "zh": "通量控制系数",
+            "en": "Flux control coefficient"
+          },
+          "section": "Quantitative Theory Enzyme Kinetics and Metabolic Control Analysis (MCA)",
+          "use": {
+            "zh": "估计在基线附近，某一步容量相对变化时全路通量的相对响应。",
+            "en": "Estimate the relative response of pathway flux to a small relative capacity change near baseline."
+          },
+          "variables": {
+            "zh": "J 为稳态通量；E 为所考察步骤的酶量或成比例容量；系数无量纲。",
+            "en": "J is steady-state flux and E is enzyme abundance or proportional capacity. The coefficient is dimensionless."
+          },
+          "condition": {
+            "zh": "边界一致、系统达到稳态，求和式要求对所有相关速率容量一致缩放。",
+            "en": "Compare steady states at fixed boundaries; the sum rule assumes consistent scaling of all relevant rate capacities."
+          },
+          "industrial": {
+            "zh": "控制可能分布在多个步骤。高丰度或低浓度本身都不足以标出控制系数最大的步骤。",
+            "en": "Control may be distributed across several steps. Abundance or concentration alone cannot identify the largest coefficient."
+          },
+          "rules": {
+            "zh": [
+              "记录基线工况以及通量与容量使用的归一口径。",
+              "将小变化的局部响应和大变化后的实际增幅分别报告。"
+            ],
+            "en": [
+              "Document baseline conditions and the normalization of flux and capacity.",
+              "Report the local response separately from the observed gain after a large change."
+            ]
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "two-step",
+          "label": {
+            "zh": "两步线性模型的基线",
+            "en": "Two-step linear model baseline"
+          },
+          "section": "Worked clinic Local control and a finite expression change",
+          "use": {
+            "zh": "对照通量、中间体池量和两步的控制分担。",
+            "en": "Compare flux, intermediate pool and control sharing between two steps."
+          },
+          "variables": {
+            "zh": "两个速率常数用倒时间单位，X 用浓度，J 用浓度/时间。",
+            "en": "Both rate constants are inverse time, X is concentration, and J is concentration/time."
+          },
+          "condition": {
+            "zh": "入口浓度固定，产品端为汇，中间体稳态；两步采用原书的线性速率。",
+            "en": "Fixed inlet concentration, a product sink, a steady internal pool and the reading’s linear rates."
+          },
+          "industrial": {
+            "zh": "原书等速率常数基线中，两步控制系数各为 0.5。有限改变后应重新计算通量和控制分配。",
+            "en": "At the equal-rate-constant baseline each step has a control coefficient of 0.5. A finite change requires recalculating flux and the control allocation."
+          },
+          "rules": {
+            "zh": [
+              "先用同一组速率常数计算基线池量与出口通量。",
+              "只改模型中指定的一项，分别核对新通量、增幅和局部系数。"
+            ],
+            "en": [
+              "Compute the baseline pool and outlet flux from one parameter set.",
+              "Vary only the specified model input and check the new flux, gain and local coefficients separately."
+            ]
+          },
+          "inline": [
+            257,
+            258,
+            265,
+            266
+          ],
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "mechanism",
+      "level": "extension",
+      "title": {
+        "zh": "从动力学辨别竞争解释",
+        "en": "Distinguish kinetic explanations"
+      },
+      "entries": [
+        {
+          "id": "elasticity-control",
+          "label": {
+            "zh": "弹性怎样分配通路控制",
+            "en": "How elasticities distribute control"
+          },
+          "section": "Mathematical Derivation 5.1 Exact Derivation of the MCA Summation Theorem, Connectivity Theorem, and 2-Step Control Equations",
+          "use": {
+            "zh": "由局部反应对中间体的弹性推断两步对通量的相对控制。",
+            "en": "Infer two-step flux control from local rate elasticities to the intermediate."
+          },
+          "variables": {
+            "zh": "弹性与控制系数均为无量纲相对斜率，前者针对单反应，后者针对系统结果。",
+            "en": "Both are dimensionless relative slopes. Elasticity concerns a reaction; control concerns a system outcome."
+          },
+          "condition": {
+            "zh": "只在线性化的稳态附近适用；两步示例与所有系数之和有各自的前提。",
+            "en": "Local to the linearized steady state; the two-step example and summation relations each require their stated assumptions."
+          },
+          "industrial": {
+            "zh": "两个工况的酶量相同，底物弹性不同，控制仍可重新分配。",
+            "en": "Two conditions can have equal enzyme abundance and different control when substrate elasticities differ."
+          },
+          "rules": {
+            "zh": [
+              "用同一工况下的带符号弹性填写两步方程。",
+              "检查控制系数之和与连接关系，再讨论哪一步证据较强。"
+            ],
+            "en": [
+              "Enter signed elasticities from the same condition.",
+              "Check the control sum and connectivity relation before interpreting either step."
+            ]
+          },
+          "refs": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "id": "reversible",
+          "label": {
+            "zh": "可逆速率与局部弹性",
+            "en": "Reversible rate and local elasticities"
+          },
+          "section": "Mathematical Derivation 5.2 Factorized Reversible Briggs Haldane Rate Law and Thermodynamic Kinetic Elasticity Decomposition",
+          "use": {
+            "zh": "拆分容量、饱和与热力学项，解释净速率为何变化。",
+            "en": "Separate capacity, saturation and thermodynamic terms when interpreting rate changes."
+          },
+          "variables": {
+            "zh": "底物和产物浓度与对应常数须同单位；底物及产物弹性分别针对各自浓度。",
+            "en": "Match substrate and product to their concentration constants. Differentiate each elasticity with respect to its own concentration."
+          },
+          "condition": {
+            "zh": "给定的可逆单底物反应机制和一致的平衡常数。",
+            "en": "Uses the specified reversible single-substrate mechanism and a consistent equilibrium constant."
+          },
+          "industrial": {
+            "zh": "产物累积可削弱净流，即使活性酶量没有改变。",
+            "en": "Product accumulation can reduce net flux at unchanged active enzyme abundance."
+          },
+          "rules": {
+            "zh": [
+              "配对读取两端浓度、反应方向和净速率。",
+              "先检查离平衡程度，再用饱和和容量项解释剩余变化。"
+            ],
+            "en": [
+              "Pair concentrations on both sides with direction and net rate.",
+              "Assess distance from equilibrium, then examine saturation and capacity for the remaining change."
+            ]
+          },
+          "refs": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "id": "inhibition",
+          "label": {
+            "zh": "底物抑制与峰位",
+            "en": "Substrate inhibition and the rate peak"
+          },
+          "section": "Mathematical Derivation 5.A Coupled Transmembrane Transport, Haldane Substrate Inhibition, and Product Toxicity Kinetics",
+          "use": {
+            "zh": "判断速率曲线高浓度段下降能否由给定的抑制模型解释。",
+            "en": "Test whether the falling high-concentration limb is consistent with this inhibition model."
+          },
+          "variables": {
+            "zh": "细胞内底物浓度、半饱和与抑制常数用同一单位，峰值速率与模型速率同单位。",
+            "en": "Internal substrate, saturation constant and inhibition constant share units; the peak has the rate unit."
+          },
+          "condition": {
+            "zh": "采用单底物抑制式，活性酶量及其他条件在比较时固定。",
+            "en": "Uses single-substrate inhibition with active enzyme and other conditions fixed."
+          },
+          "industrial": {
+            "zh": "观测到罐内底物多、整体产出少，尚需区分底物到达活性部位的量和局部速率变化。",
+            "en": "High bulk substrate and low output require distinguishing delivery to the active site from its local rate response."
+          },
+          "rules": {
+            "zh": [
+              "区分罐内浓度与模型所需的胞内浓度。",
+              "用曲线两侧的观测核对峰位，记录酶量和误差。"
+            ],
+            "en": [
+              "Distinguish bulk concentration from the internal concentration required by the model.",
+              "Check the peak against observations on both limbs and document enzyme amount and uncertainty."
+            ]
+          },
+          "refs": [
+            10,
+            11
+          ]
+        },
+        {
+          "id": "transport",
+          "label": {
+            "zh": "运输与消耗的交点、稳定性",
+            "en": "Transport–consumption intersection and stability"
+          },
+          "section": "Mathematical Derivation 5.A Coupled Transmembrane Transport, Haldane Substrate Inhibition, and Product Toxicity Kinetics",
+          "use": {
+            "zh": "核对胞内池的物理解，以及小扰动后可否回到该点。",
+            "en": "Check the physical internal-pool solution and whether a small perturbation decays."
+          },
+          "variables": {
+            "zh": "运输和反应按同一物料量及时间表示；无量纲浓度按基准浓度换算。",
+            "en": "Use a common amount and time basis for transport and reaction. Scale the dimensionless pool back to concentration."
+          },
+          "condition": {
+            "zh": "原书正根针对线性运输及饱和消耗；稳定性须按实际采用的消耗曲线求局部斜率。",
+            "en": "The stated positive root assumes linear transport and saturating consumption. Stability uses the local slope of the actual consumption curve."
+          },
+          "industrial": {
+            "zh": "运输和消耗相等只说明库存当时稳定。能否持续稳定，还取决于偏离交点时净通量的方向。",
+            "en": "Equal supply and demand balance inventory. Persistence depends on which way net flux points near the intersection."
+          },
+          "rules": {
+            "zh": [
+              "丢弃负浓度解，并在候选浓度代回两条速率式。",
+              "结合扰动后池量轨迹检查恢复方向。"
+            ],
+            "en": [
+              "Reject negative concentration roots and evaluate both rates at each candidate.",
+              "Check the predicted return direction against a measured pool trajectory."
+            ]
+          },
+          "refs": [
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "id": "information",
+          "label": {
+            "zh": "信息矩阵与采样设计",
+            "en": "Information and sampling design"
+          },
+          "section": "Mathematical Derivation 5.B Fisher Information Matrix, Parameter Identifiability, and Optimal Experimental Design",
+          "use": {
+            "zh": "比较不同观测方案对待估参数的区分能力。",
+            "en": "Compare how well observation schedules distinguish model parameters."
+          },
+          "variables": {
+            "zh": "灵敏度为读数对参数的偏导，用测量协方差对不同量纲加权。",
+            "en": "Sensitivities are output derivatives with respect to parameters; measurement covariance weights the output scales."
+          },
+          "condition": {
+            "zh": "给定模型、噪声模型、参数基线和可行设计集。",
+            "en": "Conditional on model, noise, nominal parameters and the feasible design set."
+          },
+          "industrial": {
+            "zh": "多读几次相同信号，可能仍无法区分两个效应相似的参数。",
+            "en": "Repeatedly measuring one signal may leave two similarly acting parameters confounded."
+          },
+          "rules": {
+            "zh": [
+              "对候选时间点计算加权灵敏度，检查列是否近似共线。",
+              "在相同成本与约束下比较设计，再以独立数据检验参数拟合。"
+            ],
+            "en": [
+              "Calculate weighted sensitivities at candidate times and check for nearly collinear columns.",
+              "Compare designs at matched cost and constraints, then check the fit on independent data."
+            ]
+          },
+          "refs": [
+            15,
+            16
+          ]
+        },
+        {
+          "id": "branch",
+          "label": {
+            "zh": "分支通量控制",
+            "en": "Control of a branch flux"
+          },
+          "section": "Derivation 5.C Branched Pathway Flux Control Coefficients",
+          "use": {
+            "zh": "解释为什么竞争支路可对目标通量呈负控制。",
+            "en": "Explain why a competing branch can have negative control over target flux."
+          },
+          "variables": {
+            "zh": "分流比例和各步对目标通量的控制系数无量纲。",
+            "en": "Branch fractions and control coefficients for target flux are dimensionless."
+          },
+          "condition": {
+            "zh": "在同一稳态对特定分支作局部分析，弹性与分流基准必须一致。",
+            "en": "Local analysis of a specified branch at one steady state with matching elasticities and branch fractions."
+          },
+          "industrial": {
+            "zh": "竞争支路的负控制容许其他正系数合计大于一，这与全部系数的带符号求和相容。",
+            "en": "Negative control on a competing branch allows positive coefficients to sum above one while the signed total remains consistent."
+          },
+          "rules": {
+            "zh": [
+              "先指定观察的是哪个产品出口。",
+              "把实测分流与局部弹性对应到同一节点，保留符号后核对求和。"
+            ],
+            "en": [
+              "Identify the product outlet whose flux is being explained.",
+              "Match observed fractions and elasticities to one node and check the signed sum."
+            ]
+          },
+          "refs": [
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "id": "two-substrate",
+          "label": {
+            "zh": "双底物与有效变构模型",
+            "en": "Two-substrate and effective allosteric models"
+          },
+          "section": "Mathematical Derivation 5.D Mechanism Specific Bisubstrate Kinetics and an Effective MWC Model",
+          "use": {
+            "zh": "比较不同机制对两种底物或配体变化的响应。",
+            "en": "Compare how alternative mechanisms respond to two substrates or a ligand."
+          },
+          "variables": {
+            "zh": "底物、配体与各自的结合常数同单位，结合分数无量纲。",
+            "en": "Substrates and ligands have their respective binding-constant units; bound fraction is dimensionless."
+          },
+          "condition": {
+            "zh": "顺序、乒乓和有效 MWC 模型具有不同假设；最后的饱和式须满足对应简化条件。",
+            "en": "Sequential, ping-pong and effective MWC models carry different assumptions; the final saturation law requires its stated simplification."
+          },
+          "industrial": {
+            "zh": "同一条表观饱和曲线可由不同机制产生，单一浓度扫描往往不足以说明结合顺序。",
+            "en": "Different mechanisms can produce similar apparent saturation; a single concentration series may not identify binding order."
+          },
+          "rules": {
+            "zh": [
+              "记录拟合的是结合分数还是反应速率。",
+              "比较模型在其他底物组合上的预测并报告仍不可区分之处。"
+            ],
+            "en": [
+              "Record whether the fitted output is binding fraction or reaction rate.",
+              "Compare predictions at other substrate combinations and report unresolved alternatives."
+            ]
+          },
+          "refs": [
+            21,
+            22,
+            23,
+            24
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1928 @@
+{
+  "weeks": [
+    {
+      "id": 1,
+      "date": "2027-02-25",
+      "title": {
+        "zh": "从代谢到细胞工厂",
+        "en": "From metabolism to cell factories"
+      },
+      "question": {
+        "zh": "为什么能合成不等于能制造？为什么终点浓度高不等于菌株更好？",
+        "en": "Why does making a molecule not mean manufacturing it, and why does the highest final titer not identify the best strain?"
+      },
+      "intro": {
+        "zh": "从乳酸与赖氨酸反推碳源、前体、能量、还原力和回收边界。先比较同边界 TRY，再提出可检验的限制因素。",
+        "en": "Work backward from lactate and lysine to carbon, precursors, energy, reducing power and recovery. Compare TRY on the same boundary, then propose a testable limitation."
+      },
+      "goals": [
+        {
+          "zh": "TRY、单位、简单碳流与资源需求",
+          "en": "TRY, units, simple carbon flow and resource demand"
+        },
+        {
+          "zh": "完成本周工作台，并写出一项可改变决定的测量。",
+          "en": "Complete the workbench and identify a measurement that could change the decision."
+        }
+      ],
+      "coreSummary": {
+        "zh": "TRY、单位、简单碳流与资源需求",
+        "en": "TRY, units, simple carbon flow and resource demand"
+      },
+      "extensionSummary": {
+        "zh": "原有 V1–V8 与四个概念舞台全部保留；推导型工具按需探索。",
+        "en": "All original V1–V8 and four concept stages remain available; derivation-focused tools are optional."
+      },
+      "caseCards": [
+        {
+          "title": {
+            "zh": "乳酸与赖氨酸",
+            "en": "Lactate and lysine"
+          },
+          "body": {
+            "zh": "比较前体、ATP、NAD(P)H 和外排需求；赖氨酸菌 PPP 66% 的教材预设不能当作所有培养条件的通用值。",
+            "en": "Compare precursor, ATP, NAD(P)H and export requirements. The textbook 66% PPP preset is not universal across cultivation conditions."
+          },
+          "source": "zh Ch2 Table 2-3; en Ch1–2"
+        },
+        {
+          "title": {
+            "zh": "青蒿素前体链",
+            "en": "Artemisinin precursor chain"
+          },
+          "body": {
+            "zh": "区分细胞合成、后续转化和最终回收的产品身份。",
+            "en": "Distinguish cellular synthesis, downstream conversion and recovered product identity."
+          },
+          "source": "zh Ch1 §1.2; en Ch1"
+        }
+      ],
+      "readings": [
+        {
+          "book": "en",
+          "chapter": 1,
+          "label": {
+            "zh": "英文 Ch1",
+            "en": "English Ch1"
+          },
+          "sections": {
+            "zh": "§1学习目标；§2核心概念；§4案例选读（推导不作必修）",
+            "en": "§1 learning guide; §2 core concepts; selected §4 cases (derivations optional)"
+          },
+          "path": "reading/en/Chapter_01_Reading_Material_Equations_Revised.docx"
+        },
+        {
+          "book": "en",
+          "chapter": 2,
+          "label": {
+            "zh": "英文 Ch2",
+            "en": "English Ch2"
+          },
+          "sections": {
+            "zh": "§1学习目标；§2核心概念；§4案例选读（推导不作必修）",
+            "en": "§1 learning guide; §2 core concepts; selected §4 cases (derivations optional)"
+          },
+          "path": "reading/en/Chapter_02_Reading_Material_Equations_Revised.docx"
+        },
+        {
+          "book": "zh",
+          "chapter": 1,
+          "label": {
+            "zh": "第01章 绪论",
+            "en": "Chinese reference chapter 1"
+          },
+          "sections": {
+            "zh": "§1.1–1.3",
+            "en": "§1.1–1.3"
+          },
+          "path": "reading/zh/第01章 绪论.docx"
+        },
+        {
+          "book": "zh",
+          "chapter": 2,
+          "label": {
+            "zh": "第02章 细胞代谢反应与黑箱模型",
+            "en": "Chinese reference chapter 2"
+          },
+          "sections": {
+            "zh": "§2.2、§2.3.3",
+            "en": "§2.2, §2.3.3"
+          },
+          "path": "reading/zh/第02章 细胞代谢反应与黑箱模型.docx"
+        }
+      ],
+      "milestones": [
+        {
+          "assignment": "A1",
+          "event": "release",
+          "label": {
+            "zh": "发布 A1",
+            "en": "Release A1"
+          }
+        },
+        {
+          "assignment": "TEAM",
+          "event": "release",
+          "label": {
+            "zh": "发布 TEAM",
+            "en": "Release TEAM"
+          }
+        }
+      ],
+      "assignmentIds": [
+        "A1",
+        "TEAM"
+      ],
+      "sourceNotes": [
+        {
+          "zh": "课程问题取QCD深化表；活动与交期按课程设计表核对。",
+          "en": "Questions follow the QCD teaching design; activities and deadlines are checked against the course plan."
+        },
+        {
+          "zh": "数字区分教材案例、按题面计算值与教学模拟；不报告未统一的考核权重。",
+          "en": "Values distinguish textbook cases, calculations from supplied inputs and teaching simulations. Unresolved assessment weights are omitted."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "date": "2027-03-04",
+      "title": {
+        "zh": "通路设计与基因工具",
+        "en": "Pathway design and genetic tools"
+      },
+      "question": {
+        "zh": "为什么过表达或敲除不一定增产？应选择删除、弱化、激活还是动态控制？",
+        "en": "Why can overexpression or deletion fail to improve production? When should we delete, attenuate, activate or control dynamically?"
+      },
+      "intro": {
+        "zh": "以番茄红素为设计情境，先独立提出干预，再比较前体、竞争支路、表达负担和外排的收益与代价。",
+        "en": "Use lycopene as the design setting. Propose interventions independently, then compare precursor supply, competing branches, expression burden and export."
+      },
+      "goals": [
+        {
+          "zh": "Push–Pull–Block–Export、同口径产率、收益与对照",
+          "en": "Push–Pull–Block–Export, consistent yield boundaries, benefits and controls"
+        },
+        {
+          "zh": "完成本周工作台，并写出一项可改变决定的测量。",
+          "en": "Complete the workbench and identify a measurement that could change the decision."
+        }
+      ],
+      "coreSummary": {
+        "zh": "Push–Pull–Block–Export、同口径产率、收益与对照",
+        "en": "Push–Pull–Block–Export, consistent yield boundaries, benefits and controls"
+      },
+      "extensionSummary": {
+        "zh": "还原度上限、启动子模型与蛋白弛豫为拓展。",
+        "en": "Degree-of-reduction bounds, promoter models and protein relaxation are extensions."
+      },
+      "caseCards": [
+        {
+          "title": {
+            "zh": "高丝氨酸双分母",
+            "en": "Homoserine: two denominators"
+          },
+          "body": {
+            "zh": "Wang 案例：70.54 g/L，耗葡萄糖121.39 g/L、乙酸80 g/L。只计葡萄糖约0.58 g/g；计两种进料约0.35 g/g。",
+            "en": "Wang case: 70.54 g/L product, 121.39 g/L glucose and 80 g/L acetate consumed. Glucose-only yield is about 0.58 g/g; total-feed yield is about 0.35 g/g."
+          },
+          "source": "en Ch3 Case 2; Wang et al."
+        },
+        {
+          "title": {
+            "zh": "番茄红素干预设计",
+            "en": "Lycopene intervention design"
+          },
+          "body": {
+            "zh": "增强前体、削弱竞争、协调表达和改善外排是候选策略；须逐一列收益、代价与对照。",
+            "en": "Increasing precursors, attenuating competition, balancing expression and improving export are candidate strategies; justify benefits, costs and controls for each."
+          },
+          "source": "QCD W2; en Ch4 §2"
+        }
+      ],
+      "readings": [
+        {
+          "book": "en",
+          "chapter": 3,
+          "label": {
+            "zh": "英文 Ch3",
+            "en": "English Ch3"
+          },
+          "sections": {
+            "zh": "§1学习目标；§2核心概念；§4案例选读（推导不作必修）",
+            "en": "§1 learning guide; §2 core concepts; selected §4 cases (derivations optional)"
+          },
+          "path": "reading/en/Chapter_03_Reading_Material_Equations_Revised.docx"
+        },
+        {
+          "book": "en",
+          "chapter": 4,
+          "label": {
+            "zh": "英文 Ch4",
+            "en": "English Ch4"
+          },
+          "sections": {
+            "zh": "§1学习目标；§2核心概念；§4案例选读（推导不作必修）",
+            "en": "§1 learning guide; §2 core concepts; selected §4 cases (derivations optional)"
+          },
+          "path": "reading/en/Chapter_04_Reading_Material_Equations_Revised.docx"
+        },
+        {
+          "book": "zh",
+          "chapter": 9,
+          "label": {
+            "zh": "第09章 基因组编辑与途径组装",
+            "en": "Chinese reference chapter 9"
+          },
+          "sections": {
+            "zh": "§9.1、§9.3",
+            "en": "§9.1, §9.3"
+          },
+          "path": "reading/zh/第09章 基因组编辑与途径组装.docx"
+        },
+        {
+          "book": "zh",
+          "chapter": 10,
+          "label": {
+            "zh": "第10章 基因表达调控与优化",
+            "en": "Chinese reference chapter 10"
+          },
+          "sections": {
+            "zh": "§10.3.1、§10.3.3",
+            "en": "§10.3.1, §10.3.3"
+          },
+          "path": "reading/zh/第10章 基因表达调控与优化.docx"
+        }
+      ],
+      "milestones": [
+        {
+          "assignment": "A1",
+          "event": "due",
+          "label": {
+            "zh": "提交 A1",
+            "en": "Submit A1"
+          }
+        },
+        {
+          "assignment": "A2",
+          "event": "release",
+          "label": {
+            "zh": "发布 A2",
+            "en": "Release A2"
+          }
+        }
+      ],
+      "assignmentIds": [
+        "A1",
+        "A2"
+      ],
+      "sourceNotes": [
+        {
+          "zh": "课程问题取QCD深化表；活动与交期按课程设计表核对。",
+          "en": "Questions follow the QCD teaching design; activities and deadlines are checked against the course plan."
+        },
+        {
+          "zh": "数字区分教材案例、按题面计算值与教学模拟；不报告未统一的考核权重。",
+          "en": "Values distinguish textbook cases, calculations from supplied inputs and teaching simulations. Unresolved assessment weights are omitted."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "date": "2027-03-11",
+      "title": {
+        "zh": "瓶颈诊断与辅因子",
+        "en": "Bottlenecks and cofactors"
+      },
+      "question": {
+        "zh": "低产来自前体、酶、辅因子、转运、毒性还是测量？如何证明？",
+        "en": "Does low production arise from precursors, enzymes, cofactors, transport, toxicity or measurement, and how could we tell?"
+      },
+      "intro": {
+        "zh": "把观察变成至少两个竞争假说，用区分性测量找下一步实验；碳账、ATP 与 NAD(P)H 账必须一起结算。",
+        "en": "Turn an observation into at least two competing hypotheses and select a discriminating measurement. Account for carbon, ATP and NAD(P)H together."
+      },
+      "goals": [
+        {
+          "zh": "竞争假说、反应级资源收支、池量与通量区别",
+          "en": "Competing hypotheses, reaction-level resource ledgers, and pool versus flux"
+        },
+        {
+          "zh": "完成本周工作台，并写出一项可改变决定的测量。",
+          "en": "Complete the workbench and identify a measurement that could change the decision."
+        }
+      ],
+      "coreSummary": {
+        "zh": "竞争假说、反应级资源收支、池量与通量区别",
+        "en": "Competing hypotheses, reaction-level resource ledgers, and pool versus flux"
+      },
+      "extensionSummary": {
+        "zh": "MCA、局部控制系数、Nernst 与蛋白分配推导为拓展。",
+        "en": "MCA, local control coefficients, Nernst equations and allocation derivations are extensions."
+      },
+      "caseCards": [
+        {
+          "title": {
+            "zh": "丙二酰-CoA 可控供给",
+            "en": "Controlled malonyl-CoA supply"
+          },
+          "body": {
+            "zh": "分开检验前体供应与合酶底物选择性，不能仅凭产物上升认定一种机制。",
+            "en": "Test precursor supply separately from synthase substrate selectivity; a higher endpoint does not uniquely identify the mechanism."
+          },
+          "source": "en Ch5 Case 1; Ch6 Case 6; Klass et al."
+        },
+        {
+          "title": {
+            "zh": "NMN(H) 正交控制",
+            "en": "Orthogonal NMN(H) control"
+          },
+          "body": {
+            "zh": "区分非经典辅因子的绝对活性、特异性比值和细胞表型。",
+            "en": "Distinguish absolute noncanonical-cofactor activity, specificity ratio and the cellular phenotype."
+          },
+          "source": "en Ch6 Cases 2–3"
+        }
+      ],
+      "readings": [
+        {
+          "book": "en",
+          "chapter": 5,
+          "label": {
+            "zh": "英文 Ch5",
+            "en": "English Ch5"
+          },
+          "sections": {
+            "zh": "§1学习目标；§2核心概念；§4案例选读（推导不作必修）",
+            "en": "§1 learning guide; §2 core concepts; selected §4 cases (derivations optional)"
+          },
+          "path": "reading/en/Chapter_05_Reading_Material_Equations_Revised.docx"
+        },
+        {
+          "book": "en",
+          "chapter": 6,
+          "label": {
+            "zh": "英文 Ch6",
+            "en": "English Ch6"
+          },
+          "sections": {
+            "zh": "§1学习目标；§2核心概念；§4案例选读（推导不作必修）",
+            "en": "§1 learning guide; §2 core concepts; selected §4 cases (derivations optional)"
+          },
+          "path": "reading/en/Chapter_06_Reading_Material_Equations_Revised.docx"
+        },
+        {
+          "book": "zh",
+          "chapter": 3,
+          "label": {
+            "zh": "第03章 代谢通量分析与代谢控制分析",
+            "en": "Chinese reference chapter 3"
+          },
+          "sections": {
+            "zh": "§3.1、§3.3",
+            "en": "§3.1, §3.3"
+          },
+          "path": "reading/zh/第03章 代谢通量分析与代谢控制分析.docx"
+        },
+        {
+          "book": "zh",
+          "chapter": 6,
+          "label": {
+            "zh": "第06章 蛋白质组学",
+            "en": "Chinese reference chapter 6"
+          },
+          "sections": {
+            "zh": "§6.4.1",
+            "en": "§6.4.1"
+          },
+          "path": "reading/zh/第06章 蛋白质组学.docx"
+        },
+        {
+          "book": "zh",
+          "chapter": 8,
+          "label": {
+            "zh": "第08章 代谢组学",
+            "en": "Chinese reference chapter 8"
+          },
+          "sections": {
+            "zh": "§8.3",
+            "en": "§8.3"
+          },
+          "path": "reading/zh/第08章 代谢组学.docx"
+        }
+      ],
+      "milestones": [
+        {
+          "assignment": "A2",
+          "event": "due",
+          "label": {
+            "zh": "提交 A2",
+            "en": "Submit A2"
+          }
+        },
+        {
+          "assignment": "A3",
+          "event": "release",
+          "label": {
+            "zh": "发布 A3",
+            "en": "Release A3"
+          }
+        }
+      ],
+      "assignmentIds": [
+        "A2",
+        "A3"
+      ],
+      "sourceNotes": [
+        {
+          "zh": "课程问题取QCD深化表；活动与交期按课程设计表核对。",
+          "en": "Questions follow the QCD teaching design; activities and deadlines are checked against the course plan."
+        },
+        {
+          "zh": "数字区分教材案例、按题面计算值与教学模拟；不报告未统一的考核权重。",
+          "en": "Values distinguish textbook cases, calculations from supplied inputs and teaching simulations. Unresolved assessment weights are omitted."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "date": "2027-03-18",
+      "title": {
+        "zh": "动态调控与过程设计",
+        "en": "Dynamic control and bioprocess design"
+      },
+      "question": {
+        "zh": "生长快为什么未必产量高？何时采用两阶段或闭环控制？",
+        "en": "Why does fast growth not always give high production, and when should two-stage or closed-loop control be used?"
+      },
+      "intro": {
+        "zh": "在同一边界比较静态、两阶段和闭环时间曲线；标出传感、决策、执行及各自的延迟。",
+        "en": "Compare static, two-stage and closed-loop time courses on the same boundary. Identify sensing, decision, actuation and their delays."
+      },
+      "goals": [
+        {
+          "zh": "时间曲线、响应窗口、静态对照与失效模式",
+          "en": "Time courses, response windows, static controls and failure modes"
+        },
+        {
+          "zh": "完成本周工作台，并写出一项可改变决定的测量。",
+          "en": "Complete the workbench and identify a measurement that could change the decision."
+        }
+      ],
+      "coreSummary": {
+        "zh": "时间曲线、响应窗口、静态对照与失效模式",
+        "en": "Time courses, response windows, static controls and failure modes"
+      },
+      "extensionSummary": {
+        "zh": "Hill 反解、最优切换、稳定性与 Poisson 占位为拓展。",
+        "en": "Hill inversion, optimal switching, stability and Poisson occupancy are extensions."
+      },
+      "caseCards": [
+        {
+          "title": {
+            "zh": "合成厌氧代谢",
+            "en": "Synthetic anaerobic metabolism"
+          },
+          "body": {
+            "zh": "反应器有氧与菌株电子流的局部边界必须分别绘制。",
+            "en": "Draw the oxygen boundary of the vessel separately from the strain electron-flow boundary."
+          },
+          "source": "en Ch7 §4; Rong et al."
+        },
+        {
+          "title": {
+            "zh": "阿洛酮糖传感与执行",
+            "en": "Allulose sensing and actuation"
+          },
+          "body": {
+            "zh": "传感器响应、蛋白清除与代谢输出可能有不同延迟；须有静态对照。",
+            "en": "Sensor response, protein clearance and metabolic output can have different delays; include a static comparator."
+          },
+          "source": "en Ch8 §4; Dong et al."
+        }
+      ],
+      "readings": [
+        {
+          "book": "en",
+          "chapter": 7,
+          "label": {
+            "zh": "英文 Ch7",
+            "en": "English Ch7"
+          },
+          "sections": {
+            "zh": "§1学习目标；§2核心概念；§4案例选读（推导不作必修）",
+            "en": "§1 learning guide; §2 core concepts; selected §4 cases (derivations optional)"
+          },
+          "path": "reading/en/Chapter_07_Reading_Material_Equations_Revised.docx"
+        },
+        {
+          "book": "en",
+          "chapter": 8,
+          "label": {
+            "zh": "英文 Ch8",
+            "en": "English Ch8"
+          },
+          "sections": {
+            "zh": "§1学习目标；§2核心概念；§4案例选读（推导不作必修）",
+            "en": "§1 learning guide; §2 core concepts; selected §4 cases (derivations optional)"
+          },
+          "path": "reading/en/Chapter_08_Reading_Material_Equations_Revised.docx"
+        },
+        {
+          "book": "zh",
+          "chapter": 10,
+          "label": {
+            "zh": "第10章 基因表达调控与优化",
+            "en": "Chinese reference chapter 10"
+          },
+          "sections": {
+            "zh": "§10.3.4",
+            "en": "§10.3.4"
+          },
+          "path": "reading/zh/第10章 基因表达调控与优化.docx"
+        },
+        {
+          "book": "zh",
+          "chapter": 2,
+          "label": {
+            "zh": "第02章 细胞代谢反应与黑箱模型",
+            "en": "Chinese reference chapter 2"
+          },
+          "sections": {
+            "zh": "§2.3",
+            "en": "§2.3"
+          },
+          "path": "reading/zh/第02章 细胞代谢反应与黑箱模型.docx"
+        }
+      ],
+      "milestones": [
+        {
+          "assignment": "A3",
+          "event": "progress",
+          "label": {
+            "zh": "推进 A3",
+            "en": "Continue A3"
+          }
+        },
+        {
+          "assignment": "TEAM",
+          "event": "progress",
+          "label": {
+            "zh": "推进 TEAM",
+            "en": "Continue TEAM"
+          }
+        }
+      ],
+      "assignmentIds": [
+        "A3",
+        "TEAM"
+      ],
+      "sourceNotes": [
+        {
+          "zh": "课程问题取QCD深化表；活动与交期按课程设计表核对。",
+          "en": "Questions follow the QCD teaching design; activities and deadlines are checked against the course plan."
+        },
+        {
+          "zh": "数字区分教材案例、按题面计算值与教学模拟；不报告未统一的考核权重。",
+          "en": "Values distinguish textbook cases, calculations from supplied inputs and teaching simulations. Unresolved assessment weights are omitted."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "date": "2027-03-25",
+      "title": {
+        "zh": "底盘选择与无细胞",
+        "en": "Chassis selection and cell-free systems"
+      },
+      "question": {
+        "zh": "同一通路为何因底盘而异？无细胞体系是否天然更优？",
+        "en": "Why does the same pathway behave differently across hosts, and is a cell-free system inherently better?"
+      },
+      "intro": {
+        "zh": "先用硬约束排除不可用方案，再比较大肠杆菌、酿酒酵母与谷氨酸棒杆菌；整细胞与无细胞比较须纳入资源和回收。",
+        "en": "Apply hard exclusions before ranking E. coli, S. cerevisiae and C. glutamicum. Compare whole-cell and cell-free routes with resource and recovery boundaries included."
+      },
+      "goals": [
+        {
+          "zh": "主选与备选、硬排除、统一产品边界、推翻标准",
+          "en": "Primary and backup hosts, hard exclusions, consistent product boundaries and reversal criteria"
+        },
+        {
+          "zh": "完成本周工作台，并写出一项可改变决定的测量。",
+          "en": "Complete the workbench and identify a measurement that could change the decision."
+        }
+      ],
+      "coreSummary": {
+        "zh": "主选与备选、硬排除、统一产品边界、推翻标准",
+        "en": "Primary and backup hosts, hard exclusions, consistent product boundaries and reversal criteria"
+      },
+      "extensionSummary": {
+        "zh": "点源浓度、反应扩散、相分配和膜电位计算为拓展。",
+        "en": "Point-source concentration, reaction–diffusion, phase partition and membrane energetics are extensions."
+      },
+      "caseCards": [
+        {
+          "title": {
+            "zh": "Halomonas PHB",
+            "en": "Halomonas PHB"
+          },
+          "body": {
+            "zh": "摇瓶7.6→12.9 g/L与7 L补料批51→65 g/L是不同实验内的比较，不能据此单独估计规模效应。",
+            "en": "Shake-flask 7.6→12.9 g/L and 7-L fed-batch 51→65 g/L are within-experiment comparisons; they do not isolate a scale effect."
+          },
+          "source": "en Ch9 Case 4; Zhang et al."
+        },
+        {
+          "title": {
+            "zh": "无细胞苹果酸",
+            "en": "Cell-free malate"
+          },
+          "body": {
+            "zh": "反应级碳守恒不等于完整工艺的能耗、催化剂制备与回收性能。",
+            "en": "Reaction-level carbon conservation does not establish process energy use, catalyst preparation or recovery performance."
+          },
+          "source": "en Ch10 Case 1; Cardiff et al."
+        }
+      ],
+      "readings": [
+        {
+          "book": "en",
+          "chapter": 9,
+          "label": {
+            "zh": "英文 Ch9",
+            "en": "English Ch9"
+          },
+          "sections": {
+            "zh": "§1学习目标；§2核心概念；§4案例选读（推导不作必修）",
+            "en": "§1 learning guide; §2 core concepts; selected §4 cases (derivations optional)"
+          },
+          "path": "reading/en/Chapter_09_Reading_Material_Equations_Revised.docx"
+        },
+        {
+          "book": "en",
+          "chapter": 10,
+          "label": {
+            "zh": "英文 Ch10",
+            "en": "English Ch10"
+          },
+          "sections": {
+            "zh": "§1学习目标；§2核心概念；§4案例选读（推导不作必修）",
+            "en": "§1 learning guide; §2 core concepts; selected §4 cases (derivations optional)"
+          },
+          "path": "reading/en/Chapter_10_Reading_Material_Equations_Revised.docx"
+        },
+        {
+          "book": "zh",
+          "chapter": 9,
+          "label": {
+            "zh": "第09章 基因组编辑与途径组装",
+            "en": "Chinese reference chapter 9"
+          },
+          "sections": {
+            "zh": "§9.3.4–9.3.5",
+            "en": "§9.3.4–9.3.5"
+          },
+          "path": "reading/zh/第09章 基因组编辑与途径组装.docx"
+        },
+        {
+          "book": "zh",
+          "chapter": 12,
+          "label": {
+            "zh": "第12章 人工混菌体系",
+            "en": "Chinese reference chapter 12"
+          },
+          "sections": {
+            "zh": "§12.2–12.4",
+            "en": "§12.2–12.4"
+          },
+          "path": "reading/zh/第12章 人工混菌体系.docx"
+        }
+      ],
+      "milestones": [
+        {
+          "assignment": "A3",
+          "event": "due",
+          "label": {
+            "zh": "提交 A3",
+            "en": "Submit A3"
+          }
+        },
+        {
+          "assignment": "A4",
+          "event": "release",
+          "label": {
+            "zh": "发布 A4",
+            "en": "Release A4"
+          }
+        }
+      ],
+      "assignmentIds": [
+        "A3",
+        "A4"
+      ],
+      "sourceNotes": [
+        {
+          "zh": "课程问题取QCD深化表；活动与交期按课程设计表核对。",
+          "en": "Questions follow the QCD teaching design; activities and deadlines are checked against the course plan."
+        },
+        {
+          "zh": "数字区分教材案例、按题面计算值与教学模拟；不报告未统一的考核权重。",
+          "en": "Values distinguish textbook cases, calculations from supplied inputs and teaching simulations. Unresolved assessment weights are omitted."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "date": "2027-04-01",
+      "title": {
+        "zh": "模型与虚拟细胞工厂",
+        "en": "Models and virtual cell factories"
+      },
+      "question": {
+        "zh": "模型预测可增产究竟承诺什么？可行、最优与实验结果有何不同？",
+        "en": "What does a predicted production improvement actually promise? How do feasibility, optimality and experiment differ?"
+      },
+      "intro": {
+        "zh": "从逐池守恒出发，使用给定简化模型比较基线与一次扰动，审计约束、目标、单位和验证实验。",
+        "en": "Start from pool-wise conservation. Compare a baseline and one perturbation in a supplied teaching model; audit constraints, objective, units and validation."
+      },
+      "goals": [
+        {
+          "zh": "稳态直观、基线与扰动、模型假设与实验区分",
+          "en": "Steady-state intuition, baseline and perturbation, model assumptions versus experiments"
+        },
+        {
+          "zh": "完成本周工作台，并写出一项可改变决定的测量。",
+          "en": "Complete the workbench and identify a measurement that could change the decision."
+        }
+      ],
+      "coreSummary": {
+        "zh": "稳态直观、基线与扰动、模型假设与实验区分",
+        "en": "Steady-state intuition, baseline and perturbation, model assumptions versus experiments"
+      },
+      "extensionSummary": {
+        "zh": "零空间、FVA、LP 对偶和影子价格推导为拓展。",
+        "en": "Null spaces, FVA, LP duality and shadow-price derivations are extensions."
+      },
+      "caseCards": [
+        {
+          "title": {
+            "zh": "ecFactory",
+            "en": "ecFactory"
+          },
+          "body": {
+            "zh": "最优情形、乐观双层选择和可接受生长下的最坏产物界限是不同问题。",
+            "en": "Best-case optimization, optimistic bilevel choice and worst-case product bounds at acceptable growth answer different questions."
+          },
+          "source": "en Ch12 Case 3"
+        },
+        {
+          "title": {
+            "zh": "GECKO 酶约束",
+            "en": "GECKO enzyme constraints"
+          },
+          "body": {
+            "zh": "酶量与 kcat 的单位必须闭合；容量约束不是实测通量。",
+            "en": "Enzyme amounts and kcat must use compatible units; a capacity constraint is not a measured flux."
+          },
+          "source": "en Ch12 Case 2"
+        }
+      ],
+      "readings": [
+        {
+          "book": "en",
+          "chapter": 11,
+          "label": {
+            "zh": "英文 Ch11",
+            "en": "English Ch11"
+          },
+          "sections": {
+            "zh": "§1学习目标；§2核心概念；§4案例选读（推导不作必修）",
+            "en": "§1 learning guide; §2 core concepts; selected §4 cases (derivations optional)"
+          },
+          "path": "reading/en/Chapter_11_Reading_Material_Equations_Revised.docx"
+        },
+        {
+          "book": "en",
+          "chapter": 12,
+          "label": {
+            "zh": "英文 Ch12",
+            "en": "English Ch12"
+          },
+          "sections": {
+            "zh": "§1学习目标；§2核心概念；§4案例选读（推导不作必修）",
+            "en": "§1 learning guide; §2 core concepts; selected §4 cases (derivations optional)"
+          },
+          "path": "reading/en/Chapter_12_Reading_Material_Equations_Revised.docx"
+        },
+        {
+          "book": "zh",
+          "chapter": 4,
+          "label": {
+            "zh": "第04章 基因组学与基因组尺度代谢网络模型",
+            "en": "Chinese reference chapter 4"
+          },
+          "sections": {
+            "zh": "§4.2–4.3、§4.6",
+            "en": "§4.2–4.3, §4.6"
+          },
+          "path": "reading/zh/第04章 基因组学与基因组尺度代谢网络模型.docx"
+        },
+        {
+          "book": "zh",
+          "chapter": 3,
+          "label": {
+            "zh": "第03章 代谢通量分析与代谢控制分析",
+            "en": "Chinese reference chapter 3"
+          },
+          "sections": {
+            "zh": "§3.2.2",
+            "en": "§3.2.2"
+          },
+          "path": "reading/zh/第03章 代谢通量分析与代谢控制分析.docx"
+        }
+      ],
+      "milestones": [
+        {
+          "assignment": "A4",
+          "event": "progress",
+          "label": {
+            "zh": "推进 A4",
+            "en": "Continue A4"
+          }
+        },
+        {
+          "assignment": "A5",
+          "event": "release",
+          "label": {
+            "zh": "发布 A5",
+            "en": "Release A5"
+          }
+        }
+      ],
+      "assignmentIds": [
+        "A4",
+        "A5"
+      ],
+      "sourceNotes": [
+        {
+          "zh": "课程问题取QCD深化表；活动与交期按课程设计表核对。",
+          "en": "Questions follow the QCD teaching design; activities and deadlines are checked against the course plan."
+        },
+        {
+          "zh": "数字区分教材案例、按题面计算值与教学模拟；不报告未统一的考核权重。",
+          "en": "Values distinguish textbook cases, calculations from supplied inputs and teaching simulations. Unresolved assessment weights are omitted."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "date": "2027-04-08",
+      "title": {
+        "zh": "多组学与 AI 菌株设计",
+        "en": "Multi-omics and AI-guided strain design"
+      },
+      "question": {
+        "zh": "RNA、蛋白或代谢物变化能否证明通量改变？怎样审计 AI 候选？",
+        "en": "Can changes in RNA, protein or metabolites prove a flux change, and how should AI candidates be audited?"
+      },
+      "intro": {
+        "zh": "把每项测量放回证据层级，写清支持与不支持的推断；为至少三条 AI 建议记录来源、取舍与独立验证。",
+        "en": "Place each measurement at its evidence level and distinguish supported from unsupported inferences. Audit at least three AI suggestions with sources, decisions and independent validation."
+      },
+      "goals": [
+        {
+          "zh": "证据层级、竞争机制、数据划分、AI 建议取舍",
+          "en": "Evidence levels, competing mechanisms, data partitions and decisions about AI suggestions"
+        },
+        {
+          "zh": "完成本周工作台，并写出一项可改变决定的测量。",
+          "en": "Complete the workbench and identify a measurement that could change the decision."
+        }
+      ],
+      "coreSummary": {
+        "zh": "证据层级、竞争机制、数据划分、AI 建议取舍",
+        "en": "Evidence levels, competing mechanisms, data partitions and decisions about AI suggestions"
+      },
+      "extensionSummary": {
+        "zh": "MID/EMU、天然丰度校正、容量换算和可辨识性推导为拓展。",
+        "en": "MID/EMU, natural-abundance correction, capacity conversion and identifiability derivations are extensions."
+      },
+      "caseCards": [
+        {
+          "title": {
+            "zh": "翻译感知建模",
+            "en": "Translation-aware modeling"
+          },
+          "body": {
+            "zh": "RNA、核糖体占用、蛋白量和通量处在不同证据层级。",
+            "en": "RNA, ribosome occupancy, protein amount and flux are different evidence layers."
+          },
+          "source": "en Ch13 Case 1; P. putida ME model"
+        },
+        {
+          "title": {
+            "zh": "学习引导设计",
+            "en": "Learning-guided design"
+          },
+          "body": {
+            "zh": "前瞻性设计战役与既有景观上的模拟必须分别标识；保留独立验证。",
+            "en": "Label prospective campaigns separately from simulations on existing landscapes, and retain independent validation."
+          },
+          "source": "en Ch14; ALDE case"
+        }
+      ],
+      "readings": [
+        {
+          "book": "en",
+          "chapter": 13,
+          "label": {
+            "zh": "英文 Ch13",
+            "en": "English Ch13"
+          },
+          "sections": {
+            "zh": "§1学习目标；§2核心概念；§4案例选读（推导不作必修）",
+            "en": "§1 learning guide; §2 core concepts; selected §4 cases (derivations optional)"
+          },
+          "path": "reading/en/Chapter_13_Reading_Material_Equations_Revised.docx"
+        },
+        {
+          "book": "en",
+          "chapter": 14,
+          "label": {
+            "zh": "英文 Ch14",
+            "en": "English Ch14"
+          },
+          "sections": {
+            "zh": "§1学习目标；§2核心概念；§4案例选读（推导不作必修）",
+            "en": "§1 learning guide; §2 core concepts; selected §4 cases (derivations optional)"
+          },
+          "path": "reading/en/Chapter_14_Reading_Material_Equations_Revised.docx"
+        },
+        {
+          "book": "zh",
+          "chapter": 5,
+          "label": {
+            "zh": "第05章 转录组学",
+            "en": "Chinese reference chapter 5"
+          },
+          "sections": {
+            "zh": "§5.6",
+            "en": "§5.6"
+          },
+          "path": "reading/zh/第05章 转录组学.docx"
+        },
+        {
+          "book": "zh",
+          "chapter": 6,
+          "label": {
+            "zh": "第06章 蛋白质组学",
+            "en": "Chinese reference chapter 6"
+          },
+          "sections": {
+            "zh": "§6.4",
+            "en": "§6.4"
+          },
+          "path": "reading/zh/第06章 蛋白质组学.docx"
+        },
+        {
+          "book": "zh",
+          "chapter": 7,
+          "label": {
+            "zh": "第07章 代谢通量组学",
+            "en": "Chinese reference chapter 7"
+          },
+          "sections": {
+            "zh": "§7.5",
+            "en": "§7.5"
+          },
+          "path": "reading/zh/第07章 代谢通量组学.docx"
+        },
+        {
+          "book": "zh",
+          "chapter": 8,
+          "label": {
+            "zh": "第08章 代谢组学",
+            "en": "Chinese reference chapter 8"
+          },
+          "sections": {
+            "zh": "§8.3",
+            "en": "§8.3"
+          },
+          "path": "reading/zh/第08章 代谢组学.docx"
+        }
+      ],
+      "milestones": [
+        {
+          "assignment": "A4",
+          "event": "due",
+          "label": {
+            "zh": "提交 A4",
+            "en": "Submit A4"
+          }
+        },
+        {
+          "assignment": "A5",
+          "event": "progress",
+          "label": {
+            "zh": "推进 A5",
+            "en": "Continue A5"
+          }
+        }
+      ],
+      "assignmentIds": [
+        "A4",
+        "A5"
+      ],
+      "sourceNotes": [
+        {
+          "zh": "课程问题取QCD深化表；活动与交期按课程设计表核对。",
+          "en": "Questions follow the QCD teaching design; activities and deadlines are checked against the course plan."
+        },
+        {
+          "zh": "数字区分教材案例、按题面计算值与教学模拟；不报告未统一的考核权重。",
+          "en": "Values distinguish textbook cases, calculations from supplied inputs and teaching simulations. Unresolved assessment weights are omitted."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "date": "2027-04-15",
+      "title": {
+        "zh": "DBTL 与细胞工厂挑战",
+        "en": "DBTL and the cell factory challenge"
+      },
+      "question": {
+        "zh": "怎样形成可追溯、可验证并考虑放大的方案？何时应停止或重做？",
+        "en": "How can a design be traceable, testable and scale-aware, and when should work stop or restart?"
+      },
+      "intro": {
+        "zh": "在相同产品、底物、阶段与回收边界下比较人工、模型和 AI 辅助路线；用证据和停止标准决定下一轮。",
+        "en": "Compare human, model and AI-assisted routes on the same product, feedstock, stage and recovery boundary. Use evidence and stopping criteria to choose the next round."
+      },
+      "goals": [
+        {
+          "zh": "同边界比较、简单回收链、证据档案与停止标准",
+          "en": "Matched-boundary comparisons, simple recovery chains, evidence dossiers and stopping criteria"
+        },
+        {
+          "zh": "完成本周工作台，并写出一项可改变决定的测量。",
+          "en": "Complete the workbench and identify a measurement that could change the decision."
+        }
+      ],
+      "coreSummary": {
+        "zh": "同边界比较、简单回收链、证据档案与停止标准",
+        "en": "Matched-boundary comparisons, simple recovery chains, evidence dossiers and stopping criteria"
+      },
+      "extensionSummary": {
+        "zh": "Z′、主动学习、CRF、萃取级数和放大数学为拓展。",
+        "en": "Z′, active learning, CRF, extraction stages and scale-up mathematics are extensions."
+      },
+      "caseCards": [
+        {
+          "title": {
+            "zh": "回收改变终点",
+            "en": "Recovery changes the endpoint"
+          },
+          "body": {
+            "zh": "教学例：发酵产率0.40 g/g，经0.95、0.90、0.92回收后，回收产率约0.315 g/g。",
+            "en": "Teaching example: fermentation yield 0.40 g/g followed by recoveries 0.95, 0.90 and 0.92 gives recovered yield about 0.315 g/g."
+          },
+          "source": "en Ch16 worked example; EN16-Q02"
+        },
+        {
+          "title": {
+            "zh": "三条路线同边界",
+            "en": "Three routes, one boundary"
+          },
+          "body": {
+            "zh": "先统一产品身份、纯度、底物、时间和回收阶段，再比较人工、模型与AI辅助方案。",
+            "en": "Match product identity, purity, feedstock, time and recovery stage before comparing human, model and AI-assisted routes."
+          },
+          "source": "QCD W8; en Ch16 §2"
+        }
+      ],
+      "readings": [
+        {
+          "book": "en",
+          "chapter": 15,
+          "label": {
+            "zh": "英文 Ch15",
+            "en": "English Ch15"
+          },
+          "sections": {
+            "zh": "§1学习目标；§2核心概念；§4案例选读（推导不作必修）",
+            "en": "§1 learning guide; §2 core concepts; selected §4 cases (derivations optional)"
+          },
+          "path": "reading/en/Chapter_15_Reading_Material_Equations_Revised.docx"
+        },
+        {
+          "book": "en",
+          "chapter": 16,
+          "label": {
+            "zh": "英文 Ch16",
+            "en": "English Ch16"
+          },
+          "sections": {
+            "zh": "§1学习目标；§2核心概念；§4案例选读（推导不作必修）",
+            "en": "§1 learning guide; §2 core concepts; selected §4 cases (derivations optional)"
+          },
+          "path": "reading/en/Chapter_16_Reading_Material_Equations_Revised.docx"
+        },
+        {
+          "book": "zh",
+          "chapter": 1,
+          "label": {
+            "zh": "第01章 绪论",
+            "en": "Chinese reference chapter 1"
+          },
+          "sections": {
+            "zh": "整合",
+            "en": "Integration"
+          },
+          "path": "reading/zh/第01章 绪论.docx"
+        },
+        {
+          "book": "zh",
+          "chapter": 11,
+          "label": {
+            "zh": "第11章 人工合成基因组",
+            "en": "Chinese reference chapter 11"
+          },
+          "sections": {
+            "zh": "前沿拓展",
+            "en": "Extension"
+          },
+          "path": "reading/zh/第11章 人工合成基因组.docx"
+        },
+        {
+          "book": "zh",
+          "chapter": 12,
+          "label": {
+            "zh": "第12章 人工混菌体系",
+            "en": "Chinese reference chapter 12"
+          },
+          "sections": {
+            "zh": "前沿拓展",
+            "en": "Extension"
+          },
+          "path": "reading/zh/第12章 人工混菌体系.docx"
+        },
+        {
+          "book": "zh",
+          "chapter": 13,
+          "label": {
+            "zh": "第13章 进化工程",
+            "en": "Chinese reference chapter 13"
+          },
+          "sections": {
+            "zh": "前沿拓展",
+            "en": "Extension"
+          },
+          "path": "reading/zh/第13章 进化工程.docx"
+        }
+      ],
+      "milestones": [
+        {
+          "assignment": "A5",
+          "event": "due",
+          "label": {
+            "zh": "提交 A5",
+            "en": "Submit A5"
+          }
+        },
+        {
+          "assignment": "TEAM",
+          "event": "due",
+          "label": {
+            "zh": "提交 TEAM",
+            "en": "Submit TEAM"
+          }
+        }
+      ],
+      "assignmentIds": [
+        "A5",
+        "TEAM"
+      ],
+      "sourceNotes": [
+        {
+          "zh": "课程问题取QCD深化表；活动与交期按课程设计表核对。",
+          "en": "Questions follow the QCD teaching design; activities and deadlines are checked against the course plan."
+        },
+        {
+          "zh": "数字区分教材案例、按题面计算值与教学模拟；不报告未统一的考核权重。",
+          "en": "Values distinguish textbook cases, calculations from supplied inputs and teaching simulations. Unresolved assessment weights are omitted."
+        }
+      ]
+    }
+  ],
+  "assignments": [
+    {
+      "id": "A1",
+      "title": {
+        "zh": "产品碳流图",
+        "en": "Product carbon-flow map"
+      },
+      "release": 1,
+      "due": 2,
+      "weeks": [
+        1,
+        2
+      ],
+      "description": {
+        "zh": "一页图与150–250字说明：乳酸、赖氨酸或番茄红素；标出前体、ATP/NAD(P)H、竞争支路与简单产率比较。",
+        "en": "One diagram and a 150–250-word explanation for lactate, lysine or lycopene, marking precursors, ATP/NAD(P)H, a competing branch and a simple yield comparison."
+      },
+      "fields": [
+        {
+          "id": "product",
+          "label": {
+            "zh": "产品与系统边界",
+            "en": "Product and system boundary"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "carbon",
+          "label": {
+            "zh": "碳流与前体",
+            "en": "Carbon flow and precursors"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "resources",
+          "label": {
+            "zh": "ATP / NAD(P)H 与竞争支路",
+            "en": "ATP / NAD(P)H and competing branch"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "yield",
+          "label": {
+            "zh": "同口径产率比较",
+            "en": "Matched-boundary yield comparison"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "limitation",
+          "label": {
+            "zh": "可检验的限制因素与测量",
+            "en": "Testable limitation and measurement"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "aiRecord",
+          "label": {
+            "zh": "AI工具、提示词、引用与接受/拒绝/修改理由",
+            "en": "AI tools, prompts, citations and accept/reject/revise reasons"
+          },
+          "required": true,
+          "type": "textarea"
+        }
+      ],
+      "checklist": [
+        {
+          "zh": "边界、单位与产品定义一致",
+          "en": "Consistent boundary, units and product definition"
+        },
+        {
+          "zh": "主要主张均有来源或假设标注",
+          "en": "Each major claim has a source or an assumption label"
+        },
+        {
+          "zh": "有区分性对照、失败标准和下一步测量",
+          "en": "Includes discriminating controls, failure criteria and next measurements"
+        },
+        {
+          "zh": "保留自己的方案和AI建议取舍理由",
+          "en": "Retains the independent proposal and decisions about AI suggestions"
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "title": {
+        "zh": "遗传设计卡",
+        "en": "Genetic design card"
+      },
+      "release": 2,
+      "due": 3,
+      "weeks": [
+        2,
+        3
+      ],
+      "description": {
+        "zh": "先提出自己的2–3项干预，再审计AI候选。每项写靶点、目标、工具、程度、时机、收益、风险、对照和失败标准。",
+        "en": "Propose 2–3 interventions independently, then audit AI candidates. State target, objective, tool, degree, timing, benefit, risk, control and failure criterion."
+      },
+      "fields": [
+        {
+          "id": "independent",
+          "label": {
+            "zh": "独立方案（先于AI对照）",
+            "en": "Independent proposal before AI comparison"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "interventions",
+          "label": {
+            "zh": "2–3项干预与控制目标",
+            "en": "2–3 interventions and control objectives"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "timing",
+          "label": {
+            "zh": "方向、程度、时机与工具",
+            "en": "Direction, degree, timing and tools"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "controls",
+          "label": {
+            "zh": "收益、副作用、对照与验证",
+            "en": "Benefits, side effects, controls and validation"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "failure",
+          "label": {
+            "zh": "预设失败标准",
+            "en": "Prespecified failure criteria"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "aiRecord",
+          "label": {
+            "zh": "AI工具、提示词、引用与接受/拒绝/修改理由",
+            "en": "AI tools, prompts, citations and accept/reject/revise reasons"
+          },
+          "required": true,
+          "type": "textarea"
+        }
+      ],
+      "checklist": [
+        {
+          "zh": "边界、单位与产品定义一致",
+          "en": "Consistent boundary, units and product definition"
+        },
+        {
+          "zh": "主要主张均有来源或假设标注",
+          "en": "Each major claim has a source or an assumption label"
+        },
+        {
+          "zh": "有区分性对照、失败标准和下一步测量",
+          "en": "Includes discriminating controls, failure criteria and next measurements"
+        },
+        {
+          "zh": "保留自己的方案和AI建议取舍理由",
+          "en": "Retains the independent proposal and decisions about AI suggestions"
+        }
+      ]
+    },
+    {
+      "id": "A3",
+      "title": {
+        "zh": "系统工程方案",
+        "en": "Systems-engineering proposal"
+      },
+      "release": 3,
+      "due": 5,
+      "weeks": [
+        3,
+        4,
+        5
+      ],
+      "description": {
+        "zh": "整合瓶颈诊断、辅因子、动态控制、底盘或无细胞中的至少两种策略。W3诊断、W4控制图和W5底盘决策共用此档案。",
+        "en": "Integrate at least two strategies from bottleneck diagnosis, cofactors, dynamic control, chassis or cell-free design. The W3 diagnosis, W4 controller and W5 chassis decision share this dossier."
+      },
+      "fields": [
+        {
+          "id": "hypotheses",
+          "label": {
+            "zh": "观察与至少两个竞争假说",
+            "en": "Observation and at least two competing hypotheses"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "diagnosis",
+          "label": {
+            "zh": "证据、区分性测量与下一步干预",
+            "en": "Evidence, discriminating measurement and next intervention"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "resources",
+          "label": {
+            "zh": "ATP / NAD(P)H / 碳资源代价",
+            "en": "ATP / NAD(P)H / carbon resource costs"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "controlDiagram",
+          "label": {
+            "zh": "Sense–Decide–Act与静态对照",
+            "en": "Sense–Decide–Act and static comparator"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "chassis",
+          "label": {
+            "zh": "主选、备选、硬排除与推翻实验",
+            "en": "Primary, backup, hard exclusions and reversal experiment"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "integration",
+          "label": {
+            "zh": "至少两种策略的整合及风险",
+            "en": "Integration of at least two strategies and risks"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "aiRecord",
+          "label": {
+            "zh": "AI工具、提示词、引用与接受/拒绝/修改理由",
+            "en": "AI tools, prompts, citations and accept/reject/revise reasons"
+          },
+          "required": true,
+          "type": "textarea"
+        }
+      ],
+      "checklist": [
+        {
+          "zh": "边界、单位与产品定义一致",
+          "en": "Consistent boundary, units and product definition"
+        },
+        {
+          "zh": "主要主张均有来源或假设标注",
+          "en": "Each major claim has a source or an assumption label"
+        },
+        {
+          "zh": "有区分性对照、失败标准和下一步测量",
+          "en": "Includes discriminating controls, failure criteria and next measurements"
+        },
+        {
+          "zh": "保留自己的方案和AI建议取舍理由",
+          "en": "Retains the independent proposal and decisions about AI suggestions"
+        }
+      ]
+    },
+    {
+      "id": "A4",
+      "title": {
+        "zh": "虚拟细胞工厂与模型审计",
+        "en": "Virtual cell factory and model audit"
+      },
+      "release": 5,
+      "due": 7,
+      "weeks": [
+        5,
+        6,
+        7
+      ],
+      "description": {
+        "zh": "用配套简化模型和R模板比较基线与一次扰动，提交可运行脚本、图和一页局限说明。",
+        "en": "Use the supplied teaching model and R template to compare a baseline with one perturbation. Submit a runnable script, figure and one-page limitations note."
+      },
+      "fields": [
+        {
+          "id": "model",
+          "label": {
+            "zh": "模型版本、边界、目标与约束来源",
+            "en": "Model version, boundary, objective and constraint sources"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "baseline",
+          "label": {
+            "zh": "基线输出和单位",
+            "en": "Baseline outputs and units"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "perturbation",
+          "label": {
+            "zh": "一次扰动及预期/实际模型变化",
+            "en": "One perturbation and predicted/actual model changes"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "script",
+          "label": {
+            "zh": "脚本、图和运行命令记录",
+            "en": "Script, figure and execution command record"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "audit",
+          "label": {
+            "zh": "可行性、单位与未定范围审计",
+            "en": "Feasibility, units and unresolved-range audit"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "limits",
+          "label": {
+            "zh": "模型不等于实验：局限与可证伪预测",
+            "en": "Why model is not experiment: limitations and a falsifiable prediction"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "aiRecord",
+          "label": {
+            "zh": "AI工具、提示词、引用与接受/拒绝/修改理由",
+            "en": "AI tools, prompts, citations and accept/reject/revise reasons"
+          },
+          "required": true,
+          "type": "textarea"
+        }
+      ],
+      "checklist": [
+        {
+          "zh": "边界、单位与产品定义一致",
+          "en": "Consistent boundary, units and product definition"
+        },
+        {
+          "zh": "主要主张均有来源或假设标注",
+          "en": "Each major claim has a source or an assumption label"
+        },
+        {
+          "zh": "有区分性对照、失败标准和下一步测量",
+          "en": "Includes discriminating controls, failure criteria and next measurements"
+        },
+        {
+          "zh": "保留自己的方案和AI建议取舍理由",
+          "en": "Retains the independent proposal and decisions about AI suggestions"
+        }
+      ]
+    },
+    {
+      "id": "A5",
+      "title": {
+        "zh": "证据链与AI设计审计",
+        "en": "Evidence chain and AI-design audit"
+      },
+      "release": 6,
+      "due": 8,
+      "weeks": [
+        6,
+        7,
+        8
+      ],
+      "description": {
+        "zh": "文献→通路→靶点→证据→验证；审计至少三条AI输出，保留工具、提示词、来源和接受/拒绝/修改理由。",
+        "en": "Literature→pathway→target→evidence→validation. Audit at least three AI outputs and retain tools, prompts, sources and reasons for accepting, rejecting or revising."
+      },
+      "fields": [
+        {
+          "id": "chain",
+          "label": {
+            "zh": "主张—证据层级—独立验证链",
+            "en": "Claim–evidence-level–independent-validation chain"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "ai1",
+          "label": {
+            "zh": "AI输出1：原文、来源、四关审计与决定",
+            "en": "AI output 1: text, source, four-check audit and decision"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "ai2",
+          "label": {
+            "zh": "AI输出2：原文、来源、四关审计与决定",
+            "en": "AI output 2: text, source, four-check audit and decision"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "ai3",
+          "label": {
+            "zh": "AI输出3：原文、来源、四关审计与决定",
+            "en": "AI output 3: text, source, four-check audit and decision"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "validation",
+          "label": {
+            "zh": "判别实验、对照和改变决定的结果",
+            "en": "Discriminating experiment, controls and decision-changing outcome"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "aiRecord",
+          "label": {
+            "zh": "AI工具、提示词、引用与接受/拒绝/修改理由",
+            "en": "AI tools, prompts, citations and accept/reject/revise reasons"
+          },
+          "required": true,
+          "type": "textarea"
+        }
+      ],
+      "checklist": [
+        {
+          "zh": "边界、单位与产品定义一致",
+          "en": "Consistent boundary, units and product definition"
+        },
+        {
+          "zh": "主要主张均有来源或假设标注",
+          "en": "Each major claim has a source or an assumption label"
+        },
+        {
+          "zh": "有区分性对照、失败标准和下一步测量",
+          "en": "Includes discriminating controls, failure criteria and next measurements"
+        },
+        {
+          "zh": "保留自己的方案和AI建议取舍理由",
+          "en": "Retains the independent proposal and decisions about AI suggestions"
+        }
+      ]
+    },
+    {
+      "id": "TEAM",
+      "title": {
+        "zh": "细胞工厂设计档案",
+        "en": "Cell-factory design dossier"
+      },
+      "release": 1,
+      "due": 8,
+      "weeks": [
+        1,
+        4,
+        8
+      ],
+      "description": {
+        "zh": "第1周定方向，第4周明确路线，第8周汇报。建议3–4人、4–6页、5–8分钟；同一产品和边界比较人工、模型、AI辅助路线。",
+        "en": "Choose a direction in W1, define routes in W4 and present in W8. Suggested team size 3–4, dossier 4–6 pages and presentation 5–8 minutes. Compare human, model and AI-assisted routes on one product and boundary."
+      },
+      "fields": [
+        {
+          "id": "specification",
+          "label": {
+            "zh": "产品身份、纯度、量基、底物与回收边界",
+            "en": "Product identity, purity, amount basis, feedstock and recovery boundary"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "human",
+          "label": {
+            "zh": "人工路线：依据、干预、对照和风险",
+            "en": "Human route: basis, interventions, controls and risks"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "model",
+          "label": {
+            "zh": "模型路线：约束、输出、假设和验证",
+            "en": "Model route: constraints, outputs, assumptions and validation"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "ai",
+          "label": {
+            "zh": "AI辅助路线：候选、审计和取舍",
+            "en": "AI-assisted route: candidates, audit and decisions"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "recovery",
+          "label": {
+            "zh": "回收链与条件性成本筛选",
+            "en": "Recovery chain and conditional cost screening"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "claims",
+          "label": {
+            "zh": "主要主张：实测 / 模型 / 假设",
+            "en": "Major claims: observed / model-derived / assumed"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "stop",
+          "label": {
+            "zh": "停止标准、下一实验与相反结果",
+            "en": "Stopping criteria, next experiment and contrary outcomes"
+          },
+          "required": true,
+          "type": "textarea"
+        },
+        {
+          "id": "aiRecord",
+          "label": {
+            "zh": "AI工具、提示词、引用与接受/拒绝/修改理由",
+            "en": "AI tools, prompts, citations and accept/reject/revise reasons"
+          },
+          "required": true,
+          "type": "textarea"
+        }
+      ],
+      "checklist": [
+        {
+          "zh": "边界、单位与产品定义一致",
+          "en": "Consistent boundary, units and product definition"
+        },
+        {
+          "zh": "主要主张均有来源或假设标注",
+          "en": "Each major claim has a source or an assumption label"
+        },
+        {
+          "zh": "有区分性对照、失败标准和下一步测量",
+          "en": "Includes discriminating controls, failure criteria and next measurements"
+        },
+        {
+          "zh": "保留自己的方案和AI建议取舍理由",
+          "en": "Retains the independent proposal and decisions about AI suggestions"
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": {
+        "zh": "终点浓度",
+        "en": "Titer"
+      },
+      "definition": {
+        "zh": "终点产品量除以当时体系体积。",
+        "en": "Endpoint product amount divided by the corresponding system volume."
+      }
+    },
+    {
+      "term": {
+        "zh": "体积生产率",
+        "en": "Volumetric productivity"
+      },
+      "definition": {
+        "zh": "产品量的形成速率，明确时间与体积基准。",
+        "en": "Product formation rate with an explicit time and volume basis."
+      }
+    },
+    {
+      "term": {
+        "zh": "产率",
+        "en": "Yield"
+      },
+      "definition": {
+        "zh": "产品量除以规定边界内消耗的底物量，必须说明分母。",
+        "en": "Product amount divided by substrate consumed within a stated boundary; identify the denominator."
+      }
+    },
+    {
+      "term": {
+        "zh": "池量与通量",
+        "en": "Pool and flux"
+      },
+      "definition": {
+        "zh": "池量是库存，通量是单位时间通过量。",
+        "en": "A pool is inventory; a flux is an amount passing per unit time."
+      }
+    },
+    {
+      "term": {
+        "zh": "酶容量",
+        "en": "Enzyme capacity"
+      },
+      "definition": {
+        "zh": "kcat·E是给定假设下的容量，不能当作实测通量。",
+        "en": "kcat·E is a capacity under stated assumptions, not a measured flux."
+      }
+    },
+    {
+      "term": {
+        "zh": "NADH与NADPH",
+        "en": "NADH and NADPH"
+      },
+      "definition": {
+        "zh": "用途、再生路线与能量代价不同，不能无条件互换。",
+        "en": "Their uses, regeneration routes and energy costs differ; they are not freely interchangeable."
+      }
+    }
+  ],
+  "quizSchedule": [
+    {
+      "week": 2,
+      "topic": {
+        "zh": "通量与生产指标",
+        "en": "Flux and production metrics"
+      },
+      "duration": {
+        "zh": "8–10分钟；闭卷、不使用AI",
+        "en": "8–10 minutes; closed book, no AI"
+      }
+    },
+    {
+      "week": 3,
+      "topic": {
+        "zh": "工具与瓶颈",
+        "en": "Tools and bottlenecks"
+      },
+      "duration": {
+        "zh": "8–10分钟；闭卷、不使用AI",
+        "en": "8–10 minutes; closed book, no AI"
+      }
+    },
+    {
+      "week": 4,
+      "topic": {
+        "zh": "辅因子与生长—生产权衡",
+        "en": "Cofactors and growth–production trade-offs"
+      },
+      "duration": {
+        "zh": "8–10分钟；闭卷、不使用AI",
+        "en": "8–10 minutes; closed book, no AI"
+      }
+    },
+    {
+      "week": 6,
+      "topic": {
+        "zh": "动态控制与底盘",
+        "en": "Dynamic control and chassis"
+      },
+      "duration": {
+        "zh": "8–10分钟；闭卷、不使用AI",
+        "en": "8–10 minutes; closed book, no AI"
+      }
+    },
+    {
+      "week": 7,
+      "topic": {
+        "zh": "FBA与无证据的AI断言",
+        "en": "FBA and unsupported AI claims"
+      },
+      "duration": {
+        "zh": "8–10分钟；闭卷、不使用AI",
+        "en": "8–10 minutes; closed book, no AI"
+      }
+    }
+  ]
+}

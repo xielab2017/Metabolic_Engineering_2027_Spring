@@ -1,0 +1,674 @@
+[
+  {
+    "chapter": 1,
+    "passages": [
+      {
+        "sourceChapter": 1,
+        "section": "The cell factory: an engineered system rather than a modified gene",
+        "text": {
+          "en": "A cell factory is a living cell, or occasionally a community of cells, intentionally configured to convert inputs into a desired output. The word factory is useful because it reminds us that the product depends on an organized production system.",
+          "zh": "细胞工厂是为特定转化任务而设计的活细胞，有时也可以是一个细胞群落。它将投入的原料转化为所需的产出。“工厂”这个词提醒我们，获得产品有赖于一套组织有序的生产系统。"
+        }
+      },
+      {
+        "sourceChapter": 1,
+        "section": "Related fields: overlapping tools, different questions",
+        "text": {
+          "en": "Students often encounter the terms metabolic engineering, synthetic biology, systems biology, biocatalysis, and industrial biotechnology in the same paper. They overlap in practice, but they are not interchangeable. Precise language improves design reasoning because each field highlights a different scale of the problem.",
+          "zh": "同一篇论文中常常会同时出现代谢工程、合成生物学、系统生物学、生物催化和工业生物技术。这些领域在实践中有所交叉，各自强调的问题尺度也有差别。分清术语有助于理清设计思路。"
+        }
+      },
+      {
+        "sourceChapter": 1,
+        "section": "The engineering scoreboard: titer, rate, and yield",
+        "text": {
+          "en": "Three performance metrics recur throughout metabolic engineering: titer, rate, and yield. Together they are commonly abbreviated as TRY. Each metric answers a different question, and none alone fully describes a process.",
+          "zh": "代谢工程中反复用到三项生产指标，即滴度、生产速率和得率，合称 TRY。三项指标各回答一个问题，单凭其中任何一项都难以完整描述一个生产过程。"
+        }
+      },
+      {
+        "sourceChapter": 1,
+        "section": "Amount balances for batch fed batch and continuous culture",
+        "text": {
+          "en": "The displayed fed-batch yield assumes no product or substrate leaves through harvest or sampling, no substrate enters through another stream, and measured product accumulation equals net formation. If any of these conditions fails, add the corresponding integrated input, output or degradation term.",
+          "zh": "这里的补料分批得率有几个前提：收获和取样没有带走产品或底物，其他物流没有带入底物，测得的产品积累量等于净生成量。若有一条不成立，就要补上相应时段内的累计输入、输出或降解量。"
+        }
+      },
+      {
+        "sourceChapter": 1,
+        "section": "1 Why “better” needs a measurement plan",
+        "text": {
+          "en": "A measurement plan translates these questions into data. At minimum, a Chapter 1 design should record the product concentration, cultivation time, and substrate consumption. In later weeks, students will add biomass, gas exchange, by-product formation, carbon recovery, redox state, flux estimates, and model predictions.",
+          "zh": "测量方案把这些问题转化为可以收集的数据。第一章的设计至少要记录产品浓度、培养时间和底物消耗量。后续各周还会加入生物量、气体交换、副产物形成、碳回收率、氧化还原状态、通量估计和模型预测。"
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "passages": [
+      {
+        "sourceChapter": 2,
+        "section": "Central carbon metabolism is a connected network",
+        "text": {
+          "en": "For this course, central carbon metabolism refers to the interconnected reactions that distribute carbon from feedstocks into energy generation, redox cofactors, precursor metabolites, biomass, and product pathways. The three maps most often introduced separately are glycolysis, the PPP, and the TCA cycle.",
+          "zh": "本课程所说的中央碳代谢，是一组相互连接的反应。它们把原料中的碳分配给能量生成、氧化还原辅因子、前体代谢物、生物量和产品合成。常被分开讲授的三个反应网络是糖酵解、磷酸戊糖途径和三羧酸循环。"
+        }
+      },
+      {
+        "sourceChapter": 2,
+        "section": "ATP energy is both currency and constraint",
+        "text": {
+          "en": "ATP must be generated and allocated over time. Cells spend ATP on biosynthesis, active transport, maintenance, ion gradients, stress response, and sometimes directly within product pathways. ATP generation may involve substrate-level phosphorylation, oxidative phosphorylation, or host-specific energy-conserving reactions.",
+          "zh": "细胞必须持续生成并分配 ATP。生物合成、主动运输、维持活动、离子梯度和应激反应都要用 ATP，有些产品通路也会直接消耗它。ATP 的来源包括底物水平磷酸化、氧化磷酸化和特定宿主的其他能量保存反应。"
+        }
+      },
+      {
+        "sourceChapter": 2,
+        "section": "Electron flow NADH, NADPH, and redox feasibility",
+        "text": {
+          "en": "Electrons released during oxidation reactions must ultimately be accepted elsewhere. Cells use cofactors such as NAD⁺/NADH and NADP⁺/NADPH to capture and transfer reducing equivalents. In basic metabolic-engineering maps, NADH is often discussed in relation to energy metabolism and respiratory or fermentative reoxidation, while NADPH is often discussed in relation to reductive biosynthesis and oxidative-stress management.",
+          "zh": "氧化反应放出的电子最终要被其他物质接收。细胞用 NAD⁺/NADH、NADP⁺/NADPH 等辅因子承接和传递还原当量。在基础代谢图中，NADH 常与能量代谢以及通过呼吸或发酵再氧化联系起来，NADPH 则常与还原性生物合成和应对氧化胁迫联系起来。"
+        }
+      },
+      {
+        "sourceChapter": 2,
+        "section": "Pool is not flux",
+        "text": {
+          "en": "A metabolite pool is an amount or concentration measured at a defined time. A flux is a rate of conversion or transport, typically expressed per time and normalized to a relevant basis such as biomass or culture volume.",
+          "zh": "代谢物池指某一指定时刻测得的代谢物总量或浓度。通量描述转化或运输的速率，通常按单位时间表示，并按生物量或培养体积等适当基准归一化。"
+        }
+      },
+      {
+        "sourceChapter": 2,
+        "section": "Thermodynamic and regulatory intuition",
+        "text": {
+          "en": "A pathway diagram often uses arrows, but arrows do not guarantee a large net in vivo flux. Whether a reaction proceeds at a useful rate depends on enzyme properties, substrate/product concentrations, thermodynamic driving force, cofactor availability, transport, regulation, and competing reactions.",
+          "zh": "通路图上的箭头并不保证体内存在很大的净通量。一项反应能否以足够的速率进行，取决于酶的性质、底物和产物浓度、热力学驱动力、辅因子供应、运输、调控和竞争反应。"
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "passages": [
+      {
+        "sourceChapter": 3,
+        "section": "Write chemical identity before calculating a yield",
+        "text": {
+          "en": "A product-carbon yield can be written as productC-moles formed divided by substrateC-moles consumed. In a two-carbon-feed process, the denominator contains the sum for both feeds if total-feed conversion is the question. A yield on only glucose can exceed a particular glucose-only bound when a second feed supplies carbon or electrons.",
+          "zh": "按碳计算的产品得率，等于生成产品的碳摩尔数除以消耗底物的碳摩尔数。若要评价双碳源工艺对全部原料的转化，分母要计入两种原料。第二种原料也提供碳或电子时，仅按葡萄糖计算的得率可能高于某个单用葡萄糖的上限。"
+        }
+      },
+      {
+        "sourceChapter": 3,
+        "section": "Carbon Recovery (Carbon Closure) as an Experimental Quality Gate",
+        "text": {
+          "en": "An observed recovery of82% identifies an18% discrepancy relative to the specified input basis. Possible explanations include unmeasured organic products, volatile stripping, extracellular material, wall-associated biomass, unrecorded streams or analytical and flow-calibration errors. The discrepancy does not uniquely identify one biological carbon sink.",
+          "zh": "若测得的碳回收率为 82%，相对于所采用的输入基准就有 18% 的差额。原因可能是有机产物漏测、挥发性物质逸出、胞外物质、罐壁附着的生物量、未记录的物流，或检测和流量校准误差。仅凭差额无法锁定某一个生物学上的碳去向。"
+        }
+      },
+      {
+        "sourceChapter": 3,
+        "section": "The Macroscopic Available-Electron Balance and Maximum Redox Yield",
+        "text": {
+          "en": "For succinic acid (γP = 3.50) from glucose (γS = 4.0), γS/γP=1.142857 C-mol/C-mol is the composition-based electron upper bound when external CO₂ can supply additional carbon. It corresponds to 1.714286 mol succinic acid/mol glucose, about 1.12 g/g. This bound does not prove that a reductive-TCA or other selected pathway can achieve it: ATP, carrier, transport, thermodynamic and biomass constraints still apply.",
+          "zh": "以葡萄糖（还原度 4.0）生成琥珀酸（还原度 3.50）为例，在外源 CO₂ 可补充碳时，两者还原度之比给出的组成上限为 1.142857 碳摩尔/碳摩尔，相当于每摩尔葡萄糖产生 1.714286 摩尔琥珀酸，约为 1.12 克/克。这个上限并不能证明还原型三羧酸路线或其他指定路线能达到该值，ATP、载体、运输、热力学和生物量需求仍会形成约束。"
+        }
+      },
+      {
+        "sourceChapter": 3,
+        "section": "Production Metrics in Dynamic Bioprocesses Instantaneous vs. Cumulative TRY",
+        "text": {
+          "en": "Chapter 1 introduced overall titer, average volumetric productivity and cumulative observed yield. Time-resolved measurements show how net growth, uptake and formation change during a culture.",
+          "zh": "第一章介绍了整批滴度、平均体积生产强度和累计观测得率。分时点测量则能显示，在培养过程中，净生长、底物摄取和产品生成如何随时间变化。"
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "passages": [
+      {
+        "sourceChapter": 4,
+        "section": "Control modes answer different design questions",
+        "text": {
+          "en": "Deletion, attenuation, enhancement, activation, dynamic regulation, and process change are not interchangeable. They represent different levels of reversibility, strength, timing, and risk. Choose the mode because it matches the hypothesis—not because it is familiar.",
+          "zh": "删除、部分减弱、增强、激活、动态调控和改变工艺条件，各自具有不同的可逆性、作用强度、时机和风险。选择控制方式时，要看它能否检验所提假说，不能只看自己是否熟悉。"
+        }
+      },
+      {
+        "sourceChapter": 4,
+        "section": "Distinguishing a target gene from a target reaction",
+        "text": {
+          "en": "A gene is not a reaction flux. A coding sequence may encode a subunit, an isozyme, a promiscuous catalyst or a protein with regulatory functions in addition to catalysis. A target reaction can be supported by multiple enzymes; conversely, one enzyme can participate in several reactions.",
+          "zh": "基因与反应通量是不同层面的量。一段编码序列可能编码一个亚基、一种同工酶、能催化多种反应的酶，或兼具催化和调控功能的蛋白。一个反应可能由多种酶支持，一种酶也可能参与多项反应。"
+        }
+      },
+      {
+        "sourceChapter": 4,
+        "section": "The time dimension of genetic control",
+        "text": {
+          "en": "Transcriptional repression changes synthesis of future protein. It does not instantaneously remove protein already present. The first-order clearance model in the retained derivation is useful because it separates synthesis, growth-associated dilution and active degradation.",
+          "zh": "转录受抑会改变后续蛋白质的合成，已经存在的蛋白质不会瞬间消失。教材推导中的一阶清除模型把合成、生长引起的稀释和主动降解区分开来。"
+        }
+      },
+      {
+        "sourceChapter": 4,
+        "section": "Validation ladder do not skip from construct to mechanism",
+        "text": {
+          "en": "A design must be validated at more than one level. If a student sees a product increase, they may be tempted to tell a full mechanism story. The proper response is to ask which rungs of the ladder have actually been observed.",
+          "zh": "一个设计需要在多个层次上验证。看到产品增加时，很容易顺势讲出一套完整机制。此时更应追问，验证阶梯上的哪几级已经有了实际观测。"
+        }
+      },
+      {
+        "sourceChapter": 4,
+        "section": "Genetic stability is a population process",
+        "text": {
+          "en": "A production culture contains lineages. Producer and escape variants can differ in growth rate, survival, plasmid retention and production activity. Mutation creates variants; selection changes their representation.",
+          "zh": "一个生产培养物中含有不同细胞谱系。生产型细胞与逃逸变异体在生长速率、存活、质粒保持和生产活性上可能有差异。突变带来变异，选择改变各类变异体在群体中的比例。"
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "passages": [
+      {
+        "sourceChapter": 5,
+        "section": "A bottleneck is a conditional explanation of a measured limitation",
+        "text": {
+          "en": "Calling an enzyme a bottleneck should summarize an experimentally testable explanation, not merely name the least familiar step in a pathway. The explanation must specify the rate or yield being limited, the cultivation condition, the relevant time interval and the intervention expected to relieve it.",
+          "zh": "将某个酶称为瓶颈，应该是在概括一种能用实验检验的解释，不能只因为它是通路中最不熟悉的一步。解释要指明哪一种速率或得率受到限制、对应的培养条件和时段，以及预期哪种干预能缓解限制。"
+        }
+      },
+      {
+        "sourceChapter": 5,
+        "section": "Local control coefficients and finite engineering interventions",
+        "text": {
+          "en": "A flux control coefficient is a local logarithmic derivative at a specified steady state. It describes the sensitivity of a network flux to a small change in an enzyme activity while the rest of the network responds.",
+          "zh": "通量控制系数是在某一特定稳态下定义的局部对数导数。当一种酶的活性发生微小变化、网络的其他部分也随之响应时，它描述整个网络通量对这项变化有多敏感。"
+        }
+      },
+      {
+        "sourceChapter": 5,
+        "section": "Thermodynamic feasibility and enzyme capacity answer different questions",
+        "text": {
+          "en": "For a reaction written in a chosen direction, the Gibbs energy change depends on a standard transformed term and the activities of the reactants and products. A negative value supports net flux in that direction, whereas the magnitude of the driving force affects how much opposing reverse flux may occur.",
+          "zh": "对按选定方向书写的反应，吉布斯能变取决于标准转化吉布斯能项及反应物和产物的活度。负值支持沿该方向的净通量，驱动力大小则会影响相反方向的反应通量可能有多大。"
+        }
+      },
+      {
+        "sourceChapter": 5,
+        "section": "Diagnose transport with compartment aware measurements",
+        "text": {
+          "en": "Product formation inside a cell and product appearance in the broth can have different limitations. A high intracellular concentration can indicate limited export, strong intracellular binding or retention in a subcellular environment. A high broth concentration can reflect efficient secretion, lysis or long accumulation time.",
+          "zh": "细胞内形成产品与培养液中出现产品，可能受不同因素限制。胞内浓度高，可能意味着外排受限、产物在胞内结合紧密，或滞留在某个区室。培养液中浓度高则可能来自有效分泌、细胞裂解或较长时间的积累。"
+        }
+      },
+      {
+        "sourceChapter": 5,
+        "section": "Quantitative Theory Enzyme Kinetics and Metabolic Control Analysis (MCA)",
+        "text": {
+          "en": "An activity intervention can change metabolite pools, elasticities and the control distribution. A hyperbolic decline follows in some simplified models but is not a universal response of every regulated pathway. Remeasure selected perturbation responses after a successful engineering step.",
+          "zh": "改变酶活性可以同时改变代谢物池、弹性以及各步骤对通量的控制分配。某些简化模型会出现双曲线式下降，这并非所有受调控通路的共同规律。一次工程干预奏效后，应重新测量所选扰动的响应。"
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "passages": [
+      {
+        "sourceChapter": 6,
+        "section": "A. A cofactor is a cycling chemical species, not a free source of electrons",
+        "text": {
+          "en": "A balanced pathway ledger distinguishes a carbon substrate, an electron donor, an energy carrier and a catalyst-associated cofactor. Glucose can contribute carbon and electrons. NADH and NADPH transfer reducing equivalents between reactions; neither creates electrons.",
+          "zh": "一份配平的通路账本会区分碳底物、电子供体、能量载体和与催化剂相关的辅因子。葡萄糖可以同时提供碳和电子。NADH 和 NADPH 在反应之间传递还原当量，两者都不会产生电子。"
+        }
+      },
+      {
+        "sourceChapter": 6,
+        "section": "B. Write a reaction-level NADPH supply ledger before comparing routes",
+        "text": {
+          "en": "One oxidative pentose-phosphate pass converts the six-carbon glucose-6-phosphate skeleton to a five-carbon pentose phosphate and one carbon dioxide. Glucose-6-phosphate dehydrogenase, Zwf, produces one NADPH in the initial oxidation; 6-phosphogluconate dehydrogenase, Gnd, produces the second NADPH in oxidative decarboxylation.",
+          "zh": "磷酸戊糖途径的氧化阶段每运行一遍，就把六碳的葡萄糖-6-磷酸骨架转化为一个五碳戊糖磷酸和一分子 CO₂。葡萄糖-6-磷酸脱氢酶 Zwf 在最初的氧化反应中生成一分子 NADPH，6-磷酸葡萄糖酸脱氢酶 Gnd 在氧化脱羧时生成第二分子 NADPH。"
+        }
+      },
+      {
+        "sourceChapter": 6,
+        "section": "ATP economy and protein allocation",
+        "text": {
+          "en": "Increasing the pathway protein fraction can compete with native metabolic and translational capacities. The size and consequence of that competition depend on the host, expression system, active enzyme fraction and process phase. Strong expression can be beneficial, neutral or detrimental.",
+          "zh": "提高通路蛋白在细胞蛋白中的占比，可能会与细胞原有的代谢和翻译功能竞争资源。竞争的程度和后果取决于宿主、表达系统、有活性的酶所占比例及工艺阶段。因此，强表达可能有利、影响不大，也可能有害。"
+        }
+      },
+      {
+        "sourceChapter": 6,
+        "section": "Cofactor regeneration and process boundaries",
+        "text": {
+          "en": "A cofactor added to an analytical or cell-free assay is an explicit process input. A manufacturing comparison should include cofactor inventory, regeneration, stability, catalyst lifetime and recovery under the actual conditions.",
+          "zh": "分析检测或无细胞反应中加入的辅因子，是一项明确的工艺投入。比较制造路线时，应计入实际条件下的辅因子投入量、再生与稳定性，以及催化剂寿命和回收情况。"
+        }
+      },
+      {
+        "sourceChapter": 6,
+        "section": "G. Measure cofactor specificity with an assay that separates chemistry from optical signals",
+        "text": {
+          "en": "Cofactor preference should be evaluated at more than one concentration. Comparing NADH and NADPH at a single saturating concentration can emphasize turnover while hiding differences in affinity. Comparing them only at a low concentration can approximate catalytic-efficiency differences but may be sensitive to background signals.",
+          "zh": "评价辅因子偏好应比较多个浓度。只在一个饱和浓度下比较 NADH 和 NADPH，容易突出周转差异而掩盖亲和力差异。仅在低浓度下比较，虽可近似反映催化效率的差异，却可能受到背景信号影响。"
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "passages": [
+      {
+        "sourceChapter": 7,
+        "section": "The Fundamental Conflict Between Biomass Synthesis and Product Formation",
+        "text": {
+          "en": "During simultaneous growth and production, cells allocate shared precursors, energy, reducing equivalents and expression capacity to both native functions and the engineered pathway. The magnitude of this competition is host-, product- and condition-dependent. Two-stage operation is useful when a measured change in allocation improves whole-cycle conversion after sufficient functional catalyst has accumulated [1,15,16].",
+          "zh": "生长和生产同步进行时，细胞自身功能和工程通路要分用前体、能量、还原当量与表达能力。竞争强度随宿主、产品和条件变化。当已积累足够有活性的催化细胞，且测量表明重新分配资源可提高全周期转化表现时，两阶段运行才有价值［1，15，16］。"
+        }
+      },
+      {
+        "sourceChapter": 7,
+        "section": "Growth arrest and catalytic activity are separate phenotypes",
+        "text": {
+          "en": "A two-stage bioprocess first accumulates a useful catalyst and then changes its operating state. In a whole-cell process, however, the catalyst is a living population rather than a fixed amount of purified enzyme. Cell division, dry biomass accumulation, viability, substrate uptake, enzyme activity and product formation are different observables.",
+          "zh": "两阶段工艺先积累可用的催化剂，再改变其工作状态。在全细胞过程中，催化剂是一个活的细胞群体，有别于定量加入的纯化酶。细胞分裂、干生物量积累、存活、底物摄取、酶活性与产品形成都是可以分别观测的量。"
+        }
+      },
+      {
+        "sourceChapter": 7,
+        "section": "A molecular switch is a sequence of delays",
+        "text": {
+          "en": "An inducer reaches the reactor, enters cells, changes regulator occupancy, alters transcription, changes protein abundance and finally changes metabolic activity. These events need not occur on the same time scale. A promoter can respond rapidly while the old enzyme remains active for many hours.",
+          "zh": "诱导物进入反应器和细胞后，会改变调控因子的占据状态，进而影响转录、蛋白丰度，最终改变代谢活性。这些事件的时间尺度可以不同。启动子可能很快就有响应，先前形成的酶却还能工作许多小时。"
+        }
+      },
+      {
+        "sourceChapter": 7,
+        "section": "Amount balances for a changing-volume production phase",
+        "text": {
+          "en": "The production-phase yield is net product formed divided by substrate consumed within that phase. The whole-cycle yield includes substrate invested before the switch. When an intermediate is converted chemically after fermentation, the mass yield must also account for conversion, molecular-weight changes and recovery.",
+          "zh": "生产阶段的得率，是该阶段净生成的产品除以该阶段消耗的底物。全周期得率还要计入切换前投入的底物。如果发酵后还有中间体的化学转化，质量得率还要计入转化程度、分子量变化和回收情况。"
+        }
+      },
+      {
+        "sourceChapter": 7,
+        "section": "Nutrient limitation changes more than biomass synthesis",
+        "text": {
+          "en": "Phosphate, nitrogen, sulfur and carbon limitations impose different constraints. Phosphate is required for nucleic acids, phospholipids, phosphorylation reactions and adenylates. Nitrogen is needed for proteins, nucleotides and many products.",
+          "zh": "磷、氮、硫和碳受限时，细胞受到的制约各不相同。核酸、磷脂、磷酸化反应以及腺苷酸类都需要磷酸盐。蛋白质、核苷酸和许多产品的合成都需要氮。"
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "passages": [
+      {
+        "sourceChapter": 8,
+        "section": "Dynamic control begins with a controlled variable and a causal sign",
+        "text": {
+          "en": "Feedback also requires a measurable connection from the actuator back to the signal. If the sensor ligand is supplied externally and held effectively constant, the circuit may be an externally controlled expression system rather than a metabolic feedback loop. If the host makes the ligand and the target intervention changes its formation or removal, the architecture may form a loop.",
+          "zh": "反馈要求执行端对所测信号有可测的反作用。如果传感器的配体从外部供给，浓度又近似恒定，该回路可能只是受外部控制的表达系统。如果配体由宿主自身生成，且干预会改变配体的产生或移除，才可能形成代谢反馈环。"
+        }
+      },
+      {
+        "sourceChapter": 8,
+        "section": "An operational transfer function is more than a binding constant",
+        "text": {
+          "en": "Dose-response experiments should include a range wide enough to identify both limits and the transition, provided the ligand itself remains compatible with the cells. If only the upper plateau is sampled, K and n may be poorly determined even when a curve-fitting routine returns precise-looking values.",
+          "zh": "在配体对细胞仍然相容的前提下，剂量–响应实验应覆盖足够宽的范围，能识别上下两个平台以及中间的过渡区。如果只采集上平台数据，即便拟合程序给出看似精确的数值，半响应浓度 K 和斜率参数 n 也可能难以确定。"
+        }
+      },
+      {
+        "sourceChapter": 8,
+        "section": "Dynamic response and local stability require separate measurements",
+        "text": {
+          "en": "A steady-state dose-response curve does not specify how fast a controller acts. The loop contains ligand production and transport, regulator binding, transcription, translation, protein turnover and the metabolic response to the actuator. A fast binding event can be followed by slow protein accumulation.",
+          "zh": "稳态剂量–响应曲线不能给出控制器的动作速度。整个回路包含配体形成与运输、调控因子结合、转录、翻译、蛋白质周转和执行动作后的代谢响应。即使结合很快，随后蛋白质也可能要用很长时间才能积累。"
+        }
+      },
+      {
+        "sourceChapter": 8,
+        "section": "Single-cell heterogeneity changes screening and control in different ways",
+        "text": {
+          "en": "A population mean can hide biologically distinct states. One culture may contain cells with similar intermediate levels and modest reporter expression. Another may contain separate low- and high-expression subpopulations with the same mean.",
+          "zh": "群体均值可能掩盖不同的生物状态。一份培养物中的细胞可能具有相近的中间体水平和适中的报告信号。另一份培养物也许由低表达与高表达两个亚群组成，均值却完全相同。"
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "passages": [
+      {
+        "sourceChapter": 9,
+        "section": "The host is an architecture for supplying and protecting a pathway",
+        "text": {
+          "en": "A microbial chassis is a defined cellular background in which a production task is implemented. The definition includes the strain and its stable genetic modifications, not merely a species name. Two derivatives of the same species can differ in transport, auxotrophy, stress responses, plasmid maintenance and by-product formation.",
+          "zh": "微生物底盘指承担某项生产任务的特定细胞背景，具体到菌株及其稳定的遗传改变，仅给出物种名称还不够。同一物种的两个衍生菌株在运输、营养缺陷、胁迫反应、质粒保持和副产物生成方面都可能不同。"
+        }
+      },
+      {
+        "sourceChapter": 9,
+        "section": "Compare conversion boundaries before comparing species",
+        "text": {
+          "en": "Biomass normalization should match the biological interpretation. Total dry weight is appropriate for some process calculations, but an intracellular storage product contributes to that weight.",
+          "zh": "按生物量归一化时，所选基准应符合需要解释的生物学问题。总干重适合部分工艺核算；要留意胞内积存的产品本身也计入了这份干重。"
+        }
+      },
+      {
+        "sourceChapter": 9,
+        "section": "Acid tolerance changes a coupled transport and recovery problem",
+        "text": {
+          "en": "Maintaining intracellular pH and exporting product can require energy. The cost is not universally one ATP per incoming acid molecule. Different pumps, proton-coupled transporters, ion gradients and acid dissociation stoichiometries produce different relationships between net transport and ATP use.",
+          "zh": "维持胞内 pH 和向外排出产品都可能耗能。每进入一个酸分子并没有一律消耗一个 ATP 的固定成本。不同的泵、质子耦合转运体、离子梯度和酸解离计量关系，会使净运输量与 ATP 消耗的关系不同。"
+        }
+      },
+      {
+        "sourceChapter": 9,
+        "section": "Host selection requires uncertainty-aware experiments",
+        "text": {
+          "en": "A multi-criteria decision matrix is a bookkeeping device, not a measurement instrument. If the numerical entries are assumed teaching scores, label them as such and test whether the ranking changes under plausible weights. If the entries come from experiments, retain their units and conditions before converting them to a common utility scale.",
+          "zh": "多指标决策矩阵是整理证据的工具。如果表中的数字是教学设定的评分，应注明这一点，并考察在合理权重范围内排名是否改变。如果数字来自实验，应先保留单位和条件，再转换到共同的效用尺度。"
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "passages": [
+      {
+        "sourceChapter": 10,
+        "section": "Spatial organization changes a reaction and transport boundary",
+        "text": {
+          "en": "Metabolic compartmentalization means imposing a spatial organization that changes how pathway components encounter one another or exchange with the surrounding environment. Different architectures do this in different ways. An enzyme fusion or scaffold can alter proximity and stoichiometry without forming a diffusion barrier.",
+          "zh": "代谢区室化是通过空间组织改变通路组分彼此相遇的机会，或改变它们与周围环境的交换。不同结构的实现方式各异。例如，酶融合或支架可以改变组分间的距离与数量比例，同时并未形成扩散屏障。"
+        }
+      },
+      {
+        "sourceChapter": 10,
+        "section": "A concentrated enzyme is not necessarily a more productive enzyme",
+        "text": {
+          "en": "A compartment can increase local enzyme concentration while leaving total enzyme amount unchanged. If the reaction is first order in enzyme, substrate is uniform and catalytic effectiveness is unchanged, redistributing the enzyme alone does not increase the total reaction rate.",
+          "zh": "区室可以在总酶量不变时提高局部酶浓度。若速率与酶量成正比、底物分布均匀且催化效能不变，那么仅重新分布这些酶并不会提高总反应速率。"
+        }
+      },
+      {
+        "sourceChapter": 10,
+        "section": "Moving a pathway into an organelle moves its resource requirements",
+        "text": {
+          "en": "Organelle targeting does not remove precursor, energy or reducing-power demands. Each substrate must either be produced locally or cross the boundary at a sufficient rate. The same is true for cofactors and products.",
+          "zh": "将反应定位到细胞器，不会消除它对前体、能量和还原力的需求。每种底物都要么能在当地生成，要么能以足够快的速度穿过边界。辅因子和产品也要考虑同样的边界问题。"
+        }
+      },
+      {
+        "sourceChapter": 10,
+        "section": "Cell free systems have several distinct engineering purposes",
+        "text": {
+          "en": "A purified-enzyme cascade offers a relatively defined catalytic composition. Its limitations can include enzyme preparation cost, incompatible conditions among enzymes, stability and the need to supply all essential cofactors. A crude lysate can provide useful native metabolism and expression machinery while also introducing competing reactions, proteases, phosphatases and variable component concentrations.",
+          "zh": "纯化酶级联反应的催化组成相对明确，局限包括制酶成本、不同酶的工作条件可能不相容、稳定性，以及必须补齐所有必需辅因子。粗裂解液可以提供原有代谢与表达系统，也会带入竞争反应、蛋白酶、磷酸酶，以及浓度不一的组分。"
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "passages": [
+      {
+        "sourceChapter": 11,
+        "section": "A reaction is a quantitative statement about a defined boundary",
+        "text": {
+          "en": "A pathway drawing tells us that two metabolites are connected. A reaction model must say how many molecules are consumed, how many are produced, which compartment contains each species, and which transformations the chosen boundary excludes.",
+          "zh": "通路图告诉我们两种代谢物相互连接。反应模型还要说明消耗与生成的分子数、每种分子所在的区室，以及选定边界排除了哪些转化。"
+        }
+      },
+      {
+        "sourceChapter": 11,
+        "section": "Concentration dynamics amount dynamics and the steady state approximation",
+        "text": {
+          "en": "Extracellular concentrations should usually retain dynamic balances. Substrate can be depleted over hours while the intracellular model is solved repeatedly under changing uptake bounds.",
+          "zh": "细胞外浓度通常应采用动态衡算。底物可能在数小时内逐渐耗尽，在此期间，模型可以随着摄取上限的变化，反复求解胞内通量状态。"
+        }
+      },
+      {
+        "sourceChapter": 11,
+        "section": "Measurements constrain a space rather than simply filling empty spreadsheet cells",
+        "text": {
+          "en": "Practical identifiability can remain weak even when the algebraic rank is full. If two observation patterns are nearly dependent, small measurement errors can cause large changes in estimated internal fluxes.",
+          "zh": "即使代数上满秩，实际可辨识性仍可能很弱。如果两个观测模式几乎线性相关，很小的测量误差也可能使估计的胞内通量大幅变化。"
+        }
+      },
+      {
+        "sourceChapter": 11,
+        "section": "Reaction reversibility is a hypothesis about direction under specified conditions",
+        "text": {
+          "en": "A bidirectional arrow on a textbook map does not imply that both directions are available with equal capacity in a cultivation condition. Reaction direction is influenced by chemical potential, substrate and product availability, coupling chemistry and enzyme expression.",
+          "zh": "教材图上的双向箭头，并不意味着在某一培养条件下反应在两个方向都有同等能力。化学势、底物与产物的可用性、化学耦合方式以及酶的表达都会影响反应方向。"
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "passages": [
+      {
+        "sourceChapter": 12,
+        "section": "The optimization problem begins after the feasible set is defined",
+        "text": {
+          "en": "Flux balance analysis combines a steady-state reaction model with bounds and an objective. The feasible set is the collection of flux vectors satisfying S⋅v=0 and all declared lower and upper bounds. Additional linear constraints can represent measured exchanges, maintenance, resource budgets or experimental requirements.",
+          "zh": "通量平衡分析把稳态反应模型、通量边界与目标函数结合起来。满足 S⋅v=0 和所有指定上下限的通量向量，构成可行集合。还可用额外的线性约束表示实测交换量、维持需求、资源预算或实验要求。"
+        }
+      },
+      {
+        "sourceChapter": 12,
+        "section": "Flux variability analysis reports what the objective leaves unresolved",
+        "text": {
+          "en": "These programs describe compatible ranges across potentially different flux states. Combining every reaction's maximum into one vector is generally invalid because the individual maxima need not be jointly attainable.",
+          "zh": "这些优化计算得到的范围，可能对应不同的通量状态。通常不能把每项反应各自的最大值拼成一个通量向量，因为这些最大值未必能够同时达到。"
+        }
+      },
+      {
+        "sourceChapter": 12,
+        "section": "Gene protein reaction logic is a biological mapping layer",
+        "text": {
+          "en": "A gene–protein–reaction rule expresses how genes support a modeled reaction. A complex requiring subunits A and B is represented by an AND relation. Alternative enzymes encoded by C or D give an OR relation.",
+          "zh": "基因–蛋白质–反应规则描述基因如何支持模型中的一项反应。一个复合体缺少 A 或 B 任一亚基都无法工作，就用 AND 关系表示。若 C 或 D 编码的两种酶可以彼此替代，就用 OR 关系表示。"
+        }
+      },
+      {
+        "sourceChapter": 12,
+        "section": "Model objectives should be compared against independent phenotypes",
+        "text": {
+          "en": "Maximal growth is a useful hypothesis in some conditions, but cells can be constrained by regulation, stress, resource allocation, history or transient adaptation. A model can maximize a mathematical biomass reaction while failing to reproduce a particular engineered strain.",
+          "zh": "在某些条件下，“生长最大化”是有用的假设。细胞也可能受到调控、胁迫、资源分配、以往经历或暂态适应的制约。模型即便能把数学表达式中的生物量反应最大化，也可能无法再现某个工程菌株的实际表现。"
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 13,
+    "passages": [
+      {
+        "sourceChapter": 13,
+        "section": "A molecular layer is a measurement of a particular physical quantity",
+        "text": {
+          "en": "A cell can contain the DNA sequence for an enzyme without producing its transcript, can produce its transcript without accumulating functional protein, and can accumulate that protein without carrying substantial net flux through its reaction. These are distinct physical statements rather than successive versions of the same measurement.",
+          "zh": "细胞中可以有编码某酶的 DNA 序列却不产生相应转录本，也可以有转录本却没有积累功能蛋白。即使蛋白已经积累，对应反应仍可能只有很小的净通量。以上描述的是不同的物理量，各自需要相应的测量。"
+        }
+      },
+      {
+        "sourceChapter": 13,
+        "section": "Matched samples require a biological and temporal design",
+        "text": {
+          "en": "Multi-omics does not become integrated simply because files share a strain name. The design must align strain identity, medium, reactor state, collection time, biomass normalization and perturbation history. A transcript sample at the onset of oxygen limitation and a protein sample two hours later represent different states.",
+          "zh": "几份组学文件使用同一菌株名，并不代表数据已经整合。实验设计需要对齐菌株身份、培养基、反应器状态、采样时间、生物量归一化基准和扰动历史。氧限制刚开始时采集的转录样品，与两小时后采集的蛋白样品，代表的是不同状态。"
+        }
+      },
+      {
+        "sourceChapter": 13,
+        "section": "Context models distinguish evidence penalties from physical impossibilities",
+        "text": {
+          "en": "Hard deletion from low transcript abundance is particularly risky. Low expression can support a small but essential flux, especially when catalytic efficiency is high. The assay may miss a low-copy transcript, and stable protein synthesized earlier may persist.",
+          "zh": "仅凭转录本丰度低就从模型中彻底删除一项反应，风险尤其大。低表达仍能支撑微小却必需的通量，尤其是催化效率较高时。检测还可能漏掉低拷贝转录本，而先前合成的稳定蛋白可能依然存在。"
+        }
+      },
+      {
+        "sourceChapter": 13,
+        "section": "What isotope labeling adds beyond molecular abundance",
+        "text": {
+          "en": "Carbon isotope tracing follows atom histories. In an isotope experiment, substrates with known labeling are supplied, and analytical fragments report distributions of isotopic mass or positional labeling. A reaction network with atom transitions predicts how those labels redistribute through candidate flux states.",
+          "zh": "碳同位素示踪追踪碳原子的去向。实验中提供标记已知的底物，通过分析所得片段读出同位素质量分布或位置标记。包含原子转移关系的反应网络，可以预测不同候选通量状态下标记将如何重新分配。"
+        }
+      },
+      {
+        "sourceChapter": 13,
+        "section": "Identifiability and uncertainty belong inside the flux result",
+        "text": {
+          "en": "Structural identifiability asks whether ideal noiseless observations could distinguish the parameters in the stated model. Practical identifiability asks whether the available noisy measurements constrain them usefully. A numerical optimizer returning one answer does not establish either property.",
+          "zh": "结构可辨识性关注在理想、无噪声观测下能否区分指定模型的参数。实际可辨识性关注现有带噪数据能否将参数限制在有用的范围。数值优化器返回了一个答案，本身无法证明其中任何一项。"
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 14,
+    "passages": [
+      {
+        "sourceChapter": 14,
+        "section": "Sequence probability and structural confidence are not activity measurements",
+        "text": {
+          "en": "Structural prediction confidence answers a different question: how well the model expects its coordinates or relative arrangements to match a relevant structural reference. It does not measure a protein's thermodynamic folding stability, soluble expression, turnover number, transition-state stabilization, or resistance to product inhibition.",
+          "zh": "结构预测置信度回答的是，模型认为其坐标或相对排列与相应参考结构能有多吻合。它并未测量蛋白质折叠的热力学稳定性、可溶表达水平、周转数、稳定过渡态的能力或抵抗产物抑制的能力。"
+        }
+      },
+      {
+        "sourceChapter": 14,
+        "section": "Honest model evaluation follows the information available at decision time",
+        "text": {
+          "en": "All transformations learned from data must be fitted using the training portion of each split. This includes feature scaling, missing-value imputation, feature selection, representation fine tuning, hyperparameter optimization and threshold setting. If a preprocessing step sees the held-out labels, the final metric no longer estimates the intended prospective behavior.",
+          "zh": "每次划分数据后，所有需要从数据中学习的变换都必须只用训练部分拟合，包括特征缩放、缺失值插补、特征选择、表征微调、超参数优化和阈值设定。若预处理接触到留出集的标签，最终指标就无法估计预期的前瞻表现。"
+        }
+      },
+      {
+        "sourceChapter": 14,
+        "section": "Mechanistic constraints require a declared mathematical boundary",
+        "text": {
+          "en": "A penalty on the norm of Sv encourages small residuals, but a finite penalty coefficient does not impose an exact equality. Its numerical effect depends on scale, optimization, competing loss terms and data quality.",
+          "zh": "对 Sv 的范数施加惩罚可以鼓励较小的残差，但有限的惩罚系数不能强制等式严格成立。它在数值上的作用取决于量纲尺度、优化过程、其他损失项的竞争以及数据质量。"
+        }
+      },
+      {
+        "sourceChapter": 14,
+        "section": "Prospective benchmarks connect algorithmic value to biological value",
+        "text": {
+          "en": "A retrospective benchmark estimates performance on a defined dataset under a defined split. A prospective benchmark evaluates a decision procedure on information that was not available when choices were made. Both are useful, but they answer different questions.",
+          "zh": "回顾性基准评估的是模型在指定数据集和划分方式下的表现。前瞻基准则使用做出选择时尚不可知的信息，检验一项决策程序。两种评估各有用途，回答的问题也不同。"
+        }
+      },
+      {
+        "sourceChapter": 14,
+        "section": "Kinetic prediction requires unit and state conversions before model integration",
+        "text": {
+          "en": "A mass-spectrometric abundance can include inactive or misassembled protein. Therefore, kcat times measured protein abundance is usually a conditional capacity estimate, not a direct measurement of reaction flux. The numerical conversion can be exact while the biological estimate remains uncertain.",
+          "zh": "质谱测得的蛋白丰度中可能包含失活或组装错误的蛋白。因此，周转数 kcat 乘以测得的蛋白丰度，通常只能在给定假设下估计催化容量，不能直接测得反应通量。即使数值换算完全准确，生物学估计仍可能有不确定性。"
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 15,
+    "passages": [
+      {
+        "sourceChapter": 15,
+        "section": "The material record and the computational record must agree",
+        "text": {
+          "en": "A sequence identifier, construct identifier, colony identifier, culture identifier and assay-sample identifier refer to related but different entities. A single construct can give several colonies, and a culture can produce several analytical samples. A sequence correction can create a new version of the intended design while an existing physical sample still contains the previous version.",
+          "zh": "序列编号、构建体编号、菌落编号、培养物编号和检测样品编号，指向相互关联但不同的对象。一个构建体可对应多个菌落，一份培养物也可产生多个分析样品。修正序列会形成新版设计，已有实物样品中却可能仍是旧版。"
+        }
+      },
+      {
+        "sourceChapter": 15,
+        "section": "A phenotype label is the end of an assay model",
+        "text": {
+          "en": "An assay translates a biological event into a measured signal. The signal can be absorbance, fluorescence, a chromatographic peak, mass-spectrometric intensity or another readout. Calibration links signal to the quantity of interest over a specified range and matrix.",
+          "zh": "检测将一个生物学事件转化为可测信号。信号可以是吸光度、荧光、色谱峰、质谱强度或其他读数。在指定范围和样品基质中，校准能把这个信号与想测的量联系起来。"
+        }
+      },
+      {
+        "sourceChapter": 15,
+        "section": "Active learning is a policy under uncertainty",
+        "text": {
+          "en": "A probabilistic predictor supplies estimates and uncertainty summaries under its assumptions. An acquisition function uses them to select experiments. Upper-confidence bounds, expected improvement, uncertainty sampling and diversity-aware batches value different outcomes.",
+          "zh": "概率预测器依据其假设，给出预测值及不确定性的概括。采集函数利用两者选择实验。置信上界、预期改进、不确定性采样、考虑多样性的批次选择，对不同结果赋予的价值各异。"
+        }
+      },
+      {
+        "sourceChapter": 15,
+        "section": "Stopping and escalation rules preserve scientific purpose",
+        "text": {
+          "en": "A campaign needs a stopping rule related to its objective and resources. Possible reasons to stop include meeting a validated performance requirement, exhausting a justified budget, observing diminishing useful information, or discovering that the assay no longer measures the intended target.",
+          "zh": "实验项目需要根据目标和资源设定停止规则。可以停止的理由包括已经达到并验证性能要求，合理预算已用尽，新增实验提供的有效信息越来越少，或发现检测已经不能测出原定目标。"
+        }
+      },
+      {
+        "sourceChapter": 15,
+        "section": "Randomization prevents location from becoming an accidental genotype feature",
+        "text": {
+          "en": "If promising genotypes are always placed in one region, a learner can mistake a location effect for a sequence effect. Randomize candidate positions within operational constraints and distribute reference controls so that spatial and temporal variation can be detected.",
+          "zh": "如果总把有希望的基因型放在同一区域，学习算法可能把位置效应误认为序列效应。应在操作条件允许的范围内随机分配候选样品的位置，并分散设置参照对照，以便察觉空间和时间上的变动。"
+        }
+      }
+    ]
+  },
+  {
+    "chapter": 16,
+    "passages": [
+      {
+        "sourceChapter": 16,
+        "section": "Define the product before optimizing production",
+        "text": {
+          "en": "A chemical product specification includes identity, relevant stereochemistry, chemical form, purity and intended analytical basis. A free acid, a salt, a metal-containing derivative and a precursor are not interchangeable product labels. An intracellular amount differs from a supernatant concentration, and an analytical peak differs from an isolated inventory.",
+          "zh": "一份化学产品规格应当说明产品身份、有关的立体化学、化学形态、纯度以及采用的分析基准。游离酸、盐、含金属衍生物和前体要分别标明。胞内总量与上清浓度是不同的量，分析峰也有别于实际分离得到的库存量。"
+        }
+      },
+      {
+        "sourceChapter": 16,
+        "section": "Recovery changes the amount that can be sold or used",
+        "text": {
+          "en": "If fermentation produces a chemical and downstream operations do not change its identity, sequential recoveries multiply. Recoveries 0.95, 0.90 and 0.92 give an overall recovery of 0.7866. A fermentation yield of 0.40 kg/kg would then correspond to 0.31464 kg recovered product/kg substrate under the stated assumptions.",
+          "zh": "如果下游步骤不改变化合物的身份，各连续步骤的回收率就应相乘。各步回收率为 0.95、0.90 和 0.92 时，总回收率为 0.7866。在这些假设下，发酵得率为 0.40 千克产品/千克底物，对应每千克底物最终回收 0.31464 千克产品。"
+        }
+      },
+      {
+        "sourceChapter": 16,
+        "section": "Process scale changes histories as well as vessel volume",
+        "text": {
+          "en": "A large vessel can expose cells to time-varying substrate, oxygen, pH and other conditions. These histories can affect growth, expression, by-products and genetic stability. An oxygen-demand calculation and a transfer-coefficient estimate are useful starting points, but a single average value does not describe every cell's exposure.",
+          "zh": "大型反应器中的细胞可能经历随时间变化的底物、氧、pH 及其他条件。这些经历会影响生长、表达、副产物和遗传稳定性。计算需氧量和估算传质系数是有用的起点，但一个平均值无法描述每个细胞经历的环境。"
+        }
+      },
+      {
+        "sourceChapter": 16,
+        "section": "Environmental comparison needs a functional unit and a boundary",
+        "text": {
+          "en": "An environmental result depends on what is being compared. Specify the functional unit, product specification, process boundary and treatment of energy, feedstocks, by-products and waste. A result per kg precursor cannot be compared directly with one per kg purified terminal product.",
+          "zh": "环境评价的结果取决于比较对象。应说明功能单位、产品规格、工艺边界，以及如何处理能源、原料、副产物和废弃物。按每千克前体计算的结果，不能直接与按每千克纯化终产品计算的结果相比。"
+        }
+      },
+      {
+        "sourceChapter": 16,
+        "section": "The final comparison should preserve a meaningful alternative",
+        "text": {
+          "en": "A preferred design is convincing when it outperforms or explains a relevant alternative under a fair boundary. The comparator should share the appropriate host background, measurement method and process definition. A simple static design can be a stronger comparator for a dynamic controller than an unrelated literature strain grown under different conditions.",
+          "zh": "在公平的边界下，能胜过一个相关备选方案，或能解释两种方案表现差别，才能使首选方案有说服力。对照应有合适的共同宿主背景、相同的测量方法和工艺定义。评价动态控制器时，一个简单的静态设计，可能比文献中在不同条件下培养的无关菌株更适合作对照。"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,316 @@
+{
+  "chapter": 11,
+  "week": 6,
+  "title": {
+    "zh": "把通路图变成守恒方程",
+    "en": "Turning a pathway map into balances"
+  },
+  "sourceTitle": "From Pathway Maps to Mathematical Models",
+  "question": {
+    "zh": "进来的碳和排出去的碳相等，为什么图中的一组内部通量仍可能无法维持稳态？",
+    "en": "If carbon entering the system equals carbon leaving it, why might the proposed internal fluxes still violate steady state?"
+  },
+  "concepts": [
+    {
+      "term": {
+        "zh": "反应列与代谢物行",
+        "en": "Reaction columns and metabolite rows"
+      },
+      "body": {
+        "zh": "从一条有方向的反应开始。它消耗哪种内部代谢物，就在对应行写负系数；生成哪种，就写正系数。将这些列并排得到化学计量矩阵 S。选择哪些物质属于内部，决定了哪些库存必须在本模型中配平。",
+        "en": "Start with a directed reaction. Give each internal metabolite it consumes a negative coefficient and each one it forms a positive coefficient. Stack the reaction columns to form the stoichiometric matrix S. Your system boundary determines which inventories must balance internally."
+      }
+    },
+    {
+      "term": {
+        "zh": "逐行检查稳态",
+        "en": "Checking steady state one row at a time"
+      },
+      "body": {
+        "zh": "将每列系数乘对应的反应通量，再对一行求和，得到该代谢物的净生成速率。采用准稳态且稀释项可忽略时，这个残差应接近零。快速扰动或大储存池可能需要保留库存变化项。",
+        "en": "Multiply each reaction column by its flux and sum across one row to obtain net formation of that metabolite. Its residual should be near zero under the quasi-steady assumption with negligible dilution. Rapid perturbations or large storage pools may require an explicit accumulation term."
+      }
+    },
+    {
+      "term": {
+        "zh": "交换量能辨认哪些支路",
+        "en": "Which branches exchange measurements identify"
+      },
+      "body": {
+        "zh": "两条内部路线可以连接相同的入口和出口。产品与副产品测得再精确，也可能分不开它们。先找出在已有读数下仍能改变的支路，再选择能随这条支路变化的新观测。",
+        "en": "Two internal routes can share the same input and outputs. Even precise product and by-product measurements may leave their split unresolved. Find a branch that can vary while the observed exchanges stay fixed, then seek an independent observation sensitive to that branch."
+      }
+    }
+  ],
+  "figure": {
+    "number": "11.6",
+    "caption": {
+      "zh": "只改一个内部通量，B 和 C 出现相反的残差",
+      "en": "Changing one internal flux gives B and C opposite residuals"
+    },
+    "guide": {
+      "zh": "先确认两列使用相同的入口和出口，再逐行读 A 图的正负号。B 图只取最大绝对残差，可以判断有无失衡；要追查哪种物质积累或耗尽，需要回到 A 图。",
+      "en": "Check that both columns have the same exchanges, then read the sign in each row of panel A. Panel B reports only the largest absolute residual. Return to panel A to identify which inventory would grow or shrink."
+    }
+  },
+  "example": {
+    "title": {
+      "zh": "只把 B→C 从 5 改成 6",
+      "en": "Changing only B→C from 5 to 6"
+    },
+    "inputs": {
+      "zh": "六条通量依次为摄入→A、A→B、B→C、C→产品、B→副产品、A→C，使用相同的碳当量通量单位。教材基线为 (10,7,5,8,2,3)，候选解为 (10,7,6,8,2,3)。",
+      "en": "The six fluxes, in common carbon-equivalent flux units, are uptake to A, A→B, B→C, C→product, B→by-product and A→C. The textbook baseline is (10,7,5,8,2,3) and the proposal is (10,7,6,8,2,3)."
+    },
+    "reasoning": {
+      "zh": "基线对 A、B、C 分别得到 10−7−3 = 0、7−5−2 = 0、5+3−8 = 0。候选解对 B 得 7−6−2 = −1，对 C 得 6+3−8 = +1；A 保持为零。两组的外部交换都满足 10 = 8+2。",
+      "en": "At baseline, A gives 10−7−3 = 0, B gives 7−5−2 = 0 and C gives 5+3−8 = 0. In the proposal B gives 7−6−2 = −1 and C gives 6+3−8 = +1, with A unchanged at zero. Both still obey the external balance 10 = 8+2."
+    },
+    "interpretation": {
+      "zh": "若持续采用候选通量，B 库存会下降，C 库存会上升，因此应拒绝把它记作稳态解。残差揭示了数量失配，本身不能判断现实中是哪一种酶发生改变。",
+      "en": "Sustaining the proposed fluxes would deplete B and accumulate C, which rules out this steady state. The residual locates a bookkeeping discrepancy. Identifying an enzyme change in a real system requires separate evidence."
+    },
+    "source": {
+      "zh": "英文第 11 章 §3，六反应网络及图 11.6。",
+      "en": "English Ch 11, §3, six-reaction network and Fig. 11.6."
+    }
+  },
+  "pause": {
+    "prompt": {
+      "zh": "若只测到摄入为 10、产品排出为 8、副产品排出为 2，旁路 A→C 是否必为 3？给一个可行的反例。",
+      "en": "With uptake 10, product export 8 and by-product export 2, must the A→C bypass carry 3? Give one feasible counterexample."
+    },
+    "feedback": {
+      "zh": "把旁路设为 0，可取 (10,10,8,8,2,0)，A、B、C 三行仍分别为零，外部交换也相同。要区别它与基线，需要能区分两条内部路线的测量。",
+      "en": "Set the bypass to zero and take (10,10,8,8,2,0). All three internal balances close and the exchanges match the baseline. Discriminating these states needs a measurement that distinguishes the internal routes."
+    }
+  },
+  "chinese": {
+    "chapter": 4,
+    "section": "§4.3.2",
+    "note": {
+      "zh": "对读“数学模型的建立”中反应列表到 S 矩阵的转换。把 B→C 这一列写成 (0,−1,+1)，就能预言它的通量增加 1 时三行残差如何改变。",
+      "en": "Follow the conversion from a reaction list to S in the model-construction section. Writing B→C as the column (0,−1,+1) predicts how all three residuals change when its flux rises by one."
+    }
+  },
+  "connection": {
+    "zh": "在 W6 的 A4 模型审计卡中先声明内部物质、外部交换及稳态假设。第 12 章将在另一套两变量资源模型中加入预算和目标；两套算例的变量需分别标注。",
+    "en": "Start the W6 A4 audit by naming the internal species, exchanges and steady-state assumption. Chapter 12 adds budgets and objectives in a separate two-variable resource model. Label the variables of each example explicitly."
+  },
+  "foundations": {
+    "overview": {
+      "zh": "通路图变成模型，要先写清每一步消耗和生成什么，再逐个核对内部物料池的收支。多种分流可以同时满足守恒；一项能区分它们的测量才会缩小解的范围。",
+      "en": "To turn a pathway map into a model, record what each reaction consumes and produces, then balance every internal pool. Several splits may satisfy conservation. A measurement that distinguishes them narrows the possibilities."
+    },
+    "topics": [
+      {
+        "term": {
+          "zh": "反应的边界与位置",
+          "en": "Reaction boundary and location"
+        },
+        "body": {
+          "zh": "同一种化合物在培养液和细胞内属于两个物料池，两者由运输反应相连。先标清位置，才能辨认糖的摄入与胞内转化。",
+          "en": "The same compound in broth and inside a cell belongs to two separate pools linked by transport. Location distinguishes uptake from intracellular conversion."
+        },
+        "book": "en",
+        "chapter": 11,
+        "section": "A reaction is a quantitative statement about a defined boundary"
+      },
+      {
+        "term": {
+          "zh": "箭头方向有工况前提",
+          "en": "Direction depends on operating conditions"
+        },
+        "body": {
+          "zh": "通路图上的双向箭头表示两种方向都有可能。实际运行方向还受底物、产物和能量偶联影响，为某一工况建模时要写明方向假设。",
+          "en": "A reversible arrow admits both directions. Substrate and product availability and energy coupling affect which direction can operate. State the assumed direction for the condition being modelled."
+        },
+        "book": "en",
+        "chapter": 11,
+        "section": "Reaction reversibility is a hypothesis about direction under specified conditions"
+      },
+      {
+        "term": {
+          "zh": "简化账本的适用范围",
+          "en": "Scope of a simplified balance"
+        },
+        "body": {
+          "zh": "按碳原子对账能发现漏写的碳去向。要判断真实反应的化学可行性，还需检查其他元素、电荷及电子载体。",
+          "en": "A carbon count can expose an omitted carbon outlet. Assessing a biochemical reaction also requires checking other elements, charge and electron carriers."
+        },
+        "book": "en",
+        "chapter": 11,
+        "section": "Worked clinic 3 Distinguish a reduced model"
+      },
+      {
+        "term": {
+          "zh": "生长会消耗前体",
+          "en": "Growth withdraws precursors"
+        },
+        "body": {
+          "zh": "把细胞生长纳入模型时，合成生物量所消耗的前体也要记作去向。漏掉它们会把本应用于生长的物料错误分给其他反应。",
+          "en": "In a growing culture, biomass synthesis withdraws precursors. Omitting that demand can assign material needed for growth to other reactions."
+        },
+        "book": "zh",
+        "chapter": 3,
+        "section": "3.1.2"
+      },
+      {
+        "term": {
+          "zh": "用生物学任务检查模型",
+          "en": "Testing the reconstruction"
+        },
+        "body": {
+          "zh": "模型质量评估可以问一个具体问题，例如给定碳源时，模型能否形成生物量组分。答案须连同反应注释和化学计量一起检查。",
+          "en": "Test a reconstruction against a biological task, such as producing biomass components from a specified carbon source. Interpret the result alongside the reaction annotations and stoichiometry."
+        },
+        "book": "zh",
+        "chapter": 4,
+        "section": "4.3.4"
+      }
+    ],
+    "numeracy": {
+      "zh": "候选方案里，B 每时段流入 7 个模型通量单位，流出合计 8。收支为 −1，说明该方案与 B 稳态的假设不相容。",
+      "en": "In the candidate solution, B receives 7 model flux units and its outlets take 8. The residual of −1 conflicts with the assumption of steady B."
+    },
+    "takeaway": {
+      "zh": "两套记录的总摄入和总排出相同，只有基线能让每个内部物料池都对上账。把通量方案交给下一步模型前，要逐池检查。",
+      "en": "Both records match on total uptake and output. Only the baseline balances every internal pool. Check each pool before using the flux solution in the next model."
+    },
+    "support": [
+      {
+        "term": {
+          "zh": "矩阵描述物料约束",
+          "en": "Reading material constraints from a matrix"
+        },
+        "body": {
+          "zh": "每列表示一个反应的消耗与生成，每行对应一个物料池。检验候选通量时逐行看净积累，并将可行方向与实测方向区分。",
+          "en": "Each column records consumption and production in one reaction. Each row represents a pool. Check net accumulation row by row and distinguish feasible directions from measured flux."
+        },
+        "book": "en",
+        "chapter": 11,
+        "section": "Four fundamental spaces"
+      },
+      {
+        "term": {
+          "zh": "观测能否区分支路",
+          "en": "Can an observation distinguish branches?"
+        },
+        "body": {
+          "zh": "寻找两个都能解释已有出口读数的内部分配。再问新增测量能否区分二者，已有测量的重复组合不会增加独立约束。",
+          "en": "Look for two internal allocations that fit the same outlet readings. Ask if the proposed observation separates them. A combination of existing readings adds no independent constraint."
+        },
+        "book": "en",
+        "chapter": 11,
+        "section": "Worked clinic 1 Resolve a branch"
+      },
+      {
+        "term": {
+          "zh": "按生物量归一化的库存",
+          "en": "Inventory per unit biomass"
+        },
+        "body": {
+          "zh": "先注明库存按全罐还是每克细胞计。生物量增长会改变归一化浓度，计算维持该浓度所需的补充时还须考虑实际降解。",
+          "en": "State whether inventory is per vessel or per gram of cells. Growth changes biomass-normalized concentration, and the supply needed to sustain it must also cover degradation."
+        },
+        "book": "en",
+        "chapter": 11,
+        "section": "Worked clinic 2 Quantify dilution"
+      },
+      {
+        "term": {
+          "zh": "从基因表达到账面成本",
+          "en": "Accounting for expression costs"
+        },
+        "body": {
+          "zh": "表达模型将制造酶所花的核苷酸、氨基酸等资源纳入账本。转录、翻译、蛋白丰度和催化通量各有独立的观测量。",
+          "en": "An expression model includes the nucleotides, amino acids and other resources needed to make enzymes. Transcription, translation, protein abundance and catalytic flux each have distinct observables."
+        },
+        "book": "en",
+        "chapter": 11,
+        "section": "Research case 4 A metabolism and expression model"
+      },
+      {
+        "term": {
+          "zh": "输入与独立检验",
+          "en": "Inputs and independent tests"
+        },
+        "body": {
+          "zh": "在表中标明哪些数据进入模型、哪些结果留待验证，保留目标和边界。用留出的测量比较预测，避免让同一条数据同时扮演两种角色。",
+          "en": "Label data used as inputs and outcomes reserved for validation, keeping the objective and bounds. Test predictions on the held-out measurements."
+        },
+        "book": "en",
+        "chapter": 11,
+        "section": "Recent evidence clinic Independent constraints"
+      },
+      {
+        "term": {
+          "zh": "可用反应与模型预测",
+          "en": "Available reactions and model predictions"
+        },
+        "body": {
+          "zh": "一种宿主在模型中占优，可能依赖某一反应被允许或一种原料能够进入。逐项改变有疑问的边界，并记录哪一项实测数据能约束它。",
+          "en": "A host may rank highly because the model allows a reaction or feed uptake. Vary a disputed boundary and identify a measurement that could constrain it."
+        },
+        "book": "en",
+        "chapter": 11,
+        "section": "Research case 1 Network capacity"
+      }
+    ]
+  },
+  "application": {
+    "site": {
+      "zh": "生产数据模型复核 · 教材抽象碳当量网络，候选方案的 B 节点",
+      "en": "Production-model review · pool B in the candidate solution of the teaching carbon-equivalent network"
+    },
+    "readings": [
+      {
+        "station": {
+          "zh": "模型入流记录 · A 到 B",
+          "en": "Model inflow record · A to B"
+        },
+        "value": {
+          "zh": "流入 7 模型通量单位",
+          "en": "Inflow 7 model flux units"
+        }
+      },
+      {
+        "station": {
+          "zh": "模型分流记录 · 两个出口",
+          "en": "Model branch record · two outlets"
+        },
+        "value": {
+          "zh": "流出合计 8 模型通量单位（6 + 2）",
+          "en": "Total outflow 8 model flux units (6 + 2)"
+        }
+      }
+    ],
+    "formula": {
+      "zh": "B 的稳态残差 = 7 − 8",
+      "en": "Steady-state residual at B = 7 − 8"
+    },
+    "result": {
+      "zh": "−1 模型通量单位",
+      "en": "−1 model flux unit"
+    },
+    "decision": {
+      "zh": "暂缓采用该稳态解。回查支路通量，并核对 B 在这个时间窗是否确实近似恒定。",
+      "en": "Hold this proposed steady state. Recheck the branch fluxes and whether B is approximately steady over the observation window."
+    }
+  },
+  "questionCards": {
+    "EN11-Q01": 5,
+    "EN11-Q02": 5,
+    "EN11-Q03": 6,
+    "EN11-Q04": 6,
+    "EN11-Q05": 7,
+    "EN11-Q06": 2,
+    "EN11-Q07": 10,
+    "EN11-Q08": 8,
+    "EN11-Q09": 9,
+    "EN11-Q10": 9,
+    "w6q1": 5,
+    "w6core2": 5,
+    "w6core4": 9
+  }
+}

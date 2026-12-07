@@ -1,0 +1,340 @@
+{
+  "chapter": 10,
+  "week": 5,
+  "title": {
+    "zh": "酶聚到一起之后",
+    "en": "What happens when enzymes concentrate?"
+  },
+  "sourceTitle": "Compartmentalization and Cell Free Metabolic Engineering",
+  "question": {
+    "zh": "显微图上酶集中在很小的一块区域，能据此预测整瓶反应的产品速率吗？",
+    "en": "If an image shows enzymes concentrated in a small region, can it predict product formation across the whole reaction?"
+  },
+  "concepts": [
+    {
+      "term": {
+        "zh": "分配系数与总量",
+        "en": "Partition coefficient and inventory"
+      },
+      "body": {
+        "zh": "分配系数 Kₑ 是致密相与稀相的酶浓度之比。要判断有多少酶进入致密相，还要乘以各相体积。小区域很亮可以表示局部浓度高，但未必包含全部酶。",
+        "en": "The partition coefficient Kₑ divides dense-phase enzyme concentration by dilute-phase concentration. To count enzyme in either phase, multiply concentration by its volume. A bright, small region can have high concentration while holding only part of the enzyme."
+      }
+    },
+    {
+      "term": {
+        "zh": "局部酶活与底物可达性",
+        "en": "Local activity and substrate access"
+      },
+      "body": {
+        "zh": "即使总酶量和分布已知，同一分子酶在两相中的有效活性也可能不同。底物或辅因子还要进入相应区域。读显微图可定位酶，读同一时间窗的产物变化才能评估整体转化。",
+        "en": "Even with a known enzyme inventory, activity per enzyme can differ between phases. Substrate and cofactors must reach the active region. Imaging locates enzyme, whereas product accumulation over a matched interval measures the overall conversion."
+      }
+    },
+    {
+      "term": {
+        "zh": "无细胞体系的资源边界",
+        "en": "Resources in a cell-free system"
+      },
+      "body": {
+        "zh": "移去活细胞后，选择酶的余地增加，维持催化所需的资源仍须入账。例如辅因子可以循环，但提供还原力的底物会被消耗。比较一次反应和连续生产时，需说明原料消耗、酶失活和回收体积。",
+        "en": "Removing living cells gives control over the enzyme mixture, but catalysis still consumes resources. A cofactor can cycle while its electron donor is consumed. Comparisons between one reaction and continued production need feed use, enzyme activity loss and recovery volume."
+      }
+    }
+  ],
+  "figure": {
+    "number": "10.3",
+    "caption": {
+      "zh": "酶越富集，整体反应速率可能升高，也可能降低",
+      "en": "Stronger enrichment can raise or lower the overall rate"
+    },
+    "guide": {
+      "zh": "沿横轴向右走表示提高酶富集程度。先沿相对活性 ν = 1 的虚线读颜色，再在 ν < 1 的区域重走一遍。颜色代表整体系相对于均相对照的速率，图中保持总酶量相同且底物均匀。",
+      "en": "Move right to increase enzyme enrichment. Follow the dashed line for relative activity ν = 1, then repeat below it. Color gives the whole-system rate relative to a soluble reference, at fixed total enzyme and uniform substrate."
+    }
+  },
+  "example": {
+    "title": {
+      "zh": "20 倍富集能得到多少整体活性？",
+      "en": "What does twentyfold enrichment do to total activity?"
+    },
+    "inputs": {
+      "zh": "教材两相模型中，致密相占体积的 0.10，酶浓度是外相的 20 倍。致密相内每单位酶的活性为外相的 0.50，底物均匀；总酶量与均相对照相同。各比值均无量纲。",
+      "en": "In the two-phase model, the dense phase occupies 0.10 of the volume and contains 20 times the outside enzyme concentration. Activity per enzyme there is 0.50 of that outside. Substrate is uniform and total enzyme equals the soluble reference. These ratios are dimensionless."
+    },
+    "reasoning": {
+      "zh": "把外相酶浓度记作 1，总库存按相对量计为 0.90 × 1 + 0.10 × 20 = 2.90。按两相活性加权得到 0.90 × 1 + 0.10 × 20 × 0.50 = 1.90，故总速率比为 1.90/2.90 ≈ 0.655。",
+      "en": "Set the outside enzyme concentration to 1. The relative inventory is 0.90 × 1 + 0.10 × 20 = 2.90. Weighting by activity gives 0.90 × 1 + 0.10 × 20 × 0.50 = 1.90. The total rate ratio is 1.90/2.90 ≈ 0.655."
+    },
+    "interpretation": {
+      "zh": "酶位置更集中，预计总速率约为均相对照的 65.5%。这个结果依赖底物均匀和一级动力学；若底物也富集，需按两相各自的底物浓度重算。",
+      "en": "The enzyme is more concentrated locally, yet the predicted total rate is about 65.5% of the soluble reference. This depends on uniform substrate and first-order kinetics. If substrate partitions too, use both phase-specific substrate concentrations."
+    },
+    "source": {
+      "zh": "英文第 10 章图 10.3 与 §5 算例 5，底物分配系数 Kₛ = 1 的情形。",
+      "en": "English Ch 10, Fig. 10.3 and §5 clinic 5, uniform substrate case Kₛ = 1."
+    }
+  },
+  "pause": {
+    "prompt": {
+      "zh": "若把致密相内每单位酶的活性恢复到与外相相同，其余条件保持不变，20 倍富集本身会带来多少倍整体加速？",
+      "en": "If activity per enzyme in the dense phase equals that outside and all other assumptions hold, what whole-system speedup comes from twentyfold enrichment alone?"
+    },
+    "feedback": {
+      "zh": "速率比回到 1。两相合计仍有同样多的活性酶，每单位酶获得同样浓度的底物。要论证区室化提高产量，需要指出发生了什么额外改变，例如底物分配或中间体损失，并用产物读数验证。",
+      "en": "The rate ratio returns to 1. The same total active enzyme sees the same substrate concentration. To argue for a compartment benefit, identify another change such as substrate partition or intermediate loss, and verify it through product formation."
+    }
+  },
+  "chinese": {
+    "chapter": 9,
+    "section": "§9.3.5",
+    "note": {
+      "zh": "在“基于细胞区室的酶组装技术”选一幅定位示意图，指出区室内外及底物要跨过的边界。再看英文图 10.3 的两相模型，判断哪一种传质假设需要额外验证。",
+      "en": "Choose a localization diagram in the section on compartment-based enzyme assembly. Identify the inside, outside and boundary encountered by substrate, then identify a transport assumption from Fig. 10.3 that would need testing in that compartment."
+    }
+  },
+  "connection": {
+    "zh": "回到 W5 的 PHB 与无细胞苹果酸案例。在 A3 中分别写出各产品的对照、计时区间和回收边界，再说明哪些观测可以支持同产品路线的比较。",
+    "en": "Return to W5’s PHB and cell-free malate cases. For each product, record its comparator, time interval and recovery boundary in A3. Identify which observations could support a comparison between routes to the same product."
+  },
+  "foundations": {
+    "overview": {
+      "zh": "区室可以富集酶，也会改变底物进入、辅因子补给和产品离开的条件。比较区室或无细胞路线，要在相同总酶量和时间内看整批产品形成速率。",
+      "en": "Compartments can enrich enzymes while changing substrate entry, cofactor supply and product exit. Compare compartmentalized or cell-free routes by whole-batch production rate at matched total enzyme and time."
+    },
+    "topics": [
+      {
+        "term": {
+          "zh": "无膜区室的选择性富集",
+          "en": "Selective enrichment in condensates"
+        },
+        "body": {
+          "zh": "凝聚体形成成分不同的两种液相。酶和底物可以各有不同的分配倾向，因此亮度较高的酶信号只说明酶在局部富集。",
+          "en": "A condensate forms a liquid phase with a different composition from its surroundings. Enzyme and substrate can partition differently, so a bright enzyme signal establishes local enrichment of the enzyme."
+        },
+        "book": "en",
+        "chapter": 10,
+        "section": "Biomolecular Condensates (LLPS)"
+      },
+      {
+        "term": {
+          "zh": "中间体的捕获与流失",
+          "en": "Capture and loss of intermediates"
+        },
+        "body": {
+          "zh": "区室内产生的中间体可能被下一步反应消耗，也可能先穿过边界流失。局部反应能力和边界通透性共同决定有多少能接续反应。",
+          "en": "An intermediate made inside a compartment can be consumed by the next reaction or escape through the boundary first. Both local reaction capacity and permeability affect capture."
+        },
+        "book": "en",
+        "chapter": 10,
+        "section": "Clinic 2 Capture and internal diffusion"
+      },
+      {
+        "term": {
+          "zh": "小分子的流失",
+          "en": "Loss of small soluble molecules"
+        },
+        "body": {
+          "zh": "在连续流无细胞反应器中，膜可截留酶，小分子辅因子却可能随出液离开。活性衰减时，应同时检查酶量和剩余辅因子。",
+          "en": "In a flow-through cell-free reactor, a membrane may retain enzymes while soluble cofactors leave with the outlet. When activity declines, check both enzyme retention and remaining cofactor."
+        },
+        "book": "en",
+        "chapter": 10,
+        "section": "Clinic 3 Enzyme retention does not establish cofactor retention"
+      },
+      {
+        "term": {
+          "zh": "支架上的相邻酶",
+          "en": "Neighbouring enzymes on a scaffold"
+        },
+        "body": {
+          "zh": "支架可让前后两步的酶靠近，使中间体更容易到达下一步。比较效果时要固定总酶量，以区分位置改变和酶量改变。",
+          "en": "A scaffold can position enzymes of successive steps close together, shortening the path for an intermediate. Compare at fixed total enzyme to isolate the effect of location."
+        },
+        "book": "zh",
+        "chapter": 9,
+        "section": "9.3.4"
+      },
+      {
+        "term": {
+          "zh": "区室的选择性边界",
+          "en": "Selective compartment boundaries"
+        },
+        "body": {
+          "zh": "细胞器或蛋白外壳可把一组反应放入单独的空间。合适的边界既让必需底物进入，也允许产品离开并被回收。",
+          "en": "Organelles and protein shells can house a set of reactions in a separate space. A useful boundary admits required substrates and allows the product to leave for recovery."
+        },
+        "book": "zh",
+        "chapter": 9,
+        "section": "9.3.5"
+      }
+    ],
+    "numeracy": {
+      "zh": "两相体系的相对总活性是 1.90，等量酶的均相对照是 2.90。相除得到 0.655，即对照的约 66%。",
+      "en": "Total activity is 1.90 in the two-phase model and 2.90 for the uniform reference with equal enzyme. Their ratio is 0.655, about 66% of the reference."
+    },
+    "takeaway": {
+      "zh": "模型里，致密相让酶浓度提高，同时使单位酶活性下降。整批反应变慢，因此除了看定位图，还要比较相同总酶量下的产物形成速率。",
+      "en": "The dense phase concentrates enzyme but lowers activity per enzyme in this model. The whole batch slows down. Compare product formation at equal total enzyme as well as inspecting localization."
+    },
+    "support": [
+      {
+        "term": {
+          "zh": "局部浓度的单位",
+          "en": "Units for local concentration"
+        },
+        "body": {
+          "zh": "先把距离和扩散系数换到同一长度单位。再分两步把分子数换成物质的量、把体积换成升，最后检查输出是否为浓度。",
+          "en": "Use consistent length units for distance and diffusion. Convert molecule count to amount and volume to litres in separate steps, then check the concentration unit."
+        },
+        "book": "en",
+        "chapter": 10,
+        "section": "Clinic 1 A point source calculation"
+      },
+      {
+        "term": {
+          "zh": "跨膜运输的方向",
+          "en": "Direction of membrane transport"
+        },
+        "body": {
+          "zh": "先选定运输起点和终点，再分别记录浓度差与电位差的贡献。耦联运输须计入同行的每一种溶质。",
+          "en": "Choose the starting and ending compartments. Account separately for concentration and electrical contributions, including each transported solute in a coupled event."
+        },
+        "book": "en",
+        "chapter": 10,
+        "section": "Mathematical Derivation 10.D"
+      },
+      {
+        "term": {
+          "zh": "再生所需的资源",
+          "en": "Resources for cofactor recycling"
+        },
+        "body": {
+          "zh": "列出参与循环的辅因子、驱动再生的底物或能量，以及可能造成库存下降的损失。用不同读数分别检查酶活与再生能力。",
+          "en": "List the recycled cofactor, the substrate or energy driving regeneration, and inventory losses. Use separate readouts for enzyme activity and recycling capacity."
+        },
+        "book": "en",
+        "chapter": 10,
+        "section": "Case 8 Cofactor recycling"
+      },
+      {
+        "term": {
+          "zh": "筛选命中与转移验证",
+          "en": "From screening to transfer"
+        },
+        "body": {
+          "zh": "固定材料边界后复测候选，分别检查表达量、单位酶活与实际产品。比较不同平台时记录额外投料和回收步骤。",
+          "en": "Retest candidates on matched material boundaries, measuring abundance, activity per enzyme and product independently. Track extra inputs and recovery steps when comparing platforms."
+        },
+        "book": "en",
+        "chapter": 10,
+        "section": "Clinic 4 A matched transfer test"
+      },
+      {
+        "term": {
+          "zh": "对两相分别计量",
+          "en": "Accounting for both phases"
+        },
+        "body": {
+          "zh": "为每一相写下占总体积的比例、酶与底物的局部浓度和单位酶活性，再按相体积合计产出。",
+          "en": "For each phase, record its volume fraction, local enzyme and substrate concentrations and activity per enzyme. Weight outputs by phase volume."
+        },
+        "book": "en",
+        "chapter": 10,
+        "section": "Clinic5 Joint enzyme and substrate partition"
+      },
+      {
+        "term": {
+          "zh": "五种方案的物料边界",
+          "en": "Material boundaries of spatial strategies"
+        },
+        "body": {
+          "zh": "支架改变酶之间的距离，凝聚体改变相分配，外壳与细胞器引入选择性边界。无细胞方案在反应液中直接供给所需资源。比较时追踪同一种底物和产品。",
+          "en": "A scaffold changes enzyme spacing, a condensate changes partitioning, and shells and organelles introduce selective boundaries. A cell-free reactor supplies resources through the reaction mixture. Trace the same substrate and product across designs."
+        },
+        "book": "en",
+        "chapter": 10,
+        "section": "Case 9 Choose a spatial boundary"
+      },
+      {
+        "term": {
+          "zh": "分子移动与产物形成",
+          "en": "Molecular mobility and product formation"
+        },
+        "body": {
+          "zh": "漂白后局部荧光恢复可用于观察分子交换。还需分别量化酶表达和化学产物，才能判断定位变化是否伴随整条通路的产出变化。",
+          "en": "Recovery of fluorescence after bleaching probes molecular exchange. Measure enzyme expression and the chemical product separately to test whether altered localization accompanies a change in pathway output."
+        },
+        "book": "en",
+        "chapter": 10,
+        "section": "Case 2 Synthetic condensates"
+      },
+      {
+        "term": {
+          "zh": "无细胞批次的全过程边界",
+          "en": "Whole-process boundary of a cell-free batch"
+        },
+        "body": {
+          "zh": "比较单位原料的最终交付量时，应计入酶或裂解液的制备、辅因子补充、反应液使用和产品回收。每一项都可能改变总消耗。",
+          "en": "A comparison of delivered product per feed input covers enzyme or extract preparation, cofactor supply, reaction mixture and recovery. Each can change total resource use."
+        },
+        "book": "en",
+        "chapter": 10,
+        "section": "How do spatial and cell-free strategies"
+      }
+    ]
+  },
+  "application": {
+    "site": {
+      "zh": "无细胞反应批次的活性复核 · 教材两相模型，底物均匀，两组总酶量相同",
+      "en": "Cell-free batch activity review · two-phase teaching model with uniform substrate and equal total enzyme"
+    },
+    "readings": [
+      {
+        "station": {
+          "zh": "两相批次活性账本",
+          "en": "Two-phase batch activity ledger"
+        },
+        "value": {
+          "zh": "两相合计 1.90 相对活性单位",
+          "en": "Combined activity 1.90 relative units"
+        }
+      },
+      {
+        "station": {
+          "zh": "均相对照活性账本",
+          "en": "Uniform-reference activity ledger"
+        },
+        "value": {
+          "zh": "均相合计 2.90 相对活性单位",
+          "en": "Combined activity 2.90 relative units"
+        }
+      }
+    ],
+    "formula": {
+      "zh": "整批速率比 = 1.90 ÷ 2.90",
+      "en": "Whole-batch rate ratio = 1.90 ÷ 2.90"
+    },
+    "result": {
+      "zh": "0.655，约为对照的 66%",
+      "en": "0.655, about 66% of the reference"
+    },
+    "decision": {
+      "zh": "本例保留均相对照。比较实际批次时，需按同一总酶量测定整批产品形成速率。",
+      "en": "Retain the uniform reference in this example. Test actual batches by measuring total product formation at matched enzyme inventory."
+    }
+  },
+  "questionCards": {
+    "EN10-Q01": 10,
+    "EN10-Q02": 5,
+    "EN10-Q03": 1,
+    "EN10-Q04": 9,
+    "EN10-Q05": 6,
+    "EN10-Q06": 7,
+    "EN10-Q07": 11,
+    "EN10-Q08": 8,
+    "EN10-Q09": 2,
+    "EN10-Q10": 10,
+    "w5core2": 12
+  }
+}

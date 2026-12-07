@@ -1,0 +1,6 @@
+"condition","ATP_supply","ATP_demand","NADPH_supply","NADPH_demand","ATP_gap","NADPH_gap"
+"reference",12,10,4,6,2,-2
+"candidate_A",10,10,7,6,0,1
+"candidate_B",8,10,7,6,-2,1
+"candidate_C",11,10,6,6,1,0
+"stress",8,12,3,7,-4,-4

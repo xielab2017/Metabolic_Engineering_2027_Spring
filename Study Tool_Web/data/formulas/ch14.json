@@ -1,0 +1,359 @@
+{
+  "groups": [
+    {
+      "id": "prediction-audit",
+      "level": "core",
+      "title": {
+        "zh": "预测目标与证据",
+        "en": "Prediction targets and evidence"
+      },
+      "entries": [
+        {
+          "id": "risk-ranking",
+          "label": {
+            "zh": "含不确定度的保守评分",
+            "en": "A conservative uncertainty score"
+          },
+          "refs": [],
+          "section": "Worked clinic 3 Uncertainty and top-hit selection",
+          "use": {
+            "zh": "比较同一预测终点的候选排序对不确定度扣分的依赖。",
+            "en": "Check how uncertainty penalties change rankings for one prediction target."
+          },
+          "variables": {
+            "zh": "μ 为预测均值，u 为同量纲的给定不确定度，λ 为事先选定的惩罚系数。",
+            "en": "μ is the predictive mean, u a supplied uncertainty on the same scale and λ a prespecified weight."
+          },
+          "condition": {
+            "zh": "所有候选采用相同评分规则，教材给出的不确定度未经区间校准。",
+            "en": "Use the same rule for all candidates. The supplied uncertainties are not calibrated intervals."
+          },
+          "industrial": {
+            "zh": "高均值、低置信的样本可能排在更稳定样本之后；教材数据按此规则得到并列。",
+            "en": "A high-mean, uncertain sample can rank below a more stable one. The reading’s example gives a tie."
+          },
+          "rules": {
+            "zh": [
+              "先记录目标单位、扣分系数和并列处理办法。",
+              "将排名与独立测量对照，保留并列和失败样本。"
+            ],
+            "en": [
+              "Document target units, penalty and tie handling before ranking.",
+              "Compare ranks with independent measurements, retaining ties and failed samples."
+            ]
+          },
+          "latex": "s=\\mu-\\lambda u"
+        },
+        {
+          "id": "conservation",
+          "label": {
+            "zh": "守恒惩罚与严格守恒",
+            "en": "Conservation penalties and exact constraints"
+          },
+          "refs": [
+            3,
+            4
+          ],
+          "section": "Mathematical Derivation 14.1 Protein Language Model (PLM) Zero-Shot Log-Likelihood Scoring and Physics-Informed Hybrid Neural FBA",
+          "use": {
+            "zh": "评估拟合表现和物料守恒能否同时成立。",
+            "en": "Check prediction fit alongside material conservation."
+          },
+          "variables": {
+            "zh": "S 是化学计量矩阵，K 为其零空间的一组基，预测 v 按反应计量。",
+            "en": "S is a stoichiometric matrix, K a basis for its null space and v the reaction flux vector."
+          },
+          "condition": {
+            "zh": "零空间构造只处理指定的线性等式，实际方向及容量仍需另查。",
+            "en": "The null-space construction addresses the specified linear equalities. Direction and capacity need separate checks."
+          },
+          "industrial": {
+            "zh": "模型可能通过了守恒核查，仍预测超出进料能力的产出。",
+            "en": "A prediction can pass balance checks and still exceed available feed."
+          },
+          "rules": {
+            "zh": [
+              "在同一评价集同时报告预测误差和各物料池残差。",
+              "逐项复核交换界限，单列无法与实际设备边界匹配的结果。"
+            ],
+            "en": [
+              "Report prediction error and individual pool residuals on the same evaluation set.",
+              "Check exchange limits individually and flag predictions inconsistent with equipment boundaries."
+            ]
+          }
+        },
+        {
+          "id": "capacity",
+          "label": {
+            "zh": "预测周转数换算为反应容量",
+            "en": "From predicted turnover to reaction capacity"
+          },
+          "refs": [],
+          "section": "Kinetic prediction requires unit and state conversions before model integration",
+          "use": {
+            "zh": "把模型参数换算到能与生产记录对照的速率单位。",
+            "en": "Convert a predicted parameter to rate units comparable with process records."
+          },
+          "variables": {
+            "zh": "周转数以每秒计，E 为每克干重的活性酶摩尔数；每小时含 3600 秒。",
+            "en": "Turnover is per second and E moles of active enzyme per gram dry weight. There are 3600 seconds per hour."
+          },
+          "condition": {
+            "zh": "给定活性酶量，采用与预测条件匹配的催化容量近似。",
+            "en": "Use a capacity approximation at specified active enzyme abundance and comparable assay conditions."
+          },
+          "industrial": {
+            "zh": "总蛋白浓度与有效催化量的差异可放大产能估计的不确定性。",
+            "en": "Differences between total protein and active catalyst can dominate uncertainty in a capacity estimate."
+          },
+          "rules": {
+            "zh": [
+              "查模型输出是对数还是原尺度，并核对周转数的时间单位。",
+              "按摩尔质量、活性比例和干重基准换算，用实测通量检验容量上界。"
+            ],
+            "en": [
+              "Check whether the model outputs a log or raw value, then verify its time unit.",
+              "Convert using molar mass, active fraction and dry-mass basis. Test the capacity bound against measured flux."
+            ]
+          },
+          "latex": "v_{\\mathrm{cap}}=3600\\,k_{\\mathrm{cat}}E"
+        }
+      ]
+    },
+    {
+      "id": "model-assessment",
+      "level": "extension",
+      "title": {
+        "zh": "模型评分与不确定性审计",
+        "en": "Audit model scores and uncertainty"
+      },
+      "entries": [
+        {
+          "id": "sequence-scores",
+          "label": {
+            "zh": "注意力与相对概率分数",
+            "en": "Attention and relative probability scores"
+          },
+          "refs": [
+            1,
+            2
+          ],
+          "section": "Mathematical Derivation 14.1 Protein Language Model (PLM) Zero-Shot Log-Likelihood Scoring and Physics-Informed Hybrid Neural FBA",
+          "use": {
+            "zh": "区分模型对输入上下文的加权与对观测性能的预测。",
+            "en": "Distinguish model weighting of context from predictions of an observed endpoint."
+          },
+          "variables": {
+            "zh": "Q、K、V 是表示向量，ΔE 为模型给出的相对对数概率分数。",
+            "en": "Q, K and V represent model features and ΔE is a relative log-probability score."
+          },
+          "condition": {
+            "zh": "分数依赖模型版本、输入表示和规定参照。",
+            "en": "Scores depend on model version, representation and reference."
+          },
+          "industrial": {
+            "zh": "一个较高分数可以解释记录在训练分布中更常见，不能单独支持更高的工厂产率。",
+            "en": "A higher score can reflect familiarity in the training distribution. A plant yield claim needs separate evidence."
+          },
+          "rules": {
+            "zh": [
+              "保存模型版本、评分对象及参照定义。",
+              "按预定性能终点在独立样本上检查排名能否复现。"
+            ],
+            "en": [
+              "Archive the model version, scored object and reference.",
+              "Test rank reproducibility against a defined performance endpoint on independent samples."
+            ]
+          }
+        },
+        {
+          "id": "graph",
+          "label": {
+            "zh": "图表示与对数速率输出",
+            "en": "Graph representations and log-rate outputs"
+          },
+          "refs": [
+            5,
+            6
+          ],
+          "section": "Derivation 14.C Graph Neural Network (GNN) Message Passing on Molecular Graphs and Bayesian Epistemic Uncertainty",
+          "use": {
+            "zh": "判断结构特征经过聚合后预测的究竟是哪种速率。",
+            "en": "Identify the rate targeted by a prediction from aggregated structural features."
+          },
+          "variables": {
+            "zh": "h 为节点状态，e 为边特征；预测目标是以每秒为基准的周转数的常用对数。",
+            "en": "h is a node state and e an edge feature. The target is log₁₀ turnover relative to an inverse-second unit."
+          },
+          "condition": {
+            "zh": "训练标签、分子身份和测量条件须可追溯。",
+            "en": "Labels, molecular identities and measurement conditions must be traceable."
+          },
+          "industrial": {
+            "zh": "同名速率在不同试验条件下可能分布很宽，合并标签会改变数值偏差。",
+            "en": "Nominally identical rates can span different distributions across assay conditions. Pooling labels can change bias."
+          },
+          "rules": {
+            "zh": [
+              "检验具有相似结构的样本是否出现在训练和测试两边。",
+              "反变换预测值后，按相同单位和检测条件比较误差。"
+            ],
+            "en": [
+              "Check for structurally similar samples across training and test sets.",
+              "Back-transform predictions and compare errors under matched units and assay conditions."
+            ]
+          }
+        },
+        {
+          "id": "variance",
+          "label": {
+            "zh": "重复噪声与模型分歧",
+            "en": "Measurement noise and model disagreement"
+          },
+          "refs": [
+            7
+          ],
+          "section": "Derivation 14.C Graph Neural Network (GNN) Message Passing on Molecular Graphs and Bayesian Epistemic Uncertainty",
+          "use": {
+            "zh": "分开报告单个模型预测的方差与模型均值之间的方差。",
+            "en": "Report within-model variance and between-model mean variation separately."
+          },
+          "variables": {
+            "zh": "μ 和 σ² 分别是各模型的条件均值与方差。",
+            "en": "μ and σ² are conditional mean and variance from each model."
+          },
+          "condition": {
+            "zh": "各模型对应同一终点且采用同一尺度。",
+            "en": "All members must predict the same endpoint on the same scale."
+          },
+          "industrial": {
+            "zh": "测量重复性差和模型对新条件意见不一，意味着两种不同的验证需求。",
+            "en": "Poor assay repeatability and model disagreement in a new condition call for different validation evidence."
+          },
+          "rules": {
+            "zh": [
+              "用独立重复核查模型估计的测量波动。",
+              "按工况或批次检验实际误差与所报不确定度是否匹配。"
+            ],
+            "en": [
+              "Compare predicted observation noise with independent replicates.",
+              "Evaluate actual errors against reported uncertainty by operating condition or batch."
+            ]
+          }
+        },
+        {
+          "id": "embedding",
+          "label": {
+            "zh": "表示空间中的相似性",
+            "en": "Similarity in representation space"
+          },
+          "refs": [
+            8
+          ],
+          "section": "Mathematical Derivation 14.D Contrastive Enzyme Reaction Embeddings (CLIP / CLEAN) and Thermodynamic ΔG°' Group Contribution Regression",
+          "use": {
+            "zh": "检验近邻评分能否把独立样本的已知类别分开。",
+            "en": "Check whether similarity scores separate known classes in independent samples."
+          },
+          "variables": {
+            "zh": "z 为嵌入表示，τ 为距离权重的温度参数。",
+            "en": "z denotes an embedding and τ the temperature for distance weighting."
+          },
+          "condition": {
+            "zh": "正负样本定义和标签质量会影响分数含义。",
+            "en": "Definitions and quality of positive and negative labels affect interpretation."
+          },
+          "industrial": {
+            "zh": "相似度可帮助整理证据库中相关条目；产线性能仍需直接测量。",
+            "en": "Similarity can help organize related records in an evidence library. Process performance still needs direct measurement."
+          },
+          "rules": {
+            "zh": [
+              "注明标签来源、重复记录及参照集版本。",
+              "分家族或分批次验证后，再比较相似性排序。"
+            ],
+            "en": [
+              "Document label provenance, duplicates and reference-set version.",
+              "Check rankings with family- or batch-separated validation."
+            ]
+          }
+        },
+        {
+          "id": "thermo-error",
+          "label": {
+            "zh": "反应自由能估计的误差传递",
+            "en": "Uncertainty in estimated reaction energy"
+          },
+          "refs": [
+            9
+          ],
+          "section": "Mathematical Derivation 14.D Contrastive Enzyme Reaction Embeddings (CLIP / CLEAN) and Thermodynamic ΔG°' Group Contribution Regression",
+          "use": {
+            "zh": "判断估计的热力学方向对参数误差有多敏感。",
+            "en": "Assess sensitivity of an inferred thermodynamic direction to parameter errors."
+          },
+          "variables": {
+            "zh": "ν 为化学计量系数，Σ 为生成自由能估计的协方差。",
+            "en": "ν is a stoichiometric coefficient vector and Σ the covariance of estimated formation energies."
+          },
+          "condition": {
+            "zh": "各项采用同一标准态、温度和量纲。",
+            "en": "Use a common standard state, temperature and units."
+          },
+          "industrial": {
+            "zh": "方向不确定时，将反应强制设成单向可能人为收窄产能估计。",
+            "en": "Forcing an uncertain reaction direction can artificially narrow a capacity estimate."
+          },
+          "rules": {
+            "zh": [
+              "记录共享的自由能参数及相关误差。",
+              "结合实际活度范围再评估方向，报告跨越零点的情景。"
+            ],
+            "en": [
+              "Record shared energy parameters and correlated errors.",
+              "Assess direction with actual activity ranges and report scenarios spanning zero."
+            ]
+          }
+        },
+        {
+          "id": "proposal-scores",
+          "label": {
+            "zh": "生成与搜索分数的证据边界",
+            "en": "Evidence limits of proposal and search scores"
+          },
+          "refs": [
+            10,
+            11
+          ],
+          "section": "Mathematical Derivation 14.E Diffusion & Flow-Matching Generative Models for Synthetic Promoter/RBS Design and Constrained RL",
+          "use": {
+            "zh": "识别候选清单中的模型偏好及分配给各项的计算预算。",
+            "en": "Identify model preferences and the allocation of computation behind a candidate list."
+          },
+          "variables": {
+            "zh": "w 为条件分数权重，Q、先验和访问计数是搜索模型内部量。",
+            "en": "w weights conditioning. Q, priors and visit counts are internal search quantities."
+          },
+          "condition": {
+            "zh": "分数解释依赖给定模型、评价函数与预算。",
+            "en": "Interpretation depends on the chosen model, evaluation function and budget."
+          },
+          "industrial": {
+            "zh": "搜索得分和访问频率记录计算过程；性能结论属于后续独立测量。",
+            "en": "Scores and visit counts document a computational process. Performance conclusions come from independent measurements."
+          },
+          "rules": {
+            "zh": [
+              "比较候选清单时对齐预算、终点和基线。",
+              "分别留存计算分数、实测值和未测样本，核查选择偏差。"
+            ],
+            "en": [
+              "Match budgets, endpoints and baselines when comparing lists.",
+              "Keep computed scores, observations and untested cases separate to audit selection bias."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

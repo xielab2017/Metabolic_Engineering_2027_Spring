@@ -1,0 +1,329 @@
+{
+  "chapter": 4,
+  "week": 2,
+  "title": {
+    "zh": "怎样知道表达改造真的有效",
+    "en": "When does changing expression improve production?"
+  },
+  "sourceTitle": "Controllable Genetic Designs",
+  "question": {
+    "zh": "若通路蛋白已经很多，继续增强表达会把产品推高，还是推低？",
+    "en": "If pathway protein is already abundant, will stronger expression raise or lower output?"
+  },
+  "concepts": [
+    {
+      "term": {
+        "zh": "控制对象与响应量",
+        "en": "The controlled variable and the response"
+      },
+      "body": {
+        "zh": "调节元件先改变转录或翻译，随后才可能改变活性酶量、反应速率和产品形成。每一箭头都可能受底物、辅因子或活性蛋白折叠的影响。\n\n分别指定要操作的量和要评价的生产指标。用表达读数确认操作发生，再用产品读数检验工程目标。",
+        "en": "A regulatory element first changes transcription or translation. Changes in active enzyme, reaction rate and product formation may follow, depending on substrate, cofactors and protein folding.\n\nSpecify the intervention separately from its production endpoint. Use expression measurements to verify the intervention and a product measurement to evaluate its objective."
+      }
+    },
+    {
+      "term": {
+        "zh": "控制方式与时间尺度",
+        "en": "Control mode and time scale"
+      },
+      "body": {
+        "zh": "削弱竞争分流和增强目标支路针对不同的机制。选择静态设定或可切换的设定，还取决于生长阶段和生产阶段的需求是否冲突。\n\n比较动态与静态方案时，需保留相同的培养终点和取样窗口，并观察切换前后的生物量与产品轨迹。",
+        "en": "Attenuating competition and strengthening the product branch address different mechanisms. Whether the setting should stay fixed or change over time depends on the needs of growth and production.\n\nCompare dynamic and static designs at matched batch endpoints and sampling windows. Track biomass and product on both sides of the switch."
+      }
+    },
+    {
+      "term": {
+        "zh": "共享资源与表达负担",
+        "en": "Shared capacity and expression burden"
+      },
+      "body": {
+        "zh": "分配给通路蛋白的份额上升时，催化容量可能增加，但宿主维持其他功能的份额会缩小。图 4.6 把这两种效应写进同一个教学函数。\n\n确定一个实验条件下的表达设定，需要比较多种水平下的生长、实际蛋白量和产品形成。最亮的报告信号只完成了其中一项观察。",
+        "en": "Giving the pathway more protein can increase its catalytic capacity while reducing the fraction available for host functions. Figure 4.6 represents these effects together in a teaching function.\n\nTo choose an expression setting, compare growth, actual protein abundance and product formation across levels. A bright reporter answers just one of those questions."
+      }
+    }
+  ],
+  "figure": {
+    "number": "4.6",
+    "caption": {
+      "zh": "通路蛋白份额与归一化产出",
+      "en": "Pathway protein fraction and normalized output"
+    },
+    "guide": {
+      "zh": "先选一条固定 K 的曲线，再沿横轴增大通路蛋白份额 a。越过峰值后，同一条曲线开始下降。更换 K 会改变峰值位置，比较时先固定参数。",
+      "en": "Choose one curve at fixed K. Move along it as pathway protein fraction a increases. Output falls beyond the peak. Compare within one curve before asking how a different K moves the peak."
+    }
+  },
+  "example": {
+    "title": {
+      "zh": "同一资源曲线上的两种设定",
+      "en": "Two settings on one resource curve"
+    },
+    "inputs": {
+      "zh": "教材模型 j = a(1−a)/(K+a)。选图 4.6 的 K = 0.12 曲线，用 a = 0.25 和 0.70 两点计算归一化产出。数字是图上模型的代入计算。",
+      "en": "Use the teaching function j = a(1−a)/(K+a) on the K = 0.12 curve in Fig 4.6. Evaluate at a = 0.25 and 0.70. These are values calculated from the figure model."
+    },
+    "reasoning": {
+      "zh": "当 a = 0.25 时，j = 0.25×0.75/0.37 ≈ 0.507。当 a = 0.70 时，j = 0.70×0.30/0.82 ≈ 0.256。两项都是无量纲模型输出。",
+      "en": "At a = 0.25, j = 0.25×0.75/0.37 ≈ 0.507. At a = 0.70, j = 0.70×0.30/0.82 ≈ 0.256. Both values are dimensionless model outputs."
+    },
+    "interpretation": {
+      "zh": "在所选参数下，继续分给通路的蛋白不能补偿宿主可用份额的下降。这两个点不能给出真实菌株的最佳表达百分比。",
+      "en": "For this parameter choice, extra pathway protein cannot compensate for the falling host fraction. These two model points do not establish an optimum percentage for a real strain."
+    },
+    "source": {
+      "zh": "英文第 4 章，图 4.6；沿指定曲线重算",
+      "en": "English Ch 4, Fig 4.6, recalculated on the selected curve"
+    }
+  },
+  "pause": {
+    "prompt": {
+      "zh": "报告蛋白信号增强，同时终点滴度下降。哪两项观察有助于诊断原因？",
+      "en": "Reporter signal rose while endpoint titer fell. What two observations could help diagnose why?"
+    },
+    "feedback": {
+      "zh": "比较相同时间窗内的生物量曲线与单位生物量产品形成速率。这样可区分活性细胞总量下降和每单位细胞催化表现变化；还可单独核实目标酶活性。",
+      "en": "Compare biomass trajectories and product formation per unit biomass over a matched window. This separates a loss of active biomass from a change in cell-specific performance. Target-enzyme activity can be checked independently."
+    }
+  },
+  "chinese": {
+    "chapter": 10,
+    "section": "§10.3.1",
+    "note": {
+      "zh": "中文教材从启动子等调控元件讨论表达调节。读时在“元件 → 表达量”之后续画“活性蛋白 → 生产指标”，给后两箭头各写一项验证。",
+      "en": "Read the section on regulatory elements, then extend its chain from element and expression level to active protein and production outcome. Name a check for each later step."
+    }
+  },
+  "connection": {
+    "zh": "把第 3 章确认的产率分母带入 A2。为每项干预写出预期收益、可能的资源代价和能否决该建议的对照。",
+    "en": "Carry the yield denominator from Chapter 3 into A2. For each intervention state the expected benefit, a possible resource cost and a comparison that could overturn it."
+  },
+  "foundations": {
+    "overview": {
+      "zh": "转录量、活性酶量和产品形成速率之间隔着翻译、蛋白更新和资源分配。判断表达设计是否奏效，要在同一工况下按时间对照这三层读数。",
+      "en": "Translation, protein turnover and resource allocation intervene between transcript abundance, active enzyme and product formation. Time-matched readings at all three levels show where a design changes the process."
+    },
+    "topics": [
+      {
+        "book": "en",
+        "chapter": 4,
+        "section": "Define the control objective before naming a tool",
+        "term": {
+          "zh": "决定何时需要哪种活性",
+          "en": "Choose the desired activity in time"
+        },
+        "body": {
+          "zh": "一条支路可能在生长期供应必需物料，在生产期又与产品竞争。先分清两个阶段的需要，才能解释为什么要调整活性。",
+          "en": "A branch may supply essential material during growth and compete for it during production. Describe each phase before choosing when to change activity."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 4,
+        "section": "Controls and comparisons",
+        "term": {
+          "zh": "对照要承受相同负担",
+          "en": "Match the control burden"
+        },
+        "body": {
+          "zh": "载体、诱导信号和培养条件本身都可能影响生长。比较时让对照经历相同背景，只留下待检验的一项差异。",
+          "en": "The carrier, induction signal and culture conditions may each affect growth. Match the background so that the contrast isolates the proposed effect."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 4,
+        "section": "Expression strength, burden, and stability",
+        "term": {
+          "zh": "群体组成会改变批次表现",
+          "en": "Population composition shapes batch performance"
+        },
+        "body": {
+          "zh": "生产负担会改变细胞的相对生长速度。早期有效的表达安排，后期可能因低产细胞占比上升而失去效果。",
+          "en": "A production burden can change relative growth rates. A design that performs well early may lose performance if low-producing cells become more abundant."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 10,
+        "section": "10.2.1",
+        "term": {
+          "zh": "转录如何响应信号",
+          "en": "How transcription responds to signals"
+        },
+        "body": {
+          "zh": "启动子决定转录从哪里开始，调控蛋白能改变转录启动的机会。RNA 读数可用来检查这一层是否响应了信号。",
+          "en": "Promoters specify where transcription starts. Regulators change the probability of initiation, so RNA measurements can test whether this layer responded."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 10,
+        "section": "10.2.2",
+        "term": {
+          "zh": "蛋白水平也受调控",
+          "en": "Regulation at the protein level"
+        },
+        "body": {
+          "zh": "核糖体结合影响翻译起始，已有蛋白还会随降解而减少。即使 RNA 很快变化，蛋白量也可能暂时保持原水平。",
+          "en": "Ribosome binding affects translation initiation, and degradation removes existing protein. Protein abundance may lag behind a rapid RNA change."
+        }
+      }
+    ],
+    "numeracy": {
+      "zh": "固定 K = 0.12，比较图上两个无量纲输出，0.256 约为 0.507 的一半。",
+      "en": "At K = 0.12 the dimensionless output of 0.256 is about half of 0.507."
+    },
+    "takeaway": {
+      "zh": "在这条教学曲线上，分配更多蛋白给产品通路反而降低系统产出。下一次比较要同时观察通路读数和宿主表现。",
+      "en": "On this teaching curve, allocating more protein to the pathway lowers system output. Compare a pathway measurement alongside a host performance measurement."
+    },
+    "support": [
+      {
+        "book": "en",
+        "chapter": 4,
+        "section": "Worked clinic One target and three distinct response times",
+        "term": {
+          "zh": "既有蛋白的清除",
+          "en": "Clearance of existing protein"
+        },
+        "body": {
+          "zh": "记录停止或减弱合成的时刻，再核对残余合成、降解和生长稀释。三者决定蛋白池变化方向和时间尺度。",
+          "en": "Mark the change in synthesis, then check residual synthesis, degradation and growth dilution. Together they determine how the protein pool changes over time."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 4,
+        "section": "The bridge from Chapter 3 to Chapter 4",
+        "term": {
+          "zh": "分阶段标明产品身份",
+          "en": "Specify the product of each stage"
+        },
+        "body": {
+          "zh": "沿各工序记录进入物和离开物的化学身份。如果中间发生化学转换，生产段读数与交付段读数要分别保留。",
+          "en": "Trace chemical identity at each process inlet and outlet. If conversion changes that identity, retain separate production-stage and delivery-stage measurements."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 4,
+        "section": "Case 3 A biosensor changes the control architecture and creates a new measurement problem",
+        "term": {
+          "zh": "反馈回路的作用方向",
+          "en": "Direction of a feedback loop"
+        },
+        "body": {
+          "zh": "从传感对象出发，给“信号改变执行器”和“执行器改变被测对象”两条关系分别标上增减方向，再检查延迟。",
+          "en": "Start at the sensed quantity. Mark the sign from signal to actuator and from actuator back to the measured quantity, then check the delay."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 4,
+        "section": "Case 5 Engineering a precursor dependency makes the source of a metabolite experimentally controllable",
+        "term": {
+          "zh": "外加前体改变比较边界",
+          "en": "A supplied precursor changes the boundary"
+        },
+        "body": {
+          "zh": "把额外输入的前体、碳及能量代价列入工艺记录，再比较转化效果。",
+          "en": "List the external precursor and its carbon and energy costs before comparing conversion performance."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 4,
+        "section": "Genetic Design Card a compact design specification",
+        "term": {
+          "zh": "从预测走向可核查读数",
+          "en": "From prediction to evidence"
+        },
+        "body": {
+          "zh": "把预测变化的酶、支持变化的读数、可能受限的资源分别写下。选择能区分“表达改变”与“通路受益”的观测。",
+          "en": "Name the enzyme predicted to change, the measurement supporting that change and resources that could limit its effect. Choose observations that distinguish expression from pathway benefit."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 4,
+        "section": "Mathematical Derivation 4.1 Effective Three-State Occupancy Model Inspired by Shea and Ackers",
+        "term": {
+          "zh": "调控状态与转录读数",
+          "en": "From occupancy to transcription"
+        },
+        "body": {
+          "zh": "各启动子状态可以有不同的占据权重与转录活性。先统一归一化基准，再合并各状态对平均读数的贡献。",
+          "en": "Each promoter state can have its own occupancy weight and transcriptional activity. Normalize the weights before combining contributions to the mean readout."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 4,
+        "section": "Worked clinic Growth advantage does not imply immediate population takeover",
+        "term": {
+          "zh": "群体中两类细胞的比例",
+          "en": "Relative abundance in a mixed population"
+        },
+        "body": {
+          "zh": "分别记录生产与低产亚群的生长及细胞类型转换，再观察比例随代数的变化。相对优势和初始频率会共同影响时间曲线。",
+          "en": "Track growth in the producing and low-producing subpopulations along with transitions between them. Relative fitness and starting frequency both influence the trajectory."
+        }
+      }
+    ]
+  },
+  "application": {
+    "site": {
+      "zh": "生产监控台 · 图 4.6 的归一化教学模型，K = 0.12",
+      "en": "Production monitoring desk · normalized teaching model from Fig. 4.6 at K = 0.12"
+    },
+    "readings": [
+      {
+        "station": {
+          "zh": "基准工况记录 · 通路蛋白份额 0.25",
+          "en": "Baseline record · pathway protein fraction 0.25"
+        },
+        "value": {
+          "zh": "归一化产出 0.507",
+          "en": "Normalized output 0.507"
+        }
+      },
+      {
+        "station": {
+          "zh": "对照工况记录 · 通路蛋白份额 0.70",
+          "en": "Comparison record · pathway protein fraction 0.70"
+        },
+        "value": {
+          "zh": "归一化产出 0.256",
+          "en": "Normalized output 0.256"
+        }
+      }
+    ],
+    "formula": {
+      "zh": "相对产出 = 0.256 ÷ 0.507",
+      "en": "Relative output = 0.256 ÷ 0.507"
+    },
+    "result": {
+      "zh": "约为基准的 50.5%",
+      "en": "About 50.5% of baseline"
+    },
+    "decision": {
+      "zh": "此模型中高分配工况产出较低。实际批次还需用产品形成速率与生长记录验证。",
+      "en": "The higher allocation gives lower output in this model. Check product formation rate and growth records in actual batches."
+    }
+  },
+  "questionCards": {
+    "EN04-Q01": 0,
+    "w2core1": 0,
+    "EN04-Q07": 1,
+    "w2core4": 1,
+    "EN04-Q05": 11,
+    "EN04-Q02": 10,
+    "EN04-Q04": 4,
+    "EN04-Q03": 5,
+    "EN04-Q06": 6,
+    "EN04-Q08": 7,
+    "EN04-Q09": 8,
+    "EN04-Q10": 9,
+    "w2core2": 9
+  }
+}

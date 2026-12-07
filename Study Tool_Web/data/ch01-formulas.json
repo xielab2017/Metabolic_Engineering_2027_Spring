@@ -1,0 +1,1611 @@
+{
+  "groups": [
+    {
+      "id": "try",
+      "level": "core",
+      "title": {
+        "zh": "批次记录上的三把尺",
+        "en": "Three measures on a batch record"
+      },
+      "entries": [
+        {
+          "id": "titer",
+          "label": {
+            "zh": "收罐滴度",
+            "en": "Harvest titer"
+          },
+          "variables": {
+            "zh": "$P_{\\mathrm{final}}$ 为收罐产品浓度，g/L。",
+            "en": "$P_{\\mathrm{final}}$ is the product concentration at harvest, in g/L."
+          },
+          "use": {
+            "zh": "教材示例中 A 的 24 g/L 高于 B 的 18 g/L，同体积料液可带出更多产品。",
+            "en": "In the teaching example A reaches 24 g/L and B reaches 18 g/L. An equal volume of A broth contains more product."
+          },
+          "condition": {
+            "zh": "注明取样时刻、产品形态与测量位置；此例起始产品为零。",
+            "en": "State sampling time, product form and location. The example starts with zero product."
+          },
+          "section": "1 Titer",
+          "ref": "",
+          "industrial": {
+            "zh": "分离车间接的是料液。按教材的 24 和 18 g/L，若回收率相同，要交付同样多的产品，B 批需处理的料液体积是 A 批的 $\\frac{4}{3}$。",
+            "en": "Downstream equipment handles broth. At the textbook titers of 24 and 18 g/L and equal recovery, batch B requires $\\frac{4}{3}$ as much broth as A to deliver the same product mass."
+          },
+          "rules": {
+            "zh": [
+              "核对收罐化验单的样品与产品形态，用该滴度乘以实际转移到下游的料液体积，算出交接的目标物质量。",
+              "若交付量指纯化后的产品，再乘该批的回收率，并核对成品规格。"
+            ],
+            "en": [
+              "Check the harvest sample and product form on the assay report. Multiply its titer by the volume actually transferred downstream to obtain the target mass handed over.",
+              "For a purified-product order, apply the batch recovery and check the finished-product specification."
+            ]
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "id": "productivity",
+          "label": {
+            "zh": "平均体积生产强度",
+            "en": "Average volumetric productivity"
+          },
+          "variables": {
+            "zh": "P 为产品浓度（g/L），t 为时间（h），qᵥ 的单位为 g/(L·h)。",
+            "en": "P is concentration (g/L), t is time (h) and qᵥ is in g/(L·h)."
+          },
+          "use": {
+            "zh": "教材示例中 A 为 24/48 = 0.50，B 为 18/24 = 0.75 g/(L·h)。受占罐时间限制时 B 更有优势。",
+            "en": "In the teaching example A gives 24/48 = 0.50 and B gives 18/24 = 0.75 g/(L·h). B delivers more per reactor-hour."
+          },
+          "condition": {
+            "zh": "定容，采用相同的批次起止口径；区间平均值会掩盖中途的快慢变化。",
+            "en": "Use constant volume and consistent start and end events. An interval average can hide changes in rate."
+          },
+          "section": "2 Rate",
+          "ref": "",
+          "industrial": {
+            "zh": "罐时紧张时，排产关心一台罐在整个占用时段内能形成多少产品。生产阶段的高峰速率可能只维持很短时间。",
+            "en": "When reactor time is scarce, scheduling depends on the product formed over the full occupancy period. The peak production rate may last only briefly."
+          },
+          "rules": {
+            "zh": [
+              "从批次时钟和化验单读取同一时段的起止时间、滴度，用浓度净增量除以时长，记录这个区间。",
+              "比较设备排程时，按同一规则计入罐被清洗、周转占用的时间。若工作体积不同，另报每台罐每小时交出的产品质量。"
+            ],
+            "en": [
+              "Use the batch clock and assay records to obtain paired start and end times and titers. Divide the concentration gain by the elapsed time and state that interval.",
+              "For a scheduling comparison, count cleaning and turnaround occupancy consistently. If working volumes differ, also report product mass delivered per reactor-hour."
+            ]
+          },
+          "refs": [
+            2
+          ],
+          "sourceExamples": [
+            4,
+            5
+          ]
+        },
+        {
+          "id": "yield",
+          "label": {
+            "zh": "单位耗料的观测得率",
+            "en": "Observed yield on consumed substrate"
+          },
+          "variables": {
+            "zh": "P、S 为产品与底物浓度（g/L）；得率单位为 g 产品/g 消耗底物。",
+            "en": "P and S are product and substrate concentrations (g/L). Yield is g product per g substrate consumed."
+          },
+          "use": {
+            "zh": "教材示例中 A 为 24/60 = 0.40，B 为 18/36 = 0.50 g/g。原料受限时应比较这个分母。",
+            "en": "In the teaching example A gives 24/60 = 0.40 and B gives 18/36 = 0.50 g/g. Use this denominator when feed is limiting."
+          },
+          "condition": {
+            "zh": "等体积的封闭批次，ΔS 取消耗量为正；补料、取样或显著降解时要改算质量收支。",
+            "en": "This concentration form assumes constant volume in a closed batch and positive substrate consumption. Account for feed, removal and degradation when relevant."
+          },
+          "section": "3 Yield",
+          "ref": "",
+          "industrial": {
+            "zh": "耗糖得率把原料账连到产品账。按教材得率，在同一发酵边界获得 1 kg 产品，A 批需耗糖 2.5 kg，B 批需 2.0 kg。",
+            "en": "Yield connects the feed ledger to the product ledger. At the textbook yields, forming 1 kg of product within the fermentation boundary consumes 2.5 kg of glucose in A and 2.0 kg in B."
+          },
+          "rules": {
+            "zh": [
+              "用投料和残糖记录核算实际消耗量；有多种碳源时标明分母是葡萄糖还是全部耗料。",
+              "若底物起止读数之差接近化验误差，先报告消耗量的不确定性，待数据可区分后再比较得率。"
+            ],
+            "en": [
+              "Reconcile the feed charge with residual glucose to obtain actual consumption. For multiple carbon sources, label the denominator as glucose or total feed consumed.",
+              "If the difference between starting and ending substrate readings is comparable to assay uncertainty, report that uncertainty and defer the yield ranking until consumption is resolved."
+            ]
+          },
+          "refs": [
+            3
+          ],
+          "sourceExamples": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stocks",
+      "level": "core",
+      "title": {
+        "zh": "补料罐的质量账",
+        "en": "Inventory in a fed-batch reactor"
+      },
+      "entries": [
+        {
+          "id": "inventory",
+          "label": {
+            "zh": "从浓度还原库存",
+            "en": "Inventory and dilution"
+          },
+          "variables": {
+            "zh": "Mᵢ 为质量（g），Cᵢ 为浓度（g/L），V 为工作体积（L），$F_{\\mathrm{in}}$ 为进料率（L/h），D 为稀释率（h⁻¹）。",
+            "en": "Mᵢ is mass (g), Cᵢ concentration (g/L), V working volume (L), $F_{\\mathrm{in}}$ feed rate (L/h) and D dilution rate (h⁻¹)."
+          },
+          "use": {
+            "zh": "把化验单浓度乘同时刻液位折算的体积，可看出浓度下降时罐内总量是否仍在上升。",
+            "en": "Multiply a concentration by the simultaneous level-derived volume to find out whether total inventory rose while concentration fell."
+          },
+          "condition": {
+            "zh": "体积式假定无出液和可观蒸发；每个库存要配同一时刻的工作体积。",
+            "en": "The volume equation assumes no withdrawal and negligible evaporation. Match each inventory to its volume at the same time."
+          },
+          "section": "Amount balances for batch fed batch and continuous culture",
+          "ref": "",
+          "industrial": {
+            "zh": "补料或转罐会改变液量。同一次操作前后，应按库存质量交接：浓度下降时，总质量仍可能上升。",
+            "en": "Feeding and transfer change the liquid volume. Reconcile material on a mass basis across the operation, since concentration can fall while total inventory rises."
+          },
+          "rules": {
+            "zh": [
+              "把化验时间与液位记录配对，统一体积单位后，在每个时点分别计算浓度乘以工作体积。",
+              "用前后库存差对照进出料和取样台账；遇到体积突变，先核查转移量和液位换算再解释缺口。"
+            ],
+            "en": [
+              "Match each assay time to a vessel-level reading. Convert volumes to one unit and multiply concentration by working volume at each time.",
+              "Reconcile the inventory change with feed, transfer and sampling logs. If volume jumps, check the transferred amount and the level-to-volume conversion before interpreting the discrepancy."
+            ]
+          },
+          "latex": "M_i=C_iV,\\qquad D=\\frac{F_{\\rm in}}{V},\\qquad \\frac{\\mathrm dV}{\\mathrm dt}=F_{\\rm in}"
+        },
+        {
+          "id": "cell-balance",
+          "label": {
+            "zh": "菌体浓度的增长与稀释",
+            "en": "Biomass growth and dilution"
+          },
+          "variables": {
+            "zh": "X 为菌体干重浓度（g/L），μ 与 D 均为 h⁻¹。",
+            "en": "X is dry biomass concentration (g/L). Both μ and D are in h⁻¹."
+          },
+          "use": {
+            "zh": "浓度持平可对应生物量和液量同时增加。检查总量 XV，才能区分稳态浓度与停长。",
+            "en": "A flat concentration can accompany increasing biomass and liquid volume. Check XV to distinguish a flat concentration from arrested growth."
+          },
+          "condition": {
+            "zh": "补料无菌体、无出液，μ 是此模型中的净增长率。连续培养正菌量稳态时，忽略截留与死亡可得 μ = D。",
+            "en": "Feed contains no biomass and there is no withdrawal in the fed-batch case. In a chemostat with nonzero steady biomass, negligible death and no retention, μ = D."
+          },
+          "section": "Amount balances for batch fed batch and continuous culture",
+          "ref": "1.1",
+          "industrial": {
+            "zh": "扩容补料时，即使每升菌体干重相同，罐内菌体总量也会增加。把菌体浓度与总干重并列，有助于判断生长阶段何时结束。",
+            "en": "During a volume increase, unchanged cell dry weight per liter can coexist with a growing total biomass. Trend both concentration and total dry mass when locating the end of a growth phase."
+          },
+          "rules": {
+            "zh": [
+              "用连续两次菌体干重化验及同期工作体积算出两次 XV，在批记录上标明两次取样之间的补料量。",
+              "若中途有排液或细胞截留，单独核算随出液带走的菌体，再用修正后的总量账判断净增长。"
+            ],
+            "en": [
+              "Calculate XV at consecutive samples using dry-weight assays and matching working volumes. Mark the feed added between the samples.",
+              "If there is a bleed or a cell-retention step, account for biomass actually leaving in the outlet before inferring net growth from the mass balance."
+            ]
+          },
+          "refs": [
+            9
+          ],
+          "sourceExamples": [
+            8
+          ]
+        },
+        {
+          "id": "substrate-balance",
+          "label": {
+            "zh": "残糖斜率",
+            "en": "Residual substrate slope"
+          },
+          "variables": {
+            "zh": "$S_{F}$、S 为进料和罐内底物浓度（g/L），qₛ 为单位干菌体摄取速率［g/(g·h)］。",
+            "en": "$S_{F}$ and S are feed and broth concentrations (g/L). qₛ is uptake per dry biomass [g/(g·h)]."
+          },
+          "use": {
+            "zh": "将残糖曲线与进料记录对齐。若曲线走平，进料与稀释的净贡献在该时段抵消了细胞消耗。",
+            "en": "Align the residual sugar trace with the feed log. A flat trace indicates net feed and dilution offset cellular demand over that interval."
+          },
+          "condition": {
+            "zh": "单一进料、充分混合；qₛ 以消耗为正。若有其他来源或去路，须加入相应物料项。",
+            "en": "One well-mixed feed is assumed. Uptake is positive. Add terms for further sources or sinks."
+          },
+          "section": "Amount balances for batch fed batch and continuous culture",
+          "ref": "1.2",
+          "industrial": {
+            "zh": "残糖曲线同时受进料、液体稀释与细胞摄取影响。检验报告上两次残糖接近，也可能说明这一时段一直在耗糖。",
+            "en": "A residual-glucose trace reflects feeding, dilution and cellular uptake. Two similar assay readings can accompany sustained glucose consumption."
+          },
+          "rules": {
+            "zh": [
+              "将糖液浓度、泵累计进料体积与同一时间段的起止残糖库存配对，计算这段时间有多少糖离开了液相账。",
+              "若按该账得到负的消耗量，先查泵记录与取样的时间差、混合情况和是否遗漏含糖物流，再归因于细胞代谢。"
+            ],
+            "en": [
+              "Match feed concentration and the pump totalizer to the opening and closing residual-glucose inventories for the same interval. Calculate glucose disappearance from the liquid balance.",
+              "If apparent consumption is negative, check pump and sample timestamps, mixing and unrecorded glucose streams before assigning a metabolic explanation."
+            ]
+          },
+          "refs": [
+            10
+          ]
+        },
+        {
+          "id": "product-balance",
+          "label": {
+            "zh": "产品生成、稀释与降解",
+            "en": "Formation, dilution and decay"
+          },
+          "variables": {
+            "zh": "qₚ 为单位干菌体产品形成率［g/(g·h)］，$k_{d}$ 为一阶降解常数（h⁻¹）。",
+            "en": "qₚ is product formation per dry biomass [g/(g·h)]. $k_{d}$ is a first-order decay constant (h⁻¹)."
+          },
+          "use": {
+            "zh": "补料后滴度增长变慢时，结合体积和产品稳定性判断细胞是否仍在形成产品。",
+            "en": "If titer rises slowly after feeding, use the volume and stability records to assess ongoing product formation."
+          },
+          "condition": {
+            "zh": "补料不含产品，产品在均匀液相中发生一阶损失。",
+            "en": "Feed contains no product. Product loss is first order in a well-mixed liquid phase."
+          },
+          "section": "Amount balances for batch fed batch and continuous culture",
+          "ref": "1.3",
+          "industrial": {
+            "zh": "同一段补料后，滴度可能停滞，产品总库存却继续增加。总量变化反映净积累，估算形成速率还取决于产品损失。",
+            "en": "After feeding, titer can level off while product inventory continues to rise. Inventory change measures net accumulation. Estimating formation also requires accounting for product losses."
+          },
+          "rules": {
+            "zh": [
+              "把两次产品化验值分别乘以当时体积，对照取样、放料和产品转移记录，区分留在罐里的量和移出的量。",
+              "用同一介质和时段的稳定性资料估计降解损失；缺少这一依据时，将结果标为净积累速率。"
+            ],
+            "en": [
+              "Multiply each of two product assays by its matching volume. Use sampling, withdrawal and transfer records to separate retained product from product removed.",
+              "Estimate degradation from stability evidence for the same material and time window. If this evidence is unavailable, label the result as a net accumulation rate."
+            ]
+          },
+          "refs": [
+            11
+          ]
+        },
+        {
+          "id": "fed-yield",
+          "label": {
+            "zh": "变体积的累计得率",
+            "en": "Cumulative yield at changing volume"
+          },
+          "variables": {
+            "zh": "分子为产品库存增量（g）；分母为初始底物加累计进料、扣除期末库存（g）。",
+            "en": "The numerator is the product inventory gain (g). The denominator is initial substrate plus cumulative feed minus residual substrate (g)."
+          },
+          "use": {
+            "zh": "教材假设的补料记录得到 9,600 g 净产品和 31,700 g 耗糖，得率约 0.303 g/g。",
+            "en": "The textbook’s hypothetical feed log gives 9,600 g net product from 31,700 g consumed sugar, about 0.303 g/g."
+          },
+          "condition": {
+            "zh": "未取样或排料，进料无产品；分子表示净积累。要估总形成量，还须补记降解或移出的产品。",
+            "en": "No sampling or withdrawal and no product in the feed. The numerator measures net accumulation. Account for degradation or removal to infer gross formation."
+          },
+          "section": "Amount balances for batch fed batch and continuous culture",
+          "ref": "1.5",
+          "industrial": {
+            "zh": "补料批的发酵得率要把起始投料、追加进料和剩余底物放进同一账期。教材例的产品和糖分别按 150 L 收罐体积及每笔进料折算，才得到 0.303 g/g。",
+            "en": "Fed-batch yield uses one accounting period for initial charge, added feed and residual substrate. The example gives 0.303 g/g after converting product at the 150 L harvest volume and accounting for each feed addition."
+          },
+          "rules": {
+            "zh": [
+              "从投料单和泵累计量重建耗料台账。每段补料用该段的浓度乘以实际体积，最后扣除收罐残留底物。",
+              "用期末减期初产品质量作为净积累；若边界包含中途收料，则将已收走的产品和底物分别记入对应的出料项。"
+            ],
+            "en": [
+              "Reconstruct consumption from charge sheets and pump totals. Multiply the concentration of each feed lot by the volume delivered, then subtract the substrate remaining at harvest.",
+              "Use closing minus opening product mass for net accumulation. If the boundary includes intermediate harvests, record the product and substrate withdrawn in their respective outlet terms."
+            ]
+          },
+          "refs": [
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oxygen",
+      "level": "core",
+      "title": {
+        "zh": "发酵罐的氧供需",
+        "en": "Oxygen supply and demand"
+      },
+      "entries": [
+        {
+          "id": "oxygen-transfer",
+          "label": {
+            "zh": "氧传递与耗氧",
+            "en": "Oxygen transfer and uptake"
+          },
+          "variables": {
+            "zh": "C* 为饱和溶氧，$C_{L}$ 为实测溶氧（mmol/L）；kₗa 为 h⁻¹，OTR 与 OUR 均为 mmol/(L·h)。",
+            "en": "C* is saturation oxygen and $C_{L}$ measured dissolved oxygen (mmol/L). kₗa is in h⁻¹; OTR and OUR are in mmol/(L·h)."
+          },
+          "use": {
+            "zh": "氧探头向下走时，比较从气相传入的氧与菌体消耗的氧，可判断短时缺口的方向。",
+            "en": "When a dissolved-oxygen trace falls, compare oxygen entering from the gas with cellular demand to establish the sign of the imbalance."
+          },
+          "condition": {
+            "zh": "局部供氧以所给 kₗa 和饱和浓度近似，忽略液体流入带来的氧及其他源汇。",
+            "en": "Approximate transfer with the stated kₗa and saturation value. Neglect oxygen carried by liquid flows and other sources or sinks."
+          },
+          "section": "Oxygen transfer and a conditional biomass ceiling",
+          "ref": "1.10",
+          "industrial": {
+            "zh": "溶氧趋势记录的是液相氧库存的变化。读数相对平稳时，传入和消耗的氧仍可能都很大；供需差额决定趋势方向。",
+            "en": "A dissolved-oxygen trend tracks a change in the liquid oxygen pool. A nearly flat trace can coexist with high transfer and uptake. Their difference sets the direction of change."
+          },
+          "rules": {
+            "zh": [
+              "将溶氧与同一工况下的饱和浓度换成同一浓度单位，并把传质系数和耗氧速率换成同一时间单位。",
+              "在相同时间窗把供需差的符号与溶氧斜率比对；若方向相反，先核查探头响应、记录时差和测点位置。"
+            ],
+            "en": [
+              "Convert dissolved oxygen and the saturation value for that condition to the same concentration unit. Use the same time basis for the transfer coefficient and oxygen uptake.",
+              "Compare the sign of the supply–demand difference with the dissolved-oxygen slope over the same window. If they disagree, check probe response, timestamp alignment and sensor location."
+            ]
+          },
+          "refs": [
+            18
+          ]
+        },
+        {
+          "id": "oxygen-ceiling",
+          "label": {
+            "zh": "供氧边界下的菌量上限",
+            "en": "Conditional biomass ceiling"
+          },
+          "variables": {
+            "zh": "$C_{\\mathrm{crit}}$ 是所需最低溶氧（mmol/L）；$q_{\\mathrm{O_2}}$ 为每克干菌体耗氧速率［mmol/(g·h)］，$X_{\\mathrm{max}}$ 的单位为 g/L。",
+            "en": "$C_{\\mathrm{crit}}$ is the required oxygen floor (mmol/L). $q_{\\mathrm{O_2}}$ is oxygen uptake [mmol/(g dry biomass·h)] and $X_{\\mathrm{max}}$ is in g/L."
+          },
+          "use": {
+            "zh": "教材假设传氧能力为 55 mmol/(L·h)，菌体比需氧量为 1.25 mmol/(g·h)，得到供氧允许的 44 g/L。",
+            "en": "The teaching example pairs 55 mmol/(L·h) transfer with 1.25 mmol/(g·h) demand to obtain an oxygen-limited ceiling of 44 g/L."
+          },
+          "condition": {
+            "zh": "固定该工况的比耗氧、气液平衡与传质系数，溶氧近似稳态；其他限制可先出现。",
+            "en": "Assume quasi-steady oxygen, fixed specific demand, gas–liquid equilibrium and transfer coefficient at the stated condition. Other limits may intervene first."
+          },
+          "section": "Oxygen transfer and a conditional biomass ceiling",
+          "ref": "1.11",
+          "industrial": {
+            "zh": "供氧上限用来比较给定设备工况与该批菌体负荷。教材的 44 g 干重/L 是两者恰好相抵时的边界值，供氧裕量在该点为零。",
+            "en": "The oxygen ceiling compares vessel capacity under a given condition with the batch biomass load. The textbook value of 44 g dry weight/L is the balance point, where oxygen headroom falls to zero."
+          },
+          "rules": {
+            "zh": [
+              "从相同设备和工况的记录取得传质系数、饱和与临界溶氧，将该时段菌体比耗氧量换到干重口径。",
+              "把当前干重浓度与条件上限比较，并用实测溶氧趋势核对。批阶段或设备条件改变后，更新输入再比较。"
+            ],
+            "en": [
+              "Use transfer, saturation and critical-oxygen data for the same vessel and condition. Express specific uptake for that interval on a dry-weight basis.",
+              "Compare current dry biomass concentration with the conditional ceiling and cross-check the observed oxygen trend. Update the inputs when process phase or vessel conditions change."
+            ]
+          },
+          "refs": [
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recovery",
+      "level": "core",
+      "title": {
+        "zh": "从罐内产品到可交付产品",
+        "en": "From broth to recovered product"
+      },
+      "entries": [
+        {
+          "id": "recovery-chain",
+          "label": {
+            "zh": "串联回收与交付得率",
+            "en": "Step recoveries and delivered yield"
+          },
+          "variables": {
+            "zh": "rᵢ 为第 i 步目标物质量回收分数，$Y_{f}$ 为发酵得率（kg 产品/kg 原料）。",
+            "en": "rᵢ is the target mass fraction recovered at step i. $Y_{f}$ is fermentation yield (kg product/kg feed)."
+          },
+          "use": {
+            "zh": "教材假设四步分别收回 97%、96%、94%、92%；总回收约 80.5%，发酵得率 0.40 对应交付得率约 0.322 kg/kg。",
+            "en": "The teaching recoveries of 97%, 96%, 94% and 92% combine to about 80.5%. A fermentation yield of 0.40 becomes about 0.322 kg/kg delivered."
+          },
+          "condition": {
+            "zh": "同一产品依次流经各步，每步分母为本步入口目标物质量。若化学形态改变，应另计摩尔转化和分子量。",
+            "en": "Follow the same product through sequential steps, each based on the mass entering it. Include molar conversion and molecular weights when identity changes."
+          },
+          "section": "Recovery and dilution accounting",
+          "ref": "",
+          "industrial": {
+            "zh": "发酵交接给下游的质量要经过多步损失才成为可交付量。总回收率一样的两批也可能在不同工序损失产品，分步账能指出应复核哪次交接。",
+            "en": "Product handed to downstream processing passes through several loss points before delivery. Two batches with the same overall recovery may lose product at different steps. A stage ledger identifies the transfer to review."
+          },
+          "rules": {
+            "zh": [
+              "逐步核对入口和出口的目标物质量；液流用含量乘体积，固体按对应纯度与称重折算。",
+              "将各步回收分数相乘，再与最终出口目标物质量除以初始入口质量对照。跨批合并或回流时，先重画批次边界。"
+            ],
+            "en": [
+              "Reconcile target mass entering and leaving each step. Use assay concentration times volume for liquids and assay-corrected weight for solids.",
+              "Multiply the stage recovery fractions and check against final target mass divided by initial target mass. Redraw the batch boundary before evaluating pooled lots or recycle streams."
+            ]
+          },
+          "latex": "r=\\prod_{i=1}^k r_i,\\qquad Y_{\\rm plant}=Y_{\\rm f}\\,r"
+        },
+        {
+          "id": "broth-load",
+          "label": {
+            "zh": "每千克回收品对应的料液",
+            "en": "Broth load per recovered mass"
+          },
+          "variables": {
+            "zh": "ρ 为料液密度，T 为料液滴度，两者须用相同质量/体积单位；r 为总回收率。",
+            "en": "ρ is broth density and T is titer in matching mass/volume units. r is overall recovery."
+          },
+          "use": {
+            "zh": "以同一批量逆算分离车间要处理多少公斤料液，可以比较提高滴度或回收率的库存收益。",
+            "en": "Work back from a delivery target to the kilograms of broth the separation train must handle. Compare the inventory benefit of higher titer or recovery."
+          },
+          "condition": {
+            "zh": "估计物料处理量；需要另建单元操作模型才能计算热耗与能耗。",
+            "en": "This estimates material throughput. Heat and energy duties require a model of the separation operations."
+          },
+          "section": "Recovery and dilution accounting",
+          "ref": "",
+          "industrial": {
+            "zh": "生产订单以千克产品计，下游接收罐却按料液体积排程。给定滴度和回收率，可以把订单换算成需要处理的料液量。",
+            "en": "Orders are expressed in kilograms of product, while receiving tanks are scheduled by broth volume. Given titer and recovery, convert the order into the amount of broth to be handled."
+          },
+          "rules": {
+            "zh": [
+              "将订单换算为目标物质量，用该质量除以收罐滴度与总体回收率的乘积，得到所需料液体积。",
+              "需要料液质量时再乘对应密度；用于排程时，把所需体积与接收能力和处理时间对照。"
+            ],
+            "en": [
+              "Express the order as target mass. Divide by harvest titer times overall recovery to get the required broth volume.",
+              "Multiply by the matching broth density when a mass load is needed. For scheduling, compare the required volume with receiving capacity and processing time."
+            ]
+          },
+          "latex": "\\frac{m_{\\rm broth}}{m_{\\rm recovered}}=\\frac{\\rho}{Tr}"
+        }
+      ]
+    },
+    {
+      "id": "resource-allocation",
+      "level": "extension",
+      "title": {
+        "zh": "生长、维持与底物分配",
+        "en": "Growth, maintenance and substrate allocation"
+      },
+      "entries": [
+        {
+          "id": "exp-feed",
+          "label": {
+            "zh": "恒定比生长率下的进料模型",
+            "en": "Feed profile at fixed specific growth"
+          },
+          "variables": {
+            "zh": "X₀V₀ 为初始干菌体质量（g），$\\mu_{\\mathrm{set}}$ 为 h⁻¹，$S_{\\mathrm{set}}$ 为目标残糖（g/L），$F_{\\mathrm{in}}$ 的单位为 L/h。",
+            "en": "X₀V₀ is initial dry biomass (g), $\\mu_{\\mathrm{set}}$ is in h⁻¹ and $S_{\\mathrm{set}}$ is the target residual substrate (g/L). $F_{\\mathrm{in}}$ is in L/h."
+          },
+          "use": {
+            "zh": "从底物和菌体收支读出模型预期的进料曲线，解释为何恒定生长率对应随菌量上升的需料。",
+            "en": "Read the expected feed profile from the substrate and biomass balances. At fixed specific growth, demand rises with accumulated biomass."
+          },
+          "condition": {
+            "zh": "假定残糖近似稳定，$S_{F}$ > $S_{\\mathrm{set}}$；qₛ、$\\mu_{\\mathrm{set}}$ 恒定。原式的生长–维持近似取 qₛ = $\\mu_{\\mathrm{set}}$/Yₓ/ₛ + mₛ。",
+            "en": "Assume approximately constant residual substrate, $S_{F}$ > $S_{\\mathrm{set}}$, and fixed qₛ and $\\mu_{\\mathrm{set}}$. The growth–maintenance approximation uses qₛ = $\\mu_{\\mathrm{set}}$/Yₓ/ₛ + mₛ."
+          },
+          "section": "Amount balances for batch fed batch and continuous culture",
+          "ref": "1.4",
+          "industrial": {
+            "zh": "批记录里有泵的指令流量，也有进料罐实际减重。用模型估算这一时段的进料总量，可以查明偏差是在输送端出现，还是物料进罐后才出现。",
+            "en": "The pump log records a command, while feed-tank weight records delivery. Comparing both with the model's cumulative feed helps locate whether a discrepancy first appears at delivery or inside the reactor."
+          },
+          "rules": {
+            "zh": [
+              "从补料阶段的实际起点算时间，把模型流量积分到该段终点；按进料密度将进料罐减重换算成同一体积。",
+              "实际进料与预测接近、残糖却持续偏移时，回查菌体总量和比耗糖率。另记偏离发生的时段。"
+            ],
+            "en": [
+              "Measure elapsed time from the start of the feed phase. Integrate the model flow over that interval and convert feed-tank weight loss to volume using feed density.",
+              "If delivered volume agrees but residual sugar drifts, review total biomass and specific uptake. Identify the interval where the drift began."
+            ]
+          },
+          "refs": [
+            12
+          ]
+        },
+        {
+          "id": "pirt",
+          "label": {
+            "zh": "底物消耗的三笔支出",
+            "en": "Three demands on substrate"
+          },
+          "variables": {
+            "zh": "μ 为 h⁻¹；两个 Y 分别为菌体或产品对底物的质量得率，mₛ 为每克干菌体每小时维持所耗底物。",
+            "en": "μ is in h⁻¹. The two yields are biomass or product mass per substrate mass; mₛ is maintenance substrate per dry biomass per hour."
+          },
+          "use": {
+            "zh": "检查菌体、维持和产品三项支出能否解释总耗糖；生长停止时仍可能耗糖。",
+            "en": "Check whether growth, maintenance and product demands explain sugar uptake. Sugar consumption may persist when growth stops."
+          },
+          "condition": {
+            "zh": "教学模型以三项相加描述主要去向，各项使用同一底物与干重基准，系数须适用于比较工况。",
+            "en": "The model treats the sinks as additive on the same substrate and dry-mass basis. Coefficients must apply to the conditions compared."
+          },
+          "section": "Growth maintenance and non growth associated production",
+          "ref": "1.6",
+          "industrial": {
+            "zh": "原料已经消耗，新增菌体和产品却解释不了全部去向。三项分账能显示还有多少消耗待解释，也能发现同一笔耗糖是否被计了两次。",
+            "en": "When measured substrate use exceeds the amounts attributed to biomass and product, the three-part ledger exposes the unexplained share. It can also reveal overlapping allocations."
+          },
+          "rules": {
+            "zh": [
+              "在同一时间段，将糖耗、生物量增量和产品增量折算到同一菌体干重与时间基准。",
+              "保留实测总耗糖与模型合计的差额；归为维持消耗前，核对副产物记录及生长、产品两项是否重复计入共享耗糖。"
+            ],
+            "en": [
+              "Put substrate use, biomass gain and product gain from the same interval on a common dry-biomass and time basis.",
+              "Keep the residual between measured and modeled uptake visible. Before attributing it to maintenance, check recorded by-products and whether growth and production costs overlap."
+            ]
+          },
+          "refs": [
+            14
+          ]
+        },
+        {
+          "id": "lp",
+          "label": {
+            "zh": "比生产速率随生长变化",
+            "en": "Growth-associated and residual production"
+          },
+          "variables": {
+            "zh": "α 为 g 产品/g 干菌体；β 为 g 产品/(g 干菌体·h)。",
+            "en": "α is in g product/g dry biomass and β in g product/(g dry biomass·h)."
+          },
+          "use": {
+            "zh": "在 qₚ 对 μ 的图上，斜率反映生长相关部分，截距表示模型预测的停长产出。",
+            "en": "On a plot of qₚ against μ, the slope captures growth-associated production and the intercept predicts specific production at zero growth."
+          },
+          "condition": {
+            "zh": "这是 Luedeking–Piret 参数化关系，解释范围受拟合条件与菌体活性限制。",
+            "en": "This Luedeking–Piret parameterization applies over the fitted conditions and depends on catalyst activity."
+          },
+          "section": "Growth maintenance and non growth associated production",
+          "ref": "1.7",
+          "industrial": {
+            "zh": "把同一批的生长曲线和产物曲线对齐，可以判断产品形成与生长的关系是否在换阶段后改变。若关系改变，一组斜率和截距很难解释全批。",
+            "en": "Aligning growth and product records can reveal a change in how production tracks growth across a phase transition. A single slope and intercept may then describe the full batch poorly."
+          },
+          "rules": {
+            "zh": [
+              "用相同时间窗估计比生长率与比产物形成速率，分别标记生长期、生产期和切换时段。",
+              "检查每个阶段的拟合残差；若观测都远离零生长，只将截距标为外推估计。"
+            ],
+            "en": [
+              "Estimate specific growth and product formation rates over matching windows. Mark the growth, production and transition periods.",
+              "Inspect residuals by phase. If measured growth rates are all well above zero, label the intercept as an extrapolation."
+            ]
+          },
+          "refs": [
+            15
+          ]
+        },
+        {
+          "id": "instant-yield",
+          "label": {
+            "zh": "瞬时得率",
+            "en": "Instantaneous yield"
+          },
+          "variables": {
+            "zh": "qₚ、qₛ 分别为单位干菌体的产品形成与底物消耗速率，$Y_{\\mathrm{obs}}$ 为 g/g。",
+            "en": "qₚ and qₛ are specific product formation and substrate uptake rates on a common dry-weight basis; $Y_{\\mathrm{obs}}$ is in g/g."
+          },
+          "use": {
+            "zh": "用同一时段的速率判断哪一阶段更节约底物，随后用全批质量账核查总得率。",
+            "en": "Compare substrate efficiency between time windows using matched rates, then check full-batch yield from integrated amounts."
+          },
+          "condition": {
+            "zh": "要求 qₛ > 0，各项速率同步；展开式沿用式 1.6 的分配假定。",
+            "en": "Requires qₛ > 0 and time-matched rates. The expanded form inherits the allocations in Eq. 1.6."
+          },
+          "section": "Growth maintenance and non growth associated production",
+          "ref": "1.8",
+          "industrial": {
+            "zh": "分时段得率能定位哪段糖耗带来的产品较少。订单的全批原料效率还取决于各段实际消耗了多少糖。",
+            "en": "Interval yields locate periods that produced little product per unit of sugar. The yield for an order also depends on how much sugar each period consumed."
+          },
+          "rules": {
+            "zh": [
+              "把产物净生成和糖耗的测量窗口对齐；耗糖接近测量分辨率时，单列该时段并注明比值不可靠。",
+              "整批比较用各段产品净增量之和除以各段耗糖量之和。各段得率的算术平均会让小耗糖时段占过大权重。"
+            ],
+            "en": [
+              "Align the product and substrate measurement windows. Flag the ratio as unreliable when consumption approaches measurement resolution.",
+              "For the batch, divide summed net product gain by summed substrate use. An unweighted mean gives disproportionate weight to intervals that used little feed."
+            ]
+          },
+          "refs": [
+            16
+          ]
+        },
+        {
+          "id": "yield-fraction",
+          "label": {
+            "zh": "产率上限的实现比例",
+            "en": "Fraction of the model yield ceiling"
+          },
+          "variables": {
+            "zh": "Φ 为生长与维持耗料同产品耗料之比；η、Φ 均无量纲。",
+            "en": "Φ is growth-plus-maintenance substrate cost divided by substrate allocated to product. Both η and Φ are dimensionless."
+          },
+          "use": {
+            "zh": "比较两个阶段的 Φ，可解释单位产品可分到的底物份额为什么不同。",
+            "en": "Compare Φ between phases to explain differences in the substrate share available for product."
+          },
+          "condition": {
+            "zh": "要求 qₚ > 0，且模型中的参考得率与当前底物、产品和质量基准一致。",
+            "en": "Requires positive product formation and compatible reference yields for the stated substrate, product and mass basis."
+          },
+          "section": "Growth maintenance and non growth associated production",
+          "ref": "1.9",
+          "industrial": {
+            "zh": "这个比例用同一参考上限衡量两段生产的原料效率。它把差距拆回生长、维持与形成产品的底物需求，便于解释阶段差异。",
+            "en": "Using one reference ceiling makes the feed efficiency of two production phases comparable. The ledger links a gap to substrate demand for growth, maintenance and product formation."
+          },
+          "rules": {
+            "zh": [
+              "在报告中写出参考得率的来源、底物和产品形态；先统一质量或摩尔基准，再比较实现比例。",
+              "若实现比例超过 1，先核对参考上限、碳源漏计与单位换算，再讨论工艺表现。"
+            ],
+            "en": [
+              "Record the reference yield, its source, and the forms of substrate and product. Put both phases on the same mass or molar basis.",
+              "If the fraction exceeds one, check the ceiling, omitted carbon sources and unit conversions before interpreting process performance."
+            ]
+          },
+          "refs": [
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scale",
+      "level": "extension",
+      "title": {
+        "zh": "设备放大与传质",
+        "en": "Equipment scale and transfer"
+      },
+      "entries": [
+        {
+          "id": "transfer-power",
+          "label": {
+            "zh": "功率、表观气速与传质",
+            "en": "Power, gas velocity and transfer"
+          },
+          "variables": {
+            "zh": "$P_{g}$/V 为通气搅拌功率密度（W/m³），vₛ 为表观气速（m/s）；α 的单位随所选单位制变化。",
+            "en": "$P_{g}$/V is gassed power density (W/m³) and vₛ superficial gas velocity (m/s). Units of α depend on the unit convention."
+          },
+          "use": {
+            "zh": "用设备记录解释传质系数的变化，比较模型预测与本设备实测值。",
+            "en": "Relate changes in kₗa to equipment records and compare the prediction to transfer measurements in the actual tank."
+          },
+          "condition": {
+            "zh": "经验关联，指数和系数都有适用范围；不同几何、培养基与通气状态需核实。",
+            "en": "An empirical correlation. Check the fitted exponents and coefficient against geometry, medium and gas-flow regime."
+          },
+          "section": "Oxygen transfer and a conditional biomass ceiling",
+          "ref": "1.12",
+          "industrial": {
+            "zh": "设备规格上的电机功率与通气后的液相搅拌功率可能相差很远。直接代入铭牌值，会让两个罐的传氧能力看起来比实际更接近或更悬殊。",
+            "en": "Motor nameplate power can differ substantially from gassed agitator power delivered to the liquid. Substituting the nameplate value can distort a comparison of transfer capacity between vessels."
+          },
+          "rules": {
+            "zh": [
+              "查通气运行时的功率记录与工作体积，再用罐截面积把相同状态基准下的气量换算为表观气速。",
+              "用本设备、相近料液的实测传质系数核对预测；几何或料液性质变化时标出外推范围。"
+            ],
+            "en": [
+              "Use recorded gassed power and working volume. Convert gas flow at a stated reference condition to superficial velocity using vessel cross-sectional area.",
+              "Compare the prediction with a measured transfer coefficient for the same vessel and comparable broth. Flag extrapolation when geometry or fluid properties change."
+            ]
+          },
+          "refs": [
+            20
+          ]
+        },
+        {
+          "id": "mixing",
+          "label": {
+            "zh": "混合与消耗的时间尺度",
+            "en": "Mixing versus consumption time"
+          },
+          "variables": {
+            "zh": "tₘ 是混合时间；qₛX 为单位体积耗料率，$S_{\\mathrm{bulk}}$ 为底物浓度。Daₛ 取同一时间单位后无量纲。",
+            "en": "tₘ is mixing time, qₛX volumetric substrate consumption and $S_{\\mathrm{bulk}}$ bulk substrate concentration. Daₛ is dimensionless with consistent time units."
+          },
+          "use": {
+            "zh": "Daₛ 大于 1 表示消耗在一次混合时间内足以显著改变局部浓度，可据此识别空间梯度风险。",
+            "en": "Daₛ above one means consumption can substantially change local concentration within a mixing time, flagging the possibility of gradients."
+          },
+          "condition": {
+            "zh": "给出的比例律限于教材所述几何相似和混合条件；总体比值只反映时间尺度。",
+            "en": "The scaling law assumes the textbook’s similar geometry and mixing regime. The ratio compares characteristic times."
+          },
+          "section": "Oxygen transfer and a conditional biomass ceiling",
+          "ref": "1.13",
+          "industrial": {
+            "zh": "大罐的单点样品反映取样位置附近的状态。混合时间相对于消耗时间越长，整罐平均值就越可能掩盖局部供料差异。",
+            "en": "A sample from one port describes its surroundings. A long mixing time relative to the consumption time makes local substrate differences easier to miss in a bulk average."
+          },
+          "rules": {
+            "zh": [
+              "从同一工况取混合时间与耗糖读数，把两种时间都换成秒或小时，再取比值。",
+              "比值提示梯度风险时，对照已有的不同位置或时段的读数。注明取样位置和仪表响应时间，以区分空间差异与测量滞后。"
+            ],
+            "en": [
+              "Use mixing and uptake records from the same condition. Convert both time scales to a common unit before taking their ratio.",
+              "If the ratio suggests gradients, compare available readings across locations or times. Record sampling position and instrument response time to distinguish spatial differences from measurement lag."
+            ]
+          },
+          "refs": [
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "level": "extension",
+      "title": {
+        "zh": "底物抑制、跨膜通量与稳定性",
+        "en": "Substrate inhibition, transport and stability"
+      },
+      "entries": [
+        {
+          "id": "inhibition",
+          "label": {
+            "zh": "底物抑制的速率曲线",
+            "en": "Substrate-inhibition curve"
+          },
+          "variables": {
+            "zh": "S 为内部底物浓度，Kₘ、$K_{\\mathrm{SI}}$ 与 S 同单位；v 和 $V_{\\mathrm{max}}$ 用相同速率基准。",
+            "en": "S is intracellular substrate. Kₘ and $K_{\\mathrm{SI}}$ have concentration units. v and $V_{\\mathrm{max}}$ share a rate basis."
+          },
+          "use": {
+            "zh": "横轴底物升高时，S²/$K_{\\mathrm{SI}}$ 项让曲线出现峰后下降；用此图解释更多底物可能对应较低速率。",
+            "en": "At high substrate the S²/$K_{\\mathrm{SI}}$ term creates a declining branch, so more substrate can accompany a lower rate."
+          },
+          "condition": {
+            "zh": "快速平衡、初速、总活性酶量固定并形成无活性的双底物结合态；此处 Kₘ 是该机制中的解离常数。",
+            "en": "Rapid equilibrium, initial rates, fixed total active enzyme and an inactive doubly substrate-bound state. Kₘ here is a dissociation constant in that mechanism."
+          },
+          "section": "Enrichment substrate inhibition transport and local stability",
+          "ref": "1.17",
+          "industrial": {
+            "zh": "评估已有活性测定时，底物浓度升高而初速下降可提示底物抑制。活性酶损失或检测信号到顶也会给出貌似相近的曲线。",
+            "en": "In an activity assay, a decline in initial rate at higher substrate concentration can suggest substrate inhibition. Loss of active enzyme or saturation of the readout can produce a similar pattern."
+          },
+          "rules": {
+            "zh": [
+              "逐点核对酶量、初速取值的时间窗和仪表线性范围，再比较下降段与上升段。",
+              "把酶测定所得的曲线与发酵批记录分开解释；用该机制解释罐内现象时，还要核对实际作用位置的底物浓度。"
+            ],
+            "en": [
+              "Check enzyme loading, the initial-rate window and detector linearity at each point before comparing the rising and falling limbs.",
+              "Interpret the assay curve separately from the batch record. Linking the mechanism to the reactor also requires substrate concentration at the site of reaction."
+            ]
+          },
+          "refs": [
+            22
+          ]
+        },
+        {
+          "id": "kinetic-peak",
+          "label": {
+            "zh": "峰位与峰高",
+            "en": "Position and height of the rate peak"
+          },
+          "variables": {
+            "zh": "$S_{\\mathrm{opt}}$ 与 Kₘ 同浓度单位；$v_{\\mathrm{peak}}$ 与 $V_{\\mathrm{max}}$ 同速率单位。",
+            "en": "$S_{\\mathrm{opt}}$ has the concentration units of Kₘ, and $v_{\\mathrm{peak}}$ the rate units of $V_{\\mathrm{max}}$."
+          },
+          "use": {
+            "zh": "在式 1.17 的曲线上定位最高点，同时区分参数 $V_{\\mathrm{max}}$ 与曲线实际达到的峰值。",
+            "en": "Locate the maximum on the curve in Eq. 1.17 and distinguish its attainable peak from the parameter $V_{\\mathrm{max}}$."
+          },
+          "condition": {
+            "zh": "针对该底物抑制模型的胞内浓度，前提是两个浓度常数均为正。",
+            "en": "Applies to internal concentration in the stated inhibition model with positive concentration constants."
+          },
+          "section": "Enrichment substrate inhibition transport and local stability",
+          "ref": "1.18",
+          "industrial": {
+            "zh": "模型给出的峰值，是这套酶测定条件下可比较的活性指标。若样品只覆盖曲线的一侧，峰位对拟合误差会很敏感。",
+            "en": "The predicted peak is an activity metric for the specified assay conditions. Its position can be highly uncertain when observations cover only one side of the curve."
+          },
+          "rules": {
+            "zh": [
+              "在初速数据图上同时标出测量浓度范围和模型峰位，注明峰位位于实测范围内还是外推区。",
+              "跨批比较峰高时核对活性酶量和归一化单位；涉及罐内表现时，另列内部浓度与外部料液浓度的测量依据。"
+            ],
+            "en": [
+              "Plot the predicted peak against the range of concentrations actually assayed and identify whether it lies within that range.",
+              "For peak-height comparisons, check active enzyme loading and normalization units. For reactor interpretation, document internal and bulk substrate concentrations separately."
+            ]
+          },
+          "refs": [
+            23
+          ]
+        },
+        {
+          "id": "supply-demand",
+          "label": {
+            "zh": "运输供给与酶消耗的交点",
+            "en": "Transport–consumption intersection"
+          },
+          "variables": {
+            "zh": "$S_{\\mathrm{ext}}$、$S_{\\mathrm{in}}$、Kₘ 为 mM，$k_{\\mathrm{tr}}$ 为 h⁻¹，$V_{\\mathrm{max}}$ 为 mM/h（统一按胞内液相体积计）。",
+            "en": "$S_{\\mathrm{ext}}$, $S_{\\mathrm{in}}$ and Kₘ are in mM, $k_{\\mathrm{tr}}$ in h⁻¹ and $V_{\\mathrm{max}}$ in mM/h on the intracellular-liquid-volume basis."
+          },
+          "use": {
+            "zh": "把供给线与消耗线画在同一坐标系，交点给出可维持的内部浓度。",
+            "en": "Plot supply and demand on the same axes. Their intersection gives the internal concentration that can be maintained."
+          },
+          "condition": {
+            "zh": "线性运输、稳态、无底物抑制。比速率须除以每克干菌体的胞内水体积再进入浓度方程。",
+            "en": "Assumes linear transport, steady state and uninhibited consumption. Divide specific rates by intracellular water volume per dry mass before using the concentration balance."
+          },
+          "section": "Enrichment substrate inhibition transport and local stability",
+          "ref": "1.19",
+          "industrial": {
+            "zh": "外部检测仍有底物时，内部反应可用的浓度可能低得多。供给与消耗曲线的交点给出一个可用测量去核对的内部浓度估计。",
+            "en": "Substrate can remain measurable outside while the concentration available to an internal reaction is much lower. The supply–demand intersection gives an internal concentration estimate to compare with observations."
+          },
+          "rules": {
+            "zh": [
+              "核对运输和反应速率的体积基准；用胞内水体积把按菌体干重报告的活性换算后，再比较两条曲线。",
+              "记录交点与同一时段内外部读数的差异。池量还在持续变化时，另列积累项，暂缓使用稳态交点。"
+            ],
+            "en": [
+              "Check the volume basis of both rates. Convert activity per dry biomass using intracellular water volume before comparing the curves.",
+              "Record differences between the intersection and matched internal and external readings. If the pool is changing, include accumulation and defer the steady-state interpretation."
+            ]
+          },
+          "refs": [
+            24
+          ]
+        },
+        {
+          "id": "transport-root",
+          "label": {
+            "zh": "无量纲浓度的物理解",
+            "en": "Physical root for the internal pool"
+          },
+          "variables": {
+            "zh": "Da 比较需求与传质规模，σ 是以 Kₘ 归一的外部浓度；两者无量纲。",
+            "en": "Da compares catalytic and transport scales. σ is external substrate scaled by Kₘ. Both are dimensionless."
+          },
+          "use": {
+            "zh": "由外部浓度和模型系数估计内部浓度，检验运输缓慢时内外浓度偏离的方向。",
+            "en": "Use extracellular concentration and model parameters to estimate the internal pool and the direction of its departure from the external value."
+          },
+          "condition": {
+            "zh": "选式 1.19 中可实现的非负根，沿用线性运输及无抑制消耗假设。",
+            "en": "Select the nonnegative physical root of Eq. 1.19 under the same linear-transport and uninhibited-consumption assumptions."
+          },
+          "section": "Enrichment substrate inhibition transport and local stability",
+          "ref": "1.20",
+          "industrial": {
+            "zh": "当报告只能提供外部读数时，这个解能检验推算的内部浓度是否与观测边界相容。审查时可把模型结果与实际检测值分列。",
+            "en": "When only an external reading is available, the solution tests whether an inferred internal concentration fits the measured boundary. List the inferred and measured quantities separately during review."
+          },
+          "rules": {
+            "zh": [
+              "先用同一浓度单位得到无量纲解，再乘以 Kₘ 恢复内部浓度，并标注恢复后的单位。",
+              "在本模型的单向净摄取条件下，检查内部浓度介于零和外部浓度之间，再代回式 1.19 核对供给和消耗能否对上。"
+            ],
+            "en": [
+              "Use common concentration units to obtain the dimensionless solution, then multiply by Kₘ and label the units of the inferred internal concentration.",
+              "For net inward uptake in this model, check that the internal value lies between zero and the external value. Substitute it into Eq. 1.19 to verify the supply–demand balance."
+            ]
+          },
+          "refs": [
+            25
+          ]
+        },
+        {
+          "id": "stability",
+          "label": {
+            "zh": "小扰动会衰减还是放大",
+            "en": "Local stability of a steady pool"
+          },
+          "variables": {
+            "zh": "S* 是供给与消耗相等的内部稳态浓度；斜率 f′ 用 h⁻¹ 表示。",
+            "en": "S* is an internal concentration where supply equals demand; f′ has units of h⁻¹."
+          },
+          "use": {
+            "zh": "在每一物理交点比较两条曲线的斜率；负斜率意味着附近的小扰动会衰减。",
+            "en": "Compare supply and demand slopes at each physical intersection. Negative net slope causes small neighboring perturbations to decay."
+          },
+          "condition": {
+            "zh": "单一状态量、外部浓度固定。仅凭一个抑制常数比不能判定双稳态；零斜率时线性判别无定论。",
+            "en": "Assumes a single state and fixed external concentration. Stability requires evaluating the actual roots. Zero slope makes the linear test inconclusive."
+          },
+          "section": "Enrichment substrate inhibition transport and local stability",
+          "ref": "1.21",
+          "industrial": {
+            "zh": "记录经过一个短暂波动后能否回到先前水平，有助于判读模型交点的局部稳定性。一次小波动的恢复只能说明该工作点附近的行为。",
+            "en": "Whether a reading returns after a brief deviation helps interpret local stability at a model intersection. Recovery from a small deviation characterizes the vicinity of that operating point."
+          },
+          "rules": {
+            "zh": [
+              "从已有记录中选外部条件近似恒定的时段，注明观测的是哪一个物理交点，再对照其净速率曲线斜率。",
+              "斜率接近零、信号噪声足以改变斜率符号时，报告稳定性未能判定，并保留原时间序列。"
+            ],
+            "en": [
+              "Use a recorded interval with approximately fixed external conditions. Identify the physical intersection before comparing the observed trend with its net-rate slope.",
+              "If uncertainty near zero can reverse the slope's sign, report the stability result as unresolved and retain the time series."
+            ]
+          },
+          "refs": [
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "id": "information",
+      "level": "extension",
+      "title": {
+        "zh": "从读数估参数",
+        "en": "Learning parameters from readings"
+      },
+      "entries": [
+        {
+          "id": "fisher",
+          "label": {
+            "zh": "灵敏度与信息矩阵",
+            "en": "Sensitivity and information"
+          },
+          "variables": {
+            "zh": "Sₖⱼ 的单位为读数单位/参数单位，$\\Sigma_{y}$ 为测量协方差，σₖ² 为第 k 次观测的方差。",
+            "en": "Sₖⱼ carries reading units per parameter unit. $\\Sigma_{y}$ is measurement covariance and σₖ² the variance of observation k."
+          },
+          "use": {
+            "zh": "若两列灵敏度几乎平行，多组参数会给出近似相同的测量结果；估计的不确定性可能很大。",
+            "en": "Near-parallel columns mean that different parameter changes predict similar readings, potentially leaving parameter estimates imprecise."
+          },
+          "condition": {
+            "zh": "在选定参数点局部计算，假定已知、与参数无关的高斯噪声协方差；分量求和式另需误差独立。",
+            "en": "Evaluate locally with known parameter-independent Gaussian error covariance. The component sum additionally assumes independent errors."
+          },
+          "section": "Enrichment parameter sensitivity and local identifiability",
+          "ref": "1.22",
+          "industrial": {
+            "zh": "两种不同的参数变化可能使生产曲线几乎同向移动。即使拟合曲线看起来吻合，现有仪表也可能只能分辨这两种参数的组合。",
+            "en": "Two parameter changes can move a process trace in almost the same direction. Even a close fit may leave the instruments able to resolve only a combination of those parameters."
+          },
+          "rules": {
+            "zh": [
+              "把灵敏度列换到声明的参数尺度，再按各测量的误差与相关性加权。保留时间序列中重复读数的相关结构。",
+              "检查近似平行的列或很小的奇异值，指出哪组参数难以分开；报告拟合时同时给出这种依赖。"
+            ],
+            "en": [
+              "Use declared parameter scales, then weight sensitivities by measurement uncertainty and correlation. Preserve the dependence among repeated readings in a time series.",
+              "Inspect nearly parallel columns or small singular values. Identify the hard-to-separate parameters and report that dependence alongside the fit."
+            ]
+          },
+          "refs": [
+            27
+          ]
+        },
+        {
+          "id": "interval",
+          "label": {
+            "zh": "精度下界与近似区间",
+            "en": "Precision bound and approximate interval"
+          },
+          "variables": {
+            "zh": "θ̂ⱼ 为估计值，根号项近似为该参数的标准误，单位与 θⱼ 一致。",
+            "en": "θ̂ⱼ is an estimate. The square-root term approximates its standard error in the same units."
+          },
+          "use": {
+            "zh": "为参数估计标出误差尺度；信息矩阵奇异时普通逆矩阵不存在。",
+            "en": "Attach a precision scale to an estimate and recognize when a singular information matrix prevents ordinary inversion."
+          },
+          "condition": {
+            "zh": "下界针对满足正则条件的无偏估计；区间还需可辨识、近似有效和局部正态，矩阵下界本身不等于置信区间。",
+            "en": "The bound assumes regularity and unbiased estimation. The interval further assumes adequate identification, approximate efficiency and local normality."
+          },
+          "section": "Enrichment parameter sensitivity and local identifiability",
+          "ref": "1.23",
+          "industrial": {
+            "zh": "交接模型时，参数估计要带上精度范围。某个参数估得很窄，仍可能遇到批间波动导致下一批的产量预测更宽。",
+            "en": "A model handover should include uncertainty in its parameters. A tightly estimated parameter can still lead to a wide production prediction for the next batch because batches vary."
+          },
+          "rules": {
+            "zh": [
+              "给区间标明参数、单位、置信水平和数据范围，同时记录误差模型与矩阵是否满秩。",
+              "若参数接近边界或区间明显不对称，用剖面似然等方法复核；做新批次预测时另计观测误差与批间变异。"
+            ],
+            "en": [
+              "Label each interval with its parameter, units, confidence level and data range. Record the error model and whether the information matrix has full rank.",
+              "For boundary estimates or asymmetric uncertainty, check with a method such as profile likelihood. Include observation error and batch variation separately when predicting a new batch."
+            ]
+          },
+          "refs": [
+            29
+          ],
+          "sourceExamples": [
+            28
+          ]
+        },
+        {
+          "id": "d-optimal",
+          "label": {
+            "zh": "比较采样设计的信息量",
+            "en": "Comparing sampling designs"
+          },
+          "variables": {
+            "zh": "u 表示可行的采样与输入设计；行列式的数值受参数尺度影响。",
+            "en": "u indexes feasible sampling and input designs. The determinant depends on parameter scaling."
+          },
+          "use": {
+            "zh": "在相同噪声模型下比较候选采样安排，选择局部参数不确定椭球体积较小的设计。",
+            "en": "Under the same noise model compare sampling plans and favor a smaller local parameter-uncertainty ellipsoid."
+          },
+          "condition": {
+            "zh": "预先固定参数尺度、参考参数和可行设计范围；局部满秩无法证明全局可辨识。",
+            "en": "Fix parameter scaling, nominal parameter values and feasible designs before comparison. Local full rank alone cannot establish global identifiability."
+          },
+          "section": "Enrichment parameter sensitivity and local identifiability",
+          "ref": "1.24",
+          "industrial": {
+            "zh": "采样名额有限时，不同时间点会给出不同的参数区分能力。这个准则能比较备选采样表对整组参数的预期信息量。",
+            "en": "With a fixed sample budget, different timings can separate parameters to different degrees. This criterion compares candidate sampling schedules for their expected information about the parameter set."
+          },
+          "rules": {
+            "zh": [
+              "在同一份比较表中列出各方案的采样数、可用时窗、仪表精度与参数尺度，用一致的资源预算比较。",
+              "在几组合理的参考参数上复核排序；若排名互换，记录导致翻转的假设，同时核对最关心的单个参数精度。"
+            ],
+            "en": [
+              "Compare schedules under one resource budget. List sample counts, feasible time windows, instrument precision and parameter scales together.",
+              "Repeat the ranking at several plausible parameter values. Record assumptions that reverse it and check the expected precision of the parameter most relevant to the decision."
+            ]
+          },
+          "refs": [
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-boundaries",
+      "level": "extension",
+      "title": {
+        "zh": "研究案例中的物料与测量边界",
+        "en": "Material and measurement boundaries in research cases"
+      },
+      "entries": [
+        {
+          "id": "hybrid",
+          "label": {
+            "zh": "从前体质量换算到最终产品",
+            "en": "From precursor mass to isolated product"
+          },
+          "variables": {
+            "zh": "两个回收率按目标物质量计，$\\chi$ 为摩尔转化率，$M_{\\rm prec}$ 与 $M_{\\rm final}$ 是前体和成品的摩尔质量。",
+            "en": "The two recoveries use target mass, $\\chi$ is molar conversion, and $M_{\\rm prec}$ and $M_{\\rm final}$ are the precursor and final-product molar masses."
+          },
+          "use": {
+            "zh": "原书教学假设给出的总摩尔比例为 0.85 × 0.80 × 0.90 = 0.612；换算公斤数还需乘摩尔质量比。",
+            "en": "The hypothetical recoveries and conversion give 0.85 × 0.80 × 0.90 = 0.612 on a molar basis. Multiply by the molar-mass ratio to predict kilograms delivered."
+          },
+          "condition": {
+            "zh": "假定每摩尔转化的前体可得一摩尔目标物，各阶段对同一批次计量。",
+            "en": "Assumes one mole of target per converted mole of precursor, with all stages tracked for the same batch."
+          },
+          "section": "Case 1 Porphyrin production and the choice of a hybrid process",
+          "ref": "",
+          "industrial": {
+            "zh": "发酵段多收了前体，末段却可能少交产品。把三段的损失折算成最终产品公斤数，就能找到应先复核的交接环节。",
+            "en": "A larger precursor harvest can still yield less final product. Expressing losses in kilograms of final product helps identify which handoff deserves review."
+          },
+          "rules": {
+            "zh": [
+              "沿同一批号对齐前体收获量、转化段进出口和最终分离量。每一步使用该步实际收到的目标物作分母，注明折纯基准。",
+              "在化合物身份改变的步骤先按化学计量算摩尔数，再用最终产品的摩尔质量换算公斤；把计算值与末段折纯称量对照。"
+            ],
+            "en": [
+              "Follow one lot through precursor harvest, conversion and final isolation. Use the target material entering each step as its denominator and state the purity basis.",
+              "At the identity-changing step, apply stoichiometry in moles, then convert to kilograms using the final product’s molar mass. Compare with the purity-corrected final weighing."
+            ]
+          },
+          "latex": "m_{\\rm final}=m_{\\rm prec}\\,r_1\\chi r_2\\frac{M_{\\rm final}}{M_{\\rm prec}}"
+        },
+        {
+          "id": "cofactor-turnover",
+          "label": {
+            "zh": "辅因子的表观周转数",
+            "en": "Apparent cofactor turnover"
+          },
+          "variables": {
+            "zh": "n 为摩尔量，分子与分母单位一致；$\\mathrm{TON}_{\\mathrm{app}}$ 无量纲。",
+            "en": "Both amounts must be in the same molar units; $\\mathrm{TON}_{\\mathrm{app}}$ is dimensionless."
+          },
+          "use": {
+            "zh": "在教材假设中，5 mmol 产品对应 0.10 mmol 初始载体，表观周转数为 50；还须说明电子由哪项再生反应供给。",
+            "en": "In the teaching example 5 mmol product from 0.10 mmol initial carrier gives 50 apparent turnovers. Trace the reducing equivalents to the regeneration reaction."
+          },
+          "condition": {
+            "zh": "每摩尔产品经历一次该辅因子循环，体系没有额外辅因子来源。",
+            "en": "One cofactor turnover per product molecule and no additional source of the cofactor."
+          },
+          "section": "Case 3 Cell free malate production and hidden resource costs",
+          "ref": "",
+          "industrial": {
+            "zh": "表观周转数能估算每摩尔起始辅因子支撑了多少产品。评估无细胞批次的物料成本时，再生消耗的电子供体也有成本。",
+            "en": "Apparent turnover estimates the product supported by each mole of starting cofactor. A cell-free batch also consumes an electron donor to regenerate that cofactor."
+          },
+          "rules": {
+            "zh": [
+              "从终点产品量扣除起始样品中的产品，并记录制剂带入和外加的辅因子。存在未计量的辅因子来源时，将结果标为表观估计。",
+              "比较批次时采用相同观察时长、反应计量和起始池定义。评估单位产品成本时另列电子供体的实际消耗量。"
+            ],
+            "en": [
+              "Subtract product already present in the starting sample. Record cofactor carried in by the preparation as well as added cofactor. Flag the estimate as apparent when a source is unquantified.",
+              "Match observation time, reaction stoichiometry and the definition of the starting pool across batches. List actual donor consumption separately when estimating cost per unit product."
+            ]
+          },
+          "latex": "\\mathrm{TON}_{\\rm app}=\\frac{n_{\\rm product}}{n_{\\rm cofactor,0}}"
+        },
+        {
+          "id": "net-carbon",
+          "label": {
+            "zh": "净 CO₂ 排放",
+            "en": "Net carbon dioxide release"
+          },
+          "variables": {
+            "zh": "两项在同一系统、时段内均按 mol CO₂ 计，正值表示净排放。",
+            "en": "Use mol CO₂ for both terms over the same system and interval. Positive values indicate net release."
+          },
+          "use": {
+            "zh": "若固定 2 mol 同时释放 3 mol，边界内仍净放出 1 mol。",
+            "en": "Fixing 2 mol while releasing 3 mol still gives 1 mol net release within this boundary."
+          },
+          "condition": {
+            "zh": "化学计量账需纳入相关放出与固定反应；全生命周期排放需要更广边界。",
+            "en": "Include all relevant release and fixation terms. Life-cycle accounting requires a wider boundary."
+          },
+          "section": "Case 4 Carbon dioxide reduction and the origin of electrons",
+          "ref": "",
+          "industrial": {
+            "zh": "产品含有固定的无机碳时，供能底物仍可能释放更多 CO₂。批次报告应分开给出碳的来源和反应器的净排放。",
+            "en": "A product can contain fixed inorganic carbon while oxidation of the energy source releases more CO₂. Report carbon provenance and net reactor emissions separately."
+          },
+          "rules": {
+            "zh": [
+              "选定同一批次时段，按摩尔累计进出口 CO₂ 流量，并核对液相无机碳库存变化及含碳液流。注明净放出取正。",
+              "用标记结果说明产品碳来源，用边界收支报告净交换。要比较整条路线的碳足迹，还需把原料、电力与下游处理纳入清单。"
+            ],
+            "en": [
+              "Integrate inlet and outlet CO₂ molar flows over the same batch interval. Account for changes in dissolved inorganic carbon and carbon-bearing liquid streams. Define release as positive.",
+              "Use labeling to report the origin of product carbon and the boundary balance to report net exchange. A route-level footprint also requires feedstock, electricity and downstream inventories."
+            ]
+          },
+          "latex": "n_{\\mathrm{CO_2,net}}=n_{\\rm released}-n_{\\rm fixed}"
+        },
+        {
+          "id": "c-molar-yield",
+          "label": {
+            "zh": "按碳摩尔比较原料",
+            "en": "Carbon-molar yield"
+          },
+          "variables": {
+            "zh": "n 是物质的量（mol）；$N_{C}$ 是每分子的碳原子数；$Y_{C}$ 为 C-mol/C-mol。",
+            "en": "n is amount in moles, $N_{C}$ is carbon atoms per molecule and $Y_{C}$ is in C-mol/C-mol."
+          },
+          "use": {
+            "zh": "按相同碳投入比较一碳原料和六碳原料，避免把等摩尔分子数当成等碳量。",
+            "en": "Compare one-carbon and six-carbon feedstocks at equal carbon input rather than equal numbers of substrate molecules."
+          },
+          "condition": {
+            "zh": "量取实际消耗，混合碳源要合计；若需判定各来源对产品的碳贡献还需其他证据。",
+            "en": "Use actual consumption and include mixed carbon feeds. Attribution of product carbon to individual sources requires additional evidence."
+          },
+          "section": "Case 5 New feedstocks and the difference between tolerance and assimilation",
+          "ref": "",
+          "industrial": {
+            "zh": "按碳摩尔换算后，可以比较一碳原料、糖和混合原料有多少碳进入产品；这也能识别由分母漏计共底物造成的得率虚高。",
+            "en": "A carbon-mole basis shows how much feed carbon reaches the product across one-carbon, sugar and mixed feeds. It can expose a yield inflated by an omitted co-feed."
+          },
+          "rules": {
+            "zh": [
+              "从各碳源的投料、残余和排出量求实际消耗，再乘每个分子的碳原子数。产品用同一时段净生成量按相同方式换算。",
+              "若产物碳超过已记录的耗料碳，先查接种液、共底物和库存变化。需要区分各原料对产品的贡献时，再核对来源示踪证据。"
+            ],
+            "en": [
+              "Compute consumption of each carbon source from charges, residues and withdrawals, then multiply by carbons per molecule. Apply the same conversion to net product formation over that interval.",
+              "If product carbon exceeds recorded feed carbon consumption, audit inoculum carryover, co-feeds and inventory changes. Use tracing evidence to assign product carbon to individual feeds."
+            ]
+          },
+          "latex": "Y_{\\rm C}=\\frac{n_P N_{\\rm C,P}}{\\sum_j n_{{\\rm consumed},j}N_{{\\rm C},j}}"
+        },
+        {
+          "id": "plate-ratio",
+          "label": {
+            "zh": "板内参照归一化及误差",
+            "en": "Within-plate ratio and uncertainty"
+          },
+          "variables": {
+            "zh": "ȳ 和 SE 为独立制备样本的均值、均值标准误；R 为无量纲比值。",
+            "en": "ȳ and SE are the mean and its standard error from independent preparations. R is a dimensionless ratio."
+          },
+          "use": {
+            "zh": "在每块板上以自己的参照归一后重新排名；分母的波动也会影响排序把握。",
+            "en": "Re-rank after normalizing to each plate’s own reference. Variation in that denominator also affects confidence in the ranking."
+          },
+          "condition": {
+            "zh": "归一假定乘性漂移；误差式为独立均值的一阶近似，参照不能接近零。同板相关误差需加协方差项。",
+            "en": "The normalization assumes multiplicative drift. The error formula is first-order for independent means and a reference away from zero. Correlation requires a covariance term."
+          },
+          "section": "Worked research interpretation assay drift can change a learning decision",
+          "ref": "",
+          "industrial": {
+            "zh": "同一参照也随板次变亮时，候选原始信号的上升可能来自检测漂移。板内比值及其不确定性能帮助判断哪些候选值得复测。",
+            "en": "When the reference signal also rises between plates, a brighter candidate may reflect assay drift. The within-plate ratio and its uncertainty help prioritize retesting."
+          },
+          "rules": {
+            "zh": [
+              "每个候选配对本板同批参照，检查参照信号是否高于背景、处于量程内。保留原读数、板号和归一化比值。",
+              "比较名次时把候选和参照的波动都计入。若多个候选共用参照，在比较其差异时计入相关性；差异与误差相当时安排独立复测。"
+            ],
+            "en": [
+              "Pair each candidate with its same-run, same-plate reference. Check that the reference is above background and within the assay range. Retain raw signals, plate IDs and ratios.",
+              "Include candidate and reference variation when comparing ranks. Account for dependence between candidates sharing a reference. Retest independently when the gap is comparable to its uncertainty."
+            ]
+          },
+          "latex": "\\begin{aligned}R&=\\frac{\\bar y_{\\rm c}}{\\bar y_{\\rm r}}\\\\ \\frac{\\mathrm{SE}(R)}{|R|}&\\approx\\sqrt{\\left(\\frac{\\mathrm{SE}_{\\rm c}}{\\bar y_{\\rm c}}\\right)^2+\\left(\\frac{\\mathrm{SE}_{\\rm r}}{\\bar y_{\\rm r}}\\right)^2}\\end{aligned}"
+        }
+      ]
+    },
+    {
+      "id": "clinic",
+      "level": "extension",
+      "title": {
+        "zh": "工程会诊中的数量检查",
+        "en": "Quantitative checks in the engineering clinic"
+      },
+      "entries": [
+        {
+          "id": "electron-ledger",
+          "label": {
+            "zh": "同一模型中的电子、ATP 和碳账",
+            "en": "Electron, ATP and carbon ledgers"
+          },
+          "variables": {
+            "zh": "qₚ 为 C-mmol 产品/(g 干菌体·h)，气体速率按 mmol/(g 干菌体·h)，RQ 为呼吸商。",
+            "en": "qₚ is in C-mmol product/(g dry biomass·h), gas rates in mmol/(g dry biomass·h), and RQ is the respiratory quotient."
+          },
+          "use": {
+            "zh": "教材的第一行分配电子当量，第三行匹配 ATP 供需，最后核对剩余碳的去向。先检查量纲，再判断求出的速率是否都非负。",
+            "en": "The first line allocates electron equivalents, the third matches ATP supply and demand, and the final carbon check locates the remaining carbon. Check units and nonnegative rates."
+          },
+          "condition": {
+            "zh": "系数均来自该教学题假设。36 为葡萄糖碳摄取量，2.033 为菌体碳需求，3.333 为设定 ATP/O₂ 比。",
+            "en": "Coefficients belong to this teaching model. The glucose carbon uptake is 36, biomass carbon demand is 2.033, and ATP/O₂ is assumed to be 3.333."
+          },
+          "section": "Worked problem on a carbon electron and energy ledger",
+          "ref": "",
+          "industrial": {
+            "zh": "同一批观测要同时满足碳、电子和能量三笔账。尾气中的耗氧与放碳可作为独立读数，检查假设的产品生成速率是否可信。",
+            "en": "One batch must satisfy carbon, electron and energy balances simultaneously. Oxygen uptake and CO₂ evolution from off-gas records provide independent checks on a proposed production rate."
+          },
+          "rules": {
+            "zh": [
+              "将耗糖、产品、菌体和尾气时间戳对齐，统一到每克干菌体每小时。分别保留碳摩尔、电子当量和 ATP 摩尔的单位。",
+              "把实测耗氧与放碳同预测值逐项比较。超出测量不确定度时，先查未计副产品和 ATP/O₂ 假设，再解释代谢去向。"
+            ],
+            "en": [
+              "Align feed, product, biomass and off-gas timestamps and put rates on the same dry-biomass and hourly basis. Keep carbon moles, electron equivalents and ATP moles distinct.",
+              "Compare measured oxygen uptake and CO₂ evolution separately with predictions. If discrepancies exceed measurement uncertainty, examine uncounted by-products and the ATP/O₂ assumption before assigning a metabolic cause."
+            ]
+          },
+          "latex": "\\begin{aligned}4q_{\\mathrm{O_2}}&=144-8.539-4.5q_P\\\\3.333q_{\\mathrm{O_2}}&=9.262+0.5q_P\\\\q_{\\mathrm{CO_2}}&=36-2.033-q_P,\\quad \\mathrm{RQ}=\\frac{q_{\\mathrm{CO_2}}}{q_{\\mathrm{O_2}}}\\end{aligned}",
+          "sourceExamples": [
+            31,
+            32,
+            33
+          ]
+        },
+        {
+          "id": "driving-force",
+          "label": {
+            "zh": "热力学驱动力与所需酶量",
+            "en": "Driving force and required enzyme"
+          },
+          "variables": {
+            "zh": "a 为相对活度，$K_{S}$、$K_{P}$ 为浓度常数；RT 与 ΔG′ 单位相同，J 和 $k_{\\mathrm{eff}}$ 需采用相同时间基准。",
+            "en": "a denotes relative activity; $K_{S}$ and $K_{P}$ are concentration constants. RT and ΔG′ share energy-per-mole units, and J and $k_{\\mathrm{eff}}$ need the same time base."
+          },
+          "use": {
+            "zh": "同一净通量下，反应接近平衡会减少净正向推动力并提高模型估计的酶需求。",
+            "en": "At fixed net flux, approaching equilibrium lowers the forward driving factor and raises the enzyme amount required by this model."
+          },
+          "condition": {
+            "zh": "针对教材的一比一可逆反应及给定速率律，稀溶液中以浓度比近似活度比。",
+            "en": "Applies to the stated reversible one-to-one reaction and rate law. A concentration ratio approximates the activity ratio in the dilute model."
+          },
+          "section": "Problem 1.4 — Non-Linear Kinetic & Thermodynamic Sensitivity Analysis",
+          "ref": "",
+          "industrial": {
+            "zh": "接近平衡时，同一净通量在模型中可能需要更多活性酶。这个估算可帮助判断一次酶成本估计对取样误差有多敏感。",
+            "en": "Near equilibrium, the model can require much more active enzyme for the same net flux. This reveals how sensitive an enzyme-cost estimate is to sampling error."
+          },
+          "rules": {
+            "zh": [
+              "使用同一时点、同一反应区室的底物与产品数据，并核对平衡常数的温度和化学基准。把浓度替代活度的假设记入报告。",
+              "用读数的不确定范围重算推动力。若范围跨过零，报告反应方向未能判定，暂缓给出单一的酶需求量。"
+            ],
+            "en": [
+              "Use substrate and product data from the same time and compartment. Match the temperature and chemical basis of the equilibrium constant. Record any substitution of concentrations for activities.",
+              "Recalculate the driving force across the measurement uncertainty range. If it crosses zero, report the direction as unresolved and withhold a single enzyme-demand estimate."
+            ]
+          },
+          "latex": "\\begin{aligned}K_{\\rm eq}&=\\exp[-\\Delta G^{\\circ\\prime}/(RT)],\\quad\\Gamma=a_P/a_S\\\\ \\Delta G^\\prime&=RT\\ln(\\Gamma/K_{\\rm eq}),\\quad\\eta_{\\rm th}=1-\\Gamma/K_{\\rm eq}\\\\ \\eta_{\\rm sat}&=\\frac{S/K_S}{1+S/K_S+P/K_P}\\\\ k_{\\rm eff}&=k_{\\rm cat}^{+}\\eta_{\\rm sat}\\eta_{\\rm th},\\quad E_{\\rm req}=J/k_{\\rm eff}\\end{aligned}"
+        },
+        {
+          "id": "column-oxygen",
+          "label": {
+            "zh": "液柱压力与平均传氧推动力",
+            "en": "Liquid-column pressure and mean oxygen driving force"
+          },
+          "variables": {
+            "zh": "D、H 为罐径和液深；$H_{\\mathrm{O_2}}$ 为单位氧分压的饱和浓度，$\\Delta C_{b}$ 和 $\\Delta C_{t}$ 分别是底部、顶部的 C* − $C_{L}$。",
+            "en": "D and H are tank diameter and liquid height. $H_{\\mathrm{O_2}}$ is solubility per oxygen partial pressure; $\\Delta C_{b}$ and $\\Delta C_{t}$ are the bottom and top values of C* − $C_{L}$."
+          },
+          "use": {
+            "zh": "从罐顶与罐底压力和气相组成估计两处传氧推动力，再核算需求对应的最低 kₗa。",
+            "en": "Use top and bottom pressures and gas compositions to estimate driving forces, then calculate the kₗa needed to meet demand."
+          },
+          "condition": {
+            "zh": "圆柱体、定密度、均一主体溶氧，对数平均近似；压力单位先统一，两端推动力均须为正。",
+            "en": "Assumes a cylinder, constant density, uniform bulk dissolved oxygen and a log-mean approximation. Match pressure units and use positive end-point driving forces."
+          },
+          "section": "Problem 1.5 — Bioreactor Scale-Up Hydrodynamics, Oxygen Transfer, and Cooling Design",
+          "ref": "",
+          "industrial": {
+            "zh": "高液柱的顶部和底部可能有不同的供氧余量。对数平均推动力把两端信息带入同一核算，可用来审查单点探头是否足以代表整罐。",
+            "en": "The top and bottom of a tall vessel can have different oxygen-transfer margins. A log-mean driving force combines both ends and helps assess what a single probe can represent."
+          },
+          "rules": {
+            "zh": [
+              "对齐同一生产时段的液位、罐顶绝对压力、两端气相氧分数与液相溶氧。先换成一致的氧浓度单位，再分别计算两端推动力。",
+              "两端推动力相等时用其共同值；任一端非正时，停用这一对数平均核算并复核局部读数。把算出的最低传质系数与同类工况的实测值对照。"
+            ],
+            "en": [
+              "Align liquid height, absolute headspace pressure, end-point gas oxygen fractions and dissolved oxygen over one operating interval. Convert to common oxygen-concentration units before calculating each end’s driving force.",
+              "For equal end-point driving forces use their common value. If either is nonpositive, set aside this log-mean calculation and review local readings. Compare the estimated minimum transfer coefficient with measurements under comparable conditions."
+            ]
+          },
+          "latex": "\\begin{aligned}V&=\\pi D^2H/4,\\quad P_{\\rm bottom}=P_{\\rm head}+\\rho gH\\\\ C^*&=H_{\\mathrm{O_2}}y_{\\mathrm{O_2}}P_{\\rm abs}\\\\ \\Delta C_{\\rm lm}&=\\frac{\\Delta C_{\\rm b}-\\Delta C_{\\rm t}}{\\ln(\\Delta C_{\\rm b}/\\Delta C_{\\rm t})},\\quad (k_La)_{\\min}=\\frac{\\mathrm{OUR}}{\\Delta C_{\\rm lm}}\\end{aligned}"
+        },
+        {
+          "id": "reactor-heat",
+          "label": {
+            "zh": "代谢与搅拌热负荷",
+            "en": "Metabolic and agitation heat load"
+          },
+          "variables": {
+            "zh": "$h_{\\mathrm{O_2}}$ 为单位摩尔耗氧的产热；OUR 为体积耗氧率。各项统一为 kW/m³ 再乘体积。",
+            "en": "$h_{\\mathrm{O_2}}$ is heat per mole of oxygen consumed; OUR is volumetric oxygen uptake. Convert both contributions to kW/m³ before multiplying by volume."
+          },
+          "use": {
+            "zh": "核算冷却系统需面对的热源量级，并分别标记代谢热和机械功率的贡献。",
+            "en": "Estimate the magnitude of heat production and distinguish the metabolic and mechanical contributions."
+          },
+          "condition": {
+            "zh": "教材给定氧热系数，假设搅拌功率最终为热。设计换热器还需换热面积、传热系数和温差。",
+            "en": "Uses the assumed oxycaloric coefficient with shaft power dissipated as heat. Heat-exchanger sizing also requires area, transfer coefficient and temperature difference."
+          },
+          "section": "Problem 1.5 — Bioreactor Scale-Up Hydrodynamics, Oxygen Transfer, and Cooling Design",
+          "ref": "",
+          "industrial": {
+            "zh": "耗氧对应的代谢热和搅拌功率共同决定这段生产的发热量。把估计值与相同时段冷却水带走的热量对照，可以发现冷却负荷估算的漏项。",
+            "en": "Heat associated with oxygen uptake and agitator power both contribute to the production heat load. Comparing that estimate with heat removed by coolant over the same interval can reveal missing terms."
+          },
+          "rules": {
+            "zh": [
+              "从同一时段取耗氧、实际工作体积和传入料液的搅拌功率，统一换成 kW。设备铭牌额定功率单独记录。",
+              "用冷却介质流量和进出口温差独立估算移热量。升降温时还需计入罐内蓄热及其他热流，再解释供需差值。"
+            ],
+            "en": [
+              "Use oxygen uptake, actual working volume and agitation power delivered to the broth over the same interval. Convert both heat terms to kW and record the motor nameplate rating separately.",
+              "Estimate heat removal independently from coolant flow and inlet–outlet temperature difference. During a temperature change, account for heat stored in the vessel contents and other heat flows before interpreting the gap."
+            ]
+          },
+          "latex": "\\dot Q_{\\rm total}=V\\left(h_{\\mathrm{O_2}}\\mathrm{OUR}+\\frac{P_g}{V}\\right)"
+        },
+        {
+          "id": "population",
+          "label": {
+            "zh": "从亚群比例读出生产者份额",
+            "en": "Interpreting a producer fraction"
+          },
+          "variables": {
+            "zh": "r 为非生产者/生产者数量或同基准生物量之比，g 为生产者世代数，$\\mu_{P}$、Δμ、ν 的单位为 h⁻¹。",
+            "en": "r is nonproducer-to-producer ratio on a common count or biomass basis. g counts producer generations; $\\mu_{P}$, Δμ and ν are in h⁻¹."
+          },
+          "use": {
+            "zh": "根据已有群体时间序列辨别比例变化和总生物量变化；生产者份额取决于两种亚群的相对量。",
+            "en": "Interpret a recorded population time course by separating a change in composition from a change in total biomass."
+          },
+          "condition": {
+            "zh": "教材近似模型，指数阶段系数固定且源项忽略生产者损失；所列解要求 Δμ ≠ 0，零差值时 r = r₀ + νt。",
+            "en": "The approximate exponential-phase model has constant coefficients and neglects producer loss in the source term. The displayed solution requires Δμ ≠ 0; at zero, r = r₀ + νt."
+          },
+          "section": "Problem 1.6 — Genetic Control, Dynamic Stability, and Subpopulation Takeover Proof",
+          "ref": "",
+          "industrial": {
+            "zh": "总菌量相近的批次也可能含有不同比例的生产者。把生产者份额和单位总菌体的产品形成速率放在一条时间轴上，可检验组成变化是否足以解释产出变化。",
+            "en": "Batches with similar total biomass can contain different producer fractions. Align that fraction with product formation per total biomass to assess whether a composition change can explain a production shift."
+          },
+          "rules": {
+            "zh": [
+              "比较同一批次相邻时点，沿用同一个生产者表型判定标准和计数分母；记录每次计数样本量，保留比例的不确定性。",
+              "把常系数拟合限定在有数据支持的生长阶段。若份额稳定而单位菌体产出仍下降，回查产品读数与单个生产者的活性。"
+            ],
+            "en": [
+              "Compare successive samples from the same lot using the same producer-phenotype criterion and counting denominator. Record sample size at each time point and retain uncertainty on the fraction.",
+              "Restrict the constant-coefficient fit to the growth phase supported by the data. If the fraction is stable while production per biomass falls, revisit the product assay and activity per producer."
+            ]
+          },
+          "latex": "\\begin{aligned}\\frac{\\mathrm dr}{\\mathrm dt}&\\approx\\Delta\\mu\\,r+\\nu,\\quad t=\\frac{g\\ln 2}{\\mu_P}\\\\ r(t)&=\\left(r_0+\\frac{\\nu}{\\Delta\\mu}\\right)e^{\\Delta\\mu\\,t}-\\frac{\\nu}{\\Delta\\mu},\\quad f_P=\\frac{1}{1+r}\\end{aligned}"
+        },
+        {
+          "id": "screen-qc",
+          "label": {
+            "zh": "对照分离度与重复波动",
+            "en": "Assay separation and variation"
+          },
+          "variables": {
+            "zh": "μ、σ 为两组对照的均值、标准差；Z′ 与 SNR 无量纲。",
+            "en": "μ and σ are the mean and standard deviation of each control group. Z′ and SNR are dimensionless."
+          },
+          "use": {
+            "zh": "同一块板上，均值间距与组内噪声共同决定两个对照能否分开。",
+            "en": "On one plate the spacing of the means and the within-group scatter together determine separation of the controls."
+          },
+          "condition": {
+            "zh": "两组对照须采用同一测量尺度，均值差非零，CV 要求正对照均值非零。教材题指定的 Z′ 门槛仅用于该对照分离判定。",
+            "en": "Use matched measurement scales and distinct means. CV requires a nonzero positive-control mean. The case-specific Z′ threshold assesses control separation."
+          },
+          "section": "Problem 1.7 — Statistical Assay Quality Control (Z'-Factor) & Data Reconciliation",
+          "ref": "",
+          "industrial": {
+            "zh": "正负对照的间距和各自波动决定这一板能否区分强弱信号。候选是否值得进入下一轮，还要看它自身的重复读数和产品测量。",
+            "en": "Control separation and within-control spread show whether a plate resolves strong and weak signals. Advancing a candidate also requires its own replicates and a product measurement."
+          },
+          "rules": {
+            "zh": [
+              "按板分别计算对照均值与标准差，同时在板图上检查位置或读板顺序是否伴随漂移。记录被排除的孔和理由。",
+              "按本次检测预先约定的准则解释 Z′、CV 和 SNR。对照重叠时先复核该板；即使对照分离良好，也要独立验证候选效果。"
+            ],
+            "en": [
+              "Calculate control means and standard deviations separately for each plate. Inspect the plate map for drift with well position or read order. Document excluded wells and reasons.",
+              "Interpret Z′, CV and SNR against criteria specified for that assay. Review plates with overlapping controls. Confirm candidate effects independently even when controls separate well."
+            ]
+          },
+          "latex": "\\begin{aligned}\\mathrm{CV}_{+}(\\%)&=100\\,\\sigma_+/\\mu_+\\\\ Z^\\prime&=1-\\frac{3(\\sigma_++\\sigma_-)}{|\\mu_+-\\mu_-|}\\\\ \\mathrm{SNR}&=\\frac{|\\mu_+-\\mu_-|}{\\sqrt{\\sigma_+^2+\\sigma_-^2}}\\end{aligned}"
+        },
+        {
+          "id": "balance-qc",
+          "label": {
+            "zh": "碳回收残差与数据调和",
+            "en": "Carbon-balance residual and reconciliation"
+          },
+          "variables": {
+            "zh": "y 依次为碳输入、菌体碳、产品碳、CO₂ 碳；a = (−1, 1, 1, 1)ᵀ，Σ 是测量协方差矩阵。",
+            "en": "y contains carbon input, biomass, product and CO₂ carbon in order. a = (−1, 1, 1, 1)ᵀ and Σ is measurement covariance."
+          },
+          "use": {
+            "zh": "先把残差与测量误差的尺度相比，再决定是否值得排查漏项。调和值应与原记录并列。",
+            "en": "Compare the imbalance to the measurement uncertainty before investigating a missing stream. Retain reconciled estimates alongside raw readings."
+          },
+          "condition": {
+            "zh": "各量按同一碳摩尔单位计；指定单一线性守恒、已知高斯误差协方差时用 1 自由度检验。",
+            "en": "All terms use a common carbon-molar basis. The one-degree-of-freedom test assumes a single linear balance and known Gaussian error covariance."
+          },
+          "section": "Problem 1.7 — Statistical Assay Quality Control (Z'-Factor) & Data Reconciliation",
+          "ref": "",
+          "industrial": {
+            "zh": "碳账的缺口可能来自漏记物流，也可能落在测量波动内。给残差附上误差范围，才能判断优先排查仪表、物料流还是模型边界。",
+            "en": "A carbon gap can reflect a missing stream or ordinary measurement variation. Uncertainty on the residual guides the choice of instrument, stream or boundary to investigate."
+          },
+          "rules": {
+            "zh": [
+              "将投料、排出及罐内库存变化折算为同时段碳摩尔。依据测量与校准记录估计误差，注明各读数是否共享流量计或标定曲线。",
+              "若缺口超过所设误差模型可解释的范围，先排查漏项和系统偏差。做数据调和时并列保存原值、调整量及采用的协方差。"
+            ],
+            "en": [
+              "Express inputs, outputs and inventory changes in carbon moles for the same interval. Estimate errors from measurement and calibration records and identify readings sharing a flowmeter or calibration curve.",
+              "Investigate missing streams and systematic bias if the gap exceeds what the error model explains. When reconciling data, retain raw values, adjustments and the covariance used side by side."
+            ]
+          },
+          "latex": "\\begin{aligned}R_{\\rm C}(\\%)&=100\\,\\frac{\\sum C_{\\rm out}}{C_{\\rm in}}\\\\ \\varepsilon&=a^\\top y,\\quad\\sigma_{\\rm res}^2=a^\\top\\Sigma a,\\quad \\chi^2=\\frac{\\varepsilon^2}{\\sigma_{\\rm res}^2}\\\\y_{\\rm adj}&=y-\\Sigma a(a^\\top\\Sigma a)^{-1}a^\\top y\\end{aligned}"
+        },
+        {
+          "id": "cost-proxy",
+          "label": {
+            "zh": "按交付质量分摊单位成本",
+            "en": "Cost per mass of recovered product"
+          },
+          "variables": {
+            "zh": "Pₛ 为原料单价，Y 为发酵得率，η 为回收率，T 为滴度，$y_{\\mathrm{O_2}}$ 为单位交付耗氧量；所有成本项均折算为货币/kg 回收品。",
+            "en": "Pₛ is feed price, Y fermentation yield, η recovery, T titer and $y_{\\mathrm{O_2}}$ oxygen per delivered mass. Terms must all be in currency/kg recovered product."
+          },
+          "use": {
+            "zh": "在相同假设下逐项比较原料、占罐、耗氧、回收与精制支出，找出最影响该例差额的一项。",
+            "en": "Under common assumptions compare feed, occupancy, oxygen, recovery and polishing terms to identify which drives the cost difference."
+          },
+          "condition": {
+            "zh": "教学用加和模型，α、β、γ 为带单位的校准系数，使用条件与回收基准须匹配；结果是所设情景的单位成本。",
+            "en": "An additive teaching proxy with unit-bearing coefficients α, β and γ. Apply within the stated conditions and recovery basis to estimate scenario-specific unit cost."
+          },
+          "section": "Problem 1.8 — Illustrative Unit-Cost Model and Economic Attribution",
+          "ref": "",
+          "industrial": {
+            "zh": "按每千克合格回收品拆出原料、罐时、供氧和下游成本，才能判断哪项读数最影响两条路线的预算差额。",
+            "en": "Itemizing feed, reactor time, oxygen and downstream costs per kilogram of recovered product meeting specification reveals which measurement drives the budget difference between routes."
+          },
+          "rules": {
+            "zh": [
+              "两条路线采用相同产品规格、价格基期与交付边界。核对耗氧等记录按罐内产品还是回收品计量，同一次回收损失只折算一次。",
+              "列出各项单位成本和校准系数的来源，用有依据的价格、回收率范围复算。若排序随范围改变，报告发生翻转的条件。"
+            ],
+            "en": [
+              "Compare routes at the same product specification, price period and delivery boundary. Check whether inputs such as oxygen are quoted per broth product or recovered product, and apply each recovery loss only once.",
+              "List the source of each unit cost and calibration coefficient. Recalculate across supported price and recovery ranges, and report conditions that reverse the ranking."
+            ]
+          },
+          "latex": "c=\\frac{P_S}{Y\\eta}+\\frac{\\alpha}{q_V}+\\beta y_{\\mathrm{O_2}}+\\frac{\\gamma}{T\\eta}+c_{\\rm pol}"
+        }
+      ]
+    }
+  ]
+}

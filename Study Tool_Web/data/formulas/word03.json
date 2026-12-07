@@ -1,0 +1,141 @@
+{
+  "chapter": 3,
+  "docxSha256": "345d5dd3ab194ff54333f0df76129aaa69d319e8d444b49265e137b2573e16f0",
+  "displays": [
+    {
+      "paragraph": 26,
+      "section": "2 Core concepts and quantitative foundations",
+      "subsection": "Macroscopic System Boundaries and Elemental Conservation",
+      "ref": "",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable><mtr><mtd><msub><mrow><mtext>CH</mtext></mrow><mrow><mi>a</mi></mrow></msub><msub><mrow><mtext>O</mtext></mrow><mrow><mi>b</mi></mrow></msub><msub><mrow><mtext>N</mtext></mrow><mrow><mi>c</mi></mrow></msub><mo> </mo><mtext>(Substrate)</mtext><mo>+</mo><msub><mrow><mi>y</mi></mrow><mrow><msub><mrow><mtext>O</mtext></mrow><mrow><mn>2</mn></mrow></msub></mrow></msub><mo> </mo><msub><mrow><mtext>O</mtext></mrow><mrow><mn>2</mn></mrow></msub><mo>+</mo><msub><mrow><mi>y</mi></mrow><mrow><mi>N</mi></mrow></msub><mo> </mo><msub><mrow><mtext>NH</mtext></mrow><mrow><mn>3</mn></mrow></msub><mo> </mo><mo>→</mo><mo> </mo><msub><mrow><mi>y</mi></mrow><mrow><mi>X</mi></mrow></msub><mo> </mo><msub><mrow><mtext>CH</mtext></mrow><mrow><mn>1.8</mn></mrow></msub><msub><mrow><mtext>O</mtext></mrow><mrow><mn>0.5</mn></mrow></msub><msub><mrow><mtext>N</mtext></mrow><mrow><mn>0.2</mn></mrow></msub><mo> </mo><mtext>(Biomass)</mtext></mtd></mtr><mtr><mtd><mo> </mo><mi>​</mi><mo>+</mo><msub><mrow><mi>y</mi></mrow><mrow><mi>P</mi></mrow></msub><mo> </mo><msub><mrow><mtext>CH</mtext></mrow><mrow><mi>p</mi></mrow></msub><msub><mrow><mtext>O</mtext></mrow><mrow><mi>q</mi></mrow></msub><msub><mrow><mtext>N</mtext></mrow><mrow><mi>r</mi></mrow></msub><mo> </mo><mtext>(Product)</mtext><mo>+</mo><msub><mrow><mi>y</mi></mrow><mrow><msub><mrow><mtext>CO</mtext></mrow><mrow><mn>2</mn></mrow></msub></mrow></msub><mo> </mo><msub><mrow><mtext>CO</mtext></mrow><mrow><mn>2</mn></mrow></msub><mo>+</mo><msub><mrow><mi>y</mi></mrow><mrow><msub><mrow><mtext>H</mtext></mrow><mrow><mn>2</mn></mrow></msub><mtext>O</mtext></mrow></msub><mo> </mo><msub><mrow><mtext>H</mtext></mrow><mrow><mn>2</mn></mrow></msub><mtext>O</mtext></mtd></mtr></mtable></math>"
+    },
+    {
+      "paragraph": 29,
+      "section": "2 Core concepts and quantitative foundations",
+      "subsection": "Macroscopic System Boundaries and Elemental Conservation",
+      "ref": "",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mn>1.0</mn><mo>=</mo><msub><mrow><mi>y</mi></mrow><mrow><mi>X</mi></mrow></msub><mo>+</mo><msub><mrow><mi>y</mi></mrow><mrow><mi>P</mi></mrow></msub><mo>+</mo><mo>∑</mo><msub><mrow><mi>y</mi></mrow><mrow><mi>B</mi></mrow></msub><mo>+</mo><msub><mrow><mi>y</mi></mrow><mrow><msub><mrow><mtext>CO</mtext></mrow><mrow><mn>2</mn></mrow></msub></mrow></msub></math>"
+    },
+    {
+      "paragraph": 34,
+      "section": "2 Core concepts and quantitative foundations",
+      "subsection": "Carbon Recovery (Carbon Closure) as an Experimental Quality Gate",
+      "ref": "",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtext>Carbon Recovery (%)</mtext><mo>=</mo><mfrac><mrow><mi>Δ</mi><msub><mrow><mi>C</mi></mrow><mrow><mi>X</mi></mrow></msub><mo>+</mo><mi>Δ</mi><msub><mrow><mi>C</mi></mrow><mrow><mi>P</mi></mrow></msub><mo>+</mo><mo>∑</mo><mi>Δ</mi><msub><mrow><mi>C</mi></mrow><mrow><mi>B</mi></mrow></msub><mo>+</mo><mi>Δ</mi><msub><mrow><mi>C</mi></mrow><mrow><msub><mrow><mtext>CO</mtext></mrow><mrow><mn>2</mn></mrow></msub></mrow></msub></mrow><mrow><mi>Δ</mi><msub><mrow><mi>C</mi></mrow><mrow><mtext>Substrate</mtext></mrow></msub></mrow></mfrac><mo>×</mo><mn>100</mn><mi mathvariant=\"normal\">%</mi></math>"
+    },
+    {
+      "paragraph": 44,
+      "section": "2 Core concepts and quantitative foundations",
+      "subsection": "Degree of Reduction (γ) and Electron Conservation",
+      "ref": "",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>γ</mi><mo>=</mo><mfrac><mrow><mn>4</mn><mo>⋅</mo><mi>C</mi><mo>+</mo><mn>1</mn><mo>⋅</mo><mi>H</mi><mo>−</mo><mn>2</mn><mo>⋅</mo><mi>O</mi><mo>−</mo><mn>3</mn><mo>⋅</mo><mi>N</mi></mrow><mrow><mi>C</mi></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 111,
+      "section": "2 Core concepts and quantitative foundations",
+      "subsection": "The Macroscopic Available-Electron Balance and Maximum Redox Yield",
+      "ref": "",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>γ</mi></mrow><mrow><mi>S</mi></mrow></msub><mo>=</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>X</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>y</mi></mrow><mrow><mi>X</mi></mrow></msub><mo>+</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>P</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>y</mi></mrow><mrow><mi>P</mi></mrow></msub><mo>+</mo><mo>∑</mo><mrow><mo>(</mo><mrow><msub><mrow><mi>γ</mi></mrow><mrow><mi>B</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>y</mi></mrow><mrow><mi>B</mi></mrow></msub></mrow><mo>)</mo></mrow><mo>+</mo><mn>4</mn><mo>⋅</mo><msub><mrow><mi>y</mi></mrow><mrow><msub><mrow><mtext>O</mtext></mrow><mrow><mn>2</mn></mrow></msub></mrow></msub></math>"
+    },
+    {
+      "paragraph": 115,
+      "section": "2 Core concepts and quantitative foundations",
+      "subsection": "The Macroscopic Available-Electron Balance and Maximum Redox Yield",
+      "ref": "",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msubsup><mrow><mi>Y</mi></mrow><mrow><mi>P</mi><mo>/</mo><mi>S</mi></mrow><mrow><mtext>max</mtext><mo>,</mo><mo> </mo><mtext>redox</mtext></mrow></msubsup><mo>=</mo><mtext>min</mtext><mrow><mo>(</mo><mrow><mn>1.0</mn><mo> </mo><mtext>[if no CO₂ fixed]</mtext><mo>,</mo><mo> </mo><mfrac><mrow><msub><mrow><mi>γ</mi></mrow><mrow><mi>S</mi></mrow></msub></mrow><mrow><msub><mrow><mi>γ</mi></mrow><mrow><mi>P</mi></mrow></msub></mrow></mfrac></mrow><mo>)</mo></mrow><mo> </mo><mtext>(C-mol P / C-mol S)</mtext></math>"
+    },
+    {
+      "paragraph": 184,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 3.1 First-Principles Derivation of Generalized Degree of Reduction (γ) and the Roels Yield Ceiling",
+      "ref": "3.1",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable><mtr><mtd><msub><mrow><mtext>CH</mtext></mrow><mrow><mi>a</mi></mrow></msub><msub><mrow><mtext>O</mtext></mrow><mrow><mi>b</mi></mrow></msub><msub><mrow><mtext>N</mtext></mrow><mrow><mi>d</mi></mrow></msub><mo>+</mo><mrow><mo>(</mo><mrow><mn>2</mn><mo>−</mo><mi>b</mi></mrow><mo>)</mo></mrow><mo> </mo><msub><mrow><mtext>H</mtext></mrow><mrow><mn>2</mn></mrow></msub><mtext>O</mtext><mo> </mo><mo>→</mo><mo> </mo><msub><mrow><mtext>CO</mtext></mrow><mrow><mn>2</mn></mrow></msub><mo>+</mo><mi>d</mi><mo> </mo><msub><mrow><mtext>NH</mtext></mrow><mrow><mn>3</mn></mrow></msub></mtd></mtr><mtr><mtd><mo> </mo><mi>​</mi><mo>+</mo><mrow><mo>(</mo><mrow><mn>4</mn><mo>+</mo><mi>a</mi><mo>−</mo><mn>2</mn><mi>b</mi><mo>−</mo><mn>3</mn><mi>d</mi></mrow><mo>)</mo></mrow><mo> </mo><msup><mrow><mtext>H</mtext></mrow><mrow><mo>+</mo></mrow></msup><mo>+</mo><mrow><mo>(</mo><mrow><mn>4</mn><mo>+</mo><mi>a</mi><mo>−</mo><mn>2</mn><mi>b</mi><mo>−</mo><mn>3</mn><mi>d</mi></mrow><mo>)</mo></mrow><mo> </mo><msup><mrow><mtext>e</mtext></mrow><mrow><mo>−</mo></mrow></msup></mtd></mtr></mtable></math>"
+    },
+    {
+      "paragraph": 188,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 3.1 First-Principles Derivation of Generalized Degree of Reduction (γ) and the Roels Yield Ceiling",
+      "ref": "3.2",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>γ</mi><mo>=</mo><mn>4</mn><mo>+</mo><mi>a</mi><mo>−</mo><mn>2</mn><mi>b</mi><mo>−</mo><mn>3</mn><mi>d</mi><mo>=</mo><mfrac><mrow><mn>4</mn><mo>⋅</mo><mi>C</mi><mo>+</mo><mn>1</mn><mo>⋅</mo><mi>H</mi><mo>−</mo><mn>2</mn><mo>⋅</mo><mi>O</mi><mo>−</mo><mn>3</mn><mo>⋅</mo><mi>N</mi></mrow><mrow><mi>C</mi></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 193,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 3.1 First-Principles Derivation of Generalized Degree of Reduction (γ) and the Roels Yield Ceiling",
+      "ref": "3.3",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mn>1.0</mn><mo>=</mo><msub><mrow><mi>y</mi></mrow><mrow><mi>X</mi></mrow></msub><mo>+</mo><msub><mrow><mi>y</mi></mrow><mrow><mi>P</mi></mrow></msub><mo>+</mo><msub><mrow><mi>y</mi></mrow><mrow><msub><mrow><mtext>CO</mtext></mrow><mrow><mn>2</mn></mrow></msub></mrow></msub></math>"
+    },
+    {
+      "paragraph": 197,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 3.1 First-Principles Derivation of Generalized Degree of Reduction (γ) and the Roels Yield Ceiling",
+      "ref": "3.4",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>γ</mi></mrow><mrow><mi>S</mi></mrow></msub><mo>=</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>X</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>y</mi></mrow><mrow><mi>X</mi></mrow></msub><mo>+</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>P</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>y</mi></mrow><mrow><mi>P</mi></mrow></msub><mo>+</mo><mn>4</mn><mo>⋅</mo><msub><mrow><mi>y</mi></mrow><mrow><msub><mrow><mtext>O</mtext></mrow><mrow><mn>2</mn></mrow></msub></mrow></msub></math>"
+    },
+    {
+      "paragraph": 201,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 3.1 First-Principles Derivation of Generalized Degree of Reduction (γ) and the Roels Yield Ceiling",
+      "ref": "3.5",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>y</mi></mrow><mrow><mi>P</mi></mrow></msub><mo>≤</mo><mfrac><mrow><msub><mrow><mi>γ</mi></mrow><mrow><mi>S</mi></mrow></msub></mrow><mrow><msub><mrow><mi>γ</mi></mrow><mrow><mi>P</mi></mrow></msub></mrow></mfrac><mo> </mo><mtext>(Redox Bound),</mtext><mo> </mo><mtext>and</mtext><mo> </mo><msub><mrow><mi>y</mi></mrow><mrow><mi>P</mi></mrow></msub><mo>≤</mo><mn>1</mn><mo>−</mo><msub><mrow><mi>y</mi></mrow><mrow><mi>X</mi></mrow></msub><mo>−</mo><msub><mrow><mi>y</mi></mrow><mrow><msub><mrow><mtext>CO</mtext></mrow><mrow><mn>2</mn></mrow></msub></mrow></msub><mo> </mo><mtext>(Carbon Bound)</mtext></math>"
+    },
+    {
+      "paragraph": 205,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 3.1 First-Principles Derivation of Generalized Degree of Reduction (γ) and the Roels Yield Ceiling",
+      "ref": "3.6",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msubsup><mrow><mi>y</mi></mrow><mrow><msub><mrow><mtext>CO</mtext></mrow><mrow><mn>2</mn></mrow></msub></mrow><mrow><mtext>min</mtext></mrow></msubsup><mo>=</mo><mn>1.0</mn><mo>−</mo><mfrac><mrow><msub><mrow><mi>γ</mi></mrow><mrow><mi>S</mi></mrow></msub></mrow><mrow><msub><mrow><mi>γ</mi></mrow><mrow><mi>P</mi></mrow></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mrow><mi>γ</mi></mrow><mrow><mi>P</mi></mrow></msub><mo>−</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>S</mi></mrow></msub></mrow><mrow><msub><mrow><mi>γ</mi></mrow><mrow><mi>P</mi></mrow></msub></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 236,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 3.2 Thornton's Oxycaloric Law and Bioreactor Thermal Energy Balance",
+      "ref": "3.7",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mo>−</mo><mi>Δ</mi><msubsup><mrow><mi>H</mi></mrow><mrow><mi>c</mi></mrow><mrow><mo>∘</mo></mrow></msubsup><mo>≈</mo><msub><mrow><mi>Q</mi></mrow><mrow><mi>e</mi></mrow></msub><mo>⋅</mo><mi>γ</mi><mo>,</mo><mo> </mo><mtext>where </mtext><msub><mrow><mi>Q</mi></mrow><mrow><mi>e</mi></mrow></msub><mo>≈</mo><mn>115.0</mn><mo> </mo><mtext>kJ</mtext><mo>/</mo><mrow><mo>(</mo><mrow><mtext>mol</mtext><mo> </mo><mtext>available </mtext><msup><mrow><mtext>e</mtext></mrow><mrow><mo>−</mo></mrow></msup></mrow><mo>)</mo></mrow></math>"
+    },
+    {
+      "paragraph": 240,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 3.2 Thornton's Oxycaloric Law and Bioreactor Thermal Energy Balance",
+      "ref": "3.8",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mo>−</mo><mi>Δ</mi><msub><mrow><mi>H</mi></mrow><mrow><mtext>rxn</mtext></mrow></msub><mo>≈</mo><msub><mrow><mi>Q</mi></mrow><mrow><mi>e</mi></mrow></msub><mrow><mo>(</mo><mrow><msub><mrow><mi>γ</mi></mrow><mrow><mi>S</mi></mrow></msub><mo>−</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>X</mi></mrow></msub><msub><mrow><mi>y</mi></mrow><mrow><mi>X</mi></mrow></msub><mo>−</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>P</mi></mrow></msub><msub><mrow><mi>y</mi></mrow><mrow><mi>P</mi></mrow></msub></mrow><mo>)</mo></mrow><mo>=</mo><mn>4</mn><msub><mrow><mi>Q</mi></mrow><mrow><mi>e</mi></mrow></msub><msub><mrow><mi>y</mi></mrow><mrow><msub><mrow><mtext>O</mtext></mrow><mrow><mn>2</mn></mrow></msub></mrow></msub><mo>≈</mo><mrow><mo>(</mo><mrow><mn>460</mn><mo> </mo><mtext>kJ</mtext><mo>/</mo><mtext>mol</mtext><mo> </mo><msub><mrow><mtext>O</mtext></mrow><mrow><mn>2</mn></mrow></msub></mrow><mo>)</mo></mrow><mo> </mo><msub><mrow><mi>y</mi></mrow><mrow><msub><mrow><mtext>O</mtext></mrow><mrow><mn>2</mn></mrow></msub></mrow></msub></math>"
+    },
+    {
+      "paragraph": 245,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 3.2 Thornton's Oxycaloric Law and Bioreactor Thermal Energy Balance",
+      "ref": "3.9",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable><mtr><mtd><msub><mrow><mi>q</mi></mrow><mrow><mtext>heat</mtext></mrow></msub><mo> </mo><mrow><mo>(</mo><mrow><mtext>kW</mtext><mo>/</mo><msup><mrow><mtext>m</mtext></mrow><mrow><mn>3</mn></mrow></msup></mrow><mo>)</mo></mrow><mo>=</mo><mn>0.460</mn><mo>⋅</mo><mrow><mo>(</mo><mrow><mtext>OUR</mtext><mo>/</mo><mn>3.6</mn></mrow><mo>)</mo></mrow><mo>+</mo><msub><mrow><mi>P</mi></mrow><mrow><mi>g</mi></mrow></msub><mo>/</mo><mi>V</mi></mtd></mtr><mtr><mtd><mo>≤</mo><mfrac><mrow><msub><mrow><mi>U</mi></mrow><mrow><mtext>cool</mtext></mrow></msub><mo>⋅</mo><msub><mrow><mi>A</mi></mrow><mrow><mtext>cool</mtext></mrow></msub><mo>⋅</mo><mi>Δ</mi><msub><mrow><mi>T</mi></mrow><mrow><mtext>lm</mtext></mrow></msub></mrow><mrow><mn>1000</mn><mi>V</mi></mrow></mfrac></mtd></mtr></mtable></math>"
+    },
+    {
+      "paragraph": 277,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 3.3 Weighted Least-Squares Data Reconciliation and Chi-Square (χ²) Gross Error Detection",
+      "ref": "3.10",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable><mtr><mtd><mi>J</mi><mrow><mo>(</mo><mrow><mover accent=\"true\"><mrow><mi>q</mi></mrow><mo>^</mo></mover><mo>,</mo><mi>λ</mi></mrow><mo>)</mo></mrow><mo>=</mo><msup><mrow><mrow><mo>(</mo><mrow><mover accent=\"true\"><mrow><mi>q</mi></mrow><mo>^</mo></mover><mo>−</mo><msub><mrow><mi>q</mi></mrow><mrow><mtext>meas</mtext></mrow></msub></mrow><mo>)</mo></mrow></mrow><mrow><mtext>T</mtext></mrow></msup><mo>⋅</mo><msup><mrow><mi>Ψ</mi></mrow><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>⋅</mo><mrow><mo>(</mo><mrow><mover accent=\"true\"><mrow><mi>q</mi></mrow><mo>^</mo></mover><mo>−</mo><msub><mrow><mi>q</mi></mrow><mrow><mtext>meas</mtext></mrow></msub></mrow><mo>)</mo></mrow></mtd></mtr><mtr><mtd><mo> </mo><mi>​</mi><mo>+</mo><mn>2</mn><mo>⋅</mo><msup><mrow><mi>λ</mi></mrow><mrow><mtext>T</mtext></mrow></msup><mo>⋅</mo><mrow><mo>(</mo><mrow><mi>E</mi><mo>⋅</mo><mover accent=\"true\"><mrow><mi>q</mi></mrow><mo>^</mo></mover></mrow><mo>)</mo></mrow></mtd></mtr></mtable></math>"
+    },
+    {
+      "paragraph": 281,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 3.3 Weighted Least-Squares Data Reconciliation and Chi-Square (χ²) Gross Error Detection",
+      "ref": "3.11",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mover accent=\"true\"><mrow><mi>q</mi></mrow><mo>^</mo></mover><mo>=</mo><mo>[</mo><mi>I</mi><mo>−</mo><mi>Ψ</mi><mo>⋅</mo><msup><mrow><mi>E</mi></mrow><mrow><mtext>T</mtext></mrow></msup><mo>⋅</mo><msup><mrow><mrow><mo>(</mo><mrow><mi>E</mi><mo>⋅</mo><mi>Ψ</mi><mo>⋅</mo><msup><mrow><mi>E</mi></mrow><mrow><mtext>T</mtext></mrow></msup></mrow><mo>)</mo></mrow></mrow><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>⋅</mo><mi>E</mi><mo>]</mo><mo>⋅</mo><msub><mrow><mi>q</mi></mrow><mrow><mtext>meas</mtext></mrow></msub></math>"
+    },
+    {
+      "paragraph": 285,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 3.3 Weighted Least-Squares Data Reconciliation and Chi-Square (χ²) Gross Error Detection",
+      "ref": "3.12",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>θ</mi><mo>=</mo><msup><mrow><mrow><mo>(</mo><mrow><mi>E</mi><mo>⋅</mo><msub><mrow><mi>q</mi></mrow><mrow><mtext>meas</mtext></mrow></msub></mrow><mo>)</mo></mrow></mrow><mrow><mtext>T</mtext></mrow></msup><mo>⋅</mo><msup><mrow><mrow><mo>(</mo><mrow><mi>E</mi><mo>⋅</mo><mi>Ψ</mi><mo>⋅</mo><msup><mrow><mi>E</mi></mrow><mrow><mtext>T</mtext></mrow></msup></mrow><mo>)</mo></mrow></mrow><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>⋅</mo><mrow><mo>(</mo><mrow><mi>E</mi><mo>⋅</mo><msub><mrow><mi>q</mi></mrow><mrow><mtext>meas</mtext></mrow></msub></mrow><mo>)</mo></mrow><mo>∼</mo><msup><mrow><mi>χ</mi></mrow><mrow><mn>2</mn></mrow></msup><mrow><mo>(</mo><mrow><mi>h</mi></mrow><mo>)</mo></mrow></math>"
+    }
+  ],
+  "inline": {
+    "210": {
+      "paragraph": 445,
+      "section": "5 Worked engineering clinic and validation",
+      "subsection": "Compare the two reported acetate strategies on matched ledgers",
+      "ref": "",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mn>70.54</mn><mo>/</mo><mrow><mo>(</mo><mrow><mn>121.39</mn><mo>+</mo><mn>80</mn></mrow><mo>)</mo></mrow><mo>=</mo><mn>0.3503</mn><mo> </mo><mtext>g</mtext><mo>/</mo><mtext>g</mtext></math>"
+    }
+  }
+}

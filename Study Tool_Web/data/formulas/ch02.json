@@ -1,0 +1,217 @@
+{
+  "groups": [
+    {
+      "id": "material",
+      "level": "core",
+      "title": {
+        "zh": "碳去向与物料池",
+        "en": "Carbon destinations and pools"
+      },
+      "entries": [
+        {
+          "id": "yield",
+          "label": {
+            "zh": "底物消耗与产品生成",
+            "en": "Product formed per substrate consumed"
+          },
+          "section": "Carbon partitioning and the meaning of “loss”",
+          "use": {
+            "zh": "量化原料进入目标产品的程度。",
+            "en": "Quantify conversion of the consumed feed into product."
+          },
+          "variables": {
+            "zh": "ΔP 为产品净增量，−ΔS 为底物消耗量。质量得率用 g/g，碳得率用 C-mol/C-mol。",
+            "en": "ΔP is net product formation and −ΔS is substrate consumption. Use g/g for mass yield or C-mol/C-mol for carbon yield."
+          },
+          "condition": {
+            "zh": "分子分母取自同一边界、时段和计量基准。",
+            "en": "Both quantities must cover the same boundary, period and basis."
+          },
+          "industrial": {
+            "zh": "得率下降提示单位耗料的交付量减少，仍需查明碳流向了哪类出口。",
+            "en": "Lower yield reduces product per feed consumed. The carbon destination still needs evidence."
+          },
+          "rules": {
+            "zh": [
+              "从进料、残料和产品记录还原两项净量。",
+              "检查菌体、副产物及尾气中的碳，再判断碳分配。"
+            ],
+            "en": [
+              "Reconstruct both net amounts from feed, residual and product records.",
+              "Check carbon in biomass, by-products and off-gas before interpreting allocation."
+            ]
+          },
+          "refs": [
+            1
+          ]
+        },
+        {
+          "id": "pool",
+          "label": {
+            "zh": "库存变化与周转",
+            "en": "Pool change and turnover"
+          },
+          "section": "Mathematical Derivation 2.3 Pool Turnover and Linearized Relaxation",
+          "use": {
+            "zh": "判断池量稳定是否能确定通量。",
+            "en": "Judge whether a stable pool identifies flux."
+          },
+          "variables": {
+            "zh": "进出流用浓度/时间，池量用浓度。α 为两端同比例变化的倍数。",
+            "en": "Inflow and outflow use concentration/time; pool size is a concentration. α is the common rate multiplier."
+          },
+          "condition": {
+            "zh": "固定体积；多个进出流需分别加总。",
+            "en": "Volume is fixed. Sum all inflows and outflows."
+          },
+          "industrial": {
+            "zh": "进口和出口同时加快，取样得到的池量仍可能相同；仅凭浓度不能给两批的通量排序。",
+            "en": "Faster inflow and outflow can leave the sampled pool unchanged, so pool size alone cannot rank batch fluxes."
+          },
+          "rules": {
+            "zh": [
+              "给两个批次选相同阶段并标出池的边界。",
+              "再查通过该池的流率或标记更替曲线，分别报告库存和周转。"
+            ],
+            "en": [
+              "Select comparable stages and specify the pool boundary.",
+              "Obtain throughput or tracer replacement and report inventory and turnover separately."
+            ]
+          },
+          "refs": [
+            10,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "level": "extension",
+      "title": {
+        "zh": "反应驱动力与呼吸能量账",
+        "en": "Driving force and respiratory energy"
+      },
+      "entries": [
+        {
+          "id": "force",
+          "label": {
+            "zh": "反应方向、反向流与催化容量",
+            "en": "Direction, reverse flux and catalytic capacity"
+          },
+          "section": "Mathematical Derivation 2.1 Thermodynamic Flux Force Relationship and Minimum Enzyme Cost Near Equilibrium",
+          "use": {
+            "zh": "由反应商和方向判断维持净流的代价。",
+            "en": "Relate the reaction quotient to the cost of sustaining a net flux."
+          },
+          "variables": {
+            "zh": "ΔG′ 用 kJ/mol，Γ、平衡常数及通量比例无量纲；酶浓度按同一体积计。",
+            "en": "ΔG′ is in kJ/mol. The reaction quotient, equilibrium constant and flux ratios are dimensionless; enzyme is per unit volume."
+          },
+          "condition": {
+            "zh": "反应写向、标准态、温度一致；酶量界限依赖假定的催化和饱和参数。",
+            "en": "Match reaction orientation, standard state and temperature. The enzyme bound uses assumed catalytic and saturation parameters."
+          },
+          "industrial": {
+            "zh": "接近平衡时，正反反应相互抵消；酶投入较大也可对应较小的净产出。",
+            "en": "Near equilibrium, forward and reverse rates largely cancel. A substantial enzyme investment may sustain modest net output."
+          },
+          "rules": {
+            "zh": [
+              "按实际测得的反应物与产物活度计算反应商。",
+              "将驱动力估计与净流和酶量分开记录，区分热力学和容量解释。"
+            ],
+            "en": [
+              "Calculate the quotient from measured reactant and product activities.",
+              "Record driving force separately from net flux and enzyme abundance to distinguish thermodynamic and capacity explanations."
+            ]
+          },
+          "refs": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "id": "respiration",
+          "label": {
+            "zh": "从膜能量到账面 ATP",
+            "en": "From membrane energy to ATP accounting"
+          },
+          "section": "Mathematical Derivation 2.2 Chemiosmotic Proton-Motive Force (Δp), Electron Transport Stoichiometry, and Effective P/O Ratio",
+          "use": {
+            "zh": "比较电子传递可供能量与合成 ATP 所需的质子数。",
+            "en": "Compare respiratory energy supply with the proton requirement for ATP."
+          },
+          "variables": {
+            "zh": "膜电位用 V，pH 差无量纲；氧化还原能按每摩尔 NADH 计，P/O 按原书每对电子计。",
+            "en": "Membrane potential is in V and pH difference is dimensionless. Redox energy is per mole NADH and P/O uses the book’s electron-pair basis."
+          },
+          "condition": {
+            "zh": "膜方向、质子泄漏及转子计量需明确。",
+            "en": "Specify membrane orientation, proton leak and rotor stoichiometry."
+          },
+          "industrial": {
+            "zh": "相同耗氧量可对应不同的 ATP 供应，固定换算系数可能掩盖耦联差异。",
+            "en": "Equal oxygen uptake can support different ATP output; a single conversion factor may hide changes in coupling."
+          },
+          "rules": {
+            "zh": [
+              "先把氧气分子、氧原子或电子对统一为同一个分母。",
+              "按列明的耦联假设换算，并比较泄漏估计变化时结论是否改变。"
+            ],
+            "en": [
+              "Convert oxygen molecules, oxygen atoms or electron pairs to one denominator.",
+              "Convert under explicit coupling assumptions and check whether the conclusion changes with the leak estimate."
+            ]
+          },
+          "refs": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "id": "relax",
+          "label": {
+            "zh": "周转时间与扰动恢复时间",
+            "en": "Turnover and relaxation times"
+          },
+          "section": "Mathematical Derivation 2.3 Pool Turnover and Linearized Relaxation",
+          "use": {
+            "zh": "判断一次小扰动后，池回到新稳态需要多久。",
+            "en": "Estimate how quickly the pool approaches a new steady state after a small disturbance."
+          },
+          "variables": {
+            "zh": "τ 为池量除以基线流率，ε 为出口对池量的局部弹性；τ/ε 为恢复时间尺度。",
+            "en": "τ is baseline pool divided by throughput; ε is local outflow elasticity. The relaxation timescale is τ/ε."
+          },
+          "condition": {
+            "zh": "线性近似限于基线附近、稳定且参数近似恒定。",
+            "en": "The linear approximation applies near a stable baseline with approximately constant parameters."
+          },
+          "industrial": {
+            "zh": "现场恢复慢既可能源于池量大，也可能源于出口对浓度的响应弱。",
+            "en": "Slow recovery can reflect a large pool or a weak concentration response at the outlet."
+          },
+          "rules": {
+            "zh": [
+              "从稳定时段估计池量和流率，得到周转时间。",
+              "用扰动后的时间曲线核对恢复常数，避免把两种时间直接等同。"
+            ],
+            "en": [
+              "Estimate turnover from pool size and rate over a stable interval.",
+              "Check the recovery constant against the transient curve before equating the two times."
+            ]
+          },
+          "refs": [
+            11,
+            12
+          ]
+        }
+      ]
+    }
+  ]
+}

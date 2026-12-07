@@ -1,0 +1,514 @@
+[
+  {
+    "chapter": 1,
+    "titleZh": "从代谢到细胞工厂",
+    "skill": {
+      "zh": "用一台罐的占用时间比较两批产品",
+      "en": "Compare two batches competing for one reactor"
+    },
+    "relation": {
+      "zh": "平均体积生产率 = 产品浓度净增量 ÷ 占罐时间",
+      "en": "Average volumetric productivity = net increase in product concentration ÷ reactor occupancy time"
+    },
+    "boundary": {
+      "zh": "本例从零产品起步，工作体积固定。比较时须对齐占罐时间的起止点。",
+      "en": "Both batches start without product and have fixed working volume. Use the same start and end events for occupancy."
+    },
+    "latex": "\\bar q_V=\\frac{P_{\\rm final}-P_0}{t_{\\rm final}-t_0}",
+    "industrial": {
+      "zh": "罐时紧张时，排产关心一台罐在整个占用时段内能形成多少产品。生产阶段的高峰速率可能只维持很短时间。",
+      "en": "When reactor time is scarce, scheduling depends on the product formed over the full occupancy period. The peak production rate may last only briefly."
+    },
+    "rules": {
+      "zh": [
+        "从批次时钟和化验单读取同一时段的起止时间、滴度，用浓度净增量除以时长，记录这个区间。",
+        "比较设备排程时，按同一规则计入罐被清洗、周转占用的时间。若工作体积不同，另报每台罐每小时交出的产品质量。"
+      ],
+      "en": [
+        "Use the batch clock and assay records to obtain paired start and end times and titers. Divide the concentration gain by the elapsed time and state that interval.",
+        "For a scheduling comparison, count cleaning and turnaround occupancy consistently. If working volumes differ, also report product mass delivered per reactor-hour."
+      ]
+    },
+    "calculationLatex": "\\bar q_V=\\frac{18\\,\\mathrm{g/L}}{24\\,\\mathrm h}"
+  },
+  {
+    "chapter": 2,
+    "titleZh": "碳、能量与电子流",
+    "skill": {
+      "zh": "用库存与流量估计物料多久更新一次",
+      "en": "Estimate how long it takes to replace a pool"
+    },
+    "relation": {
+      "zh": "特征周转时间 = 池量 ÷ 通过该池的流率",
+      "en": "Characteristic turnover time = pool size ÷ throughput"
+    },
+    "boundary": {
+      "zh": "选择同一物料池，进出流平衡，池量稳定。池量与流率的物料单位须一致。",
+      "en": "Use the same material pool at balanced inflow and outflow. Express stock and throughput on the same material basis."
+    },
+    "latex": "\\tau=M/J",
+    "industrial": {
+      "zh": "库存相同的两个池可以有不同的通过量。周转时间用于判断现有采样间隔能否看见池内物料的更替。",
+      "en": "Equal pool sizes can conceal different throughputs. The turnover time helps assess whether a sampling interval can resolve material replacement."
+    },
+    "rules": {
+      "zh": [
+        "把同一物料的库存和通过流率换成相同的物质量基准。",
+        "用相邻时点核对库存是否稳定，再用标记随时间的读数检验更替快慢。"
+      ],
+      "en": [
+        "Express inventory and throughput on the same material basis.",
+        "Check pool stability at neighboring time points and compare the prediction with time-resolved labeling."
+      ]
+    },
+    "calculationLatex": "\\tau=\\frac{10}{4}\\,\\mathrm s"
+  },
+  {
+    "chapter": 3,
+    "titleZh": "化学计量、物料衡算与生产指标",
+    "skill": {
+      "zh": "核对双原料批次的产率分母",
+      "en": "Audit the yield denominator for a two-feed batch"
+    },
+    "relation": {
+      "zh": "质量产率 = 净生成产品质量 ÷ 两种原料消耗质量之和",
+      "en": "Mass yield = net product mass formed ÷ combined mass of both feeds consumed"
+    },
+    "boundary": {
+      "zh": "以同一批次的实际消耗量为准。用浓度求比时，两侧须已折算到同一体积基准。",
+      "en": "Use consumption over the same batch. A concentration ratio requires both sides to be expressed on the same volume basis."
+    },
+    "latex": "Y_{P/S}=\\frac{\\Delta m_P}{m_{S_1,\\rm cons}+m_{S_2,\\rm cons}}",
+    "industrial": {
+      "zh": "比较共进料批次时，遗漏其中一种原料会抬高表观得率，进而改变路线的原料成本排序。",
+      "en": "Omitting one co-feed inflates apparent yield and can change the ranking of routes by feed cost."
+    },
+    "rules": {
+      "zh": [
+        "从投料、残料和出料记录分别算出两种原料的消耗质量。",
+        "核对产品的化学形态后用同一质量基准比较；评价碳利用时另列碳摩尔收支。"
+      ],
+      "en": [
+        "Calculate consumption of each feed from charge, residual and outlet records.",
+        "Check the product form and compare on a common mass basis. Use a separate carbon-mole balance for carbon utilization."
+      ]
+    },
+    "calculationLatex": "Y_{P/S}=\\frac{70.54}{201.39}\\,\\mathrm{g/g}"
+  },
+  {
+    "chapter": 4,
+    "titleZh": "可调控的遗传设计",
+    "skill": {
+      "zh": "用同一个基准比较两个表达设置",
+      "en": "Compare two expression settings against one reference"
+    },
+    "relation": {
+      "zh": "相对产出 = 比较条件下的模型产出 ÷ 基准产出 × 100%",
+      "en": "Relative output = model output in the comparison condition ÷ reference output × 100%"
+    },
+    "boundary": {
+      "zh": "两次读数来自同一资源分配模型，固定其余参数；百分数描述模型中的相对产出。",
+      "en": "Read both points from the same resource-allocation model with its other parameters fixed. The percentage describes relative model output."
+    },
+    "latex": "R_P=100\\%\\,\\frac{j_{\\rm comparison}}{j_{\\rm reference}}",
+    "industrial": {
+      "zh": "相对产出把两个模型读数放在同一标尺上，可用来选择值得核查的条件。实际订单的交付量还要用整批记录评估。",
+      "en": "Relative output puts two model readings on one scale to prioritize comparisons. A delivery estimate still requires full-batch records."
+    },
+    "rules": {
+      "zh": [
+        "在同一模型和边界下选定非零基准，记录比较点和基准点。",
+        "将模型排序与同一时窗的产品形成和生长记录对照，再解释偏差。"
+      ],
+      "en": [
+        "Record both model points under identical bounds and use a nonzero reference.",
+        "Compare the ranking with growth and product records over a matched time window before interpreting deviations."
+      ]
+    },
+    "calculationLatex": "R_P=\\frac{0.256}{0.507}\\times100\\%"
+  },
+  {
+    "chapter": 5,
+    "titleZh": "通路工程与代谢瓶颈",
+    "skill": {
+      "zh": "比较扰动前后达到稳态的通量",
+      "en": "Compare baseline and perturbed steady-state fluxes"
+    },
+    "relation": {
+      "zh": "通量增幅 =（扰动后通量 − 基线通量）÷ 基线通量 × 100%",
+      "en": "Flux gain = (perturbed flux − baseline flux) ÷ baseline flux × 100%"
+    },
+    "boundary": {
+      "zh": "在相同底物边界下，等两个状态都稳定后比较。有限扰动的增幅与局部控制系数各有定义。",
+      "en": "Maintain the substrate boundary and compare two settled states. A finite change in flux and a local control coefficient describe different quantities."
+    },
+    "latex": "G_J=100\\%\\,\\frac{J_1-J_0}{J_0}",
+    "industrial": {
+      "zh": "通量增幅说明一次有限扰动改变了多少整线产出。它可用于判断局部变化是否真正传到产品出口。",
+      "en": "Flux gain measures how a finite perturbation changes overall throughput, showing whether a local change reaches the product outlet."
+    },
+    "rules": {
+      "zh": [
+        "使用同一系统边界，在两段平稳记录中分别估计通量。",
+        "同时报告基线和绝对差值；基线接近零时优先解释绝对变化。"
+      ],
+      "en": [
+        "Estimate both fluxes from settled intervals under the same system boundary.",
+        "Report the baseline and absolute difference. When the baseline approaches zero, interpret the absolute change first."
+      ]
+    },
+    "calculationLatex": "G_J=\\frac{6.67-5.00}{5.00}\\times100\\%"
+  },
+  {
+    "chapter": 6,
+    "titleZh": "辅因子、能量与细胞资源工程",
+    "skill": {
+      "zh": "从再生和消耗判断辅因子池的变化方向",
+      "en": "Infer the direction of change of a cofactor pool"
+    },
+    "relation": {
+      "zh": "还原型池的净变化率 = 再生速率 − 消耗速率",
+      "en": "Net rate of change of the reduced pool = regeneration rate − consumption rate"
+    },
+    "boundary": {
+      "zh": "两项读数指同一种还原型载体；教学图采用定容短时收支，忽略其他来源与损失。",
+      "en": "Use both rates for the same reduced carrier. This short, fixed-volume balance neglects other gains and losses."
+    },
+    "latex": "\\frac{\\mathrm d C_{\\rm red}}{\\mathrm dt}=r_{\\rm reg}-r_{\\rm cons}",
+    "industrial": {
+      "zh": "两个时点的池量可以相同，再生和消耗却可能很快。净速率的符号能说明当前库存正在增加还是减少。",
+      "en": "Equal pool measurements can mask rapid turnover. The sign of the net rate indicates whether inventory is accumulating or falling."
+    },
+    "rules": {
+      "zh": [
+        "统一载体种类、体积和时间基准，分别核对再生与消耗记录。",
+        "将预测方向与多个时点的实测斜率对照；持续偏离时回查遗漏的物流。"
+      ],
+      "en": [
+        "Match carrier identity, volume and time basis before subtracting demand from regeneration.",
+        "Compare the predicted direction with a measured time-course slope and inspect missing flows if the discrepancy persists."
+      ]
+    },
+    "calculationLatex": "\\frac{\\mathrm d C_{\\rm red}}{\\mathrm dt}=(0.40-0.55)\\,\\mathrm{mM/h}"
+  },
+  {
+    "chapter": 7,
+    "titleZh": "两阶段与生长解耦生物过程",
+    "skill": {
+      "zh": "用收罐体积核算补料批次的滴度",
+      "en": "Use harvest volume to calculate fed-batch titer"
+    },
+    "relation": {
+      "zh": "收罐滴度 = 收罐时罐内产品质量 ÷ 实际收罐体积",
+      "en": "Harvest titer = product mass in the reactor at harvest ÷ final working volume"
+    },
+    "boundary": {
+      "zh": "产品质量和工作体积都取同一收罐时刻，体积包含已经加入的补料。",
+      "en": "Take product mass and working volume at the same harvest time. The volume includes feed already added."
+    },
+    "latex": "T_{\\rm harvest}=\\frac{m_{P,\\rm harvest}}{V_{\\rm harvest}}",
+    "industrial": {
+      "zh": "下游交接需要同时知道要处理多少升料液、其中有多少目标物。补料稀释会降低滴度，即使产品总量没变。",
+      "en": "Downstream handover needs both the broth volume and the target inventory. Feeding can lower titer while product mass stays constant."
+    },
+    "rules": {
+      "zh": [
+        "在同一收罐时刻读取工作体积和产品检测，核对取样及转移损失。",
+        "向下游分别交接浓度、体积与目标物质量，并另记后续实际回收量。"
+      ],
+      "en": [
+        "Read volume and assay at the same harvest time and account for sampling and transfer losses.",
+        "Hand over concentration, volume and target mass separately. Track recovered mass at the downstream outlet."
+      ]
+    },
+    "calculationLatex": "T_{\\rm harvest}=\\frac{3000\\,\\mathrm g}{160\\,\\mathrm L}"
+  },
+  {
+    "chapter": 8,
+    "titleZh": "动态代谢工程与生物传感器",
+    "skill": {
+      "zh": "估计停长后报告信号能留多久",
+      "en": "Estimate how growth arrest changes reporter memory"
+    },
+    "relation": {
+      "zh": "信号记忆时间倍数 = 停长后半衰期 ÷ 生长时半衰期",
+      "en": "Change in signal memory = half-life after growth arrest ÷ half-life during growth"
+    },
+    "boundary": {
+      "zh": "比较同一成熟报告蛋白。由信号衰减读出的半衰期描述报告系统的记忆。",
+      "en": "Compare the same mature reporter. Its signal decay measures the memory of the reporting system."
+    },
+    "latex": "R_{1/2}=\\frac{t_{1/2,\\rm arrested}}{t_{1/2,\\rm growing}}",
+    "industrial": {
+      "zh": "报告信号衰减慢会让生产状态的变化延迟出现在仪表上。该倍数有助于解释批次记录里信号与产品采样错开的现象。",
+      "en": "Slow reporter decay can delay the apparent change in process state. The ratio helps interpret offsets between a signal trace and product samples."
+    },
+    "rules": {
+      "zh": [
+        "用同一报告系统、背景校正和时间单位估计两个半衰期。",
+        "把信号与同时刻的独立产品检测对齐，记录两者分开的时段。"
+      ],
+      "en": [
+        "Estimate both half-lives using the same reporter, background correction and time unit.",
+        "Align the signal with independent product assays and mark intervals where the two diverge."
+      ]
+    },
+    "calculationLatex": "R_{1/2}=\\frac{34.7\\,\\mathrm h}{2.17\\,\\mathrm h}"
+  },
+  {
+    "chapter": 9,
+    "titleZh": "底盘选择与非模式宿主",
+    "skill": {
+      "zh": "用供氧余量筛查候选底盘",
+      "en": "Screen a chassis against the oxygen-transfer ceiling"
+    },
+    "relation": {
+      "zh": "供氧余量 = 反应器供氧上限 − 候选底盘需氧速率",
+      "en": "Oxygen headroom = reactor oxygen-transfer ceiling − candidate oxygen demand"
+    },
+    "boundary": {
+      "zh": "对齐工作尺度、菌体浓度和体积速率单位，负余量表示该工况的供氧约束未满足。",
+      "en": "Match process scale, biomass loading and volumetric rate units. Negative headroom marks an unmet oxygen constraint."
+    },
+    "latex": "H_{\\rm O_2}=\\mathrm{OTR}_{\\max}-\\mathrm{OUR}",
+    "industrial": {
+      "zh": "氧余量显示某个候选在指定设备和菌量下是否越过供氧预算。负值首先定位设备能力与需求之间的缺口。",
+      "en": "Oxygen headroom compares a candidate’s demand with the equipment budget at the stated biomass loading. A negative value locates a capacity gap."
+    },
+    "rules": {
+      "zh": [
+        "将需氧速率换算到与供氧上限相同的工作体积、时间和氧量单位。",
+        "用该批次实际菌量和溶氧记录核对缺口，记录测量不确定度后再作比较。"
+      ],
+      "en": [
+        "Convert demand to the same volume, time and oxygen units as transfer capacity.",
+        "Check the gap against actual biomass and dissolved-oxygen records and report uncertainty before ranking candidates."
+      ]
+    },
+    "calculationLatex": "H_{\\mathrm{O_2}}=(50-60)\\,\\mathrm{mmol\\,O_2/(L\\,h)}"
+  },
+  {
+    "chapter": 10,
+    "titleZh": "区室化与无细胞代谢工程",
+    "skill": {
+      "zh": "比较局部富集后整批活性的变化",
+      "en": "Compare whole-batch activity after local enrichment"
+    },
+    "relation": {
+      "zh": "整批速率比 = 两相总活性 ÷ 均相对照总活性",
+      "en": "Whole-batch rate ratio = combined activity of the two phases ÷ activity of the uniform control"
+    },
+    "boundary": {
+      "zh": "先按各相体积汇总活性，再与等总酶量的均相对照比较。",
+      "en": "Aggregate activity across both phase volumes before comparing it with a uniform control containing the same total enzyme."
+    },
+    "latex": "R_v=\\frac{v_{\\rm two\\ phases}}{v_{\\rm uniform}}",
+    "industrial": {
+      "zh": "局部酶富集可能伴随活性损失。用整批速率作比较，才能判断分相以后同样的酶投入是否交付了更多产物。",
+      "en": "Local enrichment can coincide with activity loss. Whole-batch rate tests whether the same enzyme investment delivers more product after phase separation."
+    },
+    "rules": {
+      "zh": [
+        "将各相的体积速率乘以相体积，再相加得到整批速率。",
+        "用同一反应时段与总酶量的均相对照核算，注明实际产品测定方法。"
+      ],
+      "en": [
+        "Multiply each phase’s volumetric rate by its volume, then sum the contributions.",
+        "Use a uniform control with matched total enzyme and duration, and record the product assay used."
+      ]
+    },
+    "calculationLatex": "R_v=\\frac{1.90}{2.90}"
+  },
+  {
+    "chapter": 11,
+    "titleZh": "从通路图到数学模型",
+    "skill": {
+      "zh": "检查一个通量解能否满足中间体守恒",
+      "en": "Check whether a flux pattern balances an intermediate"
+    },
+    "relation": {
+      "zh": "稳态残差 = 中间体的总生成速率 − 总消耗速率",
+      "en": "Steady-state residual = total rate of intermediate formation − total rate of consumption"
+    },
+    "boundary": {
+      "zh": "按化学计量换算成同一中间体、同一单位。稳态要求每个内部中间体的残差均为零。",
+      "en": "Apply stoichiometric coefficients on a common unit basis. At steady state, every internal intermediate must have zero residual."
+    },
+    "latex": "e_i=\\sum_j S_{ij}v_j",
+    "industrial": {
+      "zh": "内部物料持续出现非零残差时，应回查支路记录或库存变化。即便总投入产出相等，单个节点仍可能失衡。",
+      "en": "A persistent internal residual warrants checking branch records and inventory changes. Overall input and output can agree while an internal node fails to balance."
+    },
+    "rules": {
+      "zh": [
+        "按同一方向、单位和化学计量计算每个节点的净生成。",
+        "用同期库存变化及测量精度检查残差；稳态模型中另记求解数值容差。"
+      ],
+      "en": [
+        "Use consistent directions, units and stoichiometry to compute net formation at each node.",
+        "Compare the residual with inventory changes and measurement precision, documenting solver tolerance for the steady-state model."
+      ]
+    },
+    "calculationLatex": "e_B=7-8"
+  },
+  {
+    "chapter": 12,
+    "titleZh": "通量平衡分析与基因组尺度模型",
+    "skill": {
+      "zh": "将最低生长要求写成模型约束",
+      "en": "Translate a minimum growth requirement into a model constraint"
+    },
+    "relation": {
+      "zh": "最低生物量通量 = 基线最大生物量通量 × 要保留的比例",
+      "en": "Minimum biomass flux = maximum baseline biomass flux × retained fraction"
+    },
+    "boundary": {
+      "zh": "先在同一组交换边界下求生物量最大值，再限制生物量并考察其他可行通量。",
+      "en": "Find the biomass maximum under the same exchange bounds, then impose the minimum and examine other feasible fluxes."
+    },
+    "latex": "v_{\\rm biomass}^{\\min}=f\\,v_{\\rm biomass}^{\\max}",
+    "industrial": {
+      "zh": "为生长保留一定份额会收紧可用于生产的模型空间。最低生长值是一项分析假设，影响对产品通量范围的判断。",
+      "en": "A growth floor restricts the model space available for production. It is an analysis assumption that affects the resulting product-flux range."
+    },
+    "rules": {
+      "zh": [
+        "在记录好的交换边界下先求可行的生物量最大值，再记录保留比例。",
+        "施加下限后重新检查可行性及产品通量范围，再与实际批次读数比较。"
+      ],
+      "en": [
+        "Compute the feasible biomass maximum under recorded exchange bounds and document the retained fraction.",
+        "Recheck feasibility and the product-flux range after imposing the floor, then compare with batch observations."
+      ]
+    },
+    "calculationLatex": "v_{\\rm biomass}^{\\min}=7\\times0.95"
+  },
+  {
+    "chapter": 13,
+    "titleZh": "多组学与条件特异性代谢模型",
+    "skill": {
+      "zh": "把反应通量折算为单位酶量的净速率",
+      "en": "Express net reaction flux per measured amount of enzyme"
+    },
+    "relation": {
+      "zh": "表观单位酶量净速率 = 净反应通量 ÷ 测得的总酶量",
+      "en": "Apparent net rate per enzyme = net reaction flux ÷ measured total enzyme amount"
+    },
+    "boundary": {
+      "zh": "通量和酶量须来自同一条件与干重基准，先统一摩尔单位；结果受活性酶比例与反应条件影响。",
+      "en": "Match condition and dry-weight basis and convert both readings to common molar units. Active enzyme fraction and reaction conditions affect the result."
+    },
+    "latex": "a_{\\rm app}=\\frac{v_{\\rm net}}{E_{\\rm total}}",
+    "industrial": {
+      "zh": "按总酶量折算的净速率能提示两批样品的单位酶产出差异，但也受活性比例和底物条件影响。",
+      "en": "Net rate per measured enzyme highlights differences in output per enzyme amount between samples. The active fraction and substrate conditions affect the comparison."
+    },
+    "rules": {
+      "zh": [
+        "匹配取样时刻与干重基准，统一毫摩尔和微摩尔后再相除。",
+        "将差异与独立活性或底物记录对照，并保留原通量和酶量。"
+      ],
+      "en": [
+        "Match sampling time and dry-weight basis, then reconcile mmol and µmol before division.",
+        "Check the difference against independent activity or substrate records and retain the original flux and enzyme measurements."
+      ]
+    },
+    "calculationLatex": "a_{\\rm app}=\\frac{1000}{0.04}\\,\\mathrm h^{-1}"
+  },
+  {
+    "chapter": 14,
+    "titleZh": "人工智能与代谢工程",
+    "skill": {
+      "zh": "把预测均值和不确定度放在一起排序",
+      "en": "Rank predictions while accounting for uncertainty"
+    },
+    "relation": {
+      "zh": "教学保守评分 = 预测均值 − 预先约定的不确定度扣分",
+      "en": "Conservative teaching score = predicted mean − prespecified uncertainty penalty"
+    },
+    "boundary": {
+      "zh": "候选共享评分规则与单位。此分数用于安排验证顺序；置信下界需要额外的统计假设。",
+      "en": "Use the same rule and units for all candidates. This score orders validation work. A confidence bound needs additional statistical assumptions."
+    },
+    "latex": "s_{\\rm conservative}=\\hat y-\\lambda u",
+    "industrial": {
+      "zh": "验证资源有限时，扣除不确定度可改变候选的送检顺序；得分的作用是安排验证优先级。",
+      "en": "With limited validation capacity, an uncertainty penalty can change which candidate is measured first. The score sets testing priority."
+    },
+    "rules": {
+      "zh": [
+        "在查看排名前固定惩罚权重、输出尺度与不确定度定义。",
+        "并列时记录另一个排序依据，并用独立测量回查入选候选的实际表现。"
+      ],
+      "en": [
+        "Fix the penalty weight, output scale and meaning of uncertainty before reviewing the ranking.",
+        "For ties, document another ranking criterion and verify shortlisted candidates with independent measurements."
+      ]
+    },
+    "calculationLatex": "s_{\\rm conservative}=1.50-0.50"
+  },
+  {
+    "chapter": 15,
+    "titleZh": "AI 智能体、生物铸造厂与自主 DBTL",
+    "skill": {
+      "zh": "估算一轮实验能产生多少条有效记录",
+      "en": "Estimate usable records from one experimental round"
+    },
+    "relation": {
+      "zh": "期望有效记录数 = 预计送检数 × 送检后的条件有效率",
+      "en": "Expected usable records = expected number assayed × conditional valid fraction"
+    },
+    "boundary": {
+      "zh": "有效率的分母是实际送检的样品。期望值可带小数，交接时须另记实际计数。",
+      "en": "The valid fraction is conditional on entering the assay. An expectation may be fractional. Record the actual count separately at handover."
+    },
+    "latex": "\\mathrm E[N_{\\rm valid}]=\\mathrm E[N_{\\rm assayed}]\\,p_{\\rm valid\\mid assayed}",
+    "industrial": {
+      "zh": "计划检测数经过各环节损耗后，能交给分析人员的有效记录往往更少。期望值适合做容量预算。",
+      "en": "Losses across a run can leave fewer valid records for analysis than planned assays. The expectation supports capacity planning."
+    },
+    "rules": {
+      "zh": [
+        "按同一轮次衔接送检和质控日志，以已送检样本作为条件有效率的分母。",
+        "交班时将预测值与实际整数计数并列，标明损失发生的步骤。"
+      ],
+      "en": [
+        "Link assay and quality-control logs by run, using assayed samples as the denominator of the conditional valid fraction.",
+        "At handover show the forecast beside observed integer counts and identify where losses occurred."
+      ]
+    },
+    "calculationLatex": "\\mathrm E[N_{\\rm valid}]=82.08\\times0.90"
+  },
+  {
+    "chapter": 16,
+    "titleZh": "细胞工厂挑战设计与产业转化",
+    "skill": {
+      "zh": "将末段回收率换算成可交付的目标物质量",
+      "en": "Convert final-stage recovery into deliverable target mass"
+    },
+    "relation": {
+      "zh": "末段出口目标物质量 = 进入该步的目标物质量 × 该步目标物回收率",
+      "en": "Target mass leaving the final step = target mass entering the step × step recovery"
+    },
+    "boundary": {
+      "zh": "先分清目标物和整份物流的质量；可交付性还须满足纯度等产品规格。",
+      "en": "Distinguish target mass from total stream mass and check product specifications such as purity before release."
+    },
+    "latex": "m_{P,\\rm out}=m_{P,\\rm in}\\,r_{\\rm step}",
+    "industrial": {
+      "zh": "末段回收率决定进入精制步骤的目标物有多少到达出口。满足纯度规格后，这个出口量才可计入合格交付。",
+      "en": "Final-stage recovery converts incoming target inventory into outlet mass. Count it toward delivery after checking the product specification."
+    },
+    "rules": {
+      "zh": [
+        "用同一分析口径核对进出口的目标物质量，分清湿物流质量与目标物质量。",
+        "将质量损失与该步的废流或滞留记录对照，另行记录纯度与合格批量。"
+      ],
+      "en": [
+        "Use the same assay basis at inlet and outlet and distinguish wet stream mass from target mass.",
+        "Compare mass losses with side streams or hold-up, and record purity and in-spec lot mass separately."
+      ]
+    },
+    "calculationLatex": "m_{P,\\rm out}=34.2\\,\\mathrm{kg}\\times0.92"
+  }
+]

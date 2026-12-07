@@ -1,0 +1,329 @@
+{
+  "groups": [
+    {
+      "id": "conservation",
+      "level": "core",
+      "title": {
+        "zh": "逐池守恒与可辨识性",
+        "en": "Pool balances and identifiability"
+      },
+      "entries": [
+        {
+          "id": "pool-balance",
+          "label": {
+            "zh": "稳态近似和通量边界",
+            "en": "Steady-state approximation and flux bounds"
+          },
+          "refs": [
+            1,
+            2
+          ],
+          "section": "The Pseudo-Steady-State Assumption Why S⋅v=0 Holds Inside Living Cells",
+          "use": {
+            "zh": "判断是否可以把内部池的积累项在观察窗口内近似为零。",
+            "en": "Decide whether internal pool accumulation can be neglected over the observation window."
+          },
+          "variables": {
+            "zh": "池浓度、稀释和通量须换到一致的菌体与时间基准。",
+            "en": "Put pool concentration, dilution and flux on compatible biomass and time bases."
+          },
+          "condition": {
+            "zh": "内部池变化与生长稀释相对反应周转足够小；交换上下界有依据。",
+            "en": "Internal changes and growth dilution are small relative to turnover. Exchange bounds need supporting data."
+          },
+          "industrial": {
+            "zh": "批次仍在生长时，有些内部池也可能近似稳态；外部产品仍可持续累积。",
+            "en": "Some internal pools may be nearly steady during growth while external product continues to accumulate."
+          },
+          "rules": {
+            "zh": [
+              "用池量时间序列检验所选时段。",
+              "标出每条边界来自实测、反应方向还是教学假设。"
+            ],
+            "en": [
+              "Use pool time courses to check the chosen interval.",
+              "Mark whether each bound comes from measurement, directionality or a teaching assumption."
+            ]
+          }
+        },
+        {
+          "id": "residual",
+          "label": {
+            "zh": "逐个中间体查残差",
+            "en": "Check each intermediate for a residual"
+          },
+          "refs": [],
+          "section": "A fully balanced linear algebra example and a deliberately wrong answer",
+          "use": {
+            "zh": "找出外部收支闭合时仍无法守恒的内部节点。",
+            "en": "Locate unbalanced internal nodes even when external flows close."
+          },
+          "variables": {
+            "zh": "六条通量均用同一碳当量通量单位，三行分别代表 A、B、C。",
+            "en": "All six fluxes use common carbon-equivalent flux units. Rows correspond to A, B and C."
+          },
+          "condition": {
+            "zh": "每个通量须按原图的方向和顺序排列。",
+            "en": "Fluxes must follow the direction and order of the source network."
+          },
+          "industrial": {
+            "zh": "一份看似平衡的出货记录可能允许多个内部分流，甚至掩盖内部记账错误。",
+            "en": "An apparently balanced delivery ledger can admit several internal splits or conceal an internal bookkeeping error."
+          },
+          "rules": {
+            "zh": [
+              "先对每一行列出进入与离开该池的项。",
+              "保留残差的正负号，核对反应方向与该时刻是否存在积累。"
+            ],
+            "en": [
+              "List incoming and outgoing terms for each pool.",
+              "Keep the residual sign and review directionality and possible accumulation at that time."
+            ]
+          },
+          "inline": [
+            105,
+            106,
+            107
+          ]
+        },
+        {
+          "id": "degrees",
+          "label": {
+            "zh": "自由度与可行分配",
+            "en": "Degrees of freedom and feasible allocations"
+          },
+          "refs": [
+            3,
+            4
+          ],
+          "section": "Mathematical Derivation 11.1 Exact Linear-Algebraic Derivation of the Right Null Space N(S), Left Null Space NST, and Conserved Moiety Pools",
+          "use": {
+            "zh": "数出仅靠守恒还剩多少独立分流方向。",
+            "en": "Count the independent flux directions left by conservation alone."
+          },
+          "variables": {
+            "zh": "矩阵秩与自由度为整数，基向量的线性组合恢复通量尺度。",
+            "en": "Rank and nullity are counts. Coefficients of the basis recover the flux scale."
+          },
+          "condition": {
+            "zh": "无约束零空间维度由秩决定；方向与容量还须另外检查。",
+            "en": "Rank determines unconstrained nullity. Direction and capacity still require checks."
+          },
+          "industrial": {
+            "zh": "两个满足守恒的方案可以给出同一产品量，却依赖不同支路。",
+            "en": "Two balanced schemes can give the same product output through different branches."
+          },
+          "rules": {
+            "zh": [
+              "记录内部行数、反应列数和实际秩。",
+              "对每个候选分配核对上下界，再找能区分它们的读数。"
+            ],
+            "en": [
+              "Record internal rows, reaction columns and actual rank.",
+              "Check bounds on each candidate and look for a measurement that separates the alternatives."
+            ]
+          }
+        },
+        {
+          "id": "observed",
+          "label": {
+            "zh": "用独立观测约束未知通量",
+            "en": "Constrain unknown fluxes with independent observations"
+          },
+          "refs": [
+            6
+          ],
+          "section": "Mathematical Derivation 11.1 Exact Linear-Algebraic Derivation of the Right Null Space N(S), Left Null Space NST, and Conserved Moiety Pools",
+          "use": {
+            "zh": "检查已测通量是否足以确定其余反应。",
+            "en": "Check whether measured fluxes can determine the remaining reactions."
+          },
+          "variables": {
+            "zh": "已测与未知通量采用相同顺序与单位。",
+            "en": "Measured and unknown fluxes use consistent order and units."
+          },
+          "condition": {
+            "zh": "原显示逆矩阵写法要求未知反应子矩阵满列秩；有噪声时检验残差。",
+            "en": "The displayed ordinary inverse requires full column rank of the unknown block. Check residuals with noisy data."
+          },
+          "industrial": {
+            "zh": "重复测同一种出口可以提高精度，但往往不能消除另一个支路的歧义。",
+            "en": "Repeating an outlet measurement may improve precision without resolving a branch ambiguity."
+          },
+          "rules": {
+            "zh": [
+              "把观测按反应映射后检查独立性。",
+              "如果未知数仍不唯一，报告允许范围或可区分的组合。"
+            ],
+            "en": [
+              "Map observations to reactions and check independence.",
+              "If unknowns are not uniquely determined, report ranges or identifiable combinations."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "audit",
+      "level": "extension",
+      "title": {
+        "zh": "矩阵审计与热力学边界",
+        "en": "Matrix audits and thermodynamic limits"
+      },
+      "entries": [
+        {
+          "id": "invariants",
+          "label": {
+            "zh": "封闭边界中的守恒量",
+            "en": "Conserved amounts in a closed boundary"
+          },
+          "refs": [
+            5
+          ],
+          "section": "Mathematical Derivation 11.1 Exact Linear-Algebraic Derivation of the Right Null Space N(S), Left Null Space NST, and Conserved Moiety Pools",
+          "use": {
+            "zh": "区分总量守恒与按生物量归一化后的浓度变化。",
+            "en": "Distinguish conservation of amount from changes after biomass normalization."
+          },
+          "variables": {
+            "zh": "总量与归一化浓度分表记录，生长率按时间倒数计。",
+            "en": "Track amounts and normalized concentrations separately. Growth rate has inverse-time units."
+          },
+          "condition": {
+            "zh": "左零空间关系以所声明的封闭反应边界为准。",
+            "en": "The left-null relation applies to the specified closed reaction boundary."
+          },
+          "industrial": {
+            "zh": "稳定的总量在增长的菌体中分摊，可以出现按菌体计的下降。",
+            "en": "A fixed total amount distributed over growing biomass can decline on a per-biomass basis."
+          },
+          "rules": {
+            "zh": [
+              "先核查物料能否进出所画的边界。",
+              "用实测菌量将按菌体计的结果还原到总量核查。"
+            ],
+            "en": [
+              "Check whether the material can cross the declared boundary.",
+              "Use measured biomass to convert normalized observations back to amounts."
+            ]
+          }
+        },
+        {
+          "id": "projection",
+          "label": {
+            "zh": "奇异值分解、零空间与投影",
+            "en": "Singular values, null spaces and projection"
+          },
+          "refs": [
+            7,
+            8,
+            9
+          ],
+          "section": "Derivation 11.C Singular Value Decomposition (SVD) of the Stoichiometric Matrix S=U⋅Σ⋅VT and Systemic Modes",
+          "use": {
+            "zh": "区分稳态通量自由度、守恒的物料组合及到零空间的投影。",
+            "en": "Separate steady-state flux freedom, conserved material combinations and projection onto the null space."
+          },
+          "variables": {
+            "zh": "秩由奇异值与声明的数值容差确定；通量列使用一致尺度。",
+            "en": "Singular values and a stated numerical tolerance determine rank. Use consistent flux scaling."
+          },
+          "condition": {
+            "zh": "这里的直交投影采用指定坐标尺度与欧氏距离。",
+            "en": "This orthogonal projection uses the stated coordinate scaling and Euclidean metric."
+          },
+          "industrial": {
+            "zh": "将测量投影为零残差只完成了守恒检查，仍可能超出物理方向或容量。",
+            "en": "Projecting measurements to zero residual enforces conservation while leaving possible direction or capacity violations."
+          },
+          "rules": {
+            "zh": [
+              "保留原测量及投影改变量。",
+              "检查改变量相对测量误差的大小，再独立核对上下界。"
+            ],
+            "en": [
+              "Retain original values and projection adjustments.",
+              "Compare adjustments with measurement errors and check bounds separately."
+            ]
+          }
+        },
+        {
+          "id": "feasibility",
+          "label": {
+            "zh": "不可行证据与循环自由能",
+            "en": "Infeasibility certificates and cycle free energy"
+          },
+          "refs": [
+            10,
+            11
+          ],
+          "section": "Mathematical Derivation 11.D Farkas' Lemma, Thermodynamic Loop Law (loopless-FBA), and Irreversible Infeasibility Proofs",
+          "use": {
+            "zh": "分别检查线性收支是否存在非负解，以及内部循环是否符合热力学。",
+            "en": "Check nonnegative linear feasibility and thermodynamic consistency of internal cycles separately."
+          },
+          "variables": {
+            "zh": "代数证据使用模型尺度，自由能采用一致摩尔基准。",
+            "en": "Algebraic certificates use model scaling. Reaction free energies use a common molar basis."
+          },
+          "condition": {
+            "zh": "证据向量须对应给定矩阵、右端项和符号约定。",
+            "en": "The certificate must match the matrix, right-hand side and stated signs."
+          },
+          "industrial": {
+            "zh": "无法拟合某批边界时，证据可帮助回查冲突假设，而单纯零残差不足以排除不合理循环。",
+            "en": "A certificate can help trace incompatible batch assumptions. Zero residual alone leaves implausible cycles possible."
+          },
+          "rules": {
+            "zh": [
+              "先保存出现冲突时的边界和测量来源。",
+              "把守恒检验与有效反应方向、自由能符号检验分别记录。"
+            ],
+            "en": [
+              "Save the bounds and measurements associated with the conflict.",
+              "Record conservation checks separately from active reaction directions and free-energy signs."
+            ]
+          }
+        },
+        {
+          "id": "elementary",
+          "label": {
+            "zh": "非负通量锥与最小支撑",
+            "en": "Nonnegative flux cone and minimal support"
+          },
+          "refs": [
+            12,
+            13
+          ],
+          "section": "Mathematical Derivation 11.E Reversible-Reaction Splitting and the Support-Rank Test for an Extreme Ray",
+          "use": {
+            "zh": "检验给定活动反应集合能否构成一个不可再约简的稳态模式。",
+            "en": "Test whether an active reaction set can form a support-minimal steady-state mode."
+          },
+          "variables": {
+            "zh": "通量向量有统一单位，支撑维数与秩无量纲。",
+            "en": "Use a common flux basis. Support dimension and rank are dimensionless."
+          },
+          "condition": {
+            "zh": "可逆步已拆为两个单向步，候选通量满足非负和稳态条件。",
+            "en": "Reversible steps are split into one-way reactions and candidate fluxes are nonnegative and balanced."
+          },
+          "industrial": {
+            "zh": "一个最小模式给出网络允许的可能路线；实际批次可能组合多种模式。",
+            "en": "A minimal mode describes a possible network route. A batch may combine several modes."
+          },
+          "rules": {
+            "zh": [
+              "记录拆分反应与原反应的映射，检查同一步的正反向对消。",
+              "对候选支撑核对秩条件，再与过程测量比较。"
+            ],
+            "en": [
+              "Record the split-to-original mapping and check cancellation between paired forward and reverse steps.",
+              "Check the rank condition on candidate support and compare it with process measurements."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

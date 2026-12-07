@@ -1,0 +1,922 @@
+[
+  {
+    "week": 1,
+    "chapter": 1,
+    "thread": {
+      "zh": "先画发酵罐的边界，再用进出罐的数据判断细胞把糖变成了什么。",
+      "en": "Draw the fermenter boundary, then use its inputs and outputs to account for the sugar."
+    },
+    "concepts": [
+      {
+        "term": {
+          "zh": "细胞工厂的三个环节",
+          "en": "Catalysis, transport and regulation"
+        },
+        "body": {
+          "zh": "酶负责转化，膜运输决定物质能否进出细胞，调控决定相关反应何时活跃。解释胞外产品偏低时，三个环节都可能限制结果。",
+          "en": "Enzymes transform molecules, membranes govern exchange, and regulation changes which reactions are active. All three can limit product accumulation outside the cell."
+        },
+        "sourceChapter": 1,
+        "section": "1.1.3"
+      },
+      {
+        "term": {
+          "zh": "从零件到系统",
+          "en": "From parts to systems"
+        },
+        "body": {
+          "zh": "一个启动子可作为零件，多个零件承担一个装置的功能。装置放进细胞后会共享细胞的资源，因此还要在整批培养中检验系统表现。",
+          "en": "A promoter can serve as a part, and several parts together can serve a device function. Devices share cellular resources in their host, so system performance must also be tested in a culture."
+        },
+        "sourceChapter": 1,
+        "section": "1.2.3"
+      },
+      {
+        "term": {
+          "zh": "从可测物流画黑箱",
+          "en": "Define the black box from measurable streams"
+        },
+        "body": {
+          "zh": "把细胞圈进边界，列出摄取的底物、消耗的氧、形成的菌体和排出的产物。进出量相同的两种内部通路，在这张图上可以长得一样。",
+          "en": "Draw a boundary around the cells and record substrate uptake, oxygen use, biomass formation and released products. Different internal pathways can have the same external balance."
+        },
+        "sourceChapter": 2,
+        "section": "2.4.1"
+      },
+      {
+        "term": {
+          "zh": "用碳收支查漏项",
+          "en": "Find missing carbon"
+        },
+        "body": {
+          "zh": "把糖、菌体、产品、副产物和排气中的 CO₂ 换算成碳的量再相加。若输出碳偏少，要先查漏测物流和测量误差。",
+          "en": "Convert sugar, biomass, product, by-products and exhaust CO₂ to amounts of carbon before adding them. A shortfall calls for checking unmeasured streams and measurement error."
+        },
+        "sourceChapter": 2,
+        "section": "2.4.2"
+      },
+      {
+        "term": {
+          "zh": "不同分母回答不同问题",
+          "en": "What each denominator tells you"
+        },
+        "body": {
+          "zh": "得率看每单位已消耗底物形成多少产品。按反应液体积算速率衡量罐的产出，按菌体干重算比速率衡量单位菌体的表现。",
+          "en": "Yield relates product formed to substrate consumed. Rate per broth volume describes reactor output, while specific rate relates output to dry cell mass."
+        },
+        "sourceChapter": 2,
+        "section": "2.3.3"
+      }
+    ],
+    "check": {
+      "zh": "两个批次收获时产品浓度相同。要比较每克糖换来的产品和每小时的产出，还要查哪几列批记录？",
+      "en": "Two batches finish at the same product concentration. Which batch records would let you compare product per gram of sugar and output per hour?"
+    }
+  },
+  {
+    "week": 1,
+    "chapter": 2,
+    "thread": {
+      "zh": "沿一份糖的三个用途追踪碳骨架、能量和还原力。",
+      "en": "Follow sugar through three roles as a source of carbon skeletons, energy and reducing power."
+    },
+    "concepts": [
+      {
+        "term": {
+          "zh": "跨膜运输有代价",
+          "en": "Transport can consume energy"
+        },
+        "body": {
+          "zh": "简单扩散顺梯度进行。某些主动运输利用离子梯度或 ATP 驱动摄取，即使胞外还有糖，供能状况也会影响摄取。",
+          "en": "Simple diffusion follows a gradient. Some active uptake systems draw on ion gradients or ATP, so energy supply can affect uptake even when sugar remains outside."
+        },
+        "sourceChapter": 2,
+        "section": "2.2.1"
+      },
+      {
+        "term": {
+          "zh": "中心碳代谢的分工",
+          "en": "The jobs of central carbon metabolism"
+        },
+        "body": {
+          "zh": "糖酵解把糖转为丙酮酸并产生 ATP。磷酸戊糖途径的氧化支路提供 NADPH。TCA 循环中间体可供合成，持续抽取时需要回补。",
+          "en": "Glycolysis converts sugar to pyruvate and generates ATP. The oxidative pentose phosphate pathway supplies NADPH. TCA intermediates drawn off for synthesis need replenishment."
+        },
+        "sourceChapter": 2,
+        "section": "2.2.2"
+      },
+      {
+        "term": {
+          "zh": "前体也供给生长",
+          "en": "Growth draws on the same precursors"
+        },
+        "body": {
+          "zh": "中心代谢提供的前体先形成氨基酸等构造单元，再聚合成细胞大分子。计算可用于产品的前体时，应分出一部分给新生菌体。",
+          "en": "Central metabolites supply building blocks such as amino acids, which are polymerized into cell material. New biomass therefore draws on the same precursor supply as production."
+        },
+        "sourceChapter": 2,
+        "section": "2.2.3"
+      },
+      {
+        "term": {
+          "zh": "ATP 与两类还原力",
+          "en": "ATP and the two redox currencies"
+        },
+        "body": {
+          "zh": "ATP 耦联需要能量的过程。NADH 和 NADPH 都传递电子，许多酶对两者有选择性，因此核对账本时要分别列出。",
+          "en": "ATP couples energy supply to cellular work. NADH and NADPH both carry electrons, but many enzymes prefer one over the other, so each needs a separate balance."
+        },
+        "sourceChapter": 2,
+        "section": "2.2.4"
+      }
+    ],
+    "check": {
+      "zh": "如果产品要用 NADPH 且要抽走 TCA 中间体，路线图上应分别在哪儿标出还原力来源和碳骨架回补？",
+      "en": "A product requires NADPH and draws a TCA intermediate. Where would you mark the source of reducing power and the replenishment of the carbon skeleton?"
+    }
+  },
+  {
+    "week": 2,
+    "chapter": 3,
+    "thread": {
+      "zh": "高丝氨酸的两种得率使用不同的分母。中文教材解释了为什么改变酶的空间组织也会影响中间体的去向。",
+      "en": "The two homoserine yields use different denominators. The Chinese reading explains how the arrangement of the same pathway enzymes can change where intermediates go."
+    },
+    "concepts": [
+      {
+        "term": {
+          "zh": "装配记录说明了什么",
+          "en": "What an assembly record establishes"
+        },
+        "body": {
+          "zh": "途径的 DNA 片段可以按设计组合。装配记录支持元件组成的判断，产物流向仍要靠各步表达和代谢读数来确定。",
+          "en": "Pathway DNA segments can be assembled into a specified arrangement. A construct record establishes the parts present. Expression and metabolic measurements establish their consequences."
+        },
+        "sourceChapter": 9,
+        "section": "9.3.1"
+      },
+      {
+        "term": {
+          "zh": "上下游酶的配比",
+          "en": "Relative amounts of successive enzymes"
+        },
+        "body": {
+          "zh": "支架可同时容纳相邻步骤的酶。上下游酶的相对数量会影响中间体能否及时被下一步接收，酶总量相同也可能产生不同结果。",
+          "en": "A scaffold can recruit enzymes for successive steps. Their relative amounts affect whether the next step can accept the intermediate, even at the same total enzyme amount."
+        },
+        "sourceChapter": 9,
+        "section": "9.3.4"
+      },
+      {
+        "term": {
+          "zh": "中间体的岔路",
+          "en": "Alternative fates of an intermediate"
+        },
+        "body": {
+          "zh": "游离中间体可能扩散、降解、排出，或进入宿主原有反应。邻近的下一步酶有机会先利用它，因此比较路线时也要观察中间体与副产物。",
+          "en": "A free intermediate can diffuse away, degrade, leave the cell or enter a competing host reaction. A nearby downstream enzyme may capture it earlier, making side products and intermediates informative route measurements."
+        },
+        "sourceChapter": 9,
+        "section": "9.4.2"
+      }
+    ],
+    "check": {
+      "zh": "两条路线都表达同样的酶，一条的胞外产物更多。除了重算得率，你会比较哪条中间体去向来判断原因？",
+      "en": "Two routes express the same enzymes, yet one releases more product. Besides recalculating the yield, which fate of an intermediate would you check?"
+    }
+  },
+  {
+    "week": 2,
+    "chapter": 4,
+    "thread": {
+      "zh": "从一个表达变化追到可测表型，需要依次观察转录、翻译和途径输出。",
+      "en": "Trace an expression change to a measurable phenotype, with a readout for transcription, translation and pathway output."
+    },
+    "concepts": [
+      {
+        "term": {
+          "zh": "启动子与调控蛋白",
+          "en": "Promoters and regulators"
+        },
+        "body": {
+          "zh": "激活或阻遏蛋白会改变转录起始。相同启动子在不同信号环境下可以给出不同转录水平，解释表达比较时要对齐培养条件。",
+          "en": "Activators and repressors influence transcription initiation. The same promoter can yield different transcript levels in different signal environments, so comparisons need matched conditions."
+        },
+        "sourceChapter": 10,
+        "section": "10.2.1"
+      },
+      {
+        "term": {
+          "zh": "翻译与蛋白周转",
+          "en": "Translation and protein turnover"
+        },
+        "body": {
+          "zh": "细菌核糖体结合位点影响翻译起始，细胞内蛋白还会降解。即便 mRNA 读数接近，酶量也可能不同。",
+          "en": "Ribosome binding affects bacterial translation initiation, and cellular proteins also turn over. Similar mRNA levels can therefore coexist with different enzyme amounts."
+        },
+        "sourceChapter": 10,
+        "section": "10.2.2"
+      },
+      {
+        "term": {
+          "zh": "多步表达的匹配",
+          "en": "Matching expression across a pathway"
+        },
+        "body": {
+          "zh": "多步通路的相邻酶可以有不同的表达强度。若上游供给超过下游处理能力，中间体可能累积。比较产品和中间体有助于解释最合适的表达组合。",
+          "en": "Successive enzymes can have different expression levels. When upstream supply exceeds downstream capacity, an intermediate can accumulate. Measuring both product and intermediate helps interpret expression combinations."
+        },
+        "sourceChapter": 10,
+        "section": "10.3.1"
+      },
+      {
+        "term": {
+          "zh": "把身份连到表型",
+          "en": "Link design identity to phenotype"
+        },
+        "body": {
+          "zh": "可追踪设计把每种改变与可识别的身份相连。每张表达或产物比较图都应能追溯到对应的候选，才能区分不同设计的表现。",
+          "en": "A traceable design links each change to an identifiable candidate. Each expression or product measurement must retain that identity to compare performance across designs."
+        },
+        "sourceChapter": 9,
+        "section": "9.2.2"
+      }
+    ],
+    "check": {
+      "zh": "两批样品的 mRNA 一样多，一批的产物却更少。还能在哪两个层面提出可区分的解释？",
+      "en": "Two samples have similar mRNA abundance but one produces less product. At which two other levels could you test competing explanations?"
+    }
+  },
+  {
+    "week": 3,
+    "chapter": 5,
+    "thread": {
+      "zh": "在固定工况下分清池量和流量，再问哪一步的微小改变真正牵动了全路通量。",
+      "en": "At a stated operating point, distinguish pool size from throughput and ask which small changes affect the whole pathway."
+    },
+    "concepts": [
+      {
+        "term": {
+          "zh": "稳态允许持续流动",
+          "en": "A steady pool can carry flux"
+        },
+        "body": {
+          "zh": "在选定时间窗内，一个内部代谢物的生成与消耗相抵，池量就可保持稳定。两边的速率都可以很高。",
+          "en": "An internal pool stays approximately constant when its formation and consumption balance over the interval. Both rates may be high."
+        },
+        "sourceChapter": 3,
+        "section": "3.1.1"
+      },
+      {
+        "term": {
+          "zh": "通量控制由多步分担",
+          "en": "Flux control can be shared"
+        },
+        "body": {
+          "zh": "在同一稳态附近，比较酶活小幅变化引起的全路通量相对变化，可以看出控制分担在哪些步骤。换到另一个工况，分担情况可能改变。",
+          "en": "Near the same steady state, small changes in enzyme activity can produce different fractional changes in pathway flux. This reveals how control is shared at that operating point."
+        },
+        "sourceChapter": 3,
+        "section": "3.3.1"
+      },
+      {
+        "term": {
+          "zh": "池量和出口响应可分离",
+          "en": "Pools and outlet flux can respond differently"
+        },
+        "body": {
+          "zh": "某一步酶活改变后，中间体浓度可能大变，而产品形成速率只小幅变化。应分别记录浓度响应和通量响应，判断依据才明确。",
+          "en": "Changing one enzyme can strongly alter an intermediate concentration with only a modest change in product formation rate. Record the concentration and flux responses separately."
+        },
+        "sourceChapter": 3,
+        "section": "3.3.2"
+      }
+    ],
+    "check": {
+      "zh": "中间体升高而出口通量几乎不动。你能分别为这两条观察提出解释，并指出怎样比较两次小扰动吗？",
+      "en": "An intermediate rises while outlet flux barely changes. How would you account for both observations and compare two small perturbations?"
+    }
+  },
+  {
+    "week": 3,
+    "chapter": 6,
+    "thread": {
+      "zh": "把资源账本接到取样记录上。一次测到的池量、资源周转和酶的催化能力回答三个不同的问题。",
+      "en": "Connect the resource balance to the sample log. Pool size, turnover and catalytic capacity answer different questions."
+    },
+    "concepts": [
+      {
+        "term": {
+          "zh": "持续负荷需要持续再生",
+          "en": "Sustained demand requires regeneration"
+        },
+        "body": {
+          "zh": "把辅因子当作胞内池，按反应方向标清生成和消耗项。若还原型的消耗持续快于再生，初始存量只能暂时维持产出。",
+          "en": "Treat a cofactor as an internal pool and identify its sources and sinks by reaction direction. If reduced cofactor is consumed faster than it is regenerated, its initial stock supports output only temporarily."
+        },
+        "sourceChapter": 3,
+        "section": "3.1.1"
+      },
+      {
+        "term": {
+          "zh": "采样时刻影响池量",
+          "en": "Sampling time affects pool measurements"
+        },
+        "body": {
+          "zh": "细胞取出后，代谢反应仍可能改变池量。比较两个工况时，要核对取样阶段、从取样到代谢停止的时间及是否混入胞外物质。",
+          "en": "Metabolic pools may change after collection. Compare sampling stage, the delay until metabolism stopped and possible extracellular carryover before interpreting a difference."
+        },
+        "sourceChapter": 8,
+        "section": "8.2.2"
+      },
+      {
+        "term": {
+          "zh": "酶量与酶功能的读数",
+          "en": "Abundance and function need different readouts"
+        },
+        "body": {
+          "zh": "定量蛋白质组学可给出酶量变化。要判断该酶能否利用当时的辅因子供给，还需要功能读数，例如相同底物条件下的反应速率。",
+          "en": "Quantitative proteomics can show a change in enzyme amount. A functional readout, such as reaction rate under comparable substrate conditions, is needed to assess activity with the available cofactor."
+        },
+        "sourceChapter": 6,
+        "section": "6.1.2"
+      },
+      {
+        "term": {
+          "zh": "游离辅酶与结合形式",
+          "en": "Free and bound coenzyme pools"
+        },
+        "body": {
+          "zh": "教材的丁醇案例同时看游离辅酶 A、带酰基的形式和产物。当辅酶被占用在某种中间体中，其他步骤可用的游离辅酶就可能受限。",
+          "en": "The textbook’s butanol example compares free coenzyme A, its acyl forms and product. Coenzyme tied up in one intermediate may limit the free pool available to other steps."
+        },
+        "sourceChapter": 8,
+        "section": "8.3.1"
+      }
+    ],
+    "check": {
+      "zh": "两批的辅酶读数有差异。怎样排查采样阶段的影响？再看哪一种速率，才能判断资源供应是否跟得上消耗？",
+      "en": "Cofactor measurements differ between batches. How would you check sampling stage, and which rate comparison would show whether supply keeps up with demand?"
+    }
+  },
+  {
+    "week": 4,
+    "chapter": 7,
+    "thread": {
+      "zh": "沿批次时间轴同时看糖、菌体和产品，找出哪一段主要在长菌，哪一段贡献了产品。",
+      "en": "Read sugar, biomass and product along the same batch timeline to see when growth and production contribute."
+    },
+    "concepts": [
+      {
+        "term": {
+          "zh": "底物要支持多种用途",
+          "en": "Substrate supports several demands"
+        },
+        "body": {
+          "zh": "吸收的底物可进入新生物量，也可用于供能或生成副产物。比较生长期与生产期时，同一份糖的分配可能改变。",
+          "en": "Consumed substrate can supply new biomass, energy generation and by-products. Its allocation can change between growth and production phases."
+        },
+        "sourceChapter": 2,
+        "section": "2.1.1"
+      },
+      {
+        "term": {
+          "zh": "按阶段读取批次曲线",
+          "en": "Read batch curves by interval"
+        },
+        "body": {
+          "zh": "在恒容间歇培养中，一个阶段的浓度改变量除以该段时长给出平均体积速率。跨越切换点一起平均，会抹掉两个阶段的差别。",
+          "en": "In a constant-volume batch, the concentration change divided by the interval gives its average volumetric rate. An average spanning the switch can conceal the difference between phases."
+        },
+        "sourceChapter": 2,
+        "section": "2.3.1"
+      },
+      {
+        "term": {
+          "zh": "产量上升来自哪里",
+          "en": "Separate biomass amount from specific activity"
+        },
+        "body": {
+          "zh": "同时比较单位体积的产物形成速率和按菌体干质量归一化的比速率。罐内菌量增加本身就可能使前一个数值变大。",
+          "en": "Compare volumetric product formation with formation per unit dry biomass. More biomass in the reactor can raise the volumetric rate by itself."
+        },
+        "sourceChapter": 2,
+        "section": "2.3.3"
+      }
+    ],
+    "check": {
+      "zh": "切换后产品曲线变陡，但罐内菌体也更多。要用哪两个时段、哪两个分母判断单个阶段的改进？",
+      "en": "After a switch the product curve steepens, but biomass is also higher. Which intervals and denominators would help distinguish the changes?"
+    }
+  },
+  {
+    "week": 4,
+    "chapter": 8,
+    "thread": {
+      "zh": "把传感器接收到的信号、发出的指令和执行后的变化标在同一条时间线上。",
+      "en": "Place the sensed signal, the regulatory command and the resulting response on one timeline."
+    },
+    "concepts": [
+      {
+        "term": {
+          "zh": "信号代表什么",
+          "en": "What the signal represents"
+        },
+        "body": {
+          "zh": "传感器可以读环境条件、胞内代谢物或群体密度。密度信号说明细胞群体状态，用它推断产品积累时，需另外核对产品读数。",
+          "en": "Sensors can report an environmental condition, an intracellular metabolite or population density. A density signal reports population state. Inferring product accumulation requires a product measurement."
+        },
+        "sourceChapter": 10,
+        "section": "10.3.4"
+      },
+      {
+        "term": {
+          "zh": "沿着回路追踪反馈",
+          "en": "Trace the feedback path"
+        },
+        "body": {
+          "zh": "传感器把状态传给逻辑环节，执行器随后改变表达。若执行结果又改变被感知的状态，就能在图上沿箭头走完一圈。",
+          "en": "A sensor relays state to a decision element, and an actuator changes expression. When that action changes the sensed state in turn, the arrows form a feedback loop."
+        },
+        "sourceChapter": 10,
+        "section": "10.3.4"
+      },
+      {
+        "term": {
+          "zh": "蛋白更新带来延迟",
+          "en": "Protein turnover introduces delay"
+        },
+        "body": {
+          "zh": "转录命令改变后，已有酶会继续存在，新蛋白的形成也需要时间。在时序图上应分别标出信号变化和活性变化。",
+          "en": "Existing enzymes persist after a transcriptional command changes, and new proteins take time to form. Mark signal change and activity change separately on the time trace."
+        },
+        "sourceChapter": 10,
+        "section": "10.2.2"
+      }
+    ],
+    "check": {
+      "zh": "传感器在第 4 小时变亮，第 6 小时产品才开始加速。哪段滞后可能来自蛋白更新？怎样从连线判断这是反馈还是定时切换？",
+      "en": "A sensor changes at hour four and product formation accelerates at hour six. Which delay could come from protein turnover, and which connection would establish feedback?"
+    }
+  },
+  {
+    "week": 5,
+    "chapter": 9,
+    "thread": {
+      "zh": "把单菌和混菌放在同一张反应器图上，看谁承担哪一步、共享哪些资源，以及组成能否稳定。",
+      "en": "Compare single-strain and mixed cultures on one reactor diagram. Identify each task, the resources shared and whether the community composition persists."
+    },
+    "concepts": [
+      {
+        "term": {
+          "zh": "分工带来一次物料交接",
+          "en": "Division of labour adds a handoff"
+        },
+        "body": {
+          "zh": "把长途径分给两个成员可以分摊表达和代谢负担。前一成员形成的中间体要能到达后一成员，整个体系才有连续产出。",
+          "en": "Dividing a pathway between members can distribute expression and metabolic demands. The intermediate made by one member must reach the next to sustain output."
+        },
+        "sourceChapter": 12,
+        "section": "12.1.2"
+      },
+      {
+        "term": {
+          "zh": "共享底物与代谢互补",
+          "en": "Competition and cross-feeding"
+        },
+        "body": {
+          "zh": "两个成员使用同一种有限营养物时可能竞争。一个成员释放的代谢物也可能供另一个成员使用。两种关系可以同时存在。",
+          "en": "Members can compete for a limiting nutrient while one also supplies a metabolite to the other. Both interactions can occur in the same culture."
+        },
+        "sourceChapter": 12,
+        "section": "12.2.1"
+      },
+      {
+        "term": {
+          "zh": "总菌量背后的组成",
+          "en": "Composition behind total biomass"
+        },
+        "body": {
+          "zh": "相同的总菌量可以对应不同的成员比例。按成员测定数量，才能判断产量变化是否伴随群落组成漂移。",
+          "en": "The same total biomass can hide different member proportions. Measuring each population helps determine whether a production change coincides with a shift in composition."
+        },
+        "sourceChapter": 12,
+        "section": "12.3.3"
+      }
+    ],
+    "check": {
+      "zh": "总菌量几乎不变，但应由第二个成员消耗的中间体不断增加。应查看哪两种读数来区分成员数量不足与单位活性不足？",
+      "en": "Total biomass barely changes, but an intermediate used by the second member accumulates. Which measurements distinguish low member abundance from low activity per member?"
+    }
+  },
+  {
+    "week": 5,
+    "chapter": 10,
+    "thread": {
+      "zh": "在酶之间画出中间体的路程与边界，解释近距离交接何时真正改善产物形成。",
+      "en": "Map the path and boundaries an intermediate encounters between enzymes to explain when proximity improves product formation."
+    },
+    "concepts": [
+      {
+        "term": {
+          "zh": "支架固定相对位置",
+          "en": "Scaffolds organize relative positions"
+        },
+        "body": {
+          "zh": "支架给连续反应中的酶提供结合位点。它能改变局部间距和酶的配比，其结构本身不要求把整个反应包进一个区室。",
+          "en": "A scaffold provides docking sites for successive enzymes, changing local spacing and relative amounts without requiring an enclosed compartment."
+        },
+        "sourceChapter": 9,
+        "section": "9.3.4"
+      },
+      {
+        "term": {
+          "zh": "区室产生内外边界",
+          "en": "Compartments create an inside and outside"
+        },
+        "body": {
+          "zh": "细胞器膜或蛋白外壳形成局部反应环境，可以隔离某些中间体。画系统边界时应标出哪些物质需要从外部进入、哪些产物需要离开。",
+          "en": "An organelle membrane or protein shell creates a local environment that can isolate intermediates. Mark which substrates must enter and which products must leave."
+        },
+        "sourceChapter": 9,
+        "section": "9.3.5"
+      },
+      {
+        "term": {
+          "zh": "追踪逃逸的中间体",
+          "en": "Track intermediate loss"
+        },
+        "body": {
+          "zh": "中间体在被下一步接收前可能扩散或走向旁路。比较相同投入下的最终产物和逸出中间体，可以检验共定位是否改善了交接。",
+          "en": "An intermediate may diffuse away or enter a competing reaction before the next enzyme captures it. At matched input, compare final product and escaped intermediate to evaluate the handoff."
+        },
+        "sourceChapter": 9,
+        "section": "9.4.2"
+      },
+      {
+        "term": {
+          "zh": "体外级联的物料边界",
+          "en": "The boundary of an in vitro cascade"
+        },
+        "body": {
+          "zh": "教材给出葡萄糖氧化酶和过氧化物酶的体外级联。前一步的产物成为下一步的反应物。画图时要给出两步都需要的外部物料，并标出最终读数。",
+          "en": "The textbook describes an in vitro cascade of glucose oxidase and a peroxidase. An output of the first reaction feeds the second. Identify external inputs for both reactions and label the final readout."
+        },
+        "sourceChapter": 9,
+        "section": "9.3.4"
+      }
+    ],
+    "check": {
+      "zh": "两种装置中酶的间距都很短，只有一种有外壳。要判断壳层是否限制总体产出，应在哪几处追踪底物和产品？",
+      "en": "Two devices have short enzyme spacing, but only one has a shell. Where would you follow substrate and product to test whether the shell limits total output?"
+    }
+  },
+  {
+    "week": 6,
+    "chapter": 11,
+    "thread": {
+      "zh": "从有依据的反应清单出发，把每个代谢物的消耗、生成和跨边界交换读成一行账。",
+      "en": "Start with an evidence-based reaction list and read consumption, production and exchange as one balance per metabolite."
+    },
+    "concepts": [
+      {
+        "term": {
+          "zh": "从基因注释到反应",
+          "en": "From annotation to a reaction list"
+        },
+        "body": {
+          "zh": "重构网络要把基因、蛋白和可能催化的反应关联起来，再用文献或实验信息校正。模型中的一条反应代表有依据的能力假设。",
+          "en": "Network reconstruction links genes, proteins and possible reactions, then curates these links with literature or experimental evidence. A listed reaction is an evidence-based claim about capacity."
+        },
+        "sourceChapter": 4,
+        "section": "4.3.1"
+      },
+      {
+        "term": {
+          "zh": "把反应式读成一列",
+          "en": "Read a reaction as a column"
+        },
+        "body": {
+          "zh": "计量矩阵中每列代表一个反应，每行代表一种代谢物。按所写的反应方向，负号表示消耗，正号表示生成，数值大小来自反应系数。",
+          "en": "Each column of a stoichiometric matrix represents a reaction and each row a metabolite. For the written direction, negative entries denote consumption and positive entries formation, scaled by the reaction coefficients."
+        },
+        "sourceChapter": 4,
+        "section": "4.3.2"
+      },
+      {
+        "term": {
+          "zh": "菌体合成消耗前体",
+          "en": "Growth drains biosynthetic precursors"
+        },
+        "body": {
+          "zh": "生长的细胞要合成新的菌体成分。把这些前体的需求写进生物量反应，才能解释为何同一份底物无法全部用于产品。",
+          "en": "Growing cells synthesize new cell material. Including those precursor demands in a biomass reaction accounts for substrate diverted from product formation."
+        },
+        "sourceChapter": 3,
+        "section": "3.1.2"
+      },
+      {
+        "term": {
+          "zh": "用生物学任务验模型",
+          "en": "Test a biological task"
+        },
+        "body": {
+          "zh": "先问目标细胞已知可以做什么，再检查模型在相应输入下能否完成同一任务，例如在指定碳源上生长。异常结果指向需要复核的反应或边界。",
+          "en": "Choose a known biological capability, such as growth on a particular carbon source, and test whether the model reproduces it with matching inputs. Disagreement flags reactions or bounds for review."
+        },
+        "sourceChapter": 4,
+        "section": "4.3.4"
+      }
+    ],
+    "check": {
+      "zh": "模型允许细胞持续长大，网络里却找不到任何用于合成菌体的前体消耗。应回查哪一行反应，怎样用已知表型检验修订？",
+      "en": "The model allows sustained growth but no precursors are consumed for biomass. Which reaction would you inspect, and which observed phenotype could test a revision?"
+    }
+  },
+  {
+    "week": 6,
+    "chapter": 12,
+    "thread": {
+      "zh": "先看工况允许哪些分配，再看什么目标把其中一个分配选成最优。",
+      "en": "First find the allocations allowed by the conditions, then ask which one the stated objective selects."
+    },
+    "concepts": [
+      {
+        "term": {
+          "zh": "可行解与目标函数",
+          "en": "Feasibility and objective"
+        },
+        "body": {
+          "zh": "稳态守恒与通量边界可以同时允许多种分配。线性规划用指定目标在其中挑选解。更换目标可以改变预测，即使工况相同。",
+          "en": "Steady balances and flux bounds can allow several allocations. Linear programming selects among them according to a stated objective, so changing the objective can change the prediction under identical conditions."
+        },
+        "sourceChapter": 3,
+        "section": "3.2.2"
+      },
+      {
+        "term": {
+          "zh": "交换边界表示工况",
+          "en": "Exchange bounds encode the medium"
+        },
+        "body": {
+          "zh": "在计算中限制某种底物的可用量，相当于限制它经边界进入系统的速率。比较基线和一次扰动时，应记录改动了哪个界限及其单位。",
+          "en": "Limiting a substrate in a simulation constrains its rate of entry through an exchange boundary. Comparing baseline and perturbation requires recording the bound changed and its units."
+        },
+        "sourceChapter": 4,
+        "section": "4.3.3"
+      },
+      {
+        "term": {
+          "zh": "总酶量形成容量约束",
+          "en": "An enzyme budget limits capacity"
+        },
+        "body": {
+          "zh": "要求的通量越大，或酶的周转越慢，所需酶量就越多。在总酶量有限时，一个满足物料守恒的分配也可能超过细胞可提供的催化容量。",
+          "en": "Higher flux or slower enzyme turnover requires more enzyme. A mass-balanced allocation can exceed available catalytic capacity when the total enzyme budget is limited."
+        },
+        "sourceChapter": 4,
+        "section": "4.4.2"
+      }
+    ],
+    "check": {
+      "zh": "保持进料上限不变，将目标从生长改成产品后，哪一部分可行域应保持相同？再收紧某种酶的容量，哪些解可能消失？",
+      "en": "With the feed bound fixed, what happens to the feasible region when the objective changes from growth to product? Which solutions could disappear under a tighter enzyme-capacity bound?"
+    }
+  },
+  {
+    "week": 7,
+    "chapter": 13,
+    "thread": {
+      "zh": "在同一批样品旁标出转录本、蛋白、代谢物池与碳流路线这四层读数。",
+      "en": "Label transcripts, proteins, metabolite pools and the route taken by carbon as four distinct observations for the same samples."
+    },
+    "concepts": [
+      {
+        "term": {
+          "zh": "转录组是状态快照",
+          "en": "The transcriptome captures a cell state"
+        },
+        "body": {
+          "zh": "转录组描述特定条件、特定时刻细胞中的 RNA。比较两列热图前，先核对样品所处的生长阶段，避免把阶段差异归给工况。",
+          "en": "The transcriptome describes cellular RNA at a particular time and condition. Check growth stage before attributing differences between heatmap columns to the operating condition."
+        },
+        "sourceChapter": 5,
+        "section": "5.1.1"
+      },
+      {
+        "term": {
+          "zh": "肽段信号与蛋白丰度",
+          "en": "Peptide signals and protein abundance"
+        },
+        "body": {
+          "zh": "质谱定量可通过肽段信号估计蛋白丰度变化。讨论催化速率时还需考虑底物与活性状态，一个表达倍数无法直接换成通量倍数。",
+          "en": "Peptide signals can estimate changes in protein abundance. Catalysis also depends on substrate and enzyme state, so a protein fold change cannot directly be converted into a flux fold change."
+        },
+        "sourceChapter": 6,
+        "section": "6.2.3"
+      },
+      {
+        "term": {
+          "zh": "代谢物池记录存量",
+          "en": "Metabolite pools record inventory"
+        },
+        "body": {
+          "zh": "胞内代谢物读数反映取样时的池量或相对信号。池量上升既可能来自上游供应增加，也可能来自下游消耗变慢。",
+          "en": "An intracellular metabolite measurement gives a pool amount or relative signal at sampling. A larger pool can reflect greater upstream supply or slower downstream consumption."
+        },
+        "sourceChapter": 8,
+        "section": "8.2.3"
+      },
+      {
+        "term": {
+          "zh": "标记模式与碳流分配",
+          "en": "Labelling patterns and carbon routing"
+        },
+        "body": {
+          "zh": "不同途径转移碳原子的方式可能不同。在满足相应稳态条件且知道原子去向时，产物的标记分布可约束并行途径的贡献比例。",
+          "en": "Parallel routes can transfer carbon atoms differently. Under the relevant steady-state assumptions and with known atom mappings, product labelling patterns can constrain their relative contributions."
+        },
+        "sourceChapter": 7,
+        "section": "7.3.2"
+      }
+    ],
+    "check": {
+      "zh": "热图显示某酶的 RNA 和蛋白都上升，底物池也变大。哪一种现有读数可以支持碳流改道？还要说明它依赖哪些假设？",
+      "en": "RNA and protein for an enzyme rise, and its substrate pool grows. Which type of observation could support a shift in carbon routing, and what assumptions would it require?"
+    }
+  },
+  {
+    "week": 7,
+    "chapter": 14,
+    "thread": {
+      "zh": "给候选排名附上证据来源，区分同变、靶向复测与能区分机制的功能读数。",
+      "en": "Attach evidence to each candidate ranking and distinguish covariation, targeted confirmation and a functional measurement that can discriminate mechanisms."
+    },
+    "concepts": [
+      {
+        "term": {
+          "zh": "协同表达提示调控线索",
+          "en": "Coexpression suggests regulatory links"
+        },
+        "body": {
+          "zh": "一组转录本随条件共同变化，可提示它们参与同一响应。要把这种关联解释成调控关系，还需能区分共同环境影响与直接调控的证据。",
+          "en": "Transcripts that change together across conditions may participate in a common response. A regulatory claim needs evidence that distinguishes direct regulation from a shared environmental effect."
+        },
+        "sourceChapter": 5,
+        "section": "5.6.1"
+      },
+      {
+        "term": {
+          "zh": "对齐峰再比较样品",
+          "en": "Align peaks before comparing samples"
+        },
+        "body": {
+          "zh": "代谢组数据要先处理噪声、基线和峰对齐。若同一峰在不同样品中错位，模型可能把处理误差当作候选与产量相关的信号。",
+          "en": "Metabolomics requires noise handling, baseline correction and peak alignment. Misaligned peaks can make a processing artefact look like an association between a candidate and yield."
+        },
+        "sourceChapter": 8,
+        "section": "8.2.4"
+      },
+      {
+        "term": {
+          "zh": "对候选做定向复测",
+          "en": "Confirm the candidate with a targeted assay"
+        },
+        "body": {
+          "zh": "靶向蛋白质组学围绕预先选定的肽段定量，可检查发现阶段的蛋白变化是否重现。复测支持的是丰度变化，功能仍需另行判断。",
+          "en": "Targeted proteomics follows preselected peptides to test whether a discovery-stage abundance change recurs. It confirms an abundance observation, while functional interpretation needs separate evidence."
+        },
+        "sourceChapter": 6,
+        "section": "6.2.4"
+      },
+      {
+        "term": {
+          "zh": "用通量证据区分候选",
+          "en": "Use flux evidence to distinguish candidates"
+        },
+        "body": {
+          "zh": "当两个解释预测不同的分支通量时，把测得或估计的通量分布与各自预测比较，可以缩小候选范围。指出估计的假设，才能判断证据能约束到哪一步。",
+          "en": "If two explanations predict different branch fluxes, a measured or inferred flux distribution can narrow the candidates. State the assumptions behind the estimate to show which step it actually constrains."
+        },
+        "sourceChapter": 7,
+        "section": "7.5.3"
+      }
+    ],
+    "check": {
+      "zh": "两个 AI 候选都在高产批次上调。哪一种复测能确认读数，哪一种通量证据能帮你决定优先跟进谁？",
+      "en": "Two AI candidates both rise in a high-output batch. What targeted measurement could confirm the observation, and which flux evidence could help prioritize follow-up?"
+    }
+  },
+  {
+    "week": 8,
+    "chapter": 15,
+    "thread": {
+      "zh": "把“设计确实实现了”“表型确实改变了”“改变符合目标”分开检验，才能决定通过、重做或停止。",
+      "en": "Test whether the intended design was realized, whether the phenotype changed and whether that change serves the objective before deciding the next iteration."
+    },
+    "concepts": [
+      {
+        "term": {
+          "zh": "设计身份与功能分别核对",
+          "en": "Verify design identity and function separately"
+        },
+        "body": {
+          "zh": "教材把设计身份核验和表型核验分开。即使身份符合预期，也要在指定工况下检查生长或产出是否达到设计要求。",
+          "en": "The textbook distinguishes design identity from phenotype. Once identity is confirmed, growth or production still needs to be assessed under the specified conditions."
+        },
+        "sourceChapter": 11,
+        "section": "11.3"
+      },
+      {
+        "term": {
+          "zh": "适应度取决于环境",
+          "en": "Fitness depends on environment"
+        },
+        "body": {
+          "zh": "相对适应度描述个体在给定环境中繁殖和延续的能力。把比较条件换掉，原先的优势可能随之改变。",
+          "en": "Relative fitness describes reproductive success in a given environment. The advantage observed under one condition can change under another."
+        },
+        "sourceChapter": 13,
+        "section": "13.1.1"
+      },
+      {
+        "term": {
+          "zh": "选择改变群体组成",
+          "en": "Selection changes population composition"
+        },
+        "body": {
+          "zh": "共同环境中，不同个体繁殖能力有差别，群体所占比例会变化。被富集的性状与环境施加的选择压力有关。",
+          "en": "Differential reproduction in a shared environment changes the proportions of variants. Enriched traits reflect the selection pressure imposed by that environment."
+        },
+        "sourceChapter": 13,
+        "section": "13.2.2"
+      },
+      {
+        "term": {
+          "zh": "筛选要有目标读数",
+          "en": "Screening measures the target phenotype"
+        },
+        "body": {
+          "zh": "逐一用预定义的目标读数评价候选，才能判断谁达到产品要求。若连续改进带来的收益趋小，还应把再迭代的资源代价计入决定。",
+          "en": "Screen candidates against a defined target phenotype to determine which meet the production requirement. If gains level off, the cost of another iteration matters to the decision."
+        },
+        "sourceChapter": 13,
+        "section": "13.2.3"
+      }
+    ],
+    "check": {
+      "zh": "一个候选身份正确、长得更快，但尚无产品读数。哪项证据已成立？还缺哪项证据，才能按产品目标决定是否继续？",
+      "en": "A candidate has the expected identity and grows faster, but lacks a product measurement. What is established, and what evidence is still needed for a product-based decision?"
+    }
+  },
+  {
+    "week": 8,
+    "chapter": 16,
+    "thread": {
+      "zh": "先辨认每条生物制造路线交付给下游的是什么，再把菌体表现与最终产品放在各自边界内比较。",
+      "en": "Identify what each manufacturing route hands downstream, then compare cell performance and final product within their respective boundaries."
+    },
+    "concepts": [
+      {
+        "term": {
+          "zh": "路线评价有多项代价",
+          "en": "Route design involves several demands"
+        },
+        "body": {
+          "zh": "教材把产物得率、步骤数和辅因子需求列为比较路线的依据。把候选放回同一份原料、同一目标产品，再解释每项指标代表的取舍。",
+          "en": "The text considers product yield, route length and cofactor demand when evaluating routes. Compare candidates on the same feed and target product to interpret these trade-offs."
+        },
+        "sourceChapter": 1,
+        "section": "1.1.4"
+      },
+      {
+        "term": {
+          "zh": "跨成员的中间体交接",
+          "en": "Intermediates handed between members"
+        },
+        "body": {
+          "zh": "复杂途径可以分给不同成员完成。上一段释放的中间体是下一段的原料。把体系当作整体时，应分别记录残留中间体和已形成的最终产品。",
+          "en": "Members can carry different segments of a long pathway. One member’s released intermediate feeds the next, so the overall account should distinguish residual intermediate from final product."
+        },
+        "sourceChapter": 12,
+        "section": "12.4.1"
+      },
+      {
+        "term": {
+          "zh": "原料利用与成品得率",
+          "en": "Feed use and final product yield"
+        },
+        "body": {
+          "zh": "扩大可用原料范围、加快原料利用和提高产品得率分别描述不同性能。判断交付量需要把消耗的原料与最终得到的产品量对应起来。",
+          "en": "Using more feed types, consuming feed faster and yielding more product describe different capabilities. A delivery comparison must relate actual feed consumption to the final amount obtained."
+        },
+        "sourceChapter": 13,
+        "section": "13.4.1"
+      }
+    ],
+    "check": {
+      "zh": "一条路线耗糖很快，另一条交接时残留的中间体更少。决定哪条能交付更多合格产品之前，还要记录哪几个出口？",
+      "en": "One route consumes sugar faster and another leaves less residual intermediate at handoff. Which outlets still need measurements before comparing usable product?"
+    }
+  }
+]

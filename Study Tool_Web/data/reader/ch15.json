@@ -1,0 +1,328 @@
+{
+  "chapter": 15,
+  "week": 8,
+  "title": {
+    "zh": "怎样让一轮 DBTL 留下可用证据？",
+    "en": "What makes a DBTL cycle produce usable evidence?"
+  },
+  "sourceTitle": "AI Agents Biofoundries and Autonomous DBTL Workflows",
+  "question": {
+    "zh": "自动化平台完成了 96 个设计的排程。下一轮学习真正可以使用多少条观测，怎样知道每条观测来自哪个样本？",
+    "en": "A biofoundry has scheduled 96 designs. How many observations can the next learning round use, and how can each one be traced to its sample?"
+  },
+  "concepts": [
+    {
+      "term": {
+        "zh": "从设计到读数的身份链",
+        "en": "Tracing a measurement to a design"
+      },
+      "body": {
+        "zh": "一个设计编号需依次连到经核验的构建、培养物、采样记录、测量批次和最终读数。如果两个样本调换，后面的数值即使精密，也会教给模型错误的对应关系。物料交接还需登记产品或前体的化学身份、体积和总量。",
+        "en": "Link a design ID to a verified construct, culture, sampling record, assay batch and final value. A sample swap can produce precise measurements assigned to the wrong designs. When material passes to a different operation, also record its chemical identity, volume and total amount."
+      }
+    },
+    {
+      "term": {
+        "zh": "独立单位与可用标签",
+        "en": "Independent units and usable labels"
+      },
+      "body": {
+        "zh": "同一培养物进样三次，可以估计部分分析误差；三个独立培养物才能帮助判断培养间变异。构建失败、读数失效和测得低活性是三种不同记录。把失败样本填为零活性会让模型把操作环节的失败学成生物表型。",
+        "en": "Three injections from one culture help characterize analytical variation. Three independent cultures allow an assessment of variation across cultures. A failed construct, an invalid reading and a valid low activity have different meanings. Coding every failure as zero activity teaches the model a false biological relationship."
+      }
+    },
+    {
+      "term": {
+        "zh": "批次安排与有效比较",
+        "en": "Batch layout and a fair comparison"
+      },
+      "body": {
+        "zh": "如果所有候选在板边、所有对照在板中央，位置与候选身份就混在一起。让候选与参照分布在不同位置和批次，保留独立复核。比较两条 DBTL 路线时，同时报告尝试数、有效读数和独立确认数，才能判断资源去了哪里。",
+        "en": "Putting all candidates at the plate edge and all controls in the center confounds identity with position. Distribute candidates and references across positions and batches, and reserve independent confirmation. Report attempts, valid assays and independent confirmations for both DBTL routes so that losses are visible."
+      }
+    }
+  ],
+  "figure": {
+    "number": "15.4",
+    "caption": {
+      "zh": "96 个假设设计依次经过构建核验、培养与测量，各阶段留下的期望数量。",
+      "en": "Expected counts for 96 hypothetical designs after construct verification, culture and assay."
+    },
+    "guide": {
+      "zh": "横轴每向右一步，百分比的分母都变成上一个阶段留下的项目。图中 86.4、82.1、73.9 是显示时的近似值。复算应连续使用未舍入值，最终才取整。一次真实运行会得到整数个样本。",
+      "en": "At each step to the right, the denominator is the set remaining after the preceding stage. The labels 86.4, 82.1 and 73.9 are display approximations. Carry full precision through the calculation and round only at the end. A real run produces integer counts."
+    }
+  },
+  "example": {
+    "title": {
+      "zh": "同样占用 96 个设计名额，两种路线留下多少有效记录？",
+      "en": "Two policies spend the same 96 design slots. How many valid records are expected?"
+    },
+    "inputs": {
+      "zh": "教学路线一的三个条件成功率分别为 0.90、0.95、0.90。路线二只把第一阶段成功率改为 0.70。两个后续成功率都指已经通过上一步的样本。",
+      "en": "Policy one has conditional success probabilities 0.90, 0.95 and 0.90. Policy two changes only the first probability to 0.70. Both later probabilities apply to samples that reached that stage."
+    },
+    "reasoning": {
+      "zh": "路线一得到 96×0.90 = 86.4 个核验构建，随后期望有 82.08 个可用培养物、73.872 条有效测量。路线二的终点为 96×0.70×0.95×0.90 = 57.456 条，差约 16.4 条。这是条件概率的连乘。",
+      "en": "Policy one gives 96×0.90 = 86.4 expected verified constructs, then 82.08 usable cultures and 73.872 valid assays. Policy two gives 96×0.70×0.95×0.90 = 57.456 valid assays, about 16.4 fewer. The multiplication uses successive conditional probabilities."
+    },
+    "interpretation": {
+      "zh": "这些数值用于规划测量预算，不能当作实收样本数。一条路线可能用更少的有效记录找到更有价值的候选。要比较这种收益，还需事前定义何谓有用，并测定独立确认的结果。",
+      "en": "These expectations support resource planning. Actual counts must be recorded at execution. A policy generating fewer valid assays could still discover more useful candidates. Define usefulness in advance and compare independently confirmed outcomes."
+    },
+    "source": {
+      "zh": "英文第 15 章图 15.4、§5 Worked clinic 5。两条路线均为教材设定的假设流程。",
+      "en": "English Chapter 15, Figure 15.4 and §5 Worked clinic 5. Both policies are hypothetical teaching workflows."
+    }
+  },
+  "pause": {
+    "prompt": {
+      "zh": "两条路线各有九个数值。一条测了三个独立培养物，每个进样三次；另一条测了九个独立培养物，各进样一次。怎样向团队报告样本量？",
+      "en": "Two routes each produce nine numbers. The first uses three independent cultures with three injections each, the second nine independent cultures with one injection each. How would you report the sample sizes?"
+    },
+    "feedback": {
+      "zh": "第一条有 3 个生物重复和每个培养物 3 次技术读数，第二条有 9 个生物重复。保留读数与培养物的从属关系。可以在培养物内汇总或使用分层模型，两条路线的培养间不确定性须分别估计。",
+      "en": "Report three biological replicates with three technical readings per culture for the first route, and nine biological replicates for the second. Keep readings linked to their cultures. Summarize within cultures or use a hierarchical model, and estimate between-culture uncertainty separately."
+    }
+  },
+  "chinese": {
+    "chapter": 13,
+    "section": "§13.2.3",
+    "note": {
+      "zh": "拓展对读“筛选”。该节先确定要评价的目标性状，再用相应检测体系比较候选个体。回看自动化工作流，写出哪一步生成该性状的有效测量，谁负责排除检测失效的记录。",
+      "en": "For extension, read the section on screening. The desired phenotype determines the measurement used to compare candidate isolates. Return to the automated workflow and identify where a valid phenotype label is produced and where assay failures are flagged."
+    }
+  },
+  "connection": {
+    "zh": "把三条路线的尝试、失败、独立证据和物料去向填入 A5 的 DBTL 档案。把已知身份与总量的同一产品移交第 16 章，然后再计算下游交付。",
+    "en": "For A5, record attempts, failures, independent evidence and material handoffs for all three routes. Transfer the amount and identity of the same verified product into Chapter 16 before calculating downstream delivery."
+  },
+  "foundations": {
+    "overview": {
+      "zh": "一轮 DBTL 的产出是可追溯、通过质控且能改变下一步判断的观测。身份正确、长得更快、产品达到规格，三项结论各自需要证据。",
+      "en": "A DBTL round delivers traceable observations that pass quality control and inform the next decision. Correct identity, faster growth and product meeting specification are separate claims, each with its own evidence."
+    },
+    "topics": [
+      {
+        "book": "en",
+        "chapter": 15,
+        "section": "Throughput and lead time answer different questions",
+        "term": {
+          "zh": "处理量与等待时间",
+          "en": "Throughput and lead time"
+        },
+        "body": {
+          "zh": "一天能处理多少样本，与一个样本从设计到拿到结果要等多久，是两个排程问题。若检测排队，增加前端处理量只会累积待测样本。",
+          "en": "Samples processed per day and days from design to result answer different scheduling questions. If assays are queued, more upstream processing can simply add samples to the queue."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 15,
+        "section": "Active learning is a policy under uncertainty",
+        "term": {
+          "zh": "下一轮该测什么",
+          "en": "Choosing the next measurement"
+        },
+        "body": {
+          "zh": "可用一部分名额复核目前表现最好的候选，另一部分测试模型最拿不准、又会影响决定的候选。记录每个名额想回答的问题。",
+          "en": "Assign some slots to confirm promising candidates and others to resolve uncertainty that could change the decision. Record which question each slot addresses."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 15,
+        "section": "Stopping and escalation rules preserve scientific purpose",
+        "term": {
+          "zh": "什么时候暂停自动排程",
+          "en": "When to pause automated scheduling"
+        },
+        "body": {
+          "zh": "若对照失效或样本身份存疑，应先查清这一批结果是否可解释。把暂停条件写进计划，能避免下一轮把异常读数当成规律。",
+          "en": "If controls fail or a sample identity is uncertain, investigate whether the batch can be interpreted. A predeclared pause condition keeps suspect results out of the next learning round."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 11,
+        "section": "11.3",
+        "term": {
+          "zh": "设计身份与功能各有证据",
+          "en": "Identity and function each need evidence"
+        },
+        "body": {
+          "zh": "核对样本的遗传身份能确认正在测试哪一个设计，观察生长和目标表型才说明它在特定条件下怎样工作。档案中要能对应这两类记录。",
+          "en": "Checking genetic identity documents which design was tested. Growth and target phenotype describe how it functions under the test conditions. Link both records in the dossier."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 13,
+        "section": "13.2.3",
+        "term": {
+          "zh": "让筛选终点对应所需性状",
+          "en": "Match the screen to the trait"
+        },
+        "body": {
+          "zh": "同一群体的个体可能表现不同。先定义要找的性状，再用对应的读数挑出待复核样本，便于判断下一轮改动是否真的改善了目标。",
+          "en": "Members of one population can differ in phenotype. Define the desired trait and select samples using a matching readout, so that the next round can test for genuine improvement."
+        }
+      }
+    ],
+    "numeracy": {
+      "zh": "路线一预计有 82.08 份培养物进入检测。若其中 90% 获得有效结果，预计约 74 条记录可供学习。",
+      "en": "Policy one expects 82.08 cultures to reach the assay. At 90% assay validity, roughly 74 records should be available for learning."
+    },
+    "takeaway": {
+      "zh": "两个流程都排了 96 个设计，前段成功率的差异足以让有效结果的期望数相差约 16 条。可据此预留测量与独立验证的名额。",
+      "en": "Both workflows schedule 96 designs. Their different success rates at the first step translate into a gap of about 16 expected usable results. Allow slots for assays and independent confirmation."
+    },
+    "support": [
+      {
+        "book": "en",
+        "chapter": 15,
+        "section": "The material record and the computational record must agree",
+        "term": {
+          "zh": "样本和记录怎样对上",
+          "en": "Link physical samples to records"
+        },
+        "body": {
+          "zh": "画出设计、培养物、分析样品到读数的交接。每次交接检查标识是否唯一，并标记失败或缺失发生在哪一站。",
+          "en": "Trace the handovers from design through culture and analytical sample to reading. Check identifiers and mark the stage of any failure or missing record."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 15,
+        "section": "Worked clinic 1 Control separation and its limits",
+        "term": {
+          "zh": "测定对照能检验什么",
+          "en": "What assay controls can establish"
+        },
+        "body": {
+          "zh": "同时查看阳性和阴性对照的中心与离散程度。区分对照分离良好和信号确实对应目标化学物这两项证据。",
+          "en": "Inspect the centre and spread of both positive and negative controls. Examine control separation and chemical specificity as separate pieces of evidence."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 15,
+        "section": "Randomization prevents location from becoming an accidental genotype feature",
+        "term": {
+          "zh": "板上位置也是实验条件",
+          "en": "Position is an experimental factor"
+        },
+        "body": {
+          "zh": "画出板边、中心与处理组的分布，检查某类候选是否集中在一个位置。结合独立重复判断位置偏差。",
+          "en": "Plot treatment groups against edge and centre positions. Look for candidates concentrated in one region and use independent replicates to examine position effects."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 15,
+        "section": "Stage yields determine how many usable labels a campaign produces",
+        "term": {
+          "zh": "每一阶段的分母",
+          "en": "The denominator at each stage"
+        },
+        "body": {
+          "zh": "从一次设计跟到最后的有效读数，每经过一站，就更新仍有资格进入下一站的样本数。区分规划期望和实际计数。",
+          "en": "Follow designs through to valid readings. At each stage, update the number eligible to proceed and distinguish planning expectations from observed counts."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 15,
+        "section": "Case 7 A biosensor can automate a response while changing the label itself",
+        "term": {
+          "zh": "传感与反馈的因果方向",
+          "en": "Causal direction in sensing and feedback"
+        },
+        "body": {
+          "zh": "把化学状态、报告信号和控制动作画成三个节点。若信号能触发动作，再画一条回到过程的箭头。",
+          "en": "Sketch chemical state, reporter signal and control action as separate nodes. If the signal triggers action, draw a path back to the process."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 15,
+        "section": "Transfer experiments reveal whether the screen optimized the intended biology",
+        "term": {
+          "zh": "评价一次场景迁移",
+          "en": "Assessing a transfer between settings"
+        },
+        "body": {
+          "zh": "写出筛选场景和使用场景各自的样本、资源边界及终点。找一个两端均可测量的结果作为比较起点。",
+          "en": "Specify the sample, resource boundary and endpoint in both the screen and intended use setting. Identify a result measurable at both ends."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 15,
+        "section": "Worked clinic 2 Acquisition values are conditional expectations",
+        "term": {
+          "zh": "改进分数依据哪个参照",
+          "en": "Which reference defines improvement"
+        },
+        "body": {
+          "zh": "先写下当前用于比较的表现阈值，再检查候选的不确定范围。阈值本身若来自带噪声的读数，解释预期改进时也要计入这一点。",
+          "en": "Write down the current reference performance and inspect the spread of candidate predictions. Account for uncertainty in the reference when interpreting expected improvement."
+        }
+      }
+    ]
+  },
+  "application": {
+    "site": {
+      "zh": "检测排程与质控台 · 教材规划情境",
+      "en": "Assay scheduling and QC desk · planning scenario"
+    },
+    "readings": [
+      {
+        "station": {
+          "zh": "上游交接计划",
+          "en": "Upstream handover forecast"
+        },
+        "value": {
+          "zh": "期望 82.08 份可检测培养物",
+          "en": "82.08 assayable cultures expected"
+        }
+      },
+      {
+        "station": {
+          "zh": "检测质控规划表",
+          "en": "Assay QC planning sheet"
+        },
+        "value": {
+          "zh": "预设有效率 90%",
+          "en": "Assumed valid assay fraction 90%"
+        }
+      }
+    ],
+    "formula": {
+      "zh": "预计有效记录数 = 82.08 × 0.90",
+      "en": "Expected valid records = 82.08 × 0.90"
+    },
+    "result": {
+      "zh": "期望 73.872 条，约 74 条",
+      "en": "73.872 expected records, about 74"
+    },
+    "decision": {
+      "zh": "按约 74 条准备数据审核和复核名额。执行后，以各阶段实际通过的整数份数更新排程。",
+      "en": "Plan review capacity around 74 records. After execution, update the schedule with the actual integer counts that passed each stage."
+    }
+  },
+  "questionCards": {
+    "EN15-Q01": 5,
+    "EN15-Q02": 6,
+    "EN15-Q03": 11,
+    "EN15-Q04": 7,
+    "EN15-Q05": 8,
+    "EN15-Q06": 6,
+    "EN15-Q07": 1,
+    "EN15-Q08": 9,
+    "EN15-Q09": 10,
+    "EN15-Q10": 2,
+    "w8q1": 6,
+    "w8core2": 2
+  }
+}

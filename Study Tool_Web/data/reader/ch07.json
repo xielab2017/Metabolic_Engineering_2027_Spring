@@ -1,0 +1,316 @@
+{
+  "chapter": 7,
+  "week": 4,
+  "title": {
+    "zh": "从生长期切到生产期",
+    "en": "Switching from growth to production"
+  },
+  "sourceTitle": "Two Stage and Growth Decoupled Bioprocesses",
+  "question": {
+    "zh": "如果生产期的浓度曲线渐渐变平，怎样区分催化能力下降和补料稀释？",
+    "en": "When the titer curve flattens in the production phase, how can you distinguish declining catalytic activity from dilution by feed?"
+  },
+  "concepts": [
+    {
+      "term": {
+        "zh": "先积累催化生物量",
+        "en": "Building catalytic biomass"
+      },
+      "body": {
+        "zh": "把一个固定收罐时刻往前回看。切换得早，剩余生产时间长，却可能只有很少的活性细胞。切换得晚，催化生物量上升，可用的生产时间随之缩短。比较两种策略时需要同一收罐边界。",
+        "en": "Work backward from a fixed harvest. An early switch leaves more hours for production but may leave few active cells. A later switch can build more catalyst at the cost of productive time. Compare both schedules at the same harvest boundary."
+      }
+    },
+    {
+      "term": {
+        "zh": "指令与酶活之间的延迟",
+        "en": "Delay between command and activity"
+      },
+      "body": {
+        "zh": "关掉转录后，已合成的酶还能继续工作。生长期的细胞分裂会稀释酶，停止生长后这条清除途径减弱。记录发出指令、酶活改变和产物开始累积三个时刻，才能定位延迟。",
+        "en": "Enzyme made before transcription stops can keep working. Cell division dilutes this pool during growth, and that removal slows after growth arrest. Record the command, the change in enzyme activity and the first rise in product to locate the lag."
+      }
+    },
+    {
+      "term": {
+        "zh": "罐中总量与取样浓度",
+        "en": "Vessel inventory and sample concentration"
+      },
+      "body": {
+        "zh": "在混合均匀、产物溶于液相的模型中，某时刻的产物质量等于浓度乘工作体积。补料扩大体积，即便每小时生成的克数恒定，浓度曲线也会弯曲。若有采样或产品流出，还要把移走的质量记入账。",
+        "en": "For a well-mixed liquid product, multiply its concentration by the working volume to obtain the amount in the vessel. Feeding increases that volume, so titer can curve even at constant grams formed per hour. Include product removed by sampling or outflow in a real inventory."
+      }
+    }
+  ],
+  "figure": {
+    "number": "7.4",
+    "caption": {
+      "zh": "相同的生成量在两个体积边界下给出不同滴度",
+      "en": "The same product formation gives different titers under two volume boundaries"
+    },
+    "guide": {
+      "zh": "先看 A 图直线的斜率，单位是 g/h。再看 B 图在 30 h 的两个纵坐标，单位变成 g/L。沿同一条竖线读数，把上图的质量分别除以当时的体积。",
+      "en": "Read the slope in panel A in g/h. At 30 h, trace a vertical line to both curves in panel B, whose units are g/L. Divide the mass from panel A by the volume assumed for each curve."
+    }
+  },
+  "example": {
+    "title": {
+      "zh": "30 小时后罐里有多少产品？",
+      "en": "How much product is in the vessel at 30 hours?"
+    },
+    "inputs": {
+      "zh": "教材假设初始产物为 0，初始体积 100 L，净生成量恒为 100 g/h。补料情形每小时增加 2 L 体积，模型中没有产品移出。",
+      "en": "The figure starts with zero product in 100 L. Net formation is 100 g/h. The fed case adds 2 L/h of volume, with no product removed in the model."
+    },
+    "reasoning": {
+      "zh": "30 h 生成 100 × 30 = 3000 g。补料罐体积为 100 + 2 × 30 = 160 L，因此滴度为 18.75 g/L。固定体积对照同样含 3000 g，滴度为 30 g/L。",
+      "en": "After 30 h, 100 × 30 = 3000 g have formed. Feed raises the volume to 100 + 2 × 30 = 160 L, giving 18.75 g/L. The fixed-volume comparison contains the same 3000 g at 30 g/L."
+    },
+    "interpretation": {
+      "zh": "两种情形相差 11.25 g/L，差值完全由本算例的体积假设产生。真实发酵若出现同样的曲线，还需要总量、活性生物量和时间序列来判断催化是否衰减。",
+      "en": "The 11.25 g/L gap follows entirely from the volume assumptions here. Diagnosing the same curve in a fermentation also requires product inventories, active biomass and time-resolved observations."
+    },
+    "source": {
+      "zh": "英文第 7 章 §3，图 7.4 的假设及 30 h 读数。",
+      "en": "English Ch 7, §3, assumptions and 30 h readout in Fig. 7.4."
+    }
+  },
+  "pause": {
+    "prompt": {
+      "zh": "同事想用两次取样间的浓度差判断切换后生产变慢。你会向现场再要哪项记录，怎样一起使用？",
+      "en": "A colleague uses the change in titer between two samples to diagnose slower production after switching. Which process record would you request and how would you use it?"
+    },
+    "feedback": {
+      "zh": "调出两个取样时刻的实际工作体积，将两次浓度各自乘当时体积，再按采出量校正总质量。把质量增量除以时间可估计区间净生成速率；判断是否为单个细胞的活性变化，还需按活性生物量折算。",
+      "en": "Retrieve the working volume at each sample, multiply each titer by its own volume and account for product removed. Mass gained per elapsed hour estimates net formation over that interval. Assessing changes per cell also requires an active-biomass basis."
+    }
+  },
+  "chinese": {
+    "chapter": 2,
+    "section": "§2.3",
+    "note": {
+      "zh": "在“生物反应的质量平衡方程”找到随时间变化的 Vc 项。用图 7.4 的数字标注 V 与 c，再辨认实际补料、取样会进入衡算的哪一项。",
+      "en": "Find the time-dependent Vc inventory in the mass-balance section. Label V and c with the Fig. 7.4 values, then locate the terms for feed and sample removal."
+    }
+  },
+  "connection": {
+    "zh": "在 W4 工作台比较两个切换时刻，保持收罐时刻一致。在 A3 控制图旁注明产物读数是质量还是浓度、是否固定体积；下一章再追问什么信号能触发切换。",
+    "en": "Compare two switch times at the same harvest in W4. Beside the A3 control diagram, identify whether product is read as mass or concentration and whether volume is fixed. Chapter 8 asks what signal could trigger that switch."
+  },
+  "foundations": {
+    "overview": {
+      "zh": "两阶段工艺先积累有活性的菌体，再利用它生产。评价切换效果要同时看菌体活性、整批占罐时间和收罐体积；补料会让同样的产品总量对应不同滴度。",
+      "en": "A two-stage process first builds active biomass, then uses it for production. Evaluate the switch using catalyst activity, total reactor time and harvest volume. Feeding can give different titers for the same product mass."
+    },
+    "topics": [
+      {
+        "term": {
+          "zh": "停长后的细胞活性",
+          "en": "Cell activity after growth slows"
+        },
+        "body": {
+          "zh": "浊度持平时，活细胞仍可能摄取底物并形成产品。把活细胞数、耗糖和产品随时间的变化放在一起，才能判断第二阶段是否还在工作。",
+          "en": "When turbidity levels off, viable cells may still take up substrate and make product. Follow viable cell counts, sugar use and product over time to assess the production phase."
+        },
+        "book": "en",
+        "chapter": 7,
+        "section": "Growth arrest and catalytic activity are separate phenotypes"
+      },
+      {
+        "term": {
+          "zh": "限制营养会影响产品原料",
+          "en": "Nutrient limits also affect product supply"
+        },
+        "body": {
+          "zh": "氮既用于细胞蛋白，也可能进入含氮产品。通过限氮减慢生长时，应同时追踪产品的氮源是否充足。",
+          "en": "Nitrogen supplies cellular proteins and may also enter a nitrogenous product. When nitrogen limitation slows growth, check whether the product still has a nitrogen source."
+        },
+        "book": "en",
+        "chapter": 7,
+        "section": "Nutrient limitation changes more than biomass synthesis"
+      },
+      {
+        "term": {
+          "zh": "维持活力仍需能量",
+          "en": "Maintenance still costs energy"
+        },
+        "body": {
+          "zh": "生产期细胞仍需维持膜和离子梯度。若耗糖变慢，可对照供氧和活性读数，判断能量供应是否跟得上维持需求。",
+          "en": "During production, cells still expend energy maintaining membranes and ion gradients. If sugar uptake slows, compare oxygen supply with cell activity to assess the maintenance demand."
+        },
+        "book": "en",
+        "chapter": 7,
+        "section": "Energy demand is a testable hypothesis rather than an explanation by default"
+      },
+      {
+        "term": {
+          "zh": "底物的三种去向",
+          "en": "Three fates of substrate"
+        },
+        "body": {
+          "zh": "糖可以贡献新生物量、供能，也能转为产物和副产物。比较两个阶段的碳流时，要为每个去向留一项记录。",
+          "en": "Sugar can supply new biomass, support energy generation, or become products and by-products. Include each destination when comparing carbon use across stages."
+        },
+        "book": "zh",
+        "chapter": 2,
+        "section": "2.1.1"
+      },
+      {
+        "term": {
+          "zh": "每克细胞的贡献",
+          "en": "Output per gram of cells"
+        },
+        "body": {
+          "zh": "比生产速率按单位干细胞质量和单位时间记录。它能帮助区分一罐细胞数量增加，还是相同细胞量每小时形成更多产品。",
+          "en": "Specific productivity expresses output per unit dry cell mass per unit time. It helps distinguish more catalyst in the vessel from more product per gram of cells each hour."
+        },
+        "book": "zh",
+        "chapter": 2,
+        "section": "2.3.3"
+      }
+    ],
+    "numeracy": {
+      "zh": "30 h 时，3000 g 产品分布在 160 L 中。用总量除以工作体积，得到 18.75 g/L。",
+      "en": "At 30 h, 3,000 g of product occupies 160 L. Dividing amount by working volume gives 18.75 g/L."
+    },
+    "takeaway": {
+      "zh": "两罐都生成 3000 g。补料罐液体更多，所以每升产品更少。评价订单完成度看总量，评价回收进料浓度看滴度。",
+      "en": "Both vessels made 3,000 g. Extra liquid lowers the fed vessel’s concentration. Use mass for order fulfillment and titer for the feed to recovery."
+    },
+    "support": [
+      {
+        "term": {
+          "zh": "切换时刻的权衡",
+          "en": "Trade-off in switch timing"
+        },
+        "body": {
+          "zh": "提前切换会留出生产时间，延后切换可积累更多细胞。读曲线时标出收罐时刻、生物量上限和候选切换时刻。",
+          "en": "Earlier switching leaves more production time. Later switching may build more cells. Mark harvest time, the biomass ceiling and candidate switch times on one timeline."
+        },
+        "book": "en",
+        "chapter": 7,
+        "section": "A fixed-volume switching calculation"
+      },
+      {
+        "term": {
+          "zh": "从指令到活性",
+          "en": "From command to activity"
+        },
+        "body": {
+          "zh": "依次标出转录改变、原有酶被清除和产品形成的时刻。已有蛋白的降解与生长稀释共同影响信号延迟。",
+          "en": "Mark changes in transcript, clearance of pre-existing enzyme and appearance of product. Degradation and dilution through growth both affect the lag."
+        },
+        "book": "en",
+        "chapter": 7,
+        "section": "A molecular switch is a sequence of delays"
+      },
+      {
+        "term": {
+          "zh": "糖的生产与维持开支",
+          "en": "Sugar for production and maintenance"
+        },
+        "body": {
+          "zh": "把形成产品的底物需求与维持活细胞的消耗分别记账。将合计的质量流率与进料液浓度相联系，最后对照残糖读数。",
+          "en": "Account separately for substrate used to form product and substrate used for maintenance. Relate total mass flow to feed concentration, then check residual sugar."
+        },
+        "book": "en",
+        "chapter": 7,
+        "section": "Calculating a production-phase feed"
+      },
+      {
+        "term": {
+          "zh": "氧在罐内与细胞内的去向",
+          "en": "Oxygen at two boundaries"
+        },
+        "body": {
+          "zh": "区分进入培养液的氧与细胞实际用作电子受体的氧。不同伙伴各自的耗氧和副产物记录有助于解释共同培养的表现。",
+          "en": "Distinguish oxygen transferred to broth from oxygen actually used as an electron acceptor. Track partner-specific uptake and by-products when interpreting a co-culture."
+        },
+        "book": "en",
+        "chapter": 7,
+        "section": "A respiratory switch can change"
+      },
+      {
+        "term": {
+          "zh": "按时间或按状态切换",
+          "en": "Clock and state triggers"
+        },
+        "body": {
+          "zh": "为每个方案写出触发信号，再判断同一钟点是否对应相同的生理阶段。另用一个产品读数衡量切换效果。",
+          "en": "Identify the trigger in each design and ask whether a given clock time always represents the same physiological state. Use a separate product readout to judge the transition."
+        },
+        "book": "en",
+        "chapter": 7,
+        "section": "Engineering the Switch Triggers"
+      },
+      {
+        "term": {
+          "zh": "竞争假说与停止规则",
+          "en": "Competing hypotheses and stop rules"
+        },
+        "body": {
+          "zh": "为同一组生产记录提出两种解释。选一项会给出不同预期的观测，并在下一批开始前写下足以改变选择的结果。",
+          "en": "Propose two explanations for the production record. Select an observation that separates their predictions and specify beforehand what would change the decision."
+        },
+        "book": "en",
+        "chapter": 7,
+        "section": "Translating recent two-stage results"
+      }
+    ]
+  },
+  "application": {
+    "site": {
+      "zh": "补料发酵收罐交接 · 教材恒速模型，30 h 时点",
+      "en": "Fed-batch harvest handoff · constant-rate teaching model at 30 h"
+    },
+    "readings": [
+      {
+        "station": {
+          "zh": "反应器生产记录",
+          "en": "Reactor production log"
+        },
+        "value": {
+          "zh": "累计净生成 3000 g",
+          "en": "Net product formed 3,000 g"
+        }
+      },
+      {
+        "station": {
+          "zh": "收罐液位记录",
+          "en": "Harvest volume log"
+        },
+        "value": {
+          "zh": "工作体积 160 L",
+          "en": "Working volume 160 L"
+        }
+      }
+    ],
+    "formula": {
+      "zh": "收罐滴度 = 3000 g ÷ 160 L",
+      "en": "Harvest titer = 3,000 g ÷ 160 L"
+    },
+    "result": {
+      "zh": "18.75 g/L",
+      "en": "18.75 g/L"
+    },
+    "decision": {
+      "zh": "向回收工段同时交接 3000 g 和 18.75 g/L，方便分别核对物料量和进料浓度。",
+      "en": "Pass both 3,000 g and 18.75 g/L to recovery for its material balance and feed concentration check."
+    }
+  },
+  "questionCards": {
+    "EN07-Q01": 0,
+    "EN07-Q02": 5,
+    "EN07-Q03": 6,
+    "EN07-Q04": 7,
+    "EN07-Q05": 1,
+    "EN07-Q06": 8,
+    "EN07-Q07": 4,
+    "EN07-Q08": 2,
+    "EN07-Q09": 9,
+    "EN07-Q10": 10,
+    "w4q2": 0,
+    "w4core2": 6,
+    "w4core4": 7
+  }
+}

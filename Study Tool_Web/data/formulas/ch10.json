@@ -1,0 +1,368 @@
+{
+  "groups": [
+    {
+      "id": "compartments",
+      "level": "core",
+      "title": {
+        "zh": "区室与无细胞体系的物料账",
+        "en": "Accounting across compartments and cell-free systems"
+      },
+      "entries": [
+        {
+          "id": "total-rate",
+          "label": {
+            "zh": "从两相读数算整批产出",
+            "en": "From two phases to whole-batch output"
+          },
+          "refs": [],
+          "section": "Clinic5 Joint enzyme and substrate partition can reverse the predicted benefit",
+          "use": {
+            "zh": "判断酶富集时整批反应速率的变化方向。",
+            "en": "Determine how whole-batch rate changes when enzyme partitions into a dense phase."
+          },
+          "variables": {
+            "zh": "f 为致密相体积分数，两个 K 为酶与底物分配比，ν 为相对催化系数。",
+            "en": "f is dense-phase volume fraction, the two K values describe enzyme and substrate partition, and ν is the relative catalytic coefficient."
+          },
+          "condition": {
+            "zh": "分配近平衡，各相未饱和，总酶和总底物量与均相对照相同。",
+            "en": "Near-equilibrium partition and unsaturated reactions with total enzyme and substrate matched to the homogeneous control."
+          },
+          "industrial": {
+            "zh": "图像中的局部高浓度须经过体积加权，才能与整批活性比较。",
+            "en": "Local enrichment seen in images must be volume-weighted to compare it with whole-batch activity."
+          },
+          "rules": {
+            "zh": [
+              "核对样品两相体积以及各相底物浓度。",
+              "将总速率与等总投入的均相测量并列。"
+            ],
+            "en": [
+              "Check phase volumes and substrate concentrations in both phases.",
+              "Compare total rate with a homogeneous measurement at matched total input."
+            ]
+          },
+          "latex": "R=\\frac{1-f+f\\nu K_E K_S}{(1-f+fK_E)(1-f+fK_S)}"
+        },
+        {
+          "id": "capture",
+          "label": {
+            "zh": "区室内反应与泄漏的份额",
+            "en": "Fraction reacting before escape"
+          },
+          "refs": [
+            5
+          ],
+          "section": "Mathematical Derivation 10.1 Reaction Diffusion Partial Differential Equation, Thiele Modulus (Φ), and Organelle Escape Efficiency",
+          "use": {
+            "zh": "估计内部生成的中间体有多少在逸出前被利用。",
+            "en": "Estimate how much internally generated intermediate reacts before it escapes."
+          },
+          "variables": {
+            "zh": "一阶转化与泄漏均以时间倒数计，捕获份额无量纲。",
+            "en": "Conversion and leakage use inverse-time units. Capture fraction is dimensionless."
+          },
+          "condition": {
+            "zh": "球形区室、内部充分混合，边界被动泄漏且外部浓度可忽略。",
+            "en": "Well-mixed sphere with passive leakage and negligible external concentration."
+          },
+          "industrial": {
+            "zh": "捕获份额高也可能伴随输入受限或总产量很低。",
+            "en": "High capture can coexist with limited input or little total production."
+          },
+          "rules": {
+            "zh": [
+              "先确认讨论的是内部生成的哪种中间体。",
+              "分别报告逸出份额和整批产品形成速率。"
+            ],
+            "en": [
+              "Identify which intermediate is generated internally.",
+              "Report the escaped fraction and whole-batch product formation separately."
+            ]
+          }
+        },
+        {
+          "id": "lifetime",
+          "label": {
+            "zh": "连续转化与催化剂寿命",
+            "en": "Continuous conversion and catalyst lifetime"
+          },
+          "refs": [
+            19,
+            20
+          ],
+          "section": "Mathematical Derivation 10.E Steady-State Conversion and Enzyme Lifetime in a Membrane-Retained Cell-Free Reactor",
+          "use": {
+            "zh": "把稳态出口底物和单位酶寿命累计产物区分开。",
+            "en": "Distinguish steady outlet substrate from lifetime product per enzyme."
+          },
+          "variables": {
+            "zh": "稀释和失活速率均用时间倒数，总周转数按 mol/mol。",
+            "en": "Dilution and inactivation rates use inverse time. Total turnover in mol/mol."
+          },
+          "condition": {
+            "zh": "教材单底物模型与给定催化剂保留边界，寿命式假定一阶失活。",
+            "en": "Single-substrate model with the stated retention boundary. Lifetime calculation assumes first-order loss."
+          },
+          "industrial": {
+            "zh": "初期转化率较高仍可能需要频繁更换催化剂，使单位交付量耗酶上升。",
+            "en": "High initial conversion may still require frequent replacement and more enzyme per unit delivered."
+          },
+          "rules": {
+            "zh": [
+              "核对稳态出口是否对应同一流量和活性酶库存。",
+              "将运行期间的累计产品与实际酶投入对账。"
+            ],
+            "en": [
+              "Match steady outlet readings to flow and active enzyme inventory.",
+              "Reconcile cumulative product with actual enzyme charged over the run."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "physics",
+      "level": "extension",
+      "title": {
+        "zh": "空间分配、传输与测量",
+        "en": "Spatial partition, transport and measurement"
+      },
+      "entries": [
+        {
+          "id": "diffusion",
+          "label": {
+            "zh": "扩散梯度和内部反应尺度",
+            "en": "Diffusion gradients and internal reaction scale"
+          },
+          "refs": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "section": "Mathematical Derivation 10.1 Reaction Diffusion Partial Differential Equation, Thiele Modulus (Φ), and Organelle Escape Efficiency",
+          "use": {
+            "zh": "辨认单点源或簇团附近的局部增量及其尺度。",
+            "en": "Interpret local concentration increments around a source or cluster and their length scale."
+          },
+          "variables": {
+            "zh": "半径与距离按同一长度计，扩散系数为面积/时间，浓度依原式换算为 mol/L。",
+            "en": "Use common length units, diffusivity in area/time and the stated conversion to mol/L."
+          },
+          "condition": {
+            "zh": "按给定简化几何、扩散模型和局部一阶近似。",
+            "en": "Uses the stated simplified geometry, diffusion model and local first-order approximation."
+          },
+          "industrial": {
+            "zh": "局部估算无法直接代替反应器内的平均浓度。",
+            "en": "A near-source estimate cannot directly substitute for a reactor-average concentration."
+          },
+          "rules": {
+            "zh": [
+              "与成像或测量比较时注明采样距离和空间分辨率。",
+              "逐项核对颗粒数、分子数与摩尔量的换算。"
+            ],
+            "en": [
+              "State sampling distance and spatial resolution for imaging or measurement comparisons.",
+              "Check conversions between particle counts, molecule counts and moles."
+            ]
+          }
+        },
+        {
+          "id": "kinetics",
+          "label": {
+            "zh": "运输竞争与底物抑制峰",
+            "en": "Transport competition and substrate inhibition peak"
+          },
+          "refs": [
+            6,
+            7,
+            8
+          ],
+          "section": "Mathematical Derivation 10.A Coupled Transmembrane Transport, Haldane Substrate Inhibition, and Product Toxicity Kinetics",
+          "use": {
+            "zh": "判断给定内部浓度处的速率趋势。",
+            "en": "Read the rate trend at a specified internal concentration."
+          },
+          "variables": {
+            "zh": "两个动力学浓度常数与内部浓度同单位，运输比值无量纲。",
+            "en": "The two kinetic concentration constants share units with internal concentration. The transport ratio is dimensionless."
+          },
+          "condition": {
+            "zh": "速率峰属于给定抑制模型；运输比较须把反应速率换到体积基准。",
+            "en": "The peak belongs to the stated inhibition model. Transport comparison requires volumetric reaction rates."
+          },
+          "industrial": {
+            "zh": "更强的空间富集也可能把局部条件推到峰值之外。",
+            "en": "Stronger local enrichment can place a region beyond the modeled rate peak."
+          },
+          "rules": {
+            "zh": [
+              "记录所用浓度是相内值还是整体值。",
+              "核对酶量归一化，再比较实测速率与峰值估计。"
+            ],
+            "en": [
+              "Identify the concentration as phase-local or bulk.",
+              "Check enzyme normalization before comparing observed rate with the estimated peak."
+            ]
+          }
+        },
+        {
+          "id": "exchange",
+          "label": {
+            "zh": "运输供需的物理解及局部稳定性",
+            "en": "Physical transport balance and local stability"
+          },
+          "refs": [
+            9,
+            10,
+            11
+          ],
+          "section": "Mathematical Derivation 10.A Coupled Transmembrane Transport, Haldane Substrate Inhibition, and Product Toxicity Kinetics",
+          "use": {
+            "zh": "在内部物料账中检验交点和扰动方向。",
+            "en": "Check the balance point and perturbation direction for the internal pool."
+          },
+          "variables": {
+            "zh": "供给和消耗均按相同内部体积每单位时间计。",
+            "en": "Use the same internal-volume and time basis for supply and consumption."
+          },
+          "condition": {
+            "zh": "显式根采用无抑制消耗；局部判稳须采用对应工况的速率导数。",
+            "en": "The explicit root assumes uninhibited consumption. Local stability uses the derivative for the chosen condition."
+          },
+          "industrial": {
+            "zh": "观察到内部池稳定只能约束净收支，仍需独立读数解释两股通量。",
+            "en": "A stable internal pool constrains the net balance. Independent measurements are needed to characterize the two fluxes."
+          },
+          "rules": {
+            "zh": [
+              "将推算的内部浓度代回两端检查残差。",
+              "对照附近的小偏移，并注明外部条件是否持续变化。"
+            ],
+            "en": [
+              "Substitute the inferred concentration on both sides and inspect the residual.",
+              "Compare with nearby deviations and note changes in external conditions."
+            ]
+          }
+        },
+        {
+          "id": "identifiability",
+          "label": {
+            "zh": "参数能否由已有读数分辨",
+            "en": "Parameters distinguishable from current measurements"
+          },
+          "refs": [
+            12,
+            13,
+            14
+          ],
+          "section": "Mathematical Derivation 10.B Fisher Information Matrix, Parameter Identifiability, and Optimal Experimental Design",
+          "use": {
+            "zh": "用加权灵敏度比较参数可区分程度与备选观测设计。",
+            "en": "Use weighted sensitivities to compare parameter resolution and candidate observation plans."
+          },
+          "variables": {
+            "zh": "参数尺度及测量误差单位由各列灵敏度和协方差矩阵给定。",
+            "en": "Sensitivity columns and covariance specify parameter scales and measurement-error units."
+          },
+          "condition": {
+            "zh": "局部参考点、误差模型与可行设计范围须明确。",
+            "en": "Requires a local reference point, noise model and feasible design set."
+          },
+          "industrial": {
+            "zh": "两种机制可能拟合出相似批曲线，局部区间依赖所选模型。",
+            "en": "Two mechanisms may fit similar batch traces. Local intervals depend on the chosen model."
+          },
+          "rules": {
+            "zh": [
+              "检查矩阵秩并记录误差相关性。",
+              "用同一资源预算比较采样方案，再用独立读数核查。"
+            ],
+            "en": [
+              "Check matrix rank and record error correlations.",
+              "Compare sampling plans at equal cost and check against independent measurements."
+            ]
+          }
+        },
+        {
+          "id": "partition",
+          "label": {
+            "zh": "相分配、有效活性与时间累积",
+            "en": "Partitioning, effective activity and accumulation"
+          },
+          "refs": [
+            15,
+            16,
+            17
+          ],
+          "section": "Derivation 10.C Liquid Liquid Phase Separation (LLPS) Flory Huggins Thermodynamics and Cell-Free Batch ATP Regeneration Kinetics",
+          "use": {
+            "zh": "区分形成两相、酶向致密相分配与产物随时间累积。",
+            "en": "Separate phase formation, enzyme partitioning and time-integrated production."
+          },
+          "variables": {
+            "zh": "体积分数及分配系数无量纲，自由能项和热能用相容基准。",
+            "en": "Volume fraction and partition coefficient are dimensionless. Use compatible bases for free and thermal energy."
+          },
+          "condition": {
+            "zh": "相平衡、转移自由能与受抑催化为原书不同模型，各自边界单列。",
+            "en": "Phase equilibrium, transfer free energy and inhibited catalysis are distinct models with separate boundaries."
+          },
+          "industrial": {
+            "zh": "测得分配比仍不足以预测交货时产物量，酶失活和抑制随时间累积。",
+            "en": "A partition measurement alone cannot predict delivered product when activity loss and inhibition accumulate."
+          },
+          "rules": {
+            "zh": [
+              "对内外相同时核对浓度与体积。",
+              "把终点产品与整段活性记录对照。"
+            ],
+            "en": [
+              "Check concentrations and volumes for both phases.",
+              "Compare final product with activity throughout the run."
+            ]
+          }
+        },
+        {
+          "id": "membrane",
+          "label": {
+            "zh": "跨膜迁移的自由能收支",
+            "en": "Free-energy accounting across a membrane"
+          },
+          "refs": [
+            18
+          ],
+          "section": "Mathematical Derivation 10.D Membrane Transporter Energetics (Symport, Antiport, and ABC Pumps) Across Organelle Boundaries",
+          "use": {
+            "zh": "检查化学、电势和偶联项合计是否支持声明的运输方向。",
+            "en": "Check whether chemical, electrical and coupling terms support the stated transport direction."
+          },
+          "variables": {
+            "zh": "两侧浓度用同一基准，电势用 V，自由能用 J/mol。",
+            "en": "Use a common concentration basis, voltage in V and energy in J/mol."
+          },
+          "condition": {
+            "zh": "明确两侧、离子电荷、参照方向和偶联计量。",
+            "en": "Specify sides, ionic charge, reference direction and coupling stoichiometry."
+          },
+          "industrial": {
+            "zh": "同一浓度梯度在不同膜电势下可对应不同的能量负担。",
+            "en": "One concentration gradient may have different energy costs at different membrane potentials."
+          },
+          "rules": {
+            "zh": [
+              "在记录表上固定内外侧及电势差符号。",
+              "将能量可行性与实际运输速率分别报告。"
+            ],
+            "en": [
+              "Fix the side labels and potential-difference sign in the record.",
+              "Report energetic feasibility separately from measured transport rate."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

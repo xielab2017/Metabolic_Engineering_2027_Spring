@@ -1,0 +1,84 @@
+{
+  "chapter": 9,
+  "docxSha256": "3b5232f44749d3ae9a1c85fad9af9ff8e46a8ae410035c365c67328ba7231c90",
+  "displays": [
+    {
+      "paragraph": 40,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 9.2 Coupled Differential Equations of Division-of-Labor Synthetic Microbial Consortia",
+      "ref": "9.4",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mfrac><mrow><mi>d</mi><mi>I</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><msub><mrow><mi>q</mi></mrow><mrow><mi>I</mi><mo>,</mo><mn>1</mn></mrow></msub><mrow><mo>(</mo><mrow><mi>S</mi></mrow><mo>)</mo></mrow><mo>⋅</mo><msub><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow></msub><mrow><mo>(</mo><mrow><mi>t</mi></mrow><mo>)</mo></mrow><mo>−</mo><msub><mrow><mi>q</mi></mrow><mrow><mi>I</mi><mo>,</mo><mn>2</mn></mrow></msub><mrow><mo>(</mo><mrow><mi>I</mi></mrow><mo>)</mo></mrow><mo>⋅</mo><msub><mrow><mi>X</mi></mrow><mrow><mn>2</mn></mrow></msub><mrow><mo>(</mo><mrow><mi>t</mi></mrow><mo>)</mo></mrow></math>"
+    },
+    {
+      "paragraph": 44,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 9.2 Coupled Differential Equations of Division-of-Labor Synthetic Microbial Consortia",
+      "ref": "9.5",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msubsup><mrow><mi>r</mi></mrow><mrow><mn>12</mn></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msubsup><mo>=</mo><mfrac><mrow><msub><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow></msub></mrow><mrow><msub><mrow><mi>X</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mrow><mi>q</mi></mrow><mrow><mi>I</mi><mo>,</mo><mn>2</mn></mrow></msub><mrow><mo>(</mo><mrow><msup><mrow><mi>I</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup></mrow><mo>)</mo></mrow></mrow><mrow><msub><mrow><mi>q</mi></mrow><mrow><mi>I</mi><mo>,</mo><mn>1</mn></mrow></msub><mrow><mo>(</mo><mrow><msup><mrow><mi>S</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup></mrow><mo>)</mo></mrow></mrow></mfrac><mo>=</mo><mfrac><mrow><msubsup><mrow><mi>q</mi></mrow><mrow><mi>I</mi><mo>,</mo><mn>2</mn></mrow><mrow><mtext>max</mtext></mrow></msubsup><mo>⋅</mo><msup><mrow><mi>I</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup><mo>/</mo><mrow><mo>(</mo><mrow><msub><mrow><mi>K</mi></mrow><mrow><mi>I</mi></mrow></msub><mo>+</mo><msup><mrow><mi>I</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup></mrow><mo>)</mo></mrow></mrow><mrow><msub><mrow><mi>q</mi></mrow><mrow><mi>I</mi><mo>,</mo><mn>1</mn></mrow></msub><mrow><mo>(</mo><mrow><msup><mrow><mi>S</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup></mrow><mo>)</mo></mrow></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 48,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 9.2 Coupled Differential Equations of Division-of-Labor Synthetic Microbial Consortia",
+      "ref": "9.6",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mfrac><mrow><mi>d</mi><msub><mrow><mi>r</mi></mrow><mrow><mn>12</mn></mrow></msub></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mrow><mo>(</mo><mrow><msub><mrow><mi>μ</mi></mrow><mrow><mn>1</mn></mrow></msub><mo>−</mo><msub><mrow><mi>μ</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow><mo>)</mo></mrow><mo>⋅</mo><msub><mrow><mi>r</mi></mrow><mrow><mn>12</mn></mrow></msub><mo>=</mo><mn>0</mn><mo> </mo><mo>⇔</mo><mo> </mo><msub><mrow><mi>μ</mi></mrow><mrow><mn>1</mn></mrow></msub><mrow><mo>(</mo><mrow><msup><mrow><mi>S</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup><mo>,</mo><msup><mrow><mi>I</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup></mrow><mo>)</mo></mrow><mo>=</mo><msub><mrow><mi>μ</mi></mrow><mrow><mn>2</mn></mrow></msub><mrow><mo>(</mo><mrow><msup><mrow><mi>S</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup><mo>,</mo><msup><mrow><mi>I</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup></mrow><mo>)</mo></mrow></math>"
+    },
+    {
+      "paragraph": 84,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 9.A Coupled Transmembrane Transport, Haldane Substrate Inhibition, and Product Toxicity Kinetics",
+      "ref": "9.17",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>v</mi></mrow><mrow><mtext>enz</mtext></mrow></msub><mrow><mo>(</mo><mrow><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><msub><mrow><mi>V</mi></mrow><mrow><mtext>max</mtext><mo>,</mo><mtext>enz</mtext></mrow></msub><mo>⋅</mo><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub></mrow><mrow><msub><mrow><mi>K</mi></mrow><mrow><mi>m</mi></mrow></msub><mo>+</mo><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub><mo>+</mo><msubsup><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow><mrow><mn>2</mn></mrow></msubsup><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mtext>SI</mtext></mrow></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mrow><mi>V</mi></mrow><mrow><mtext>max</mtext><mo>,</mo><mtext>enz</mtext></mrow></msub></mrow><mrow><mn>1</mn><mo>+</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>m</mi></mrow></msub><mo>/</mo><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub><mo>+</mo><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mtext>SI</mtext></mrow></msub></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 88,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 9.A Coupled Transmembrane Transport, Haldane Substrate Inhibition, and Product Toxicity Kinetics",
+      "ref": "9.18",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>S</mi></mrow><mrow><mtext>opt</mtext></mrow></msub><mo>=</mo><msqrt><msub><mrow><mi>K</mi></mrow><mrow><mi>m</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>K</mi></mrow><mrow><mtext>SI</mtext></mrow></msub></msqrt><mo>,</mo><mo> </mo><mo> </mo><msub><mrow><mi>v</mi></mrow><mrow><mtext>peak</mtext></mrow></msub><mo>=</mo><mfrac><mrow><msub><mrow><mi>V</mi></mrow><mrow><mtext>max</mtext><mo>,</mo><mtext>enz</mtext></mrow></msub></mrow><mrow><mn>1</mn><mo>+</mo><mn>2</mn><mo>⋅</mo><msqrt><msub><mrow><mi>K</mi></mrow><mrow><mi>m</mi></mrow></msub><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mtext>SI</mtext></mrow></msub></msqrt></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 92,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 9.A Coupled Transmembrane Transport, Haldane Substrate Inhibition, and Product Toxicity Kinetics",
+      "ref": "9.19",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>k</mi></mrow><mrow><mtext>tr</mtext></mrow></msub><mo>⋅</mo><mrow><mo>(</mo><mrow><msub><mrow><mi>S</mi></mrow><mrow><mtext>ext</mtext></mrow></msub><mo>−</mo><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><msub><mrow><mi>V</mi></mrow><mrow><mtext>max</mtext><mo>,</mo><mtext>enz</mtext></mrow></msub><mo>⋅</mo><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub></mrow><mrow><msub><mrow><mi>K</mi></mrow><mrow><mi>m</mi></mrow></msub><mo>+</mo><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub></mrow></mfrac><mo>⇒</mo><msubsup><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow><mrow><mn>2</mn></mrow></msubsup><mo>+</mo><mrow><mo>(</mo><mrow><msub><mrow><mi>K</mi></mrow><mrow><mi>m</mi></mrow></msub><mo>+</mo><mfrac><mrow><msub><mrow><mi>V</mi></mrow><mrow><mtext>max</mtext><mo>,</mo><mtext>enz</mtext></mrow></msub></mrow><mrow><msub><mrow><mi>k</mi></mrow><mrow><mtext>tr</mtext></mrow></msub></mrow></mfrac><mo>−</mo><msub><mrow><mi>S</mi></mrow><mrow><mtext>ext</mtext></mrow></msub></mrow><mo>)</mo></mrow><mo>⋅</mo><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub><mo>−</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>m</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>S</mi></mrow><mrow><mtext>ext</mtext></mrow></msub><mo>=</mo><mn>0</mn></math>"
+    },
+    {
+      "paragraph": 96,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 9.A Coupled Transmembrane Transport, Haldane Substrate Inhibition, and Product Toxicity Kinetics",
+      "ref": "9.20",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mfrac><mrow><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub></mrow><mrow><msub><mrow><mi>K</mi></mrow><mrow><mi>m</mi></mrow></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>⋅</mo><mo>[</mo><mrow><mo>(</mo><mrow><msub><mrow><mi>σ</mi></mrow><mrow><mtext>ext</mtext></mrow></msub><mo>−</mo><mn>1</mn><mo>−</mo><msub><mrow><mtext>Da</mtext></mrow><mrow><mtext>tr</mtext></mrow></msub></mrow><mo>)</mo></mrow><mo>+</mo><msqrt><msup><mrow><mrow><mo>(</mo><mrow><msub><mrow><mi>σ</mi></mrow><mrow><mtext>ext</mtext></mrow></msub><mo>−</mo><mn>1</mn><mo>−</mo><msub><mrow><mtext>Da</mtext></mrow><mrow><mtext>tr</mtext></mrow></msub></mrow><mo>)</mo></mrow></mrow><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>4</mn><mo>⋅</mo><msub><mrow><mi>σ</mi></mrow><mrow><mtext>ext</mtext></mrow></msub></msqrt><mo>]</mo></math>"
+    },
+    {
+      "paragraph": 101,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 9.A Coupled Transmembrane Transport, Haldane Substrate Inhibition, and Product Toxicity Kinetics",
+      "ref": "9.21",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msup><mrow><mi>f</mi></mrow><mrow><mo>′</mo></mrow></msup><mrow><mo>(</mo><mrow><msubsup><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msubsup></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mo>−</mo><msub><mrow><mi>k</mi></mrow><mrow><mtext>tr</mtext></mrow></msub><mo>−</mo><mi>d</mi><msub><mrow><mi>v</mi></mrow><mrow><mtext>enz</mtext></mrow></msub><mo>/</mo><mi>d</mi><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub></mrow><mrow><msub><mrow><mi>v</mi></mrow><mrow><mi>c</mi></mrow></msub></mrow></mfrac><mo>&lt;</mo><mn>0</mn><mo>.</mo></math>"
+    },
+    {
+      "paragraph": 121,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Derivation 9.C Osmotic Turgor Pressure, Halophilic Compatible-Solute Bioenergetics, and Gas-Fermentation Mass Transfer",
+      "ref": "9.25",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable><mtr><mtd><msub><mrow><mi>Π</mi></mrow><mrow><mtext>ext</mtext></mrow></msub><mo>=</mo><mi>i</mi><mo>⋅</mo><msub><mrow><mi>C</mi></mrow><mrow><mtext>NaCl</mtext></mrow></msub><mo>⋅</mo><mi>R</mi><mo>⋅</mo><mi>T</mi></mtd></mtr><mtr><mtd><mo>=</mo><mn>1.85</mn><mo>×</mo><mn>1.026</mn><mo> </mo><mtext>mol</mtext><mo>/</mo><mtext>L</mtext><mo>×</mo><mn>0.083145</mn><mo> </mo><mtext>L</mtext><mo>⋅</mo><mtext>bar</mtext><mo>/</mo><mrow><mo>(</mo><mrow><mtext>mol</mtext><mo>⋅</mo><mtext>K</mtext></mrow><mo>)</mo></mrow><mo>×</mo><mn>310.15</mn><mo> </mo><mtext>K</mtext></mtd></mtr><mtr><mtd><mo>=</mo><mn>48.9</mn><mo> </mo><mtext>bar</mtext><mo> </mo><mrow><mo>(</mo><mrow><mn>4.89</mn><mo> </mo><mtext>MPa</mtext></mrow><mo>)</mo></mrow><mo>!</mo></mtd></mtr></mtable></math>"
+    },
+    {
+      "paragraph": 125,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Derivation 9.C Osmotic Turgor Pressure, Halophilic Compatible-Solute Bioenergetics, and Gas-Fermentation Mass Transfer",
+      "ref": "9.26",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>f</mi></mrow><mrow><mtext>C</mtext><mo>,</mo><mtext>osmolyte</mtext></mrow></msub><mo>=</mo><mfrac><mrow><msub><mrow><mi>ϕ</mi></mrow><mrow><mtext>ect</mtext></mrow></msub><mo>⋅</mo><mi>μ</mi><mo>/</mo><msub><mrow><mtext>CMW</mtext></mrow><mrow><mtext>ect</mtext></mrow></msub></mrow><mrow><msub><mrow><mi>q</mi></mrow><mrow><mi>S</mi><mo>,</mo><mtext>C-mol</mtext></mrow></msub></mrow></mfrac><mo>.</mo></math>"
+    },
+    {
+      "paragraph": 131,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Derivation 9.C Osmotic Turgor Pressure, Halophilic Compatible-Solute Bioenergetics, and Gas-Fermentation Mass Transfer",
+      "ref": "9.27",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>q</mi></mrow><mrow><mi>V</mi><mo>,</mo><mtext>EtOH</mtext></mrow></msub><mo>≤</mo><mfrac><mrow><msub><mrow><mtext>MW</mtext></mrow><mrow><mtext>EtOH</mtext></mrow></msub></mrow><mrow><mn>6</mn></mrow></mfrac><mo> </mo><msub><mrow><mrow><mo>(</mo><mrow><msub><mrow><mi>k</mi></mrow><mrow><mi>L</mi></mrow></msub><mi>a</mi></mrow><mo>)</mo></mrow></mrow><mrow><mtext>CO</mtext></mrow></msub><mrow><mo>(</mo><mrow><msubsup><mrow><mi>C</mi></mrow><mrow><mtext>CO</mtext></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msubsup><mo>−</mo><msub><mrow><mi>C</mi></mrow><mrow><mi>L</mi><mo>,</mo><mtext>CO</mtext></mrow></msub></mrow><mo>)</mo></mrow><mo>,</mo></math>"
+    }
+  ],
+  "inline": {}
+}

@@ -1,0 +1,85 @@
+{
+  "chapter": 4,
+  "docxSha256": "86365d61212b66281230e6645a6643ed11a8937b462ced885324538168d9bc78",
+  "displays": [
+    {
+      "paragraph": 263,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 4.1 Effective Three-State Occupancy Model Inspired by Shea and Ackers",
+      "ref": "4.1",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable><mtr><mtd><mi>Z</mi><mo>=</mo><mn>1</mn><mo>+</mo><mrow><mo>(</mo><mrow><mo>[</mo><mi>P</mi><mo>]</mo><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mtext>P</mtext></mrow></msub></mrow><mo>)</mo></mrow><mo>+</mo><msup><mrow><mrow><mo>(</mo><mrow><mo>[</mo><mi>R</mi><mo>]</mo><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mtext>R</mtext></mrow></msub></mrow><mo>)</mo></mrow></mrow><mrow><mi>n</mi></mrow></msup></mtd></mtr><mtr><mtd><mo>=</mo><mn>1</mn><mo>+</mo><mi>p</mi><mo>+</mo><msup><mrow><mrow><mo>(</mo><mrow><mo>[</mo><mi>R</mi><mo>]</mo><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mtext>R</mtext></mrow></msub></mrow><mo>)</mo></mrow></mrow><mrow><mi>n</mi></mrow></msup></mtd></mtr></mtable></math>"
+    },
+    {
+      "paragraph": 267,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 4.1 Effective Three-State Occupancy Model Inspired by Shea and Ackers",
+      "ref": "4.2",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable><mtr><mtd><msub><mrow><mi>r</mi></mrow><mrow><mtext>tx</mtext></mrow></msub><mrow><mo>(</mo><mrow><mo>[</mo><mi>R</mi><mo>]</mo></mrow><mo>)</mo></mrow><mo>=</mo><msub><mrow><mi>k</mi></mrow><mrow><mtext>escape</mtext></mrow></msub><mo>[</mo><mfrac><mrow><mi>p</mi></mrow><mrow><mn>1</mn><mo>+</mo><mi>p</mi><mo>+</mo><msup><mrow><mrow><mo>(</mo><mrow><mo>[</mo><mi>R</mi><mo>]</mo><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mtext>R</mtext></mrow></msub></mrow><mo>)</mo></mrow></mrow><mrow><mi>n</mi></mrow></msup></mrow></mfrac><mo>]</mo></mtd></mtr><mtr><mtd><mo>=</mo><mfrac><mrow><msub><mrow><mi>r</mi></mrow><mrow><mtext>tx</mtext></mrow></msub><mrow><mo>(</mo><mrow><mn>0</mn></mrow><mo>)</mo></mrow></mrow><mrow><mn>1</mn><mo>+</mo><msup><mrow><mrow><mo>(</mo><mrow><mo>[</mo><mi>R</mi><mo>]</mo><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mtext>eff</mtext></mrow></msub></mrow><mo>)</mo></mrow></mrow><mrow><mi>n</mi></mrow></msup></mrow></mfrac><mo>,</mo></mtd></mtr><mtr><mtd><mtext>where </mtext><msub><mrow><mi>K</mi></mrow><mrow><mtext>eff</mtext></mrow></msub><mo>=</mo><msub><mrow><mi>K</mi></mrow><mrow><mtext>R</mtext></mrow></msub><msup><mrow><mrow><mo>(</mo><mrow><mn>1</mn><mo>+</mo><mi>p</mi></mrow><mo>)</mo></mrow></mrow><mrow><mn>1</mn><mo>/</mo><mi>n</mi></mrow></msup></mtd></mtr></mtable></math>"
+    },
+    {
+      "paragraph": 271,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 4.1 Effective Three-State Occupancy Model Inspired by Shea and Ackers",
+      "ref": "4.3",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtext>FR</mtext><mrow><mo>(</mo><mrow><mo>[</mo><mi>R</mi><mo>]</mo></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><msub><mrow><mi>r</mi></mrow><mrow><mtext>tx</mtext></mrow></msub><mrow><mo>(</mo><mrow><mn>0</mn></mrow><mo>)</mo></mrow></mrow><mrow><msub><mrow><mi>r</mi></mrow><mrow><mtext>tx</mtext></mrow></msub><mrow><mo>(</mo><mrow><mo>[</mo><mi>R</mi><mo>]</mo></mrow><mo>)</mo></mrow></mrow></mfrac><mo>=</mo><mn>1</mn><mo>+</mo><msup><mrow><mrow><mo>(</mo><mrow><mfrac><mrow><mo>[</mo><mtext>dCas</mtext><mn>9</mn><mo>⋅</mo><mtext>sgRNA</mtext><mo>]</mo></mrow><mrow><msub><mrow><mi>K</mi></mrow><mrow><mtext>eff</mtext></mrow></msub></mrow></mfrac></mrow><mo>)</mo></mrow></mrow><mrow><mi>n</mi></mrow></msup></math>"
+    },
+    {
+      "paragraph": 298,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 4.2 One-Pool Protein Clearance after an Assumed Synthesis Step",
+      "ref": "4.5",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mfrac><mrow><mtext>d</mtext><mi>E</mi></mrow><mrow><mtext>d</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><mi>α</mi><mrow><mo>(</mo><mrow><mi>t</mi></mrow><mo>)</mo></mrow><mo>−</mo><mrow><mo>(</mo><mrow><mi>μ</mi><mo>+</mo><msub><mrow><mi>k</mi></mrow><mrow><mtext>deg</mtext></mrow></msub></mrow><mo>)</mo></mrow><mo> </mo><mi>E</mi><mrow><mo>(</mo><mrow><mi>t</mi></mrow><mo>)</mo></mrow></math>"
+    },
+    {
+      "paragraph": 302,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 4.2 One-Pool Protein Clearance after an Assumed Synthesis Step",
+      "ref": "4.6",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>E</mi><mrow><mo>(</mo><mrow><mi>t</mi></mrow><mo>)</mo></mrow><mo>=</mo><msub><mrow><mi>E</mi></mrow><mrow><mn>0</mn></mrow></msub><mo>[</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mtext>FR</mtext></mrow></mfrac><mo>+</mo><mrow><mo>(</mo><mrow><mn>1</mn><mo>−</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mtext>FR</mtext></mrow></mfrac></mrow><mo>)</mo></mrow><mtext>exp</mtext><mi>​</mi><mrow><mo>(</mo><mrow><mo>−</mo><mrow><mo>(</mo><mrow><mi>μ</mi><mo>+</mo><msub><mrow><mi>k</mi></mrow><mrow><mtext>deg</mtext></mrow></msub></mrow><mo>)</mo></mrow><mo> </mo><mi>t</mi></mrow><mo>)</mo></mrow><mo>]</mo></math>"
+    },
+    {
+      "paragraph": 306,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 4.2 One-Pool Protein Clearance after an Assumed Synthesis Step",
+      "ref": "4.7",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>t</mi></mrow><mrow><mn>1</mn><mo>/</mo><mn>2</mn></mrow></msub><mo>=</mo><mfrac><mrow><mtext>ln</mtext><mrow><mo>(</mo><mrow><mn>2</mn></mrow><mo>)</mo></mrow></mrow><mrow><mi>μ</mi><mo>+</mo><msub><mrow><mi>k</mi></mrow><mrow><mtext>deg</mtext></mrow></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>0.693</mn></mrow><mrow><mi>μ</mi><mo>+</mo><msub><mrow><mi>k</mi></mrow><mrow><mtext>deg</mtext></mrow></msub></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 336,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 4.3 Population Genetics of Evolutionary Escape Across Industrial Seed-Train Generations",
+      "ref": "4.8",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable><mtr><mtd><mi>g</mi><mo>=</mo><msub><mrow><mtext>log</mtext></mrow><mrow><mn>2</mn></mrow></msub><mrow><mo>(</mo><mrow><mfrac><mrow><msub><mrow><mi>M</mi></mrow><mrow><mtext>f</mtext></mrow></msub></mrow><mrow><msub><mrow><mi>M</mi></mrow><mrow><mn>0</mn></mrow></msub></mrow></mfrac></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mtext>ln</mtext><mrow><mo>(</mo><mrow><mn>5</mn><mo>×</mo><msup><mrow><mn>10</mn></mrow><mrow><mn>9</mn></mrow></msup></mrow><mo>)</mo></mrow></mrow><mrow><mtext>ln</mtext><mrow><mo>(</mo><mrow><mn>2</mn></mrow><mo>)</mo></mrow></mrow></mfrac></mtd></mtr><mtr><mtd><mo>=</mo><mfrac><mrow><mn>22.33</mn></mrow><mrow><mn>0.6931</mn></mrow></mfrac><mo>=</mo><mn>32.2</mn><mo> </mo><mtext>generations</mtext></mtd></mtr></mtable></math>"
+    },
+    {
+      "paragraph": 340,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 4.3 Population Genetics of Evolutionary Escape Across Industrial Seed-Train Generations",
+      "ref": "4.9",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable><mtr><mtd><mfrac><mrow><mtext>d</mtext><msub><mrow><mi>X</mi></mrow><mrow><mtext>P</mtext></mrow></msub></mrow><mrow><mtext>d</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><mrow><mo>(</mo><mrow><msub><mrow><mi>μ</mi></mrow><mrow><mtext>P</mtext></mrow></msub><mo>−</mo><mi>ν</mi></mrow><mo>)</mo></mrow><mo> </mo><msub><mrow><mi>X</mi></mrow><mrow><mtext>P</mtext></mrow></msub><mo>,</mo></mtd></mtr><mtr><mtd><mfrac><mrow><mtext>d</mtext><msub><mrow><mi>X</mi></mrow><mrow><mtext>M</mtext></mrow></msub></mrow><mrow><mtext>d</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><msub><mrow><mi>μ</mi></mrow><mrow><mtext>M</mtext></mrow></msub><mo> </mo><msub><mrow><mi>X</mi></mrow><mrow><mtext>M</mtext></mrow></msub><mo>+</mo><mi>ν</mi><mo> </mo><msub><mrow><mi>X</mi></mrow><mrow><mtext>P</mtext></mrow></msub></mtd></mtr></mtable></math>"
+    },
+    {
+      "paragraph": 344,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 4.3 Population Genetics of Evolutionary Escape Across Industrial Seed-Train Generations",
+      "ref": "4.10",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mfrac><mrow><mtext>d</mtext><mi>r</mi></mrow><mrow><mtext>d</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><mi>a</mi><mi>r</mi><mo>+</mo><mi>ν</mi><mo>,</mo><mo> </mo><mo> </mo><mi>a</mi><mo>=</mo><mi>Δ</mi><mi>μ</mi><mo>+</mo><mi>ν</mi><mo>,</mo><mo> </mo><mo> </mo><mi>Δ</mi><mi>μ</mi><mo>=</mo><msub><mrow><mi>μ</mi></mrow><mrow><mtext>M</mtext></mrow></msub><mo>−</mo><msub><mrow><mi>μ</mi></mrow><mrow><mtext>P</mtext></mrow></msub></math>"
+    },
+    {
+      "paragraph": 348,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 4.3 Population Genetics of Evolutionary Escape Across Industrial Seed-Train Generations",
+      "ref": "4.11",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable><mtr><mtd><mi>r</mi><mrow><mo>(</mo><mrow><mi>g</mi></mrow><mo>)</mo></mrow><mo>=</mo><mrow><mo>(</mo><mrow><msub><mrow><mi>r</mi></mrow><mrow><mn>0</mn></mrow></msub><mo>+</mo><mi>ν</mi><mo>/</mo><mi>a</mi></mrow><mo>)</mo></mrow><msup><mrow><mn>2</mn></mrow><mrow><mi>a</mi><mi>g</mi><mo>/</mo><msub><mrow><mi>μ</mi></mrow><mrow><mtext>P</mtext></mrow></msub></mrow></msup><mo>−</mo><mi>ν</mi><mo>/</mo><mi>a</mi><mo>;</mo><mo> </mo><msub><mrow><mi>f</mi></mrow><mrow><mtext>P</mtext></mrow></msub><mrow><mo>(</mo><mrow><mi>g</mi></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>1</mn><mo>+</mo><mi>r</mi><mrow><mo>(</mo><mrow><mi>g</mi></mrow><mo>)</mo></mrow></mrow></mfrac><mo>.</mo></mtd></mtr><mtr><mtd><mtext>For </mtext><mi>a</mi><mo>=</mo><mn>0</mn><mo>:</mo><mo> </mo><mi>r</mi><mrow><mo>(</mo><mrow><mi>g</mi></mrow><mo>)</mo></mrow><mo>=</mo><msub><mrow><mi>r</mi></mrow><mrow><mn>0</mn></mrow></msub><mo>+</mo><mi>ν</mi><mi>g</mi><mtext>ln</mtext><mrow><mo>(</mo><mrow><mn>2</mn></mrow><mo>)</mo></mrow><mo>/</mo><msub><mrow><mi>μ</mi></mrow><mrow><mtext>P</mtext></mrow></msub><mo>.</mo></mtd></mtr></mtable></math>"
+    }
+  ],
+  "inline": {
+    "138": {
+      "paragraph": 360,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Problem 4.6 Genetic Control, Dynamic Stability, and Subpopulation Takeover Proof",
+      "ref": "",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi/><mo>=</mo><mi/><mrow><mo>(</mo><mrow><mn>1</mn><mo>−</mo><mi/></mrow><mo>)</mo></mrow><mo>/</mo><mrow><mo>(</mo><mrow><mi>𝑼𝑽</mi><mo>+</mo><mi/></mrow><mo>)</mo></mrow></math>"
+    }
+  }
+}

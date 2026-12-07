@@ -1,0 +1,4 @@
+Teaching simulation only. No condition is a named biochemical pathway or measured strain.
+Candidate_B removes the NADPH deficit but creates an ATP deficit.
+A balanced ledger is necessary within the assumed boundary, not proof of increased product flux.
+Propose an independent ATP/flux/phenotype measurement and a matched control before choosing an intervention.

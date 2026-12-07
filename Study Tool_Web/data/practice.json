@@ -1,0 +1,3296 @@
+[
+  {
+    "id": "w1-c1",
+    "week": 1,
+    "chapter": 1,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "zh",
+      "chapter": 1,
+      "section": "第1章 1.1.1–1.1.2",
+      "label": "第1章 1.1.1–1.1.2"
+    },
+    "title": {
+      "zh": "学科时间线：从重组 DNA 到代谢工程诞生",
+      "en": "Discipline and history"
+    },
+    "stem": {
+      "zh": "为什么重组 DNA 早期能做胰岛素，却做不好乙醇？",
+      "en": "Why could early recombinant DNA produce insulin more readily than improve ethanol production?"
+    },
+    "options": [
+      {
+        "zh": "乙醇分子太复杂",
+        "en": "Ethanol is too complex"
+      },
+      {
+        "zh": "乙醇合成需多基因协同调节，单基因过表达不够",
+        "en": "Ethanol production requires coordinated regulation of multiple genes"
+      },
+      {
+        "zh": "当时没有合适的质粒",
+        "en": "Suitable plasmids did not exist"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "胰岛素是单基因产物；乙醇途径涉及多个基因的协同调节。这一落差正是代谢工程从单基因走向系统操作的历史起点。",
+      "en": "The teaching contrast is between expressing a protein and coordinating a metabolic production system. Ethanol production requires coordinated pathway and host regulation, not only expression of one gene."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "把代谢工程等同于基因工程：前者操作的是整个代谢系统，不是单个基因的过量表达。",
+        "en": "Single-gene thinking"
+      },
+      "text": {
+        "zh": "回到对应知识点完成一次互动，再检查系统边界、单位和证据。",
+        "en": "Return to the linked concept and complete an interaction; check boundaries, units and evidence."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "c1",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w1-c2",
+    "week": 1,
+    "chapter": 1,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "zh",
+      "chapter": 1,
+      "section": "第1章 1.1.4",
+      "label": "第1章 1.1.4"
+    },
+    "title": {
+      "zh": "代谢工程 6 种方法：决策树",
+      "en": "Choosing an engineering method"
+    },
+    "stem": {
+      "zh": "限速步屡试屡错、机理不清，但有高通量筛选能力，最该优先考虑？",
+      "en": "The mechanism is unclear and single interventions repeatedly disappoint, but high-throughput screening is available. Which approach is most appropriate?"
+    },
+    "options": [
+      {
+        "zh": "理性代谢工程",
+        "en": "Rational metabolic engineering"
+      },
+      {
+        "zh": "组合代谢工程",
+        "en": "Combinatorial metabolic engineering"
+      },
+      {
+        "zh": "只加大过表达量",
+        "en": "Increase overexpression further"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "组合方法系统地搜索多扰动组合，正是为机理不清、单点扰动收益小的问题设计的；代价是必须有自动化构建与高通量筛选。",
+      "en": "Combinatorial engineering searches combinations of perturbations when single-target reasoning is insufficient. It requires suitable construction and screening capacity."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "方法之间不是新旧替代关系：选哪种取决于机理清楚程度、组合空间与筛选能力。",
+        "en": "Method–problem mismatch"
+      },
+      "text": {
+        "zh": "回到对应知识点完成一次互动，再检查系统边界、单位和证据。",
+        "en": "Return to the linked concept and complete an interaction; check boundaries, units and evidence."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "c2",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w1-c3",
+    "week": 1,
+    "chapter": 1,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "zh",
+      "chapter": 1,
+      "section": "第1章 1.2.3 · Endy 层次",
+      "label": "第1章 1.2.3 · Endy 层次"
+    },
+    "title": {
+      "zh": "合成生物学四层结构",
+      "en": "Levels of synthetic biology"
+    },
+    "stem": {
+      "zh": "把启动子、RBS、终止子做成强度可预测的标准件，属于哪一层的工程？",
+      "en": "Making promoters, RBSs and terminators into predictable standard elements is engineering at which level?"
+    },
+    "options": [
+      {
+        "zh": "系统层",
+        "en": "Systems"
+      },
+      {
+        "zh": "零件层",
+        "en": "Parts"
+      },
+      {
+        "zh": "底盘层",
+        "en": "Chassis"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "标准化调控元件是零件层的核心工作；零件可预测，装置与系统才可能理性组装。",
+      "en": "Standard regulatory elements are parts. Predictable parts support assembly into devices and systems, while interactions still require testing."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "四层不是装饰图：层与层之间的相互作用（活细胞的复杂性）正是合成生物学最大的挑战。",
+        "en": "Confusing engineering levels"
+      },
+      "text": {
+        "zh": "回到对应知识点完成一次互动，再检查系统边界、单位和证据。",
+        "en": "Return to the linked concept and complete an interaction; check boundaries, units and evidence."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "c3",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w1-c4",
+    "week": 1,
+    "chapter": 1,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "zh",
+      "chapter": 1,
+      "section": "第1章 1.2.4 · 细胞工厂",
+      "label": "第1章 1.2.4 · 细胞工厂"
+    },
+    "title": {
+      "zh": "DBTL 循环与细胞工厂",
+      "en": "Closing DBTL"
+    },
+    "stem": {
+      "zh": "一轮 DBTL 里 Test 数据最该改变下一轮的什么？",
+      "en": "What should Test data primarily change in the next DBTL round?"
+    },
+    "options": [
+      {
+        "zh": "论文图表排版",
+        "en": "Figure formatting"
+      },
+      {
+        "zh": "Design 的靶点选择",
+        "en": "The choice of Design targets"
+      },
+      {
+        "zh": "培养基品牌",
+        "en": "The medium brand"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "Learn 的定义就是把测试结果转成新的设计靶点；否则循环退化为重复劳动。",
+      "en": "Learning converts measured test outcomes into a revised design choice. Without this feedback, the process is repeated trial and error."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "把 DBTL 当线性流程做一遍就完：没有 Learn 回流的构建-测试只是试错。",
+        "en": "Missing the learning feedback"
+      },
+      "text": {
+        "zh": "回到对应知识点完成一次互动，再检查系统边界、单位和证据。",
+        "en": "Return to the linked concept and complete an interaction; check boundaries, units and evidence."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "c4",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w1-v1",
+    "week": 1,
+    "chapter": 2,
+    "level": "extension",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "zh",
+      "chapter": 2,
+      "section": "第2章 2.1.1 · 式 2-2 / 2-3",
+      "label": "第2章 2.1.1 · 式 2-2 / 2-3"
+    },
+    "title": {
+      "zh": "V1 · 比生长速率与生长曲线",
+      "en": "Growth rate"
+    },
+    "stem": {
+      "zh": "μ=0.4 /h、μ_d=0.1 /h 时，生物量翻倍约需多久？",
+      "en": "At μ=0.4 h⁻¹ and death rate μd=0.1 h⁻¹, approximately how long is the biomass doubling time?"
+    },
+    "options": [
+      {
+        "zh": "约 1.7 h",
+        "en": "1.7 h"
+      },
+      {
+        "zh": "约 2.3 h",
+        "en": "2.3 h"
+      },
+      {
+        "zh": "约 6.9 h",
+        "en": "6.9 h"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "净 μ=0.3 /h，倍增时间 ln2/0.3 约 2.3 h。先扣死亡再算翻倍，是本节最常见的丢分点。",
+      "en": "The net rate is 0.3 h⁻¹, giving ln(2)/0.3 ≈ 2.3 h. Subtract the loss term before calculating the doubling time."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "把 μ 当成每小时长多少克：μ 的量纲是 1/时间，绝对速率还要乘 X。",
+        "en": "Absolute versus specific rate"
+      },
+      "text": {
+        "zh": "回到对应知识点完成一次互动，再检查系统边界、单位和证据。",
+        "en": "Return to the linked concept and complete an interaction; check boundaries, units and evidence."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "v1",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w1-v2",
+    "week": 1,
+    "chapter": 2,
+    "level": "extension",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "zh",
+      "chapter": 2,
+      "section": "第2章 2.1.2 · 例 2-1",
+      "label": "第2章 2.1.2 · 例 2-1"
+    },
+    "title": {
+      "zh": "V2 · 生物量化学式与灰分校正",
+      "en": "Ash correction"
+    },
+    "stem": {
+      "zh": "60 g 干细胞、灰分 9%，计算物质的量时应先怎么做？",
+      "en": "For 60 g dry cells containing 9% ash, what should happen before calculating biomass amount?"
+    },
+    "options": [
+      {
+        "zh": "直接用 60 g 除",
+        "en": "Divide all 60 g directly"
+      },
+      {
+        "zh": "先扣灰分：有效生物量约 54.6 g 再除以 C-mol 质量",
+        "en": "Remove ash: about 54.6 g organic biomass, then divide by C-molar mass"
+      },
+      {
+        "zh": "先加 9%",
+        "en": "Add another 9%"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "化学式只描述有机部分；灰分是无机残渣。不校正，例 2-1 的答案就会偏大约一成。",
+      "en": "The empirical biomass formula describes the organic fraction. Correcting 60×(1−0.09)=54.6 g avoids treating inorganic ash as organic biomass."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "拿干重直接除以化学式量：忘了灰分校正会系统性高估生物量物质的量。",
+        "en": "Forgetting ash correction"
+      },
+      "text": {
+        "zh": "回到对应知识点完成一次互动，再检查系统边界、单位和证据。",
+        "en": "Return to the linked concept and complete an interaction; check boundaries, units and evidence."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "v2",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w1-v3",
+    "week": 1,
+    "chapter": 2,
+    "level": "extension",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "zh",
+      "chapter": 2,
+      "section": "第2章 2.2.1 · Fick 定律 式 2-8",
+      "label": "第2章 2.2.1 · Fick 定律 式 2-8"
+    },
+    "title": {
+      "zh": "V3 · 三种膜运输与有机酸毒害",
+      "en": "Membrane transport"
+    },
+    "stem": {
+      "zh": "某糖靠质子同向运输进胞，净 ATP 成本来自哪里？",
+      "en": "A sugar enters by proton symport. Where does the net energetic cost arise?"
+    },
+    "options": [
+      {
+        "zh": "运输本身不耗能，所以零成本",
+        "en": "Transport is energy-free, so the cost is zero"
+      },
+      {
+        "zh": "质子要靠呼吸链/ATP 酶重新泵出，维持质子驱动力",
+        "en": "Protons must be pumped back out to maintain the driving force"
+      },
+      {
+        "zh": "只需要载体蛋白折旧",
+        "en": "Only carrier-protein replacement matters"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "同向运输花的是质子驱动力这本账；质子回泵要付能量，通常每分子营养物折合 0.5–1 ATP。",
+      "en": "The transport uses proton motive force, whose restoration costs energy through respiration or ATP-dependent pumping. The textbook gives an illustrative equivalent of 0.5–1 ATP per nutrient; the actual coupling depends on the system."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "以为易化扩散不会饱和：载体数量有限，高浓度时速率转零级，与酶动力学同理。",
+        "en": "Ignoring gradient maintenance"
+      },
+      "text": {
+        "zh": "回到对应知识点完成一次互动，再检查系统边界、单位和证据。",
+        "en": "Return to the linked concept and complete an interaction; check boundaries, units and evidence."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "v3",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w1-v4",
+    "week": 1,
+    "chapter": 2,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "zh",
+      "chapter": 2,
+      "section": "第2章 2.2.2 · 表 2-3",
+      "label": "第2章 2.2.2 · 表 2-3"
+    },
+    "title": {
+      "zh": "V4 · 通量分流：EMP / PPP / ED 三本账",
+      "en": "EMP / PPP / ED"
+    },
+    "stem": {
+      "zh": "把 PPP 从 10% 拉到 66%，账本上最显著的变化是？",
+      "en": "When PPP allocation increases from 10% to 66%, what changes most strongly in the resource ledger?"
+    },
+    "options": [
+      {
+        "zh": "ATP 大幅增加",
+        "en": "ATP rises strongly"
+      },
+      {
+        "zh": "NADPH 大幅增加、ATP 下降",
+        "en": "NADPH rises while ATP falls"
+      },
+      {
+        "zh": "三本账都不变",
+        "en": "All ledgers stay unchanged"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "PPP 的主产品是还原力不是能量。产赖氨酸需要大量 NADPH，所以高产菌愿意用 ATP 换 NADPH。",
+      "en": "The simplified oxidative-PPP ledger trades carbon and ATP opportunities for NADPH. Lysine synthesis has substantial NADPH demand; this explains the teaching preset without making it universal."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "背产物数而不看辅因子平衡：ED 产能最少却被保留，靠的是 NADPH 这本账。",
+        "en": "Cofactor-blind pathway choice"
+      },
+      "text": {
+        "zh": "回到对应知识点完成一次互动，再检查系统边界、单位和证据。",
+        "en": "Return to the linked concept and complete an interaction; check boundaries, units and evidence."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "v4",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w1-v5",
+    "week": 1,
+    "chapter": 2,
+    "level": "extension",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "zh",
+      "chapter": 2,
+      "section": "第2章 2.2.2 · 式 2-13 / 2-14",
+      "label": "第2章 2.2.2 · 式 2-13 / 2-14"
+    },
+    "title": {
+      "zh": "V5 · TCA 循环与 P/O 比",
+      "en": "TCA and coupling"
+    },
+    "stem": {
+      "zh": "实际 P/O 总低于理论值，最直接的原因是？",
+      "en": "Why can actual P/O be lower than an ideal fully coupled value?"
+    },
+    "options": [
+      {
+        "zh": "酶太慢",
+        "en": "The enzyme is slow"
+      },
+      {
+        "zh": "质子不全走 ATP 合酶：漏回与同向运输分流",
+        "en": "Not all returning protons pass through ATP synthase"
+      },
+      {
+        "zh": "温度太低",
+        "en": "Temperature is low"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "电子传递与磷酸化并非完全偶联；质子经其他途径回流，质子驱动力就少转成一部分 ATP。",
+      "en": "Proton leak and other gradient-consuming processes reduce the fraction of proton motive force captured as ATP. P/O conventions must also be stated."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "把 TCA 当纯产能途径：它还供给 α-酮戊二酸与草酰乙酸两大前体，抽走就要回补。",
+        "en": "Assuming perfect coupling"
+      },
+      "text": {
+        "zh": "回到对应知识点完成一次互动，再检查系统边界、单位和证据。",
+        "en": "Return to the linked concept and complete an interaction; check boundaries, units and evidence."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "v5",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w1-v6",
+    "week": 1,
+    "chapter": 2,
+    "level": "extension",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "zh",
+      "chapter": 2,
+      "section": "第2章 2.2.2 (4)",
+      "label": "第2章 2.2.2 (4)"
+    },
+    "title": {
+      "zh": "V6 · 回补途径：给 TCA 补池",
+      "en": "Anaplerosis"
+    },
+    "stem": {
+      "zh": "大肠杆菌里最主要的回补反应是？",
+      "en": "Which is the main anaplerotic reaction emphasized for E. coli?"
+    },
+    "options": [
+      {
+        "zh": "PEP 羧化酶催化 PEP → OAA",
+        "en": "PEP carboxylase: PEP → OAA"
+      },
+      {
+        "zh": "丙酮酸脱氢酶",
+        "en": "Pyruvate dehydrogenase"
+      },
+      {
+        "zh": "乙醛酸裂解酶单独完成",
+        "en": "Isocitrate lyase acting alone"
+      }
+    ],
+    "answerIndex": 0,
+    "explanation": {
+      "zh": "大肠杆菌以 PEP 羧化酶为主力回补；谷氨酸棒杆菌与枯草芽孢杆菌则丙酮酸羧化酶活性更高——回补主力因菌而异。",
+      "en": "PEP carboxylase is the emphasized E. coli route. The relative contribution of pyruvate carboxylase differs across organisms, so the dominant route is host-dependent."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "以为 TCA 中间物取之不尽：抽提不回补，循环会因 OAA 枯竭而停转。",
+        "en": "A universal anaplerotic route"
+      },
+      "text": {
+        "zh": "回到对应知识点完成一次互动，再检查系统边界、单位和证据。",
+        "en": "Return to the linked concept and complete an interaction; check boundaries, units and evidence."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "v6",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w1-v7",
+    "week": 1,
+    "chapter": 2,
+    "level": "extension",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "zh",
+      "chapter": 2,
+      "section": "第2章 2.2.4 · 式 2-17 至 2-19",
+      "label": "第2章 2.2.4 · 式 2-17 至 2-19"
+    },
+    "title": {
+      "zh": "V7 · 能荷仪表盘：流通代谢物",
+      "en": "Energy charge"
+    },
+    "stem": {
+      "zh": "能荷公式里 ADP 前的 0.5 是因为？",
+      "en": "Why is ADP weighted by 0.5 in the energy-charge definition?"
+    },
+    "options": [
+      {
+        "zh": "ADP 浓度恰好减半",
+        "en": "Its concentration is always half"
+      },
+      {
+        "zh": "ADP 只有 1 个高能磷酸键，ATP 有 2 个",
+        "en": "ADP has one of the two high-energy phosphoanhydride bonds counted for ATP"
+      },
+      {
+        "zh": "经验拟合系数",
+        "en": "It is an empirical fitting coefficient"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "能荷数的是高能键占比。ADP 贡献一个键，所以权重一半——这是定义里最值得讲清的一处。",
+      "en": "Energy charge is defined as (ATP+0.5ADP)/(ATP+ADP+AMP). The weight corresponds to the relative adenylate phosphorylation state; it is not a measured ATP flux."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "背定义不理解系数：写对公式、解释不了 0.5，等于没学懂能荷。",
+        "en": "Pool distribution versus flux"
+      },
+      "text": {
+        "zh": "回到对应知识点完成一次互动，再检查系统边界、单位和证据。",
+        "en": "Return to the linked concept and complete an interaction; check boundaries, units and evidence."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "v7",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w1-v8",
+    "week": 1,
+    "chapter": 2,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "zh",
+      "chapter": 2,
+      "section": "第2章 2.3 · 式 2-21",
+      "label": "第2章 2.3 · 式 2-21"
+    },
+    "title": {
+      "zh": "V8 · 黑箱模型与质量平衡",
+      "en": "Balance consistency"
+    },
+    "stem": {
+      "zh": "一组交换速率数据 C 平衡闭合、还原度平衡却差很多，最可能说明？",
+      "en": "Carbon exchange balance closes, but the degree-of-reduction balance has a large residual. What should be investigated?"
+    },
+    "options": [
+      {
+        "zh": "数据完全可信",
+        "en": "The data are fully validated"
+      },
+      {
+        "zh": "遗漏了某种交换物质或某项测量有误",
+        "en": "A missing exchange or a measurement error"
+      },
+      {
+        "zh": "还原度平衡不重要",
+        "en": "The electron balance is irrelevant"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "双平衡就是为交叉抓错设计的：一平一不平，指向遗漏物质或系统误差，这正是黑箱模型的一致性检验。",
+      "en": "Carbon and electron ledgers provide complementary checks. Closure in one does not remove the need to investigate an omitted compound, boundary mismatch or systematic measurement error."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "会套方程不会验数据：分不清比速率与体积速率，量纲一错全盘皆错。",
+        "en": "One balance proves everything"
+      },
+      "text": {
+        "zh": "回到对应知识点完成一次互动，再检查系统边界、单位和证据。",
+        "en": "Return to the linked concept and complete an interaction; check boundaries, units and evidence."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "v8",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w2q1",
+    "week": 2,
+    "chapter": 3,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 3,
+      "section": "",
+      "label": "en Ch3–4; existing v7 practice"
+    },
+    "title": {
+      "zh": "W2 · 双分母产率",
+      "en": "Two yield denominators"
+    },
+    "stem": {
+      "zh": "Wang et al. 高丝氨酸案例：终点 70.54 g/L，耗葡萄糖 121.39 g/L、乙酸 80 g/L。若目标是比较「总碳源利用效率」，产率应报哪个数？",
+      "en": "In the Wang homoserine case, product is 70.54 g/L, glucose consumed is 121.39 g/L and acetate is 80 g/L. Which yield reports total-feed mass efficiency?"
+    },
+    "options": [
+      {
+        "zh": "0.58 g/g（仅葡萄糖分母）",
+        "en": "0.58 g/g, glucose-only denominator"
+      },
+      {
+        "zh": "0.35 g/g（总碳源分母）",
+        "en": "0.35 g/g, total-feed denominator"
+      },
+      {
+        "zh": "两个都行，排名不会变",
+        "en": "Either; the ranking cannot change"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "总碳源口径 = 70.54/(121.39+80) = 0.35 g/g；仅葡萄糖口径 0.58 g/g 把乙酸的贡献藏进了分母外。口径随目标定，且必须注明。",
+      "en": "70.54/(121.39+80) ≈ 0.35 g/g. The glucose-only value ≈0.58 excludes acetate from the denominator. State the objective and denominator explicitly."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "分母偷换",
+        "en": "Denominator substitution"
+      },
+      "text": {
+        "zh": "方向提示：先问「分母里到底装了哪些碳源」，再回 TRY 计算器把乙酸计入分母复算一次。",
+        "en": "Ask which feeds are included, then adjust the substrate ledger."
+      }
+    },
+    "relearn": {
+      "week": 2,
+      "target": "sim-w2-try",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w2q2",
+    "week": 2,
+    "chapter": 3,
+    "level": "extension",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 3,
+      "section": "",
+      "label": "en Ch3–4; existing v7 practice"
+    },
+    "title": {
+      "zh": "W2 · 电子上限",
+      "en": "Electron bound"
+    },
+    "stem": {
+      "zh": "以葡萄糖（γ=4.00）产乙醇（γ=6.00），还原度给出的 C-mol 产率上限是？",
+      "en": "For glucose γ=4.00 and ethanol γ=6.00, what is the electron-based C-mol yield bound?"
+    },
+    "options": [
+      {
+        "zh": "1.50",
+        "en": "1.50"
+      },
+      {
+        "zh": "0.667",
+        "en": "0.667"
+      },
+      {
+        "zh": "1.00",
+        "en": "1.00"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "Ymax = γS/γP = 4.0/6.0 = 0.667 C-mol/C-mol（= 0.511 g/g）。产物比底物更还原时，部分碳必须以 CO₂ 形式放出才能配平电子。",
+      "en": "γS/γP=4/6≈0.667 C-mol/C-mol, equivalent to about 0.511 g/g under this stated boundary. This is an electron bound, not proof of pathway feasibility."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "γ 比值方向反了",
+        "en": "Reversing the γ ratio"
+      },
+      "text": {
+        "zh": "方向提示：上限是底物 γ 除以产物 γ；产物越还原，上限越低。展开 W2 NOTES 复核 γ 表。",
+        "en": "Review the donor and product electron ledgers and the normalization basis."
+      }
+    },
+    "relearn": {
+      "week": 2,
+      "target": "notes-w2",
+      "action": "notes"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w3q1",
+    "week": 3,
+    "chapter": 5,
+    "level": "extension",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 5,
+      "section": "",
+      "label": "en Ch5–6; existing v7 practice"
+    },
+    "title": {
+      "zh": "W3 · 局部控制系数外推",
+      "en": "Extrapolating local control"
+    },
+    "stem": {
+      "zh": "两步模型中某酶的局部通量控制系数为 2/3。把该酶表达量提高 4 倍，通量增益应如何估？",
+      "en": "A two-step pathway has a local flux-control coefficient of 2/3 for one enzyme. How should a fourfold activity change be evaluated?"
+    },
+    "options": [
+      {
+        "zh": "按 2/3 线性外推即可",
+        "en": "Linearly extrapolate 2/3"
+      },
+      {
+        "zh": "须用完整速率律算有限响应，控制会随状态再分布",
+        "en": "Use complete rate laws for the finite response; control can redistribute"
+      },
+      {
+        "zh": "通量必增 4×(2/3) 倍",
+        "en": "The flux must increase 4×(2/3)-fold"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "局部系数是无穷小扰动量；有限扰动要用完整速率律，且一次编辑后控制转移到别的步骤。ln(1.06)/ln(1.10)=0.611 这类有限响应近似也既非精确有限响应、也非控制系数。",
+      "en": "A local derivative describes an infinitesimal perturbation. A finite intervention requires full rate laws and a feasible new state. A finite log secant is not the exact local coefficient."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "局部量线性外推",
+        "en": "Extrapolating a local derivative"
+      },
+      "text": {
+        "zh": "方向提示：分清三者——无穷小控制系数、有限响应近似、完整速率律有限响应。展开 W3 NOTES。",
+        "en": "Separate a local coefficient, a finite secant and a full rate-law prediction."
+      }
+    },
+    "relearn": {
+      "week": 3,
+      "target": "notes-w3",
+      "action": "notes"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w3q2",
+    "week": 3,
+    "chapter": 6,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 6,
+      "section": "",
+      "label": "en Ch5–6; existing v7 practice"
+    },
+    "title": {
+      "zh": "W3 · AEC 判读",
+      "en": "Reading AEC"
+    },
+    "stem": {
+      "zh": "某时刻 AEC = 0.88（高位），能否据此断定 ATP 合成通量很高？",
+      "en": "At one time point AEC=0.88. Does this establish a high ATP synthesis flux?"
+    },
+    "options": [
+      {
+        "zh": "能，AEC 高即通量高",
+        "en": "Yes, high AEC means high flux"
+      },
+      {
+        "zh": "不能，AEC 是分布摘要，不是通量",
+        "en": "No, it summarizes adenylate distribution"
+      },
+      {
+        "zh": "能，且能推出 NADPH 通量",
+        "en": "Yes, and it determines NADPH flux"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "AEC=(ATP+0.5ADP)/(ATP+ADP+AMP) 只描述腺苷酸池的分布状态；通量要另测。能荷高 ≠ 通量高。",
+      "en": "AEC=(ATP+0.5ADP)/(ATP+ADP+AMP) is a state summary. ATP production and consumption fluxes require separate measurements."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "状态量当通量",
+        "en": "State treated as flux"
+      },
+      "text": {
+        "zh": "方向提示：回辅因子账本舞台改一次需求滑杆，看「池状态」与「流量」如何分别变化。",
+        "en": "Change a demand parameter and distinguish the pool distribution from a flow rate."
+      }
+    },
+    "relearn": {
+      "week": 3,
+      "target": "sim-w3-cof",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w4q1",
+    "week": 4,
+    "chapter": 8,
+    "level": "extension",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 8,
+      "section": "",
+      "label": "en Ch7–8; existing v7 practice"
+    },
+    "title": {
+      "zh": "W4 · Hill 标定",
+      "en": "Hill calibration"
+    },
+    "stem": {
+      "zh": "激活型传感器 y_min=200、y_max=2000 RPU、K=50 μM、n=3。输出 1000 RPU 对应输入约？",
+      "en": "For ymin=200, ymax=2000 RPU, K=50 μM and n=3, what input gives 1000 RPU?"
+    },
+    "options": [
+      {
+        "zh": "50 μM",
+        "en": "50 μM"
+      },
+      {
+        "zh": "25 μM",
+        "en": "25 μM"
+      },
+      {
+        "zh": "约 46 μM",
+        "en": "About 46 μM"
+      }
+    ],
+    "answerIndex": 2,
+    "explanation": {
+      "zh": "(1000−200)/1800 = 0.444 = x³/(50³+x³) → x³ ≈ 0.8×50³ → x ≈ 46 μM（按题面参数计算）。K 是半最大操作参数，不等于该输出点。",
+      "en": "Fractional activation is (1000−200)/1800=4/9. Thus x³/(50³+x³)=4/9, x³=0.8×50³ and x≈46.4 μM. These are calculations from the stipulated inputs."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "K 当作任意输出对应点",
+        "en": "K confused with an arbitrary response"
+      },
+      "text": {
+        "zh": "方向提示：先算归一化输出分数，再反解 Hill 方程；用小判读确认 K 的含义。",
+        "en": "Normalize the response before interpreting the curve position."
+      }
+    },
+    "relearn": {
+      "week": 4,
+      "target": "sim-w4-hill",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w4q2",
+    "week": 4,
+    "chapter": 7,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 7,
+      "section": "",
+      "label": "en Ch7–8; existing v7 practice"
+    },
+    "title": {
+      "zh": "W4 · 停滞 ≠ 活性保留",
+      "en": "Arrest is not retained activity"
+    },
+    "stem": {
+      "zh": "切换到生产相后培养干重恒定。可以据此断定细胞催化活性保留吗？",
+      "en": "Dry biomass is constant after entering production phase. Does that establish retained catalytic activity?"
+    },
+    "options": [
+      {
+        "zh": "可以，干重恒定即活性保留",
+        "en": "Yes, constant dry weight proves activity"
+      },
+      {
+        "zh": "不可以：停滞、恒定干重、存活、催化活性是四个不同表型",
+        "en": "No: arrest, dry weight, viability and activity are distinct"
+      },
+      {
+        "zh": "可以，且 qP 必然恒定",
+        "en": "Yes, qP must be constant"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "Ch7 §3/§8 题 1：四个表型须分别测。干重恒定期间酶仍在稀释/降解，qP 可衰减，进料估算须随实测重估。",
+      "en": "Ch7 separates the four phenotypes. Protein activity and qP can decay despite constant dry weight; feed estimates must be revised from measurements."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "表型合并",
+        "en": "Combining different phenotypes"
+      },
+      "text": {
+        "zh": "方向提示：把四个表型拆开逐项找测量方法。展开 W4 NOTES。",
+        "en": "Assign an independent measurement to each phenotype."
+      }
+    },
+    "relearn": {
+      "week": 4,
+      "target": "notes-w4",
+      "action": "notes"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w5q1",
+    "week": 5,
+    "chapter": 9,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 9,
+      "section": "",
+      "label": "en Ch9–10; existing v7 practice"
+    },
+    "title": {
+      "zh": "W5 · 双宿主 TRY 对比",
+      "en": "Comparing host TRY"
+    },
+    "stem": {
+      "zh": "宿主 A：60 g/L / 48 h / 耗底物 150 g/L；宿主 B：54 g/L / 36 h / 120 g/L。同口径比较，哪项判断对？",
+      "en": "Host A: 60 g/L in 48 h using 150 g/L substrate. Host B: 54 g/L in 36 h using 120 g/L. Which matched-boundary comparison is correct?"
+    },
+    "options": [
+      {
+        "zh": "A 全面胜出（浓度最高）",
+        "en": "A wins on all metrics"
+      },
+      {
+        "zh": "B 产率 0.45 > A 0.40，且平均生产率 1.50 > 1.25 g/L/h",
+        "en": "B has yield 0.45>0.40 and productivity 1.50>1.25 g/L/h"
+      },
+      {
+        "zh": "两者不可比，因为浓度不同",
+        "en": "Different titers make comparison impossible"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "A 产率 60/150=0.40、速率 60/48=1.25；B 产率 54/120=0.45、速率 54/36=1.50（Ch9 §8 题 3，按题面参数计算）。但排名仍可被回收/组成等测量推翻。",
+      "en": "A: yield 60/150=0.40 and productivity 60/48=1.25. B: 54/120=0.45 and 54/36=1.50. Composition, recovery and uncertainty can still reverse the final host preference."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "只看浓度排名",
+        "en": "Ranking by titer alone"
+      },
+      "text": {
+        "zh": "方向提示：TRY 必须同边界三账一起看；用小判读确认速率的算法。",
+        "en": "Write units for each TRY metric before ranking."
+      }
+    },
+    "relearn": {
+      "week": 5,
+      "target": "sim-w5-chassis",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w5q2",
+    "week": 5,
+    "chapter": 9,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 9,
+      "section": "",
+      "label": "en Ch9–10; existing v7 practice"
+    },
+    "title": {
+      "zh": "W5 · 耐受 ≠ 营养",
+      "en": "Tolerance is not nutrition"
+    },
+    "stem": {
+      "zh": "某菌能在含甲酸培养基中存活且长势不差。能宣称它「以甲酸为唯一碳源生长」吗？",
+      "en": "A strain survives in formate-containing medium. Can it be called a strict formate-utilizing organism?"
+    },
+    "options": [
+      {
+        "zh": "能，耐受即利用",
+        "en": "Yes, tolerance proves utilization"
+      },
+      {
+        "zh": "不能：还需生长 + 同位素标记 + 遗传依赖三类对照",
+        "en": "No; growth, labeling and genetic-dependency controls are needed"
+      },
+      {
+        "zh": "能，只要 OD 上升",
+        "en": "Yes, if OD increases"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "耐受 ≠ 营养（Ch9 Case 2 口径）：严格 C1 营养需生长、同位素标记示踪与遗传依赖三类证据互相印证。",
+      "en": "Tolerance is not carbon nutrition. Matched growth, isotope and genetic controls must jointly identify the carbon source and required assimilation route."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "耐受 = 营养",
+        "en": "Tolerance confused with nutrition"
+      },
+      "text": {
+        "zh": "方向提示：把「活着」「长起来」「碳真的来自甲酸」拆成三层证据。展开 W5 NOTES。",
+        "en": "Separate survival, growth and the origin of biomass carbon."
+      }
+    },
+    "relearn": {
+      "week": 5,
+      "target": "notes-w5",
+      "action": "notes"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w6q1",
+    "week": 6,
+    "chapter": 11,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 11,
+      "section": "",
+      "label": "en Ch11–12; existing v7 practice"
+    },
+    "title": {
+      "zh": "W6 · 稳态可行性",
+      "en": "Steady-state feasibility"
+    },
+    "stem": {
+      "zh": "一组通量全部非负、外部碳账闭合。能否断定它是胞内稳态可行解？",
+      "en": "All fluxes are nonnegative and external carbon closes. Is intracellular steady-state feasibility established?"
+    },
+    "options": [
+      {
+        "zh": "能，非负 + 闭合即稳态",
+        "en": "Yes"
+      },
+      {
+        "zh": "不能：还须逐行满足 S·v=0，教学向量 (10,7,6,8,2,3) 即为反例",
+        "en": "No; every row of S·v must also vanish"
+      },
+      {
+        "zh": "能，只要摄取等于输出",
+        "en": "Yes, if total uptake equals output"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "Ch11 §8 题 2：逐行残差检验可发现某行 S·v≠0。外部闭合只查总账，胞内每个代谢物池都须单独平衡。",
+      "en": "For the teaching vector (10,7,6,8,2,3), pool residuals are (0,−1,+1). Overall exchange closure does not establish balance of each intracellular pool."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "总账闭合 = 逐池稳态",
+        "en": "Overall closure treated as pool balance"
+      },
+      "text": {
+        "zh": "方向提示：到 S·v=0 舞台拖动产物通量，看单池约束如何强制其余通量联动。",
+        "en": "Inspect every metabolite row in the balance checker."
+      }
+    },
+    "relearn": {
+      "week": 6,
+      "target": "sim-w6-balance",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w6q2",
+    "week": 6,
+    "chapter": 12,
+    "level": "extension",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 12,
+      "section": "",
+      "label": "en Ch11–12; existing v7 practice"
+    },
+    "title": {
+      "zh": "W6 · FVA 报告方式",
+      "en": "Reporting FVA"
+    },
+    "stem": {
+      "zh": "报告 FVA 结果时，下列哪种做法正确？",
+      "en": "How should FVA results be reported?"
+    },
+    "options": [
+      {
+        "zh": "把每个反应的最大值拼成一个「最优通量分布」",
+        "en": "Combine every reaction maximum into one optimal vector"
+      },
+      {
+        "zh": "逐反应以区间报告，并注明目标达成比例",
+        "en": "Report each interval and the specified objective fraction"
+      },
+      {
+        "zh": "只报目标函数最优值",
+        "en": "Report only the best objective value"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "逐反应最大值一般不可同时实现，拼不成可行向量；FVA 区间须在固定目标达成比例（如 95%/80%）下报告（Ch12 §3、§8 题 3）。",
+      "en": "Different reaction-wise endpoints may require different feasible vectors. State the growth/objective threshold, such as 95% or 80%, with each interval."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "区间端点拼向量",
+        "en": "Combining incompatible interval endpoints"
+      },
+      "text": {
+        "zh": "方向提示：回 FBA 玩具模型看顶点——可行解在顶点/可行域内，不在各坐标最大值拼凑处。用小判读确认。",
+        "en": "Compare optima at different vertices of the feasible set."
+      }
+    },
+    "relearn": {
+      "week": 6,
+      "target": "sim-w6-fva",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w7q1",
+    "week": 7,
+    "chapter": 13,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 13,
+      "section": "",
+      "label": "en Ch13–14; existing v7 practice"
+    },
+    "title": {
+      "zh": "W7 · 丰度 ≠ 通量",
+      "en": "Abundance is not flux"
+    },
+    "stem": {
+      "zh": "目标基因 RNA ↑4 倍、酶蛋白不变、该步通量不变。最稳妥的结论是？",
+      "en": "RNA rises fourfold, protein is unchanged and pathway flux is unchanged. What is the best-supported conclusion?"
+    },
+    "options": [
+      {
+        "zh": "转录上调必然最终推高通量，只是还没测到",
+        "en": "Flux must eventually rise"
+      },
+      {
+        "zh": "存在转录之外的限制层，须用判别测量区分竞争机制",
+        "en": "A post-transcriptional limitation is possible and mechanisms need discriminating measurements"
+      },
+      {
+        "zh": "蛋白组数据一定测错了",
+        "en": "The proteomics must be wrong"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "Ch13 §8 题 1：RNA≠核糖体占用≠蛋白量≠活性酶≠通量；翻译受限、降解加快、修饰失活、底物饱和变化都是候选机制，须判别测量。",
+      "en": "RNA, ribosome occupancy, protein, active enzyme and flux are distinct layers. Translation, turnover, modification and substrate saturation are competing explanations to test."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "丰度 = 通量",
+        "en": "Abundance treated as flux"
+      },
+      "text": {
+        "zh": "方向提示：到证据链拼图把四张卡摆回各自测量的层，再回来复测。",
+        "en": "Place the measurements at the correct evidence layers."
+      }
+    },
+    "relearn": {
+      "week": 7,
+      "target": "sim-w7-evidence",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w7q2",
+    "week": 7,
+    "chapter": 14,
+    "level": "extension",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 14,
+      "section": "",
+      "label": "en Ch13–14; existing v7 practice"
+    },
+    "title": {
+      "zh": "W7 · AI 容量换算",
+      "en": "Capacity is not flux"
+    },
+    "stem": {
+      "zh": "AI 给出：60 kDa 酶、丰度 0.012 g/g、预测 kcat 15 /s，并断言「该步通量 = 10.8 mmol/g/h」。错在哪？",
+      "en": "AI combines a 60 kDa enzyme, abundance 0.012 g/g and predicted kcat 15/s, then calls 10.8 mmol/g/h the reaction flux. What is wrong?"
+    },
+    "options": [
+      {
+        "zh": "算术错了，应为 1.08",
+        "en": "The arithmetic should be 1.08"
+      },
+      {
+        "zh": "10.8 是 kcat·E 容量上限，还须乘活性分数与饱和，且不是实测通量",
+        "en": "10.8 is conditional kcat·E capacity, not measured flux"
+      },
+      {
+        "zh": "kcat 不能与丰度相乘",
+        "en": "kcat cannot be multiplied by enzyme amount"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "E=0.012/60000=2×10⁻⁴ mmol/g，kcat·E=10.8 mmol/g/h（Ch14 §8 题 3）；再乘活性分数 0.40、饱和 0.30 得条件容量。容量 ≠ 通量。",
+      "en": "E=0.012/60000 mol/g=0.0002 mmol/g. Multiplication by 15×3600 gives 10.8 mmol/g/h. Active fraction 0.40 and saturation 0.30 reduce this conditional capacity to 1.296; none is a flux measurement."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "容量当通量",
+        "en": "Capacity treated as observed flux"
+      },
+      "text": {
+        "zh": "方向提示：把换算链拆成四步：丰度→摩尔酶量→kcat·E→活性/饱和修正。展开 W7 NOTES 看接口式。",
+        "en": "Separate abundance conversion, kcat·E, active fraction and saturation."
+      }
+    },
+    "relearn": {
+      "week": 7,
+      "target": "notes-w7",
+      "action": "notes"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w8q1",
+    "week": 8,
+    "chapter": 15,
+    "level": "extension",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 15,
+      "section": "",
+      "label": "en Ch15–16; existing v7 practice"
+    },
+    "title": {
+      "zh": "W8 · Z′ 门控",
+      "en": "Assay gate"
+    },
+    "stem": {
+      "zh": "测定系统阳性对照 σ_pos 由 1.8 升至 6.5（其余参数不变，基线 Z′=0.80），Z′ 约跌至 0.41。按停止标准应？",
+      "en": "Control SD rises from 1.8 to 6.5 and the stipulated Z′ falls from 0.80 to about 0.41. What should a prespecified 0.5 gate require?"
+    },
+    "options": [
+      {
+        "zh": "继续筛选，Z′ 只是参考",
+        "en": "Continue screening regardless"
+      },
+      {
+        "zh": "停止本轮筛选，先修复测定系统、复测过 0.5 门槛",
+        "en": "Stop and repair the assay before resuming"
+      },
+      {
+        "zh": "加大样本量硬冲过去",
+        "en": "Use more samples to ignore the failed gate"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "Z′=1−3(σpos+σneg)/|μpos−μneg|；0.41 < 0.5 常用门槛（Ch15 §8 题 2，按题面参数计算）。噪声下筛出的「冠军」多为假象，先修测定再继续。",
+      "en": "Z′=1−3(σpos+σneg)/|μpos−μneg|. The stipulated value is below the selected 0.5 gate; restore assay discrimination before trusting ranked candidates. This gate alone does not establish chemical specificity."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "吞吐优先于门控",
+        "en": "Throughput before assay validity"
+      },
+      "text": {
+        "zh": "方向提示：回停止标准判定卡看三路线对比与门槛逻辑，用小判读确认 Z′ 的构成。",
+        "en": "Inspect the control distributions and the declared stopping rule."
+      }
+    },
+    "relearn": {
+      "week": 8,
+      "target": "sim-w8-screen",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w8q2",
+    "week": 8,
+    "chapter": 16,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 16,
+      "section": "",
+      "label": "en Ch15–16; existing v7 practice"
+    },
+    "title": {
+      "zh": "W8 · 回收链",
+      "en": "Recovery chain"
+    },
+    "stem": {
+      "zh": "发酵产率 0.40 g/g，三段回收 0.95/0.90/0.92。回收产率约？",
+      "en": "Fermentation yield is 0.40 g/g followed by recoveries 0.95, 0.90 and 0.92. What is recovered yield?"
+    },
+    "options": [
+      {
+        "zh": "0.40 g/g（回收不改变产率）",
+        "en": "0.40 g/g"
+      },
+      {
+        "zh": "约 0.315 g/g",
+        "en": "About 0.315 g/g"
+      },
+      {
+        "zh": "约 0.7866 g/g",
+        "en": "About 0.7866 g/g"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "总回收 = 0.95×0.90×0.92 = 0.7866；回收产率 = 0.40×0.7866 ≈ 0.315 g/g（Ch16 §8 题 2，按题面参数计算）。0.7866 是回收率本身，不是产率。",
+      "en": "Overall recovery=0.95×0.90×0.92=0.7866. Recovered yield=0.40×0.7866=0.31464 g/g. Recovery fraction and product/substrate yield have different meanings."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "回收率当产率",
+        "en": "Recovery fraction confused with yield"
+      },
+      "text": {
+        "zh": "方向提示：链上每一段都要乘：发酵产率 × Π各段回收。展开 W8 NOTES 复核链式结构。",
+        "en": "Track both the amount basis and denominator through each stage."
+      }
+    },
+    "relearn": {
+      "week": 8,
+      "target": "notes-w8",
+      "action": "notes"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w2core1",
+    "week": 2,
+    "chapter": 4,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 4,
+      "section": "en Ch4 §2",
+      "label": "en Ch4 §2; new formative practice"
+    },
+    "title": {
+      "zh": "控制目标先行",
+      "en": "Start with the control objective"
+    },
+    "stem": {
+      "zh": "竞争支路同时支持必需生长功能。最合理的第一步是什么？",
+      "en": "A competing branch also supports an essential growth function. What is the most defensible first step?"
+    },
+    "options": [
+      {
+        "zh": "立即完全敲除",
+        "en": "Delete it completely"
+      },
+      {
+        "zh": "说明保留功能，比较分级弱化和时序控制",
+        "en": "Specify the retained function and compare graded attenuation with timed control"
+      },
+      {
+        "zh": "只提高目标酶表达",
+        "en": "Only increase target enzyme expression"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "删除与弱化改变的生理边界不同；必需功能、程度与时序必须进入设计卡。",
+      "en": "Deletion and attenuation impose different physiological boundaries; retained function, degree and timing belong in the design card."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "控制目标先行：需复核",
+        "en": "Start with the control objective: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 2,
+      "target": "sim-w2-design",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w2core2",
+    "week": 2,
+    "chapter": 4,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 4,
+      "section": "en Ch4 §2",
+      "label": "en Ch4 §2; new formative practice"
+    },
+    "title": {
+      "zh": "表达与通量",
+      "en": "Expression versus flux"
+    },
+    "stem": {
+      "zh": "目标蛋白量增加，但产物速率未变。下一步应做什么？",
+      "en": "Protein abundance rises but product formation rate does not. What next?"
+    },
+    "options": [
+      {
+        "zh": "测活性与资源条件，并比较竞争解释",
+        "en": "Measure activity and resources and compare competing explanations"
+      },
+      {
+        "zh": "把蛋白量直接换算成实测通量",
+        "en": "Convert abundance directly into measured flux"
+      },
+      {
+        "zh": "继续无限增加表达",
+        "en": "Keep increasing expression without a limit"
+      }
+    ],
+    "answerIndex": 0,
+    "explanation": {
+      "zh": "蛋白量、活性与网络通量不同；前体、辅因子或转运可能形成新的限制。",
+      "en": "Protein amount, activity and network flux are different. Precursors, cofactors or transport may impose a new limitation."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "表达与通量：需复核",
+        "en": "Expression versus flux: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 2,
+      "target": "sim-w2-design",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w2core3",
+    "week": 2,
+    "chapter": 3,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 3,
+      "section": "en Ch3 §2; Case 2",
+      "label": "en Ch3 §2; Case 2; new formative practice"
+    },
+    "title": {
+      "zh": "产率边界",
+      "en": "Yield boundary"
+    },
+    "stem": {
+      "zh": "共进料多消耗了一种碳源。比较总进料效率时应怎样处理？",
+      "en": "An additional carbon source is consumed during cofeeding. How should total-feed efficiency be compared?"
+    },
+    "options": [
+      {
+        "zh": "忽略第二碳源",
+        "en": "Ignore the second carbon source"
+      },
+      {
+        "zh": "只比较终点浓度",
+        "en": "Compare only endpoint titer"
+      },
+      {
+        "zh": "在同一分母中纳入全部已消耗碳源并注明质量/碳基准",
+        "en": "Include all consumed feeds and state the mass or carbon basis"
+      }
+    ],
+    "answerIndex": 2,
+    "explanation": {
+      "zh": "同一排名必须使用同一系统边界与量基；质量产率和碳产率也不能混用。",
+      "en": "One ranking requires one system boundary and basis; mass yield and carbon yield are not interchangeable."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "产率边界：需复核",
+        "en": "Yield boundary: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 2,
+      "target": "sim-w2-try",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w2core4",
+    "week": 2,
+    "chapter": 4,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 4,
+      "section": "en Ch4 §2; Case 2",
+      "label": "en Ch4 §2; Case 2; new formative practice"
+    },
+    "title": {
+      "zh": "设计卡中的对照",
+      "en": "Controls in a design card"
+    },
+    "stem": {
+      "zh": "AI建议同时改三个靶点。哪项对照最能帮助解释收益来源？",
+      "en": "AI proposes changing three targets together. Which controls help attribute an improvement?"
+    },
+    "options": [
+      {
+        "zh": "只比较最终组合与历史最高值",
+        "en": "Compare only the final combination with a historical maximum"
+      },
+      {
+        "zh": "亲本、单项干预、匹配构建负担及独立确认",
+        "en": "Parent, individual interventions, matched construction burden and independent confirmation"
+      },
+      {
+        "zh": "只挑最亮的菌落",
+        "en": "Choose only the brightest colony"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "组件对照与匹配背景可区分单项贡献、组合效应和非特异负担。",
+      "en": "Component controls and matched backgrounds help distinguish individual contributions, interactions and nonspecific burden."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "设计卡中的对照：需复核",
+        "en": "Controls in a design card: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 2,
+      "target": "sim-w2-design",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w3core1",
+    "week": 3,
+    "chapter": 5,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 5,
+      "section": "en Ch5 §2–3",
+      "label": "en Ch5 §2–3; new formative practice"
+    },
+    "title": {
+      "zh": "竞争假说",
+      "en": "Competing hypotheses"
+    },
+    "stem": {
+      "zh": "中间体积累同时产物下降，哪种表述最合适？",
+      "en": "An intermediate accumulates while product decreases. Which statement is justified?"
+    },
+    "options": [
+      {
+        "zh": "下游酶一定不足",
+        "en": "The downstream enzyme must be insufficient"
+      },
+      {
+        "zh": "可能有酶容量、辅因子或转运限制，须设计判别实验",
+        "en": "Enzyme capacity, cofactors or transport may limit production; design a discriminating experiment"
+      },
+      {
+        "zh": "可以排除测量问题",
+        "en": "Measurement problems can be excluded"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "同一观察可由多种机制产生，单一终点不足以确定瓶颈层。",
+      "en": "Several mechanisms can produce the same observation; one endpoint cannot identify the bottleneck layer."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "竞争假说：需复核",
+        "en": "Competing hypotheses: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 3,
+      "target": "sim-w3-diagnosis",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w3core2",
+    "week": 3,
+    "chapter": 6,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 6,
+      "section": "en Ch6 §2–3",
+      "label": "en Ch6 §2–3; new formative practice"
+    },
+    "title": {
+      "zh": "辅因子货币",
+      "en": "Cofactor currencies"
+    },
+    "stem": {
+      "zh": "某合成反应需要NADPH，测得NADH充足。应如何判断？",
+      "en": "A biosynthetic reaction requires NADPH and NADH is abundant. How should this be interpreted?"
+    },
+    "options": [
+      {
+        "zh": "两者名称相近，可直接互换",
+        "en": "They can be interchanged directly"
+      },
+      {
+        "zh": "NADH多就证明还原力没有限制",
+        "en": "Abundant NADH rules out reducing-power limitation"
+      },
+      {
+        "zh": "须核对酶特异性及转换路线的能量代价",
+        "en": "Check enzyme specificity and the energy cost of any conversion route"
+      }
+    ],
+    "answerIndex": 2,
+    "explanation": {
+      "zh": "辅因子种类与再生路线有约束，不能把总还原力当作可随意交换的货币。",
+      "en": "Cofactor identity and regeneration routes impose constraints; reducing equivalents are not freely interchangeable."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "辅因子货币：需复核",
+        "en": "Cofactor currencies: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 3,
+      "target": "sim-w3-cof",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w3core3",
+    "week": 3,
+    "chapter": 6,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 6,
+      "section": "en Ch6 §3A; EN06-Q03",
+      "label": "en Ch6 §3A; EN06-Q03; new formative practice"
+    },
+    "title": {
+      "zh": "循环与再生",
+      "en": "Cycling and regeneration"
+    },
+    "stem": {
+      "zh": "提高NADPH池量后持续消耗仍大于再生，最合理的预期是？",
+      "en": "NADPH pool size increases, but sustained consumption remains above regeneration. What is the defensible expectation?"
+    },
+    "options": [
+      {
+        "zh": "较大池只提供暂时缓冲，仍须解决收支缺口",
+        "en": "A larger pool gives a temporary buffer; the flow deficit remains"
+      },
+      {
+        "zh": "池量越大就永久消除需求",
+        "en": "A larger pool permanently removes demand"
+      },
+      {
+        "zh": "无须再测再生速率",
+        "en": "Regeneration need not be measured"
+      }
+    ],
+    "answerIndex": 0,
+    "explanation": {
+      "zh": "库存与流量不同；可持续生产取决于再生与需求的匹配。",
+      "en": "Inventory and flow differ; sustained production requires matching regeneration and demand."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "循环与再生：需复核",
+        "en": "Cycling and regeneration: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 3,
+      "target": "sim-w3-cof",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w3core4",
+    "week": 3,
+    "chapter": 5,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 5,
+      "section": "en Ch5 §3",
+      "label": "en Ch5 §3; new formative practice"
+    },
+    "title": {
+      "zh": "下一步实验",
+      "en": "The next experiment"
+    },
+    "stem": {
+      "zh": "完成首次有效干预后，为什么还要再次测量？",
+      "en": "Why repeat diagnostic measurements after the first successful intervention?"
+    },
+    "options": [
+      {
+        "zh": "所有控制关系都保持不变",
+        "en": "All control relationships remain unchanged"
+      },
+      {
+        "zh": "瓶颈和资源需求可能转移",
+        "en": "The limiting layer and resource demand may shift"
+      },
+      {
+        "zh": "只为了增加样本图数量",
+        "en": "Only to make more figures"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "干预改变系统状态，因此原解释需要独立确认和下一轮区分性测量。",
+      "en": "An intervention changes the system state; confirm the original explanation and re-evaluate the next limitation."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "下一步实验：需复核",
+        "en": "The next experiment: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 3,
+      "target": "sim-w3-diagnosis",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w4core1",
+    "week": 4,
+    "chapter": 8,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 8,
+      "section": "en Ch8 §2–3",
+      "label": "en Ch8 §2–3; new formative practice"
+    },
+    "title": {
+      "zh": "闭环的条件",
+      "en": "What closes a loop?"
+    },
+    "stem": {
+      "zh": "定时开启产物通路是否已经构成闭环？",
+      "en": "Does turning on production at a fixed time already make a closed loop?"
+    },
+    "options": [
+      {
+        "zh": "是，只要发生变化就是闭环",
+        "en": "Yes, any changing process is closed-loop"
+      },
+      {
+        "zh": "否，必须有被测状态影响后续执行的反馈",
+        "en": "No, a sensed state must feed back to affect subsequent actuation"
+      },
+      {
+        "zh": "是，因为细胞会生长",
+        "en": "Yes, because cells grow"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "定时切换是开环策略；闭环须说明Sense–Decide–Act因果关系。",
+      "en": "A scheduled switch is open-loop; closed-loop control requires a causal Sense–Decide–Act feedback."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "闭环的条件：需复核",
+        "en": "What closes a loop?: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 4,
+      "target": "sim-w4-feedback",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w4core2",
+    "week": 4,
+    "chapter": 7,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 7,
+      "section": "en Ch7 §3",
+      "label": "en Ch7 §3; new formative practice"
+    },
+    "title": {
+      "zh": "延迟",
+      "en": "Delays"
+    },
+    "stem": {
+      "zh": "RNA很快下降，但蛋白活性在生产窗口内仍高。可以怎样解释？",
+      "en": "RNA falls rapidly while protein activity stays high through the production window. What is a possible explanation?"
+    },
+    "options": [
+      {
+        "zh": "反馈一定失效",
+        "en": "Feedback must have failed"
+      },
+      {
+        "zh": "RNA测量直接代表通量",
+        "en": "RNA directly measures flux"
+      },
+      {
+        "zh": "蛋白清除和代谢响应有不同时间尺度",
+        "en": "Protein clearance and metabolic response have different time scales"
+      }
+    ],
+    "answerIndex": 2,
+    "explanation": {
+      "zh": "传感、转录、蛋白和产品回收的延迟须分别测量。",
+      "en": "Measure sensing, transcription, protein and product-recovery delays separately."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "延迟：需复核",
+        "en": "Delays: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 4,
+      "target": "sim-w4-time",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w4core3",
+    "week": 4,
+    "chapter": 8,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 8,
+      "section": "en Ch8 §3–4",
+      "label": "en Ch8 §3–4; new formative practice"
+    },
+    "title": {
+      "zh": "公平比较",
+      "en": "A fair comparator"
+    },
+    "stem": {
+      "zh": "验证动态控制比静态方案更有价值，最需要哪种比较？",
+      "en": "What comparison best tests whether dynamic control adds value over a static design?"
+    },
+    "options": [
+      {
+        "zh": "同边界、相近资源和达到的表达水平，并测完整时间曲线",
+        "en": "Match boundaries, resources and achieved expression, and measure full time courses"
+      },
+      {
+        "zh": "只比较最高瞬时信号",
+        "en": "Compare only the largest instantaneous signal"
+      },
+      {
+        "zh": "动态方案用更多资源也不记录",
+        "en": "Give the dynamic design more unrecorded resources"
+      }
+    ],
+    "answerIndex": 0,
+    "explanation": {
+      "zh": "公平比较需要匹配边界与资源；报告培养级产率和速率，不只报告传感器信号。",
+      "en": "Match boundaries and resources, and report culture-level yield and productivity rather than only a reporter signal."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "公平比较：需复核",
+        "en": "A fair comparator: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 4,
+      "target": "sim-w4-feedback",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w4core4",
+    "week": 4,
+    "chapter": 7,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 7,
+      "section": "en Ch7 §3; EN07-Q04",
+      "label": "en Ch7 §3; EN07-Q04; new formative practice"
+    },
+    "title": {
+      "zh": "生产相维持",
+      "en": "Production-phase maintenance"
+    },
+    "stem": {
+      "zh": "停止生长后，进料需求可以直接设为零吗？",
+      "en": "Can feed demand be set to zero as soon as growth stops?"
+    },
+    "options": [
+      {
+        "zh": "可以，停止生长意味着没有能量需求",
+        "en": "Yes, arrest means no energy demand"
+      },
+      {
+        "zh": "不可以，维持和持续生产仍可能需要底物与能量",
+        "en": "No, maintenance and production can still consume substrate and energy"
+      },
+      {
+        "zh": "只有干重变化时才需要进料",
+        "en": "Feed is needed only if dry weight changes"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "生产相资源账仍包括维持、产物合成和可能的催化活性衰减。",
+      "en": "The production-phase ledger still includes maintenance, product synthesis and possible activity decay."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "生产相维持：需复核",
+        "en": "Production-phase maintenance: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 4,
+      "target": "sim-w4-time",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w5core1",
+    "week": 5,
+    "chapter": 9,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 9,
+      "section": "en Ch9 §3",
+      "label": "en Ch9 §3; new formative practice"
+    },
+    "title": {
+      "zh": "硬约束先行",
+      "en": "Hard constraints first"
+    },
+    "stem": {
+      "zh": "一个底盘总分很高，但不满足必需的产品回收条件，应怎样处理？",
+      "en": "A host has a high weighted score but fails an essential recovery requirement. What should happen?"
+    },
+    "options": [
+      {
+        "zh": "先按硬约束排除，再对可行候选评分",
+        "en": "Exclude it on the hard requirement before scoring feasible candidates"
+      },
+      {
+        "zh": "用其他优点补偿必需条件",
+        "en": "Compensate for the essential failure with unrelated strengths"
+      },
+      {
+        "zh": "删除这个条件",
+        "en": "Remove the requirement"
+      }
+    ],
+    "answerIndex": 0,
+    "explanation": {
+      "zh": "硬排除不是加权偏好；先验证可行边界再比较软指标。",
+      "en": "A hard exclusion is not a weighted preference; establish feasibility before comparing soft criteria."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "硬约束先行：需复核",
+        "en": "Hard constraints first: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 5,
+      "target": "sim-w5-chassis",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w5core2",
+    "week": 5,
+    "chapter": 10,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 10,
+      "section": "en Ch10 §3",
+      "label": "en Ch10 §3; new formative practice"
+    },
+    "title": {
+      "zh": "无细胞边界",
+      "en": "Cell-free boundaries"
+    },
+    "stem": {
+      "zh": "无细胞体系省去了生长，是否一定有更高的完整工艺效率？",
+      "en": "A cell-free system avoids growth. Must its total-process efficiency be better?"
+    },
+    "options": [
+      {
+        "zh": "一定，因为没有生物量",
+        "en": "Yes, because biomass is absent"
+      },
+      {
+        "zh": "不一定，还须计催化剂制备、辅因子、寿命和回收",
+        "en": "No; include catalyst preparation, cofactors, lifetime and recovery"
+      },
+      {
+        "zh": "只看反应瓶的终点浓度即可",
+        "en": "Only the reaction-vial titer matters"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "去除生长改变了边界，没有消除催化与资源成本。",
+      "en": "Removing growth changes the boundary; it does not remove catalytic or resource costs."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "无细胞边界：需复核",
+        "en": "Cell-free boundaries: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 5,
+      "target": "sim-w5-cellfree",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w5core3",
+    "week": 5,
+    "chapter": 9,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 9,
+      "section": "en Ch9 §3–5",
+      "label": "en Ch9 §3–5; new formative practice"
+    },
+    "title": {
+      "zh": "推翻偏好的实验",
+      "en": "An experiment that can reverse a preference"
+    },
+    "stem": {
+      "zh": "底盘决策书中为什么要写主选和备选？",
+      "en": "Why should a chassis decision include both a primary and a backup?"
+    },
+    "options": [
+      {
+        "zh": "避免做任何决定",
+        "en": "To avoid making a decision"
+      },
+      {
+        "zh": "证明主选永远正确",
+        "en": "To prove the primary is always correct"
+      },
+      {
+        "zh": "记录不确定性，并指定可使排序改变的测量",
+        "en": "To expose uncertainty and identify a measurement that could change the ranking"
+      }
+    ],
+    "answerIndex": 2,
+    "explanation": {
+      "zh": "决策应可被证据修订，而不是把教学评分当成实测性能。",
+      "en": "A decision should be revisable by evidence; teaching scores are not measured performance."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "推翻偏好的实验：需复核",
+        "en": "An experiment that can reverse a preference: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 5,
+      "target": "sim-w5-chassis",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w5core4",
+    "week": 5,
+    "chapter": 9,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 9,
+      "section": "en Ch9 Case 5",
+      "label": "en Ch9 Case 5; new formative practice"
+    },
+    "title": {
+      "zh": "百分比与量",
+      "en": "Fraction versus amount"
+    },
+    "stem": {
+      "zh": "聚合物占干重比例更高，是否必然有更高聚合物浓度？",
+      "en": "Does a higher polymer fraction of dry biomass necessarily mean higher polymer concentration?"
+    },
+    "options": [
+      {
+        "zh": "不一定，还须乘总干重浓度并统一产品基准",
+        "en": "No; multiply by dry biomass concentration and match the product basis"
+      },
+      {
+        "zh": "必然，因为百分比就是浓度",
+        "en": "Yes, percentage is concentration"
+      },
+      {
+        "zh": "无需知道回收率",
+        "en": "Recovery never matters"
+      }
+    ],
+    "answerIndex": 0,
+    "explanation": {
+      "zh": "量=总量×分数；组成、时间和回收也影响最终路线判断。",
+      "en": "Amount equals total amount times fraction; composition, time and recovery also affect the route decision."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "百分比与量：需复核",
+        "en": "Fraction versus amount: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 5,
+      "target": "sim-w5-cellfree",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w6core1",
+    "week": 6,
+    "chapter": 12,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 12,
+      "section": "en Ch12 §2",
+      "label": "en Ch12 §2; new formative practice"
+    },
+    "title": {
+      "zh": "模型的承诺",
+      "en": "What a model promises"
+    },
+    "stem": {
+      "zh": "模型预测某干预可增产，最准确的表述是什么？",
+      "en": "A model predicts that an intervention can improve production. Which wording is most accurate?"
+    },
+    "options": [
+      {
+        "zh": "已经证明该菌株实测增产",
+        "en": "The strain has been experimentally proven to improve"
+      },
+      {
+        "zh": "在所列边界、约束和目标下得到一个条件性预测",
+        "en": "It is a conditional prediction under the listed boundaries, constraints and objective"
+      },
+      {
+        "zh": "无需独立培养验证",
+        "en": "Independent cultivation is unnecessary"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "模型给出受假设约束的预测；实验还需检查构建、资源和真实表型。",
+      "en": "A model prediction is conditional on assumptions; experiments must still test construction, resources and phenotype."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "模型的承诺：需复核",
+        "en": "What a model promises: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 6,
+      "target": "sim-w6-model",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w6core2",
+    "week": 6,
+    "chapter": 11,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 11,
+      "section": "en Ch11 §2–3",
+      "label": "en Ch11 §2–3; new formative practice"
+    },
+    "title": {
+      "zh": "逐池守恒",
+      "en": "Pool-wise conservation"
+    },
+    "stem": {
+      "zh": "只有一个胞内代谢物行残差非零，如何判定所给向量？",
+      "en": "One intracellular metabolite row has a nonzero residual. How should the flux vector be assessed?"
+    },
+    "options": [
+      {
+        "zh": "多数行闭合就可以",
+        "en": "Most rows closing is sufficient"
+      },
+      {
+        "zh": "取平均残差为零就可以",
+        "en": "A zero mean residual is sufficient"
+      },
+      {
+        "zh": "不满足当前模型的稳态条件",
+        "en": "It fails the current model steady-state condition"
+      }
+    ],
+    "answerIndex": 2,
+    "explanation": {
+      "zh": "稳态必须逐行满足S·v=0；不能用总账或平均值替代。",
+      "en": "Steady state requires every row of S·v=0; totals or averages cannot replace pool-wise checks."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "逐池守恒：需复核",
+        "en": "Pool-wise conservation: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 6,
+      "target": "sim-w6-balance",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w6core3",
+    "week": 6,
+    "chapter": 12,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 12,
+      "section": "en Ch12 §2",
+      "label": "en Ch12 §2; new formative practice"
+    },
+    "title": {
+      "zh": "目标函数",
+      "en": "Objective functions"
+    },
+    "stem": {
+      "zh": "同一可行域更换目标后最优解改变，说明什么？",
+      "en": "The optimum changes when the objective changes within the same feasible region. What does this show?"
+    },
+    "options": [
+      {
+        "zh": "最优依赖目标，需说明目标的生理依据",
+        "en": "Optimality depends on the objective, whose physiological relevance must be stated"
+      },
+      {
+        "zh": "模型计算一定出错",
+        "en": "The calculation must be wrong"
+      },
+      {
+        "zh": "实验中的细胞也一定采用新目标",
+        "en": "Real cells must use the new objective"
+      }
+    ],
+    "answerIndex": 0,
+    "explanation": {
+      "zh": "可行性与最优性是不同层次；数学目标不能自动代表细胞行为。",
+      "en": "Feasibility and optimality are different; a mathematical objective does not automatically describe cellular behavior."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "目标函数：需复核",
+        "en": "Objective functions: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 6,
+      "target": "sim-w6-model",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w6core4",
+    "week": 6,
+    "chapter": 11,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 11,
+      "section": "en Ch11 §5; Ch12 §5",
+      "label": "en Ch11 §5; Ch12 §5; new formative practice"
+    },
+    "title": {
+      "zh": "审计记录",
+      "en": "An audit record"
+    },
+    "stem": {
+      "zh": "报告基线与扰动时，哪组信息不能省略？",
+      "en": "What must accompany a baseline–perturbation comparison?"
+    },
+    "options": [
+      {
+        "zh": "只给一张最漂亮的图",
+        "en": "Only the most attractive figure"
+      },
+      {
+        "zh": "模型版本、边界、目标、约束来源、单位和待验证预测",
+        "en": "Version, boundary, objective, constraint sources, units and a prediction to validate"
+      },
+      {
+        "zh": "只写软件名字",
+        "en": "Only the software name"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "可复现比较要求记录模型与参数变化；结果图不能替代这些信息。",
+      "en": "A reproducible comparison records model and parameter changes; a figure cannot replace that information."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "审计记录：需复核",
+        "en": "An audit record: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 6,
+      "target": "sim-w6-balance",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w7core1",
+    "week": 7,
+    "chapter": 13,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 13,
+      "section": "en Ch13 §2–3",
+      "label": "en Ch13 §2–3; new formative practice"
+    },
+    "title": {
+      "zh": "证据层级",
+      "en": "Evidence layers"
+    },
+    "stem": {
+      "zh": "RNA和蛋白都上升，是否已经证明净通量增加？",
+      "en": "RNA and protein both rise. Has increased net flux been demonstrated?"
+    },
+    "options": [
+      {
+        "zh": "已经证明",
+        "en": "Yes"
+      },
+      {
+        "zh": "不能测通量所以无需验证",
+        "en": "Flux cannot be measured, so validation is unnecessary"
+      },
+      {
+        "zh": "没有，还须测速率并排除活性和底物等解释",
+        "en": "No; measure rates and test activity, substrate and other explanations"
+      }
+    ],
+    "answerIndex": 2,
+    "explanation": {
+      "zh": "总量、活性、饱和与通量之间存在多个可变环节。",
+      "en": "Amount, activity, saturation and flux are separated by several variable mechanisms."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "证据层级：需复核",
+        "en": "Evidence layers: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 7,
+      "target": "sim-w7-evidence",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w7core2",
+    "week": 7,
+    "chapter": 14,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 14,
+      "section": "en Ch14 §2–5",
+      "label": "en Ch14 §2–5; new formative practice"
+    },
+    "title": {
+      "zh": "AI引用审计",
+      "en": "Auditing AI citations"
+    },
+    "stem": {
+      "zh": "AI给出一条看似完整的参考文献，最合理的下一步是什么？",
+      "en": "AI supplies a plausible-looking citation. What is the appropriate next step?"
+    },
+    "options": [
+      {
+        "zh": "核对原始来源及它实际支持的主张",
+        "en": "Check the original source and the exact claim it supports"
+      },
+      {
+        "zh": "格式完整就直接采信",
+        "en": "Trust it if formatting is complete"
+      },
+      {
+        "zh": "只检查作者名字",
+        "en": "Check only the author names"
+      }
+    ],
+    "answerIndex": 0,
+    "explanation": {
+      "zh": "引用存在与主张被支持是两次核查；记录来源和决定理由。",
+      "en": "Existence of a citation and support for a claim are separate checks; record both source and decision."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "AI引用审计：需复核",
+        "en": "Auditing AI citations: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 7,
+      "target": "sim-w7-audit",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w7core3",
+    "week": 7,
+    "chapter": 14,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 14,
+      "section": "en Ch14 §8 Q5",
+      "label": "en Ch14 §8 Q5; new formative practice"
+    },
+    "title": {
+      "zh": "独立验证",
+      "en": "Independent evaluation"
+    },
+    "stem": {
+      "zh": "同一序列的重复发表记录同时出现在训练和测试集，会造成什么问题？",
+      "en": "Duplicate publications of the same sequence appear in training and testing. What can happen?"
+    },
+    "options": [
+      {
+        "zh": "测试会更独立",
+        "en": "Testing becomes more independent"
+      },
+      {
+        "zh": "信息泄漏使泛化表现被高估",
+        "en": "Leakage can inflate apparent generalization"
+      },
+      {
+        "zh": "只影响文件大小",
+        "en": "Only file size changes"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "按序列、家族或任务目标分组，预处理也必须在训练边界内完成。",
+      "en": "Group by sequence, family or the intended transfer task, and keep preprocessing inside the training boundary."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "独立验证：需复核",
+        "en": "Independent evaluation: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 7,
+      "target": "sim-w7-audit",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w7core4",
+    "week": 7,
+    "chapter": 13,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 13,
+      "section": "en Ch13 §5; Ch14 §5",
+      "label": "en Ch13 §5; Ch14 §5; new formative practice"
+    },
+    "title": {
+      "zh": "反对自己的机制",
+      "en": "A competing mechanism"
+    },
+    "stem": {
+      "zh": "某改造后产物上升，为什么还要保留相反解释？",
+      "en": "Why keep competing explanations after an intervention increases product?"
+    },
+    "options": [
+      {
+        "zh": "避免做任何解释",
+        "en": "To avoid interpreting the result"
+      },
+      {
+        "zh": "只有一项测量也能确定因果",
+        "en": "One measurement always determines causation"
+      },
+      {
+        "zh": "相同表型可能来自不同机制，下一实验应区分它们",
+        "en": "The same phenotype can arise through different mechanisms; the next experiment should distinguish them"
+      }
+    ],
+    "answerIndex": 2,
+    "explanation": {
+      "zh": "证据链应连接主张、测量、对照和可推翻结果，不能只有结果相关性。",
+      "en": "An evidence chain links claims, measurements, controls and falsifying outcomes rather than only correlation."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "反对自己的机制：需复核",
+        "en": "A competing mechanism: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 7,
+      "target": "sim-w7-evidence",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w8core1",
+    "week": 8,
+    "chapter": 16,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 16,
+      "section": "en Ch16 §2; Case 12",
+      "label": "en Ch16 §2; Case 12; new formative practice"
+    },
+    "title": {
+      "zh": "三路线比较",
+      "en": "Comparing three routes"
+    },
+    "stem": {
+      "zh": "人工、模型和AI辅助路线使用不同产品纯度和回收阶段，能否直接排名？",
+      "en": "Human, model and AI-assisted routes use different product purities and recovery stages. Can they be ranked directly?"
+    },
+    "options": [
+      {
+        "zh": "不能，先统一产品身份、量基和工艺边界",
+        "en": "No; first match product identity, amount basis and process boundary"
+      },
+      {
+        "zh": "可以，只看各自最高浓度",
+        "en": "Yes, compare their highest titers"
+      },
+      {
+        "zh": "AI路线自动获胜",
+        "en": "The AI route wins automatically"
+      }
+    ],
+    "answerIndex": 0,
+    "explanation": {
+      "zh": "同边界比较是设计挑战的前提；不同化学身份或阶段的浓度不能互换。",
+      "en": "Matched boundaries are a prerequisite; concentrations from different chemical identities or stages are not interchangeable."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "三路线比较：需复核",
+        "en": "Comparing three routes: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 8,
+      "target": "sim-w8-routes",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w8core2",
+    "week": 8,
+    "chapter": 15,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 15,
+      "section": "en Ch15 §3–5",
+      "label": "en Ch15 §3–5; new formative practice"
+    },
+    "title": {
+      "zh": "停止标准",
+      "en": "Stopping criteria"
+    },
+    "stem": {
+      "zh": "哪项最适合在DBTL开始前写入停止标准？",
+      "en": "Which is suitable for a stopping rule before a DBTL campaign begins?"
+    },
+    "options": [
+      {
+        "zh": "一直做到出现最高值",
+        "en": "Continue until a maximum appears"
+      },
+      {
+        "zh": "预算、确认失败或对照失效时暂停并复核",
+        "en": "Pause and review when budget, confirmation-failure or control-validity criteria are met"
+      },
+      {
+        "zh": "不记录失败构建",
+        "en": "Do not record failed builds"
+      }
+    ],
+    "answerIndex": 1,
+    "explanation": {
+      "zh": "停止标准应预先定义，并区分构建失败、测定失效和真实低活性。",
+      "en": "Predefine stopping rules and distinguish failed construction, invalid assays and true low activity."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "停止标准：需复核",
+        "en": "Stopping criteria: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 8,
+      "target": "sim-w8-routes",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w8core3",
+    "week": 8,
+    "chapter": 16,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 16,
+      "section": "en Ch16 §2; EN16-Q02",
+      "label": "en Ch16 §2; EN16-Q02; new formative practice"
+    },
+    "title": {
+      "zh": "回收的分母",
+      "en": "Recovery and its denominator"
+    },
+    "stem": {
+      "zh": "回收率0.80是否等于产品/底物产率0.80 g/g？",
+      "en": "Does recovery fraction 0.80 mean product/substrate yield 0.80 g/g?"
+    },
+    "options": [
+      {
+        "zh": "是，两个指标完全相同",
+        "en": "Yes, they are the same metric"
+      },
+      {
+        "zh": "只要单位省略就相同",
+        "en": "They are the same if units are omitted"
+      },
+      {
+        "zh": "不是，回收率乘发酵产率才得到相应回收产率",
+        "en": "No; multiply the fermentation yield by recovery to obtain recovered yield"
+      }
+    ],
+    "answerIndex": 2,
+    "explanation": {
+      "zh": "回收率是回收前后产品比，产率的分母是底物；必须追踪量基。",
+      "en": "Recovery compares product before and after recovery; yield uses substrate as denominator. Track the basis explicitly."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "回收的分母：需复核",
+        "en": "Recovery and its denominator: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 8,
+      "target": "sim-w8-recovery",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  },
+  {
+    "id": "w8core4",
+    "week": 8,
+    "chapter": 16,
+    "level": "core",
+    "kind": "choice",
+    "type": "choice",
+    "source": {
+      "book": "en",
+      "chapter": 16,
+      "section": "en Ch16 §5; EN16-Q10",
+      "label": "en Ch16 §5; EN16-Q10; new formative practice"
+    },
+    "title": {
+      "zh": "主张分级",
+      "en": "Classifying claims"
+    },
+    "stem": {
+      "zh": "设计档案中的模型结果应怎样标注？",
+      "en": "How should a model result be labeled in a design dossier?"
+    },
+    "options": [
+      {
+        "zh": "标为模型推导，并写假设、边界和待验证结果",
+        "en": "Label it model-derived and state assumptions, boundary and validation"
+      },
+      {
+        "zh": "直接改称实测结果",
+        "en": "Relabel it an observed result"
+      },
+      {
+        "zh": "无需记录来源",
+        "en": "Omit the source"
+      }
+    ],
+    "answerIndex": 0,
+    "explanation": {
+      "zh": "实测、模型推导和假设必须分开，才能审计证据和安排下一实验。",
+      "en": "Separate observed, model-derived and assumed claims to audit evidence and choose the next experiment."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "主张分级：需复核",
+        "en": "Classifying claims: review needed"
+      },
+      "text": {
+        "zh": "先回到绑定活动检查边界、资源或证据，完成指定互动后再作答。",
+        "en": "Revisit the linked activity and inspect its boundary, resources or evidence; complete the specified interaction before retrying."
+      }
+    },
+    "relearn": {
+      "week": 8,
+      "target": "sim-w8-routes",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [],
+    "rubric": [],
+    "hints": [],
+    "status": "published"
+  }
+]

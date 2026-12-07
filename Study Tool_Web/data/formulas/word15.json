@@ -1,0 +1,84 @@
+{
+  "chapter": 15,
+  "docxSha256": "3d98db9880b8f9e37804de3316ea171cf2248e280f46957d34c8a5a444d4b0fb",
+  "displays": [
+    {
+      "paragraph": 23,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Logic of Bayesian Active Learning Exploration vs. Exploitation",
+      "ref": "",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtext>UCB</mtext><mrow><mo>(</mo><mrow><mi>x</mi></mrow><mo>)</mo></mrow><mo>=</mo><msub><mrow><mi>μ</mi></mrow><mrow><mtext>pred</mtext></mrow></msub><mrow><mo>(</mo><mrow><mi>x</mi></mrow><mo>)</mo></mrow><mo>+</mo><mi>κ</mi><mo>⋅</mo><msub><mrow><mi>σ</mi></mrow><mrow><mtext>uncertainty</mtext></mrow></msub><mrow><mo>(</mo><mrow><mi>x</mi></mrow><mo>)</mo></mrow></math>"
+    },
+    {
+      "paragraph": 63,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 15.1 Gaussian Process (GP) Posterior Inference, Expected Improvement (EI), and Z prime as a control-separation statistic",
+      "ref": "15.1",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mo>(</mo><mrow><mtable><mtr><mtd><mi>y</mi></mtd></mtr><mtr><mtd><msub><mrow><mi>f</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msub></mtd></mtr></mtable></mrow><mo>)</mo></mrow><mo>∼</mo><mtext>N</mtext><mrow><mo>(</mo><mrow><mn>0</mn><mo>,</mo><mrow><mo>(</mo><mrow><mtable><mtr><mtd><mi>K</mi><mo>+</mo><msubsup><mrow><mi>σ</mi></mrow><mrow><mi>n</mi></mrow><mrow><mn>2</mn></mrow></msubsup><mo>⋅</mo><mi>I</mi></mtd><mtd><msub><mrow><mi>k</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msub></mtd></mtr><mtr><mtd><msubsup><mrow><mi>k</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow><mrow><mtext>T</mtext></mrow></msubsup></mtd><mtd><mi>k</mi><mrow><mo>(</mo><mrow><msup><mrow><mi>x</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup><mo>,</mo><msup><mrow><mi>x</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup></mrow><mo>)</mo></mrow></mtd></mtr></mtable></mrow><mo>)</mo></mrow></mrow><mo>)</mo></mrow></math>"
+    },
+    {
+      "paragraph": 67,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 15.1 Gaussian Process (GP) Posterior Inference, Expected Improvement (EI), and Z prime as a control-separation statistic",
+      "ref": "15.2",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable><mtr><mtd><mi>μ</mi><mrow><mo>(</mo><mrow><msup><mrow><mi>x</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup></mrow><mo>)</mo></mrow><mo>=</mo><msubsup><mrow><mi>k</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow><mrow><mtext>T</mtext></mrow></msubsup><mo>⋅</mo><msup><mrow><mrow><mo>(</mo><mrow><mi>K</mi><mo>+</mo><msubsup><mrow><mi>σ</mi></mrow><mrow><mi>n</mi></mrow><mrow><mn>2</mn></mrow></msubsup><mo>⋅</mo><mi>I</mi></mrow><mo>)</mo></mrow></mrow><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>⋅</mo><mi>y</mi><mo>,</mo></mtd></mtr><mtr><mtd><msup><mrow><mi>σ</mi></mrow><mrow><mn>2</mn></mrow></msup><mrow><mo>(</mo><mrow><msup><mrow><mi>x</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup></mrow><mo>)</mo></mrow><mo>=</mo><mi>k</mi><mrow><mo>(</mo><mrow><msup><mrow><mi>x</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup><mo>,</mo><msup><mrow><mi>x</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup></mrow><mo>)</mo></mrow><mo>−</mo><msubsup><mrow><mi>k</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow><mrow><mtext>T</mtext></mrow></msubsup><mo>⋅</mo><msup><mrow><mrow><mo>(</mo><mrow><mi>K</mi><mo>+</mo><msubsup><mrow><mi>σ</mi></mrow><mrow><mi>n</mi></mrow><mrow><mn>2</mn></mrow></msubsup><mo>⋅</mo><mi>I</mi></mrow><mo>)</mo></mrow></mrow><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>⋅</mo><msub><mrow><mi>k</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msub></mtd></mtr></mtable></math>"
+    },
+    {
+      "paragraph": 71,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 15.1 Gaussian Process (GP) Posterior Inference, Expected Improvement (EI), and Z prime as a control-separation statistic",
+      "ref": "15.3",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable><mtr><mtd><mtext>For </mtext><mi>σ</mi><mrow><mo>(</mo><mrow><msup><mrow><mi>x</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup></mrow><mo>)</mo></mrow><mo>&gt;</mo><mn>0</mn><mo>:</mo><mo> </mo><mtext>EI</mtext><mo>=</mo><mrow><mo>(</mo><mrow><mi>μ</mi><mo>−</mo><msub><mrow><mi>y</mi></mrow><mrow><mtext>best</mtext></mrow></msub></mrow><mo>)</mo></mrow><mi>Φ</mi><mrow><mo>(</mo><mrow><mi>Z</mi></mrow><mo>)</mo></mrow><mo>+</mo><mi>σ</mi><mi>ϕ</mi><mrow><mo>(</mo><mrow><mi>Z</mi></mrow><mo>)</mo></mrow><mo>,</mo><mo> </mo><mi>Z</mi><mo>=</mo><mfrac><mrow><mi>μ</mi><mo>−</mo><msub><mrow><mi>y</mi></mrow><mrow><mtext>best</mtext></mrow></msub></mrow><mrow><mi>σ</mi></mrow></mfrac><mo>.</mo></mtd></mtr><mtr><mtd><mtext>For </mtext><mi>σ</mi><mo>=</mo><mn>0</mn><mo>:</mo><mo> </mo><mtext>EI</mtext><mo>=</mo><mtext>max</mtext><mrow><mo>(</mo><mrow><mn>0</mn><mo>,</mo><mi>μ</mi><mo>−</mo><msub><mrow><mi>y</mi></mrow><mrow><mtext>best</mtext></mrow></msub></mrow><mo>)</mo></mrow><mo>.</mo><mo> </mo><mo> </mo><mtext>UCB</mtext><mo>=</mo><mi>μ</mi><mo>+</mo><mi>κ</mi><mi>σ</mi><mo>.</mo></mtd></mtr></mtable></math>"
+    },
+    {
+      "paragraph": 75,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 15.1 Gaussian Process (GP) Posterior Inference, Expected Improvement (EI), and Z prime as a control-separation statistic",
+      "ref": "15.4",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable><mtr><mtd><mi>Z</mi><mo>′</mo><mo>=</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mn>3</mn><mrow><mo>(</mo><mrow><msub><mrow><mi>σ</mi></mrow><mrow><mi>p</mi></mrow></msub><mo>+</mo><msub><mrow><mi>σ</mi></mrow><mrow><mi>n</mi></mrow></msub></mrow><mo>)</mo></mrow></mrow><mrow><mo>|</mo><msub><mrow><mi>μ</mi></mrow><mrow><mi>p</mi></mrow></msub><mo>−</mo><msub><mrow><mi>μ</mi></mrow><mrow><mi>n</mi></mrow></msub><mo>|</mo></mrow></mfrac><mo>,</mo><mo> </mo><mtext>for </mtext><msub><mrow><mi>μ</mi></mrow><mrow><mi>p</mi></mrow></msub><mo>≠</mo><msub><mrow><mi>μ</mi></mrow><mrow><mi>n</mi></mrow></msub><mo>.</mo></mtd></mtr><mtr><mtd><mtext>Under the assumptions above:</mtext><mo> </mo><mi>Z</mi><mo>′</mo><mo>≈</mo><mn>1</mn><mo>−</mo><mn>3</mn><msub><mrow><mtext>CV</mtext></mrow><mrow><mi>p</mi></mrow></msub><mo>;</mo><mo> </mo><mi>Z</mi><mo>′</mo><mo>≥</mo><mn>0.50</mn><mo> </mo><mtext>iff</mtext><mo> </mo><msub><mrow><mtext>CV</mtext></mrow><mrow><mi>p</mi></mrow></msub><mo>≤</mo><mrow><mrow><mn>1</mn></mrow><mo>/</mo><mrow><mn>6</mn></mrow></mrow><mo>.</mo></mtd></mtr></mtable></math>"
+    },
+    {
+      "paragraph": 86,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Derivation 15.C Combinatorial Library Size, Response-Surface Parameter Count and Liquid-Handling Error Propagation",
+      "ref": "15.25",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>N</mi></mrow><mrow><mtext>lib</mtext></mrow></msub><mo>=</mo><mrow><munderover><mo stretchy=\"false\">∏</mo><mrow><mi>g</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi>G</mi></mrow></munderover><mrow><mrow><mo>(</mo><mrow><msub><mrow><mi>H</mi></mrow><mrow><mi>g</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>P</mi></mrow><mrow><mi>g</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>R</mi></mrow><mrow><mi>g</mi></mrow></msub></mrow><mo>)</mo></mrow></mrow></mrow><mo>=</mo><msup><mrow><mrow><mo>(</mo><mrow><mi>H</mi><mo>⋅</mo><mi>P</mi><mo>⋅</mo><mi>R</mi></mrow><mo>)</mo></mrow></mrow><mrow><mi>G</mi></mrow></msup></math>"
+    },
+    {
+      "paragraph": 90,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Derivation 15.C Combinatorial Library Size, Response-Surface Parameter Count and Liquid-Handling Error Propagation",
+      "ref": "15.26",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>p</mi><mrow><mo>(</mo><mrow><mi>G</mi></mrow><mo>)</mo></mrow><mo>=</mo><mn>1</mn><mo>+</mo><mn>2</mn><mo>⋅</mo><mi>G</mi><mo>+</mo><mfrac><mrow><mi>G</mi><mo>⋅</mo><mrow><mo>(</mo><mrow><mi>G</mi><mo>−</mo><mn>1</mn></mrow><mo>)</mo></mrow></mrow><mrow><mn>2</mn></mrow></mfrac><mo>=</mo><mfrac><mrow><mrow><mo>(</mo><mrow><mi>G</mi><mo>+</mo><mn>1</mn></mrow><mo>)</mo></mrow><mo>⋅</mo><mrow><mo>(</mo><mrow><mi>G</mi><mo>+</mo><mn>2</mn></mrow><mo>)</mo></mrow></mrow><mrow><mn>2</mn></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 94,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Derivation 15.C Combinatorial Library Size, Response-Surface Parameter Count and Liquid-Handling Error Propagation",
+      "ref": "15.27",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mtext>CV</mtext></mrow><mrow><mtext>dispense</mtext></mrow></msub><mrow><mo>(</mo><mrow><msub><mrow><mi>V</mi></mrow><mrow><mtext>target</mtext></mrow></msub></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><msqrt><mi>k</mi><mo>⋅</mo><msubsup><mrow><mi>σ</mi></mrow><mrow><mtext>drop</mtext></mrow><mrow><mn>2</mn></mrow></msubsup></msqrt></mrow><mrow><mi>k</mi><mo>⋅</mo><msub><mrow><mi>v</mi></mrow><mrow><mtext>drop</mtext></mrow></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mrow><mtext>CV</mtext></mrow><mrow><mtext>single</mtext><mo> </mo><mtext>drop</mtext></mrow></msub></mrow><mrow><msqrt><mi>k</mi></msqrt></mrow></mfrac><mo>∝</mo><mfrac><mrow><mn>1</mn></mrow><mrow><msqrt><msub><mrow><mi>V</mi></mrow><mrow><mtext>target</mtext></mrow></msub></msqrt></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 102,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 15.D Multi-Objective Pareto Frontier Optimization (Titer, Yield and Productivity) and Batch Diversity Penalization",
+      "ref": "15.28",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>α</mi></mrow><mrow><mtext>EHVI</mtext></mrow></msub><mrow><mo>(</mo><mrow><msup><mrow><mi>x</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup></mrow><mo>)</mo></mrow><mo>=</mo><msub><mrow><mtext>E</mtext></mrow><mrow><mi>f</mi><mrow><mo>(</mo><mrow><msup><mrow><mi>x</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup></mrow><mo>)</mo></mrow><mo>∼</mo><mtext>GP</mtext></mrow></msub><mo>[</mo><mtext>HV</mtext><mrow><mo>(</mo><mrow><mi>P</mi><mo>∪</mo><mo>{</mo><mi>f</mi><mrow><mo>(</mo><mrow><msup><mrow><mi>x</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup></mrow><mo>)</mo></mrow><mo>}</mo><mo>,</mo><msub><mrow><mi>r</mi></mrow><mrow><mtext>ref</mtext></mrow></msub></mrow><mo>)</mo></mrow><mo>−</mo><mtext>HV</mtext><mrow><mo>(</mo><mrow><mi>P</mi><mo>,</mo><msub><mrow><mi>r</mi></mrow><mrow><mtext>ref</mtext></mrow></msub></mrow><mo>)</mo></mrow><mo>]</mo></math>"
+    },
+    {
+      "paragraph": 106,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 15.D Multi-Objective Pareto Frontier Optimization (Titer, Yield and Productivity) and Batch Diversity Penalization",
+      "ref": "15.29",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msubsup><mrow><mi>σ</mi></mrow><mrow><mi>b</mi><mo>+</mo><mn>1</mn></mrow><mrow><mn>2</mn></mrow></msubsup><mrow><mo>(</mo><mrow><mi>x</mi></mrow><mo>)</mo></mrow><mo>=</mo><msubsup><mrow><mi>σ</mi></mrow><mrow><mi>b</mi></mrow><mrow><mn>2</mn></mrow></msubsup><mrow><mo>(</mo><mrow><mi>x</mi></mrow><mo>)</mo></mrow><mo>−</mo><mfrac><mrow><msub><mrow><mi>k</mi></mrow><mrow><mi>b</mi></mrow></msub><msup><mrow><mrow><mo>(</mo><mrow><mi>x</mi><mo>,</mo><msub><mrow><mi>x</mi></mrow><mrow><mrow><mo>(</mo><mrow><mi>b</mi></mrow><mo>)</mo></mrow></mrow></msub></mrow><mo>)</mo></mrow></mrow><mrow><mn>2</mn></mrow></msup></mrow><mrow><msubsup><mrow><mi>σ</mi></mrow><mrow><mi>b</mi></mrow><mrow><mn>2</mn></mrow></msubsup><mrow><mo>(</mo><mrow><msub><mrow><mi>x</mi></mrow><mrow><mrow><mo>(</mo><mrow><mi>b</mi></mrow><mo>)</mo></mrow></mrow></msub></mrow><mo>)</mo></mrow><mo>+</mo><msubsup><mrow><mi>σ</mi></mrow><mrow><mi>n</mi></mrow><mrow><mn>2</mn></mrow></msubsup></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 117,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 15.E Automated Biofoundry Scheduling Queue Theory (Little's Law), Throughput Optimization, and Plate Drift Correction",
+      "ref": "15.31",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msubsup><mrow><mi>y</mi></mrow><mrow><mi>r</mi><mo>,</mo><mi>c</mi></mrow><mrow><mtext>corrected</mtext></mrow></msubsup><mo>=</mo><msubsup><mrow><mi>y</mi></mrow><mrow><mi>r</mi><mo>,</mo><mi>c</mi></mrow><mrow><mtext>raw</mtext></mrow></msubsup><mo>⋅</mo><mfrac><mrow><msub><mrow><mi>μ</mi></mrow><mrow><mtext>ctrl</mtext><mo>,</mo><mtext>global</mtext></mrow></msub></mrow><mrow><mover accent=\"true\"><mrow><mi>B</mi></mrow><mo>^</mo></mover><mrow><mo>(</mo><mrow><mi>r</mi><mo>,</mo><mi>c</mi></mrow><mo>)</mo></mrow></mrow></mfrac><mo>⋅</mo><mfrac><mrow><msub><mrow><mtext>IS</mtext></mrow><mrow><mtext>nominal</mtext></mrow></msub></mrow><mrow><msub><mrow><mtext>IS</mtext></mrow><mrow><mi>r</mi><mo>,</mo><mi>c</mi></mrow></msub></mrow></mfrac></math>"
+    }
+  ],
+  "inline": {}
+}

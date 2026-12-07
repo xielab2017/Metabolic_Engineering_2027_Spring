@@ -1,0 +1,287 @@
+{
+  "groups": [
+    {
+      "id": "measurements",
+      "level": "core",
+      "title": {
+        "zh": "由读数追问通量",
+        "en": "From measurements to flux"
+      },
+      "entries": [
+        {
+          "id": "enzyme-normalization",
+          "label": {
+            "zh": "单位酶量的表观净速率",
+            "en": "Apparent net rate per measured enzyme"
+          },
+          "refs": [],
+          "section": "A molecular layer is a measurement of a particular physical quantity",
+          "use": {
+            "zh": "检验蛋白丰度变化是否伴随相同比例的净通量变化。",
+            "en": "Check whether a change in protein abundance accompanies a proportional flux change."
+          },
+          "variables": {
+            "zh": "J 为净通量，E 为测得的总酶量，统一摩尔和干重基准后比值按时间倒数计。",
+            "en": "J is net flux and E measured total enzyme. On matched molar and dry-weight bases the ratio has inverse-time units."
+          },
+          "condition": {
+            "zh": "同一反应、样本时段与归一化基准。",
+            "en": "Match reaction, sampling interval and normalization basis."
+          },
+          "industrial": {
+            "zh": "批次间的比值降低，可能反映活性比例、底物供应或正逆通量改变。",
+            "en": "A lower batch ratio can reflect changes in active fraction, substrate availability or opposing fluxes."
+          },
+          "rules": {
+            "zh": [
+              "记录干重、测量时点和酶量的摩尔换算。",
+              "比较底物与独立通量证据，再决定哪种机制值得追查。"
+            ],
+            "en": [
+              "Record dry weight, measurement time and the molar conversion for enzyme.",
+              "Compare substrate and independent flux evidence before pursuing a mechanism."
+            ]
+          },
+          "latex": "k_{\\mathrm{app,net}}=J/E"
+        },
+        {
+          "id": "mixture",
+          "label": {
+            "zh": "标记分布与支路混合",
+            "en": "Label distributions and branch mixing"
+          },
+          "refs": [
+            1,
+            2,
+            3
+          ],
+          "section": "Mathematical Derivation 13.1 Elementary Metabolite Unit (EMU) Isotopomer Convolution and Converging-Node ​13C Split Equations",
+          "use": {
+            "zh": "判断两条支路的标记差异能否分辨混合比例。",
+            "en": "Determine whether branch labels can distinguish a mixing fraction."
+          },
+          "variables": {
+            "zh": "M 是各质量类别的归一化分数，f 是进入汇合点的一条支路所占比例。",
+            "en": "M is a normalized distribution of mass classes and f an incoming branch fraction."
+          },
+          "condition": {
+            "zh": "碳原子映射已知；混合估计需两条来源在所用质量类别可区分。",
+            "en": "The carbon mapping is known and the chosen mass class distinguishes the two inputs."
+          },
+          "industrial": {
+            "zh": "两条来源的标记几乎相同时，一点测量噪声就能大幅改变估计的分流比例。",
+            "en": "When incoming signatures nearly coincide, small measurement errors can substantially change the inferred split."
+          },
+          "rules": {
+            "zh": [
+              "核对碎片碳数和所有质量类别的分数总和。",
+              "同时查看多个可区分类别的拟合与误差，不只报告一个比值。"
+            ],
+            "en": [
+              "Check fragment carbon counts and that mass fractions sum to one.",
+              "Report fit and errors across informative classes alongside any single ratio."
+            ]
+          }
+        },
+        {
+          "id": "residual",
+          "label": {
+            "zh": "用读数精度衡量拟合残差",
+            "en": "Weight fit residuals by precision"
+          },
+          "refs": [
+            4
+          ],
+          "section": "Mathematical Derivation 13.1 Elementary Metabolite Unit (EMU) Isotopomer Convolution and Converging-Node ​13C Split Equations",
+          "use": {
+            "zh": "比较不同通量解释与实测标记的一致程度。",
+            "en": "Compare the agreement of candidate flux states with labeling data."
+          },
+          "variables": {
+            "zh": "SSR 为加权残差平方和，σ 为相应观测的不确定度。",
+            "en": "SSR is the weighted sum of squared residuals and σ the uncertainty of a measurement."
+          },
+          "condition": {
+            "zh": "误差模型应与归一化数据的相关性相符。",
+            "en": "The error model must reflect correlations in normalized data."
+          },
+          "industrial": {
+            "zh": "一个总分可能掩盖同一碎片在多个批次的系统偏差。",
+            "en": "An aggregate score can hide a systematic fragment-specific discrepancy across batches."
+          },
+          "rules": {
+            "zh": [
+              "保留原始分布、重复和使用的权重。",
+              "逐个碎片检查带符号残差，并注明分数共享分母的影响。"
+            ],
+            "en": [
+              "Retain raw distributions, replicates and weights.",
+              "Review signed residuals by fragment and document the effect of shared denominators."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "dynamics",
+      "level": "extension",
+      "title": {
+        "zh": "标记动力学与不确定性",
+        "en": "Label dynamics and uncertainty"
+      },
+      "entries": [
+        {
+          "id": "time-course",
+          "label": {
+            "zh": "标记进入物料池的时间过程",
+            "en": "Time-dependent labeling of a pool"
+          },
+          "refs": [
+            5,
+            6,
+            7
+          ],
+          "section": "Derivation 13.C Non-Stationary ​13C-Metabolic Flux Analysis (INST-MFA) Differential Equations for Autotrophic & C1 Systems",
+          "use": {
+            "zh": "区分物料池已经稳定与标记分布达到稳定。",
+            "en": "Distinguish a stable pool size from a stable labeling distribution."
+          },
+          "variables": {
+            "zh": "C 是池量，v 是通过流量，v/C 具有时间倒数单位。",
+            "en": "C is pool size, v throughput and v/C has inverse-time units."
+          },
+          "condition": {
+            "zh": "指数式针对教材的单池及恒定通量近似。",
+            "en": "The exponential form assumes the reading’s single-pool, constant-flux case."
+          },
+          "industrial": {
+            "zh": "两批的终点标记相同，达到终点的速度却可不同。时间曲线能帮助判断周转差异。",
+            "en": "Batches with the same final labeling may approach it at different speeds. The time course reveals differences in turnover."
+          },
+          "rules": {
+            "zh": [
+              "把示踪起点、采样时刻与池量记录对齐。",
+              "若出现多阶段响应，检查单池解释对各时段是否仍适用。"
+            ],
+            "en": [
+              "Align tracer start time, sample times and pool measurements.",
+              "For a multiphase response, review whether the single-pool interpretation holds across intervals."
+            ]
+          }
+        },
+        {
+          "id": "correction",
+          "label": {
+            "zh": "天然同位素丰度校正",
+            "en": "Natural-abundance correction"
+          },
+          "refs": [
+            8
+          ],
+          "section": "Mathematical Derivation 13.D Natural Isotope Abundance Correction Matrices (Skewed Binomial Convolution) and Flux Confidence Intervals",
+          "use": {
+            "zh": "把仪器测得的质量分布换算到目标碳骨架的标记分布。",
+            "en": "Convert measured mass distributions to labeling of the target carbon skeleton."
+          },
+          "variables": {
+            "zh": "L 为由原子组成决定的校正矩阵，两组 MID 为无量纲分数。",
+            "en": "L is a composition-dependent correction matrix. Both MIDs contain dimensionless fractions."
+          },
+          "condition": {
+            "zh": "碎片身份和元素组成明确，测量范围覆盖相关峰。",
+            "en": "Fragment identity and composition must be known and the relevant peaks covered."
+          },
+          "industrial": {
+            "zh": "仪器或衍生物改变会改变校正依据，未经统一处理的两批标记结果难以比较。",
+            "en": "Changes in the instrument or derivative can alter the correction basis and compromise comparisons between batches."
+          },
+          "rules": {
+            "zh": [
+              "核对同一碎片定义和校正设置，并保存未校正读数。",
+              "对负分数或失衡结果追查峰重叠和噪声，并记录处理方法。"
+            ],
+            "en": [
+              "Verify a common fragment definition and correction settings and retain uncorrected signals.",
+              "Investigate overlapping peaks and noise for negative or unbalanced fractions, and document their handling."
+            ]
+          }
+        },
+        {
+          "id": "profile",
+          "label": {
+            "zh": "通量的剖面区间",
+            "en": "Profile interval for a flux"
+          },
+          "refs": [
+            9
+          ],
+          "section": "Mathematical Derivation 13.D Natural Isotope Abundance Correction Matrices (Skewed Binomial Convolution) and Flux Confidence Intervals",
+          "use": {
+            "zh": "检查可接受拟合中一个通量允许变化多大。",
+            "en": "Estimate how far a flux can vary among acceptable fits."
+          },
+          "variables": {
+            "zh": "SSR 最小值与约束拟合差值按同一误差尺度比较。",
+            "en": "Compare the minimum and constrained SSR on one error scale."
+          },
+          "condition": {
+            "zh": "教材阈值对应单参数、常规渐近近似和指定误差模型。",
+            "en": "The reading’s threshold assumes one parameter, regular asymptotics and the stated error model."
+          },
+          "industrial": {
+            "zh": "两批的最佳拟合值不同，仍可能分别支持很宽的通量范围。",
+            "en": "Different best fits for two batches can each support a wide range of fluxes."
+          },
+          "rules": {
+            "zh": [
+              "固定所考察的通量时重新拟合其他自由参数。",
+              "标注无界端点或触及模型边界的区间，并保留误差假设。"
+            ],
+            "en": [
+              "Refit other free parameters at each fixed value of the profiled flux.",
+              "Flag unbounded endpoints or model-limited intervals and retain the error assumptions."
+            ]
+          }
+        },
+        {
+          "id": "cascade",
+          "label": {
+            "zh": "分层同位素模型与灵敏度",
+            "en": "Layered isotope models and sensitivity"
+          },
+          "refs": [
+            10,
+            11
+          ],
+          "section": "Mathematical Derivation 13.E Cumomer / EMU Matrix Cascade (An⋅Xn=Bn⋅Yn) and Analytical Jacobian for Fast ​13C-MFA",
+          "use": {
+            "zh": "检查模型预测如何随一个通量参数的小变化而变化。",
+            "en": "Inspect how a small flux-parameter change affects model predictions."
+          },
+          "variables": {
+            "zh": "A、B 为分层系数矩阵，X 为对应标签分布，导数衡量局部响应。",
+            "en": "A and B are layer-specific coefficient matrices, X the labeling distribution and derivatives local responses."
+          },
+          "condition": {
+            "zh": "线性子问题须有稳定的解，碳映射和边界标签已知。",
+            "en": "Each linear subsystem must have a stable solution, with known mapping and input labeling."
+          },
+          "industrial": {
+            "zh": "预测对某个方向几乎无响应时，提高求解精度也难以从现有记录分辨该方向。",
+            "en": "If predictions hardly respond along a parameter direction, tighter solver tolerances provide little new information."
+          },
+          "rules": {
+            "zh": [
+              "记录碳映射、边界标签以及缺测的质量类别。",
+              "用一个小数值扰动核对导数，再解释低灵敏度。"
+            ],
+            "en": [
+              "Archive atom maps, input labels and missing mass classes.",
+              "Check the derivative by a small numerical perturbation before interpreting low sensitivity."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

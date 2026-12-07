@@ -1,0 +1,96 @@
+/* Paper journal placed next to the chapter equipment. All colors are local to the journal. */
+.decision-note {
+  color-scheme: light;
+  --dn-ink: #25271f;
+  --dn-sub: #55564a;
+  --dn-rule: #bcb6a5;
+  --dn-paper: #f2eee2;
+  --dn-brass: #81511b;
+  color: var(--dn-ink);
+  background: var(--dn-paper);
+  border-top: 6px solid #ba853c;
+  border-radius: 4px;
+  font: 15px/1.6 system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  box-shadow: 0 13px 32px #0003;
+  padding: clamp(20px, 4.2vw, 58px);
+  margin-block: 24px;
+  overflow-wrap: anywhere;
+}
+.decision-note *, .decision-note *::before, .decision-note *::after {box-sizing: border-box}
+.decision-note [hidden] {display: none !important}
+.decision-note :is(h2,h3,h4,p,fieldset,ul,legend) {margin: 0; color: inherit; letter-spacing: normal}
+.decision-note :is(a,button,input,textarea):focus-visible {outline: 3px solid #9e5c17; outline-offset: 3px}
+.dn-mast {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1em;
+  padding-bottom: 13px;
+  border-bottom: 1.5px solid var(--dn-ink);
+  color: var(--dn-brass);
+  font: 600 .76rem/1.45 ui-monospace, "SFMono-Regular", Consolas, monospace;
+  letter-spacing: .07em;
+}
+.dn-mast span:last-child {text-align: right}
+.dn-brief {padding-block: clamp(20px, 3.3vw, 42px) 18px}
+.decision-note .dn-brief h2 {
+  font: 600 clamp(1.75rem, 3.1vw, 3rem)/1.15 Georgia, "Songti SC", "STSong", serif;
+  margin: 0 0 12px;
+  text-wrap: balance;
+}
+.dn-brief p {max-width: 66ch; font-size: clamp(.99rem, 1.6vw, 1.15rem)}
+.dn-limit {display: flex; gap: 15px; color: var(--dn-sub); border-left: 3px solid #b17c38; padding: 3px 0 3px 13px; font-size: .88rem}
+.dn-limit strong {flex: none; color: var(--dn-brass)}
+.dn-bench {margin-top: clamp(25px, 3.6vw, 45px)}
+.dn-evidence-head, .dn-footer {display: flex; align-items: baseline; justify-content: space-between; gap: 12px}
+.decision-note .dn-evidence-head h3, .decision-note .dn-position legend {font: 600 clamp(1.2rem, 1.45vw, 1.52rem)/1.35 Georgia, "Songti SC", serif}
+.dn-evidence-head {border-bottom: 2px solid var(--dn-ink); padding-bottom: 10px}
+.dn-evidence-head a {color: var(--dn-brass); font-size: .82rem; font-weight: 650; text-decoration: underline; text-underline-offset: 3px; min-height: 34px; display: inline-flex; align-items: center; gap: 5px}
+.dn-slot {display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; align-items: start; gap: 14px; padding: 17px 0; border-bottom: 1px solid var(--dn-rule)}
+.dn-pin {width: 28px; height: 28px; border: 1px solid #999383; color: #666354; display: inline-grid; place-items: center; border-radius: 50%; font: 600 12px/1 ui-monospace, monospace; transition: background-color .18s ease}
+.dn-slot[data-filled="true"] .dn-pin {background: var(--dn-ink); border-color: var(--dn-ink); color: #f8eed8}
+.decision-note .dn-reading h4 {font: 650 .84rem/1.5 system-ui,sans-serif; margin-bottom: 2px}
+.dn-reading p {font-variant-numeric: tabular-nums}
+.dn-slot[data-filled="false"] .dn-reading p, .dn-reading small {color: var(--dn-sub)}
+.dn-reading small {display: block; margin-top: 3px; font: 500 .78rem/1.6 system-ui,sans-serif; font-variant-numeric: tabular-nums}
+.dn-reading small:empty {display: none}
+.decision-note button {
+  appearance: none; min-height: 40px; padding: 6px 13px; font: 650 .83rem/1.3 system-ui,sans-serif;
+  color: var(--dn-ink); border: 1px solid #98917e; background: transparent; border-radius: 3px; cursor: pointer;
+}
+.decision-note button:enabled:hover {border-color: var(--dn-ink); background: #e5ddcb}
+.dn-diff {margin: 14px 0 3px; padding: 10px 14px; background: #e7e0cd; border-left: 2px solid #997344; font-size: .88rem}
+.dn-diff strong {font-size: .78rem; color: #6c4d22}
+.dn-diff ul {list-style: none; margin: 3px 0; padding: 0}
+.dn-diff p {color: #554f41}
+.decision-note .dn-status {font-size: .86rem; color: #794b18; margin-top: 8px}
+.dn-status:empty {display: none}
+.dn-judgment {margin-top: clamp(20px, 3.2vw, 34px)}
+.decision-note .dn-position {border: none; padding: 0; min-width: 0}
+.decision-note .dn-position legend {padding: 0 0 7px}
+.dn-position p {color: var(--dn-sub); font-size: .86rem}
+.dn-choices {display: flex; flex-wrap: wrap; gap: 8px 15px; margin-top: 9px}
+.dn-choices label {display: inline-flex; min-height: 38px; align-items: center; gap: 7px; padding: 4px 1px; cursor: pointer; font-size: .91rem}
+.dn-position:disabled .dn-choices {display: none}
+.dn-choices input {accent-color: var(--dn-brass); margin: 0; width: 16px; height: 16px}
+.dn-choices input:checked + span {font-weight: 700; color: #6c4318}
+.dn-writing {display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px}
+.dn-writing label {display: grid; align-content: start; grid-template-rows: auto 1fr auto; font-size: .86rem}
+.dn-writing strong {color: var(--dn-brass)}
+.dn-writing span {color: var(--dn-sub); margin-bottom: 5px}
+.decision-note textarea {min-height: 80px; max-width: 100%; width: 100%; resize: vertical; background: #fbf8f0; color: var(--dn-ink); border: 1px solid var(--dn-rule); border-radius: 2px; padding: 9px; font: inherit}
+.dn-footer {border-top: 1.5px solid var(--dn-ink); margin-top: 20px; padding-top: 13px; align-items: center}
+.dn-footer > span {font-size: .8rem; color: var(--dn-sub)}
+.decision-note .dn-footer button {color: #f8f3e5; background: #292d23; border-color: #292d23; white-space: nowrap}
+.decision-note .dn-footer button:enabled:hover {background: #3d442f; color: white}
+.decision-note .dn-footer button:disabled {color: #5f6056; border-color: #b7b29e; background: #e0ddcf; cursor: default}
+@media(max-width:680px) {
+  .dn-writing {grid-template-columns: minmax(0,1fr)}
+  .dn-slot {grid-template-columns: 25px 1fr; gap: 5px 9px}
+  .dn-slot button {grid-column: 2; justify-self: start; min-height: 44px}
+  .dn-limit {display: grid; gap: 2px}
+  .dn-footer {align-items: flex-start; flex-wrap: wrap}
+  .dn-choices {display: grid; gap: 0}
+  .dn-choices label {min-height: 44px}
+}
+@media(prefers-reduced-motion:reduce){.dn-pin{transition:none}}

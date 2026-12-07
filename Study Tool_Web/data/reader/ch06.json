@@ -1,0 +1,329 @@
+{
+  "chapter": 6,
+  "week": 3,
+  "title": {
+    "zh": "辅因子池为什么会耗尽",
+    "en": "Why a reduced-cofactor pool runs down"
+  },
+  "sourceTitle": "Cofactor, Energy, and Cellular Resource Engineering",
+  "question": {
+    "zh": "补充初始还原型辅因子与加快其再生，怎样在时间曲线上区分？",
+    "en": "How do extra starting reserve and faster cofactor regeneration differ on a time course?"
+  },
+  "concepts": [
+    {
+      "term": {
+        "zh": "载体的化学身份",
+        "en": "Identify the carrier the reaction uses"
+      },
+      "body": {
+        "zh": "NADH 与 NADPH 都可转移还原当量，但酶对载体的识别决定哪种能够支持该反应。计量账要分别列出还原型和氧化型，注明再生使用的电子来源。\n\n若改换反应路径，还要核对伴随的 ATP 形成或消耗。一个看似补上了 NADPH 的方案可能同时减少 ATP 供应。",
+        "en": "NADH and NADPH can both transfer reducing equivalents, but enzyme specificity determines which supports a given reaction. Record the reduced and oxidized forms separately and identify the electron source for regeneration.\n\nWhen comparing routes, check coupled ATP production or demand. A route that supplies additional NADPH can also reduce ATP supply."
+      }
+    },
+    {
+      "term": {
+        "zh": "碳保留与 NADPH 生成",
+        "en": "Carbon retention and NADPH formation"
+      },
+      "body": {
+        "zh": "图 6.2 追踪氧化磷酸戊糖途径的一段。两个脱氢步骤各形成一个 NADPH，后一个步骤还释放一个 CO₂；中间的内酯水解不生成 NADPH。\n\n这个局部收支适合解释还原力如何与碳损失联系。要推断全细胞产率，仍须追踪其余分流、再循环及生长消耗。",
+        "en": "In the oxidative sequence in Fig 6.2, two dehydrogenation steps each generate one NADPH. The second also releases one CO₂. The intervening lactone hydrolysis generates no NADPH.\n\nThis local ledger links reducing-power formation with carbon loss. A whole-cell yield additionally depends on other branches, recycling and growth demand."
+      }
+    },
+    {
+      "term": {
+        "zh": "截距是库存，斜率是净收支",
+        "en": "Inventory sets the intercept; net balance sets the slope"
+      },
+      "body": {
+        "zh": "短时间内若两个速率近似恒定，还原型池变化率等于再生速率减消耗速率。初始池较大可以推迟耗尽，而持续的速率缺口仍然存在。\n\n区分两者需用同一单位记录池量，比较多个采样点，并同时测定产物形成。一个终点无法分辨起始量和斜率。",
+        "en": "Over a short constant-rate window, the reduced pool changes at regeneration minus consumption. A larger initial pool can delay depletion while leaving the rate deficit intact.\n\nMeasure the pool in consistent units at several times and track product formation alongside it. One endpoint cannot separate starting inventory from slope."
+      }
+    }
+  ],
+  "figure": {
+    "number": "6.2",
+    "caption": {
+      "zh": "逐步查核氧化支路上的碳与 NADPH",
+      "en": "Accounting for carbon and NADPH through the oxidative branch"
+    },
+    "guide": {
+      "zh": "先在每一步旁写上 NADPH 的净变化，再找标有 CO₂ 的出口。合计这段链条的收益和碳代价，检查图外还缺哪些反应才能算全细胞碳收支。",
+      "en": "Write the NADPH increment beside each step, then locate the CO₂ exit. Sum the gain and carbon cost for this sequence, and identify omitted reactions needed for a whole-cell carbon balance."
+    }
+  },
+  "example": {
+    "title": {
+      "zh": "用 40 分钟窗口区分库存与再生",
+      "en": "A 40-minute window separates reserve from regeneration"
+    },
+    "inputs": {
+      "zh": "教材的短时无细胞算例从还原型池 0.10 mM 起步，假设再生 0.40 mM/h，消耗 0.55 mM/h，忽略生长与降解。",
+      "en": "The short cell-free teaching example starts at 0.10 mM reduced cofactor. Regeneration is 0.40 mM/h and consumption 0.55 mM/h, with no growth or degradation."
+    },
+    "reasoning": {
+      "zh": "净斜率为 −0.15 mM/h。若两速率保持不变，0.10/0.15 = 2/3 h，即 40 min 触及零边界。在相同初始量下，若再生变为 0.80 mM/h，初始净斜率变成 +0.25 mM/h。",
+      "en": "The net slope is −0.15 mM/h. At constant rates the pool reaches zero after 0.10/0.15 = 2/3 h, or 40 min. With the same initial pool and regeneration at 0.80 mM/h, the initial net slope becomes +0.25 mM/h."
+    },
+    "interpretation": {
+      "zh": "增加初始储量会抬高截距，改变再生才会在这个模型里改变斜率。接近耗尽时真实反应速率可能改变，40 min 适合作为区分假说的采样窗口。",
+      "en": "An extra reserve raises the intercept. Changing regeneration alters the slope in this model. Real rates may change near depletion, so 40 min gives a sampling window for testing the hypotheses."
+    },
+    "source": {
+      "zh": "英文第 6 章 §5，Worked clinic 1，辅因子池衡算",
+      "en": "English Ch 6 §5, Worked clinic 1, reduced-cofactor pool balance"
+    }
+  },
+  "pause": {
+    "prompt": {
+      "zh": "若某一次操作只让耗尽时间推迟，可以据此声称再生速率提高了吗？",
+      "en": "If depletion occurs later after a change, is that enough to infer faster regeneration?"
+    },
+    "feedback": {
+      "zh": "比较起点与耗尽前多个时刻的斜率。起点更高、斜率相同支持储量解释；起点相同且斜率改变提示净收支变化。要归因于再生，还要检查消耗速率。",
+      "en": "Compare starting values and slopes at several times before depletion. A higher start with the same slope supports extra reserve. A changed slope at the same start implies a different net balance. Check consumption before attributing it to regeneration."
+    }
+  },
+  "chinese": {
+    "chapter": 8,
+    "section": "§8.3.2",
+    "note": {
+      "zh": "中文教材从代谢物变化讨论调控机制。用本章的池量算例练习判读：先记录浓度变化，再提出可区分“生成变了”与“消耗变了”的读数。",
+      "en": "The Chinese section uses metabolite observations to examine regulation. Apply the pool example by recording concentration changes first, then naming a readout that separates altered formation from altered consumption."
+    }
+  },
+  "connection": {
+    "zh": "与第 5 章联合写 A3：一列列出催化或外排受限的预期，一列列出辅因子再生受限的预期，再圈出两列给出不同答案的观察。",
+    "en": "Combine with Chapter 5 in A3: list predictions for a catalytic or export constraint beside predictions for limited regeneration. Mark an observation on which the explanations disagree."
+  },
+  "foundations": {
+    "overview": {
+      "zh": "辅因子池能缓冲短时缺口；能否持续生产取决于同一种载体的再生能否追上消耗。比较路线时，ATP、还原力和可用酶量需要分别记账。",
+      "en": "A cofactor pool buffers a temporary shortage. Sustained production depends on regeneration keeping up with consumption of the required carrier. Compare routes with separate accounts for ATP, reducing equivalents and available enzyme."
+    },
+    "topics": [
+      {
+        "book": "en",
+        "chapter": 6,
+        "section": "ATP accounting and CoA-transferase alternatives",
+        "term": {
+          "zh": "活化反应也耗能",
+          "en": "Activation carries an energy cost"
+        },
+        "body": {
+          "zh": "有的活化步骤将 ATP 变为 AMP。另一些反应从已经活化的供体转移辅酶 A，比较时要追问供体从哪里补回。",
+          "en": "Some activation steps convert ATP to AMP. Other reactions transfer CoA from an already activated donor. Include how that donor is replenished in the comparison."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 6,
+        "section": "Conditional proteome-allocation model",
+        "term": {
+          "zh": "蛋白分配有上限",
+          "en": "Protein allocation is finite"
+        },
+        "body": {
+          "zh": "核糖体、维持生命的蛋白、代谢酶和产品通路共享总蛋白预算。提高某部分的份额时，要观察其他功能能否维持。",
+          "en": "Ribosomes, housekeeping proteins, metabolic enzymes and the product pathway share a finite protein budget. Check the remaining functions as one share increases."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 6,
+        "section": "Cofactor regeneration and process boundaries",
+        "term": {
+          "zh": "全细胞与无细胞的再生来源",
+          "en": "Regeneration in cells and extracts"
+        },
+        "body": {
+          "zh": "全细胞可借宿主代谢再生载体。无细胞体系则需说明初始辅因子、再生用底物以及催化活性能维持多久。",
+          "en": "Whole cells can regenerate carriers through host metabolism. In a cell-free system, identify the initial cofactor, the regeneration substrate and catalyst lifetime."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 6,
+        "section": "6.1.2",
+        "term": {
+          "zh": "丰度与催化能力要分别测",
+          "en": "Measure abundance and catalytic performance"
+        },
+        "body": {
+          "zh": "定量蛋白质组学可以比较两种条件的蛋白丰度。判断辅因子再生能力，还需要与酶活或过程速率的观测配合。",
+          "en": "Quantitative proteomics compares protein abundance across conditions. Pair it with an activity or process-rate measurement to assess cofactor regeneration."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 8,
+        "section": "8.2.2",
+        "term": {
+          "zh": "取样时间影响池量",
+          "en": "Sampling time matters for pools"
+        },
+        "body": {
+          "zh": "取样后仍在进行的反应会改变测到的代谢物。比较两次库存读数时，先检查取样时刻和样品处理方式是否一致。",
+          "en": "Reactions that continue after sampling can alter measured pools. Check sampling time and sample handling before comparing inventories."
+        }
+      }
+    ],
+    "numeracy": {
+      "zh": "教学情境中每小时再生 0.40 mM、消耗 0.55 mM，相差 −0.15 mM/h。",
+      "en": "With regeneration of 0.40 mM/h and use of 0.55 mM/h, the balance is −0.15 mM/h."
+    },
+    "takeaway": {
+      "zh": "补一份库存可以延后耗尽。若要使池量在观察窗口内不再下降，再生要持续追上消耗。",
+      "en": "An extra initial stock delays depletion. To stop the decline over the observation window, regeneration must keep pace with use."
+    },
+    "support": [
+      {
+        "book": "en",
+        "chapter": 6,
+        "section": "B. Write a reaction-level NADPH supply ledger before comparing routes",
+        "term": {
+          "zh": "按反应核对碳与还原力",
+          "en": "Match carbon and reducing power reaction by reaction"
+        },
+        "body": {
+          "zh": "给反应两端的分子分别标出碳数与载体氧化态。分别清点脱羧事件和载体还原事件。",
+          "en": "Label carbons and carrier oxidation states on both sides of each reaction. Count decarboxylations and carrier reductions separately."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 6,
+        "section": "Worked clinic 2. GapN changes a local ATP ledger even when carbon is retained",
+        "term": {
+          "zh": "比较两条氧化支路的 ATP 账",
+          "en": "ATP across alternative oxidation routes"
+        },
+        "body": {
+          "zh": "对同一碳骨架的两种去向，分别记录是否形成可供底物水平磷酸化的中间体，以及哪一种载体得到电子。",
+          "en": "For alternate fates of one carbon skeleton, check for an intermediate supporting substrate-level phosphorylation and identify the carrier that accepts electrons."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 6,
+        "section": "Worked clinic 1. A pool balance distinguishes regeneration capacity from pool size",
+        "term": {
+          "zh": "区分有限储量和持续补给",
+          "en": "Finite stock and sustained supply"
+        },
+        "body": {
+          "zh": "库存量给出起点，净速率决定短时斜率。估计耗尽时间时写出速率近似恒定的时段与零库存边界。",
+          "en": "Initial inventory sets the starting point and net rate sets the short-term slope. State the constant-rate interval and zero-inventory boundary when estimating depletion."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 6,
+        "section": "Worked clinic 3. Calculate a transhydrogenase energy boundary with consistent signs",
+        "term": {
+          "zh": "氧化还原与跨膜功",
+          "en": "Redox and transmembrane work"
+        },
+        "body": {
+          "zh": "分别写出氢转移与离子移动的方向。把两份能量折算成相同单位，再判断耦联反应的净驱动力。",
+          "en": "Write the directions of hydride transfer and ion movement separately. Convert both energetic terms to one unit before assessing net driving force."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 6,
+        "section": "Worked clinic 5. Correct adenylate fractions and test physical admissibility",
+        "term": {
+          "zh": "腺苷酸状态与供能速度",
+          "en": "Adenylate state and energy supply rate"
+        },
+        "body": {
+          "zh": "能荷从 ATP、ADP、AMP 的相对含量计算。检验候选组分时检查总和与非负性，并区分组成测量和速率测量。",
+          "en": "Energy charge depends on relative ATP, ADP and AMP levels. Check candidate fractions for non-negativity and total, and distinguish composition from turnover."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 6,
+        "section": "Case 2. Orthogonal NMN(H) control a ratio, not merely the presence of a new molecule",
+        "term": {
+          "zh": "辅因子匹配与绝对活性",
+          "en": "Carrier matching and absolute activity"
+        },
+        "body": {
+          "zh": "评价载体选择性时，分别看目标载体与替代载体的绝对活性，并注明比较条件。偏好比值受分子和分母共同影响。",
+          "en": "Inspect absolute activity on the intended and alternate carriers under matched conditions. A preference ratio depends on both numerator and denominator."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 6,
+        "section": "H. Use a minimal reaction matrix to audit an apparent resource gain",
+        "term": {
+          "zh": "把资源主张变成可测量的账本",
+          "en": "Convert a resource claim to a measurable ledger"
+        },
+        "body": {
+          "zh": "为每种资源记录供应、消耗、单位和观测窗。选一个与主张独立的读数，检查其他限制能否解释结果。",
+          "en": "For each resource, record supply, use, units and observation window. Choose an independent readout to test whether another limitation explains the outcome."
+        }
+      }
+    ]
+  },
+  "application": {
+    "site": {
+      "zh": "无细胞生产记录台 · 教材短时恒速模型，忽略生长和降解",
+      "en": "Cell-free batch desk · short, constant-rate teaching model without growth or degradation"
+    },
+    "readings": [
+      {
+        "station": {
+          "zh": "再生速率记录",
+          "en": "Regeneration rate record"
+        },
+        "value": {
+          "zh": "0.40 mM/h",
+          "en": "0.40 mM/h"
+        }
+      },
+      {
+        "station": {
+          "zh": "消耗速率记录",
+          "en": "Consumption rate record"
+        },
+        "value": {
+          "zh": "0.55 mM/h",
+          "en": "0.55 mM/h"
+        }
+      }
+    ],
+    "formula": {
+      "zh": "还原型池净变化率 = 0.40 − 0.55",
+      "en": "Net change in reduced pool = 0.40 − 0.55"
+    },
+    "result": {
+      "zh": "−0.15 mM/h",
+      "en": "−0.15 mM/h"
+    },
+    "decision": {
+      "zh": "在两速率近似恒定的时段，减少的是还原型库存。区分初始储量过小和持续补给不足，要看多个时点的变化。",
+      "en": "While both rates stay constant, the reduced inventory falls. Compare multiple time points to distinguish a small starting stock from a persistent supply shortfall."
+    }
+  },
+  "questionCards": {
+    "EN06-Q06": 0,
+    "EN06-Q09": 1,
+    "EN06-Q08": 2,
+    "EN06-Q01": 5,
+    "EN06-Q02": 6,
+    "EN06-Q03": 7,
+    "w3core3": 7,
+    "EN06-Q04": 8,
+    "EN06-Q05": 9,
+    "w3q2": 9,
+    "EN06-Q07": 10,
+    "w3core2": 10,
+    "EN06-Q10": 11
+  }
+}

@@ -1,0 +1,491 @@
+{
+  "chapter": 2,
+  "week": 1,
+  "title": {
+    "zh": "碳、能量与电子各走哪条路",
+    "en": "Tracing carbon, energy and electrons"
+  },
+  "sourceTitle": "Carbon Energy and Electron Flow",
+  "question": {
+    "zh": "两批细胞中间体浓度相同，为什么产品形成速率仍可能相差很大？",
+    "en": "How can two cells have the same intermediate concentration yet form product at different rates?"
+  },
+  "concepts": [
+    {
+      "term": {
+        "zh": "碳骨架与还原力要分别记账",
+        "en": "Keep separate carbon and redox accounts"
+      },
+      "body": {
+        "zh": "同一份葡萄糖可以提供产品前体，也可能经氧化供能。糖酵解、磷酸戊糖途径和三羧酸循环的不同分流会改变前体与还原力供应。\n\n追踪碳原子解释骨架到哪里去了。判断一个还原反应能否持续，还要认出它所用的电子载体及其再生途径。",
+        "en": "Glucose can supply a product skeleton or be oxidized to support cellular work. Partitioning among glycolysis, the pentose phosphate pathway and the TCA cycle changes both precursor and reducing-power supply.\n\nA carbon trace follows the skeleton. To sustain a reductive step, identify the electron carrier it accepts and the route that regenerates that carrier."
+      }
+    },
+    {
+      "term": {
+        "zh": "ATP 与两类还原型载体",
+        "en": "ATP and the two reduced nicotinamide carriers"
+      },
+      "body": {
+        "zh": "ATP 水解可与需要能量的步骤耦联。NADH 和 NADPH 则向能识别它们的酶传递还原当量。一个合成步骤可以同时需要 ATP 和 NADPH。\n\n即使总还原当量看似充足，特定载体再生缓慢也会限制产品形成。只测总量会掩盖这种差别。",
+        "en": "ATP hydrolysis can be coupled to energy-requiring work. NADH and NADPH transfer reducing equivalents to enzymes that accept them. A synthetic step can require both ATP and NADPH.\n\nA particular carrier may be regenerated too slowly even when total reducing equivalents appear ample. A pooled measurement can hide this mismatch."
+      }
+    },
+    {
+      "term": {
+        "zh": "池大小与周转",
+        "en": "Pool size and turnover"
+      },
+      "body": {
+        "zh": "一个中间体的流入等于流出时，池量保持稳定。平衡条件仅要求两股流相等，快进快出和慢进慢出都能维持同样的库存。\n\n理想示踪切换后，记录旧标签消失的时间序列，可区分这两种情形。实际应用还需考虑混合和其他供碳途径。",
+        "en": "At steady state an intermediate receives and loses material at equal rates. That condition allows either fast or slow exchange at the same inventory.\n\nAfter an ideal tracer switch, a time course of label washout distinguishes them. Actual measurements also require an account of mixing and alternative inputs."
+      }
+    }
+  ],
+  "figure": {
+    "number": "2.4",
+    "caption": {
+      "zh": "库存相同的两个池，周转速度不同",
+      "en": "Equal inventories with different turnover rates"
+    },
+    "guide": {
+      "zh": "先看 A 面板：两种情境的标准化池量都等于 1。再沿 B 面板追踪未标记比例，下降较快的曲线对应较大的通量。两幅图的纵轴回答不同的问题。",
+      "en": "Read panel A first: both normalized pool sizes equal one. In panel B follow the unlabeled fraction. The faster decline belongs to the larger flux. The two vertical axes answer different questions."
+    }
+  },
+  "example": {
+    "title": {
+      "zh": "用示踪更替识别速度",
+      "en": "Reading exchange speed from tracer replacement"
+    },
+    "inputs": {
+      "zh": "图 2.4 假设池 C = 10 个任意量单位，进出速率 v 同为 1 或同为 4 个量单位/s。切换前全部未标记，新流入的物料带标记。",
+      "en": "Figure 2.4 assumes a pool C of 10 arbitrary amount units. Matched inflow and outflow v are either 1 or 4 amount units/s. A fully unlabeled pool starts receiving labeled feed."
+    },
+    "reasoning": {
+      "zh": "两种情境的净积累都为零。旧物料的特征周转时间 C/v 分别为 10 s 和 2.5 s；在理想混匀假设下，未标记比例等于 exp(−vt/C)。",
+      "en": "Net accumulation is zero in either case. The characteristic turnover times C/v are 10 s and 2.5 s. With ideal mixing, the unlabeled fraction follows exp(−vt/C)."
+    },
+    "interpretation": {
+      "zh": "一次池量测定会给两种情境相同的结果。时间分辨的标签读数可在这个单池模型里区分通量；结论依赖完全混匀、无并行输入等假设。",
+      "en": "A single inventory measurement gives the same answer in both scenarios. Time-resolved labeling distinguishes flux here, under the single-pool assumptions of complete mixing and no parallel inputs."
+    },
+    "source": {
+      "zh": "英文第 2 章，图 2.4 与 Mathematical Derivation 2.3",
+      "en": "English Ch 2, Fig 2.4 and Mathematical Derivation 2.3"
+    }
+  },
+  "pause": {
+    "prompt": {
+      "zh": "前体池没有变，而产品积累更快。还缺什么证据才能判断前体供应增加了？",
+      "en": "The precursor pool is unchanged and product accumulates faster. What evidence would support increased precursor supply?"
+    },
+    "feedback": {
+      "zh": "需要前体的周转信息，如合适边界下的标记时间曲线，同时核对流向其他支路的变化。池量持平也可能伴随分流重新分配。",
+      "en": "Obtain a measure of precursor turnover, such as a labeling time course with defined inputs, and check competing branches. A stable pool can also accompany redistribution among exits."
+    }
+  },
+  "chinese": {
+    "chapter": 2,
+    "section": "§2.2.2",
+    "note": {
+      "zh": "对照表 2-3 中不同细胞的相对通量分布。用表中的分流讨论前体和还原力需求，同时保留菌株与培养条件。",
+      "en": "Use Table 2-3 to compare relative pathway fluxes. Interpret the distributions in terms of precursor and redox needs while retaining the strain and culture context."
+    }
+  },
+  "connection": {
+    "zh": "在第 1 章的 A1 碳流图上标出一处电子或能量需求，再写下一项能将“供应不足”与“消耗过快”区分开的观察。",
+    "en": "On the A1 map from Chapter 1, mark one energy or electron requirement. Name an observation that could distinguish slow supply from rapid consumption."
+  },
+  "foundations": {
+    "overview": {
+      "zh": "碳骨架决定产品从哪里来，ATP 和还原力决定哪些反应能持续。即使中间体浓度相同，进出它的流量也可能不同；示踪物更替的快慢能揭示这种差别。",
+      "en": "Carbon skeletons supply the product. ATP and reducing power support the reactions that make it. Two pools can have the same concentration but different throughputs; tracer replacement can reveal the difference."
+    },
+    "topics": [
+      {
+        "book": "en",
+        "chapter": 2,
+        "section": "Glycolysis a major three-carbon entry point",
+        "term": {
+          "zh": "糖酵解连接三碳前体",
+          "en": "Glycolysis supplies three-carbon precursors"
+        },
+        "body": {
+          "zh": "葡萄糖经糖酵解形成丙酮酸，并产生 ATP 和 NADH。丙酮酸也是生长和产品合成都要用的前体。",
+          "en": "Glycolysis converts glucose to pyruvate and generates ATP and NADH. Both growth and product synthesis can draw on the pyruvate pool."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 2,
+        "section": "PPP a branch with carbon and reducing-power consequences",
+        "term": {
+          "zh": "磷酸戊糖途径",
+          "en": "Pentose phosphate pathway"
+        },
+        "body": {
+          "zh": "氧化支路生成 NADPH，同时释放 CO₂。看一条改道是否有利，要同时记下新增还原力与离开的碳。",
+          "en": "The oxidative branch forms NADPH and releases CO₂. Track both the reducing power gained and the carbon leaving the route."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 2,
+        "section": "TCA cycle a hub for precursor and energy-redox logic",
+        "term": {
+          "zh": "三羧酸循环与前体补充",
+          "en": "TCA intermediates supply biosynthesis"
+        },
+        "body": {
+          "zh": "草酰乙酸等中间体可以流向氨基酸。产品持续抽走前体时，补充这些中间体的反应也必须跟上。",
+          "en": "Intermediates such as oxaloacetate feed amino acid synthesis. Sustained withdrawal requires reactions that replenish the cycle."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 2,
+        "section": "2.2.1",
+        "term": {
+          "zh": "膜上的物质交换",
+          "en": "Transport across the membrane"
+        },
+        "body": {
+          "zh": "促进扩散借助载体顺电化学梯度进行。主动运输还能逆梯度搬运分子，其代价可能是 ATP 或离子梯度。",
+          "en": "Facilitated diffusion uses a carrier down an electrochemical gradient. Active transport can move a solute uphill using ATP or a coupled ion gradient."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 2,
+        "section": "2.2.3",
+        "term": {
+          "zh": "构造单元与生物量",
+          "en": "Building blocks and biomass"
+        },
+        "body": {
+          "zh": "细胞把前体加工成氨基酸等构造单元，再聚合成蛋白质。这些合成反应与产品合成共享物料和能量。",
+          "en": "Cells convert precursors into building blocks such as amino acids, then assemble proteins. Biomass synthesis shares materials and energy with product formation."
+        }
+      }
+    ],
+    "numeracy": {
+      "zh": "10 个量单位的池以 4 个量单位/s 周转，一个池量对应 2.5 s。",
+      "en": "A pool of 10 amount units exchanging 4 amount units/s has a turnover time of 2.5 s."
+    },
+    "takeaway": {
+      "zh": "池量保持恒定，两种条件仍会以不同速度更换原有物料。观察标记随时间的变化能区分它们。",
+      "en": "Both pools stay the same size yet replace their contents at different rates. A time course of label appearance distinguishes them."
+    },
+    "support": [
+      {
+        "book": "en",
+        "chapter": 2,
+        "section": "Central carbon metabolism is a connected network",
+        "term": {
+          "zh": "标注三条通路的交点",
+          "en": "Annotate central pathway junctions"
+        },
+        "body": {
+          "zh": "沿碳骨架画出分支，再用不同符号记录 ATP 与还原力。沿一条路线核对碳、能量和电子的收支是否兼容。",
+          "en": "Draw the carbon branches, then mark ATP and reducing equivalents separately. Follow one complete route and check all three budgets together."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 2,
+        "section": "Thermodynamic and regulatory intuition",
+        "term": {
+          "zh": "用反应商判断驱动力",
+          "en": "Driving force and the reaction quotient"
+        },
+        "body": {
+          "zh": "先写清反应方向。按该方向比较产物和底物的活动度，再判断条件变化怎样影响反应推进的趋势。",
+          "en": "Fix the written reaction direction. Form the product-to-substrate activity quotient in that direction and compare the driving force between conditions."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 2,
+        "section": "Pool turnover is not automatically a perturbation relaxation time",
+        "term": {
+          "zh": "周转与扰动恢复",
+          "en": "Turnover and recovery from a perturbation"
+        },
+        "body": {
+          "zh": "周转用池量和通过的速率描述；受扰动后能多快恢复还取决于流入和流出如何随池量改变。",
+          "en": "Turnover relates inventory to throughput. Recovery after a perturbation also depends on how inflow and outflow respond to the pool size."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 2,
+        "section": "Mathematical Derivation 2.2 Chemiosmotic Proton-Motive Force (Δp), Electron Transport Stoichiometry, and Effective P/O Ratio",
+        "term": {
+          "zh": "呼吸链与 P/O 的基准",
+          "en": "Respiratory coupling and the P/O basis"
+        },
+        "body": {
+          "zh": "先分清一对电子、一个氧原子和一个氧分子。质子梯度还可供其他过程使用，写出所选耦联假设再换算 ATP。",
+          "en": "Distinguish an electron pair, an oxygen atom and an oxygen molecule. Other processes can use the proton gradient, so state the coupling assumption before converting to ATP."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 2,
+        "section": "Maintenance energy changes the question",
+        "term": {
+          "zh": "维持能与生长需求",
+          "en": "Maintenance and growth demand"
+        },
+        "body": {
+          "zh": "将单位生物量、单位时间的能量需求分成维持项与随生长改变的项。比较两种生长速率时，观察哪一项应保留。",
+          "en": "Separate energy use per biomass and time into maintenance and growth-dependent terms. Identify which term persists when growth rate changes."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 2,
+        "section": "Case 2 Cofactor exchange changes a network problem rather than simply changing a label",
+        "term": {
+          "zh": "模型中的辅因子假设",
+          "en": "Cofactor assumptions in a model"
+        },
+        "body": {
+          "zh": "模型可测试改变辅因子需求后的网络表现。判断生化可行性还需核实候选酶对具体载体的识别与活性。",
+          "en": "A model tests network consequences of a different cofactor requirement. Biochemical feasibility also depends on enzyme recognition and activity with that carrier."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 2,
+        "section": "Case 1 The CORE cycle separates carbon reduction from carbon assimilation",
+        "term": {
+          "zh": "无机碳进入了哪一步",
+          "en": "Follow inorganic carbon stage by stage"
+        },
+        "body": {
+          "zh": "分别查找化学转换、碳进入细胞物质和全流程气体交换的证据。每一层证据对应不同的物料边界。",
+          "en": "Look separately for evidence of chemical conversion, incorporation into cell material and whole-process gas exchange. Each has a different accounting boundary."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 2,
+        "section": "Case 3 A cell free malate pathway reveals hidden competition for carbon and NADH",
+        "term": {
+          "zh": "系统边界与外加资源",
+          "en": "System boundaries and supplied resources"
+        },
+        "body": {
+          "zh": "列出体系开始时已有的酶、载体、底物及观察窗。比较细胞和提取物时，明确哪些再生功能由体系自行承担。",
+          "en": "List enzymes, carriers, substrate and the observation window at the outset. When comparing an extract and cells, identify which regeneration functions each system supplies."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 2,
+        "section": "Case 6 Mixed sugars and acetate cofeeding reveal different routes to homoserine",
+        "term": {
+          "zh": "共进料口径",
+          "en": "Co-feed accounting basis"
+        },
+        "body": {
+          "zh": "把每种已消耗原料列为独立输入。质量效率和碳效率使用不同的共同单位，换算后才能合并输入。",
+          "en": "List each consumed feed as a separate input. Mass efficiency and carbon efficiency use different common units; convert before combining inputs."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 2,
+        "section": "Measurement evidence has different strengths",
+        "term": {
+          "zh": "在时间轴上排查解释",
+          "en": "Distinguish explanations on a time course"
+        },
+        "body": {
+          "zh": "把底物、细胞、产品和选定的资源指标放到同一时间轴。找出竞争假说预言不同的读数。",
+          "en": "Align substrate, biomass, product and one resource measure in time. Look for an observation on which competing explanations disagree."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 2,
+        "section": "2.1.1",
+        "term": {
+          "zh": "净增长与倍增",
+          "en": "Net growth and doubling"
+        },
+        "body": {
+          "zh": "分别标记生长项和损失项。只在净速率近似恒定的区间，用指数增长关系解释两次细胞量读数。",
+          "en": "Mark growth and loss separately. Use exponential growth to interpret biomass measurements over intervals of approximately constant net rate."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 2,
+        "section": "2.1.2",
+        "term": {
+          "zh": "生物量的元素计量",
+          "en": "Biomass on an elemental basis"
+        },
+        "body": {
+          "zh": "留意干重、有机物和灰分各自的基准。生物量经验式通常按一个碳原子归一，用它换算前要统一质量口径。",
+          "en": "Check the basis for dry weight, organic material and ash. An empirical biomass formula is often normalized to one carbon atom; align mass bases before conversion."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 2,
+        "section": "2.2.4",
+        "term": {
+          "zh": "流通代谢物与能荷",
+          "en": "Currency metabolites and energy charge"
+        },
+        "body": {
+          "zh": "追踪同一载体在不同状态之间的循环。比较腺苷酸状态时，先列出 ATP、ADP、AMP 各自代表的磷酸化程度。",
+          "en": "Trace a carrier as it cycles between states. For adenylates, list the phosphorylation state represented by ATP, ADP and AMP before comparing energy charge."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 2,
+        "section": "2.4.2",
+        "term": {
+          "zh": "元素与还原度检验",
+          "en": "Element and reduction balances"
+        },
+        "body": {
+          "zh": "碳守恒和还原度守恒分别约束原子与可用电子。写明氮参照形式和化学式基准，再逐项核对输入与输出。",
+          "en": "Carbon conservation and degree-of-reduction conservation constrain atoms and available electrons separately. Declare the nitrogen reference and formula basis before checking streams."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 2,
+        "section": "2.4.5",
+        "term": {
+          "zh": "测量误差与一致性",
+          "en": "Uncertainty and consistency"
+        },
+        "body": {
+          "zh": "先问残差能否由测量不确定度解释。分析嫌疑测量时还要检查约束是否独立、是否有冗余观测。",
+          "en": "Ask whether measurement uncertainty can explain the residual. To investigate suspect readings, check the independence of constraints and the availability of redundant observations."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 2,
+        "section": "2.3.1",
+        "term": {
+          "zh": "批次体积与取样",
+          "en": "Batch volume and sampling"
+        },
+        "body": {
+          "zh": "连续取样会带走液体和其中的物质。选定时间间隔后，分别记录两端库存和间隔中的移出量。",
+          "en": "Sampling removes liquid and its contents. For the chosen interval, record both endpoint inventories and any amount withdrawn."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 2,
+        "section": "2.3.2",
+        "term": {
+          "zh": "连续培养中的进出流",
+          "en": "Streams in continuous culture"
+        },
+        "body": {
+          "zh": "同一体积基准上，稳态库存可以保持不变，同时存在持续进料、出料和反应。三项速率须使用一致的符号。",
+          "en": "At steady inventory, feed, effluent and reaction can all remain nonzero. Express them per the same volume and use a consistent sign convention."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 2,
+        "section": "2.4.4",
+        "term": {
+          "zh": "独立的物料约束",
+          "en": "Independent material constraints"
+        },
+        "body": {
+          "zh": "按元素列衡算式，并清点未知的交换速率。只有独立信息足够，观测值才可能确定所有待求量。",
+          "en": "Write elemental balances and count unknown exchange rates. Compare unknowns with independent information to decide which quantities can be identified."
+        }
+      }
+    ]
+  },
+  "application": {
+    "site": {
+      "zh": "示踪监测台 · 图 2.4 的理想混匀单池，流入与流出相等",
+      "en": "Tracer monitoring desk · ideal well-mixed pool from Fig. 2.4 with equal inflow and outflow"
+    },
+    "readings": [
+      {
+        "station": {
+          "zh": "池量记录",
+          "en": "Pool inventory"
+        },
+        "value": {
+          "zh": "10 个量单位",
+          "en": "10 amount units"
+        }
+      },
+      {
+        "station": {
+          "zh": "示踪物料流量",
+          "en": "Material exchange rate"
+        },
+        "value": {
+          "zh": "4 个量单位/s",
+          "en": "4 amount units/s"
+        }
+      }
+    ],
+    "formula": {
+      "zh": "特征周转时间 = 10 ÷ 4",
+      "en": "Characteristic turnover time = 10 ÷ 4"
+    },
+    "result": {
+      "zh": "2.5 s",
+      "en": "2.5 s"
+    },
+    "decision": {
+      "zh": "按秒观察标记更替。同样大小的池，在较低流量下更替更慢；2.5 s 是特征时间。",
+      "en": "Follow label replacement on a seconds timescale. The same pool at lower flow turns over more slowly. The 2.5 s value is its characteristic time."
+    }
+  },
+  "questionCards": {
+    "w1-v4": 1,
+    "w1-v6": 2,
+    "w1-v3": 3,
+    "t2-1": 4,
+    "EN02-Q01": 5,
+    "EN02-Q02": 6,
+    "EN02-Q03": 7,
+    "EN02-Q04": 8,
+    "w1-v5": 8,
+    "EN02-Q05": 9,
+    "EN02-Q06": 10,
+    "EN02-Q07": 11,
+    "EN02-Q08": 12,
+    "EN02-Q09": 13,
+    "EN02-Q10": 14,
+    "w1-v1": 15,
+    "w1-v2": 16,
+    "t2-3": 16,
+    "e21": 16,
+    "w1-v7": 17,
+    "t2-2": 17,
+    "w1-v8": 18,
+    "t2-4": 18,
+    "e25": 18,
+    "e26": 18,
+    "t2-5": 19,
+    "e29": 19,
+    "e22": 20,
+    "e23": 21,
+    "e27": 21,
+    "e24": 22,
+    "e28": 22
+  }
+}

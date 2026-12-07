@@ -1,0 +1,98 @@
+{
+  "chapter": 12,
+  "docxSha256": "23565d68037e11c224c0570c57b752939c127d928a3b03b71991cdb1cbf30cb2",
+  "displays": [
+    {
+      "paragraph": 17,
+      "section": "2 Core concepts and quantitative foundations",
+      "subsection": "Canonical Formulation of Flux Balance Analysis (FBA)",
+      "ref": "",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><munder><mrow><mtext>max</mtext></mrow><mrow><mi>v</mi></mrow></munder><mo> </mo><mi>Z</mi><mo>=</mo><msup><mrow><mi>c</mi></mrow><mrow><mtext>T</mtext></mrow></msup><mo>⋅</mo><mi>v</mi><mo> </mo><mo> </mo><mtext>subject to:</mtext><mo> </mo><mi>S</mi><mo>⋅</mo><mi>v</mi><mo>=</mo><mn>0</mn><mo>,</mo><mo> </mo><msub><mrow><mtext>lb</mtext></mrow><mrow><mi>j</mi></mrow></msub><mo>≤</mo><msub><mrow><mi>v</mi></mrow><mrow><mi>j</mi></mrow></msub><mo>≤</mo><msub><mrow><mtext>ub</mtext></mrow><mrow><mi>j</mi></mrow></msub><mo> </mo><mrow><mo>(</mo><mrow><mi>j</mi><mo>=</mo><mn>1</mn><mo>,</mo><mo>…</mo><mo>,</mo><mi>n</mi></mrow><mo>)</mo></mrow></math>"
+    },
+    {
+      "paragraph": 54,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 12.1 Primal Dual Linear Programming Theory of FBA Deriving Shadow Prices (πi) and Reduced Costs (ρj)",
+      "ref": "12.1",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>L</mi><mrow><mo>(</mo><mrow><mi>v</mi><mo>,</mo><mi>π</mi><mo>,</mo><msub><mrow><mi>α</mi></mrow><mrow><mi>L</mi></mrow></msub><mo>,</mo><msub><mrow><mi>α</mi></mrow><mrow><mi>U</mi></mrow></msub></mrow><mo>)</mo></mrow><mo>=</mo><msup><mrow><mi>c</mi></mrow><mrow><mtext>T</mtext></mrow></msup><mo>⋅</mo><mi>v</mi><mo>−</mo><msup><mrow><mi>π</mi></mrow><mrow><mtext>T</mtext></mrow></msup><mo>⋅</mo><mrow><mo>(</mo><mrow><mi>S</mi><mo>⋅</mo><mi>v</mi><mo>−</mo><mi>b</mi></mrow><mo>)</mo></mrow><mo>+</mo><msubsup><mrow><mi>α</mi></mrow><mrow><mi>L</mi></mrow><mrow><mtext>T</mtext></mrow></msubsup><mo>⋅</mo><mrow><mo>(</mo><mrow><mi>v</mi><mo>−</mo><mtext>lb</mtext></mrow><mo>)</mo></mrow><mo>−</mo><msubsup><mrow><mi>α</mi></mrow><mrow><mi>U</mi></mrow><mrow><mtext>T</mtext></mrow></msubsup><mo>⋅</mo><mrow><mo>(</mo><mrow><mi>v</mi><mo>−</mo><mtext>ub</mtext></mrow><mo>)</mo></mrow></math>"
+    },
+    {
+      "paragraph": 58,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 12.1 Primal Dual Linear Programming Theory of FBA Deriving Shadow Prices (πi) and Reduced Costs (ρj)",
+      "ref": "12.2",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msup><mrow><mi>Z</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup><mo>=</mo><msup><mrow><mi>c</mi></mrow><mrow><mtext>T</mtext></mrow></msup><mo>⋅</mo><msup><mrow><mi>v</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup><mo>=</mo><msup><mrow><mrow><mo>(</mo><mrow><msup><mrow><mi>π</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup></mrow><mo>)</mo></mrow></mrow><mrow><mtext>T</mtext></mrow></msup><mo>⋅</mo><mi>b</mi><mo>−</mo><msup><mrow><mrow><mo>(</mo><mrow><msubsup><mrow><mi>α</mi></mrow><mrow><mi>L</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msubsup></mrow><mo>)</mo></mrow></mrow><mrow><mtext>T</mtext></mrow></msup><mo>⋅</mo><mtext>lb</mtext><mo>+</mo><msup><mrow><mrow><mo>(</mo><mrow><msubsup><mrow><mi>α</mi></mrow><mrow><mi>U</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msubsup></mrow><mo>)</mo></mrow></mrow><mrow><mtext>T</mtext></mrow></msup><mo>⋅</mo><mtext>ub</mtext></math>"
+    },
+    {
+      "paragraph": 62,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 12.1 Primal Dual Linear Programming Theory of FBA Deriving Shadow Prices (πi) and Reduced Costs (ρj)",
+      "ref": "12.3",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable><mtr><mtd><mtext>Local sensitivity:</mtext><mo> </mo><msubsup><mrow><mi>π</mi></mrow><mrow><mi>i</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msubsup><mo>=</mo><mfrac><mrow><mo>∂</mo><msup><mrow><mi>Z</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup></mrow><mrow><mo>∂</mo><msub><mrow><mi>b</mi></mrow><mrow><mi>i</mi></mrow></msub></mrow></mfrac><mo>;</mo><mo> </mo><mtext>for a supplement </mtext><msub><mrow><mi>s</mi></mrow><mrow><mi>i</mi></mrow></msub><mtext> with </mtext><msub><mrow><mi>b</mi></mrow><mrow><mi>i</mi></mrow></msub><mo>=</mo><mo>−</mo><msub><mrow><mi>s</mi></mrow><mrow><mi>i</mi></mrow></msub><mo>,</mo><mo> </mo><mfrac><mrow><mo>∂</mo><msup><mrow><mi>Z</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup></mrow><mrow><mo>∂</mo><msub><mrow><mi>s</mi></mrow><mrow><mi>i</mi></mrow></msub></mrow></mfrac><mo>=</mo><mo>−</mo><msubsup><mrow><mi>π</mi></mrow><mrow><mi>i</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msubsup><mo>.</mo></mtd></mtr><mtr><mtd><mtext>These derivatives require local differentiability.</mtext></mtd></mtr><mtr><mtd><mtext>Reduced cost:</mtext><mo> </mo><msubsup><mrow><mi>ρ</mi></mrow><mrow><mi>j</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msubsup><mo>=</mo><msub><mrow><mi>c</mi></mrow><mrow><mi>j</mi></mrow></msub><mo>−</mo><msub><mrow><mrow><mo>(</mo><mrow><msup><mrow><mi>S</mi></mrow><mrow><mtext>T</mtext></mrow></msup><msup><mrow><mi>π</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup></mrow><mo>)</mo></mrow></mrow><mrow><mi>j</mi></mrow></msub><mo>=</mo><mo>−</mo><msubsup><mrow><mi>α</mi></mrow><mrow><mi>L</mi><mo>,</mo><mi>j</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msubsup><mo>+</mo><msubsup><mrow><mi>α</mi></mrow><mrow><mi>U</mi><mo>,</mo><mi>j</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msubsup><mo>;</mo></mtd></mtr><mtr><mtd><mtext>it reduces to </mtext><mo>−</mo><msubsup><mrow><mi>α</mi></mrow><mrow><mi>L</mi><mo>,</mo><mi>j</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msubsup><mtext> only if </mtext><msubsup><mrow><mi>α</mi></mrow><mrow><mi>U</mi><mo>,</mo><mi>j</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msubsup><mo>=</mo><mn>0</mn><mo>.</mo></mtd></mtr></mtable></math>"
+    },
+    {
+      "paragraph": 89,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 12.2 Strong-Duality Conditions for Bilevel OptKnock and Enzyme Proteome Constraints",
+      "ref": "12.4",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable><mtr><mtd><mtext>Outer:</mtext><mo> </mo><munder><mrow><mtext>max</mtext></mrow><mrow><mi>y</mi></mrow></munder><msub><mrow><mi>v</mi></mrow><mrow><mtext>product</mtext></mrow></msub><mo> </mo><mtext>s.t.</mtext><mo> </mo><mrow><munder><mo stretchy=\"false\">∑</mo><mrow><mi>j</mi></mrow></munder><mrow><mrow><mo>(</mo><mrow><mn>1</mn><mo>−</mo><msub><mrow><mi>y</mi></mrow><mrow><mi>j</mi></mrow></msub></mrow><mo>)</mo></mrow></mrow></mrow><mo>≤</mo><mi>K</mi><mo>,</mo></mtd></mtr><mtr><mtd><mtext>and</mtext><mo> </mo><mi>v</mi><mo>∈</mo><munder><mrow><mi mathvariant=\"normal\">a</mi><mi mathvariant=\"normal\">r</mi><mi mathvariant=\"normal\">g</mi><mo> </mo><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">a</mi><mi mathvariant=\"normal\">x</mi></mrow><mrow><mi>v</mi><mo>′</mo></mrow></munder><mo>{</mo><msubsup><mrow><mi>c</mi></mrow><mrow><mtext>bio</mtext></mrow><mrow><mtext>T</mtext></mrow></msubsup><mo>⋅</mo><mi>v</mi><mo>′</mo><mo>∣</mo><mi>S</mi><mo>⋅</mo><mi>v</mi><mo>′</mo><mo>=</mo><mn>0</mn><mo>,</mo><mo> </mo><msub><mrow><mtext>lb</mtext></mrow><mrow><mi>j</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>y</mi></mrow><mrow><mi>j</mi></mrow></msub><mo>≤</mo><mi>v</mi><msub><mrow><mo>′</mo></mrow><mrow><mi>j</mi></mrow></msub><mo>≤</mo><msub><mrow><mtext>ub</mtext></mrow><mrow><mi>j</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>y</mi></mrow><mrow><mi>j</mi></mrow></msub><mo>}</mo></mtd></mtr></mtable></math>"
+    },
+    {
+      "paragraph": 93,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 12.2 Strong-Duality Conditions for Bilevel OptKnock and Enzyme Proteome Constraints",
+      "ref": "12.5",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msubsup><mrow><mi>c</mi></mrow><mrow><mtext>bio</mtext></mrow><mrow><mtext>T</mtext></mrow></msubsup><mo>⋅</mo><mi>v</mi><mo>=</mo><mo>−</mo><mrow><munder><mo stretchy=\"false\">∑</mo><mrow><mi>j</mi></mrow></munder><mrow><msub><mrow><mtext>lb</mtext></mrow><mrow><mi>j</mi></mrow></msub></mrow></mrow><mo>⋅</mo><msub><mrow><mi>y</mi></mrow><mrow><mi>j</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>α</mi></mrow><mrow><mi>L</mi><mo>,</mo><mi>j</mi></mrow></msub><mo>+</mo><mrow><munder><mo stretchy=\"false\">∑</mo><mrow><mi>j</mi></mrow></munder><mrow><msub><mrow><mtext>ub</mtext></mrow><mrow><mi>j</mi></mrow></msub></mrow></mrow><mo>⋅</mo><msub><mrow><mi>y</mi></mrow><mrow><mi>j</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>α</mi></mrow><mrow><mi>U</mi><mo>,</mo><mi>j</mi></mrow></msub></math>"
+    },
+    {
+      "paragraph": 97,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 12.2 Strong-Duality Conditions for Bilevel OptKnock and Enzyme Proteome Constraints",
+      "ref": "12.6",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><munder><mo stretchy=\"false\">∑</mo><mrow><mi>j</mi></mrow></munder><mrow><mfrac><mrow><msub><mrow><mtext>MW</mtext></mrow><mrow><mi>j</mi></mrow></msub></mrow><mrow><msub><mrow><mi>k</mi></mrow><mrow><mtext>cat</mtext><mo>,</mo><mi>j</mi></mrow></msub></mrow></mfrac></mrow></mrow><mo>⋅</mo><msub><mrow><mi>v</mi></mrow><mrow><mi>j</mi></mrow></msub><mo>≤</mo><msub><mrow><mi>P</mi></mrow><mrow><mtext>pool</mtext></mrow></msub><mo>,</mo><mo> </mo><mo> </mo><msub><mrow><mi>v</mi></mrow><mrow><mi>j</mi></mrow></msub><mo>≥</mo><mn>0</mn><mo>,</mo><mo> </mo><mo> </mo><msub><mrow><mi>k</mi></mrow><mrow><mtext>cat</mtext><mo>,</mo><mi>j</mi></mrow></msub><mo>&gt;</mo><mn>0</mn></math>"
+    },
+    {
+      "paragraph": 105,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Derivation 12.C MOMA Quadratic Optimization and a Conceptual Dynamic FBA Coupling",
+      "ref": "12.25",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><munder><mrow><mtext>min</mtext></mrow><mrow><mi>v</mi></mrow></munder><mo> </mo><mrow><mrow><mn>1</mn></mrow><mo>/</mo><mrow><mn>2</mn></mrow></mrow><msup><mrow><mi>v</mi></mrow><mrow><mtext>T</mtext></mrow></msup><mo>⋅</mo><mi>I</mi><mo>⋅</mo><mi>v</mi><mo>−</mo><msubsup><mrow><mi>v</mi></mrow><mrow><mtext>WT</mtext></mrow><mrow><mtext>T</mtext></mrow></msubsup><mo>⋅</mo><mi>v</mi><mo> </mo><mo> </mo><mtext>subject to:</mtext><mo> </mo><mi>S</mi><mo>⋅</mo><mi>v</mi><mo>=</mo><mn>0</mn><mo>,</mo><mo> </mo><msub><mrow><mtext>lb</mtext></mrow><mrow><mi>j</mi></mrow></msub><mo>≤</mo><msub><mrow><mi>v</mi></mrow><mrow><mi>j</mi></mrow></msub><mo>≤</mo><msub><mrow><mtext>ub</mtext></mrow><mrow><mi>j</mi></mrow></msub><mo>,</mo><mo> </mo><msub><mrow><mi>v</mi></mrow><mrow><mi>k</mi></mrow></msub><mo>=</mo><mn>0</mn></math>"
+    },
+    {
+      "paragraph": 109,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Derivation 12.C MOMA Quadratic Optimization and a Conceptual Dynamic FBA Coupling",
+      "ref": "12.26",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>v</mi></mrow><mrow><mtext>MOMA</mtext></mrow></msub><mo>=</mo><msub><mrow><mi>P</mi></mrow><mrow><mtext>N</mtext><mrow><mo>(</mo><mrow><mi>S</mi></mrow><mo>)</mo></mrow><mo>∩</mo><mo>{</mo><msub><mrow><mi>v</mi></mrow><mrow><mi>k</mi></mrow></msub><mo>=</mo><mn>0</mn><mo>}</mo></mrow></msub><mrow><mo>(</mo><mrow><msub><mrow><mi>v</mi></mrow><mrow><mtext>WT</mtext></mrow></msub></mrow><mo>)</mo></mrow></math>"
+    },
+    {
+      "paragraph": 113,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Derivation 12.C MOMA Quadratic Optimization and a Conceptual Dynamic FBA Coupling",
+      "ref": "12.27",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable><mtr><mtd><msub><mrow><mi>q</mi></mrow><mrow><mtext>Glc</mtext><mo>,</mo><mtext>max</mtext></mrow></msub><mrow><mo>(</mo><mrow><mi>t</mi></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><msub><mrow><mi>V</mi></mrow><mrow><mtext>max</mtext><mo>,</mo><mtext>Glc</mtext></mrow></msub><mo> </mo><mo>[</mo><msub><mrow><mi>C</mi></mrow><mrow><mi>s</mi></mrow></msub><mrow><mo>(</mo><mrow><mi>t</mi></mrow><mo>)</mo></mrow><mo>/</mo><mrow><mo>(</mo><mrow><msub><mrow><mi>K</mi></mrow><mrow><mi>S</mi></mrow></msub><mo>+</mo><msub><mrow><mi>C</mi></mrow><mrow><mi>s</mi></mrow></msub><mrow><mo>(</mo><mrow><mi>t</mi></mrow><mo>)</mo></mrow></mrow><mo>)</mo></mrow><mo>]</mo></mrow><mrow><mn>1</mn><mo>+</mo><mi>P</mi><mrow><mo>(</mo><mrow><mi>t</mi></mrow><mo>)</mo></mrow><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>i</mi><mo>,</mo><mi>P</mi></mrow></msub></mrow></mfrac><mo>,</mo></mtd></mtr><mtr><mtd><msup><mrow><mi>v</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup><mrow><mo>(</mo><mrow><mi>t</mi></mrow><mo>)</mo></mrow><mo>∈</mo><munder><mrow><mi mathvariant=\"normal\">a</mi><mi mathvariant=\"normal\">r</mi><mi mathvariant=\"normal\">g</mi><mo> </mo><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">a</mi><mi mathvariant=\"normal\">x</mi></mrow><mrow><mi>v</mi></mrow></munder><mo>{</mo><msup><mrow><mi>c</mi></mrow><mrow><mtext>T</mtext></mrow></msup><mi>v</mi><mo>∣</mo><mi>S</mi><mi>v</mi><mo>=</mo><mn>0</mn><mo>,</mo><mo> </mo><mi>l</mi><mrow><mo>(</mo><mrow><mi>t</mi></mrow><mo>)</mo></mrow><mo>≤</mo><mi>v</mi><mo>≤</mo><mi>u</mi><mrow><mo>(</mo><mrow><mi>t</mi></mrow><mo>)</mo></mrow><mo>}</mo></mtd></mtr></mtable></math>"
+    },
+    {
+      "paragraph": 121,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 12.D Flux Scanning Based on Enforced Objective Flux (FSEOF) and Robustness Analysis Equations",
+      "ref": "12.28",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msup><mrow><mi>v</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup><mrow><mo>(</mo><mrow><mi>k</mi></mrow><mo>)</mo></mrow><mo>=</mo><munder><mrow><mi mathvariant=\"normal\">a</mi><mi mathvariant=\"normal\">r</mi><mi mathvariant=\"normal\">g</mi><mo> </mo><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">a</mi><mi mathvariant=\"normal\">x</mi></mrow><mrow><mi>v</mi></mrow></munder><mo>{</mo><msubsup><mrow><mi>c</mi></mrow><mrow><mtext>bio</mtext></mrow><mrow><mtext>T</mtext></mrow></msubsup><mo>⋅</mo><mi>v</mi><mo>∣</mo><mi>S</mi><mo>⋅</mo><mi>v</mi><mo>=</mo><mn>0</mn><mo>,</mo><mo> </mo><mtext>lb</mtext><mo>≤</mo><mi>v</mi><mo>≤</mo><mtext>ub</mtext><mo>,</mo><mo> </mo><msub><mrow><mi>v</mi></mrow><mrow><mtext>product</mtext></mrow></msub><mo>=</mo><msubsup><mrow><mi>v</mi></mrow><mrow><mi>P</mi></mrow><mrow><mtext>enf</mtext></mrow></msubsup><mrow><mo>(</mo><mrow><mi>k</mi></mrow><mo>)</mo></mrow><mo>}</mo></math>"
+    },
+    {
+      "paragraph": 129,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 12.E Parsimonious FBA (pFBA) L1-Norm Minimization and Thermodynamic-Flux Balance Analysis (TMFA) MILP",
+      "ref": "12.30",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable><mtr><mtd><mtext>Minimize</mtext><mo> </mo><mrow><munder><mo stretchy=\"false\">∑</mo><mrow><mi>j</mi></mrow></munder><mrow><mrow><mo>(</mo><mrow><msubsup><mrow><mi>v</mi></mrow><mrow><mi>j</mi></mrow><mrow><mo>+</mo></mrow></msubsup><mo>+</mo><msubsup><mrow><mi>v</mi></mrow><mrow><mi>j</mi></mrow><mrow><mo>−</mo></mrow></msubsup></mrow><mo>)</mo></mrow></mrow></mrow><mo>,</mo><mo> </mo><msup><mrow><mi>v</mi></mrow><mrow><mo>+</mo></mrow></msup><mo>,</mo><msup><mrow><mi>v</mi></mrow><mrow><mo>−</mo></mrow></msup><mo>≥</mo><mn>0</mn><mo>,</mo><mo> </mo><mtext>subject to:</mtext></mtd></mtr><mtr><mtd><mi>S</mi><mrow><mo>(</mo><mrow><msup><mrow><mi>v</mi></mrow><mrow><mo>+</mo></mrow></msup><mo>−</mo><msup><mrow><mi>v</mi></mrow><mrow><mo>−</mo></mrow></msup></mrow><mo>)</mo></mrow><mo>=</mo><mn>0</mn><mo>;</mo><mo> </mo><mtext>lb</mtext><mo>≤</mo><msup><mrow><mi>v</mi></mrow><mrow><mo>+</mo></mrow></msup><mo>−</mo><msup><mrow><mi>v</mi></mrow><mrow><mo>−</mo></mrow></msup><mo>≤</mo><mtext>ub</mtext><mo>;</mo><mo> </mo><msup><mrow><mi>c</mi></mrow><mrow><mtext>T</mtext></mrow></msup><mrow><mo>(</mo><mrow><msup><mrow><mi>v</mi></mrow><mrow><mo>+</mo></mrow></msup><mo>−</mo><msup><mrow><mi>v</mi></mrow><mrow><mo>−</mo></mrow></msup></mrow><mo>)</mo></mrow><mo>≥</mo><msup><mrow><mi>Z</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup></mtd></mtr></mtable></math>"
+    },
+    {
+      "paragraph": 133,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 12.E Parsimonious FBA (pFBA) L1-Norm Minimization and Thermodynamic-Flux Balance Analysis (TMFA) MILP",
+      "ref": "12.31",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mn>0</mn><mo>≤</mo><msub><mrow><mi>v</mi></mrow><mrow><mi>j</mi></mrow></msub><mo>≤</mo><msub><mrow><mtext>ub</mtext></mrow><mrow><mi>j</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>z</mi></mrow><mrow><mi>j</mi></mrow></msub><mo>,</mo><mo> </mo><mo> </mo><mi>Δ</mi><msub><mrow><mi>G</mi></mrow><mrow><mi>j</mi></mrow></msub><mo>′</mo><mo>≤</mo><mo>−</mo><msub><mrow><mi>ε</mi></mrow><mrow><mtext>thermo</mtext></mrow></msub><mo>+</mo><msub><mrow><mi>M</mi></mrow><mrow><mtext>big</mtext></mrow></msub><mo>⋅</mo><mrow><mo>(</mo><mrow><mn>1</mn><mo>−</mo><msub><mrow><mi>z</mi></mrow><mrow><mi>j</mi></mrow></msub></mrow><mo>)</mo></mrow></math>"
+    }
+  ],
+  "inline": {}
+}

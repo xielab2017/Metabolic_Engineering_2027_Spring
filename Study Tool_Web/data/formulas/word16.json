@@ -1,0 +1,84 @@
+{
+  "chapter": 16,
+  "docxSha256": "aba2b860d82ad1a7089f05b9356837efff4d95cc7ca810e702956903ed90b169",
+  "displays": [
+    {
+      "paragraph": 46,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 16.1 Conditional Annualized Cost and Capital Recovery",
+      "ref": "16.1",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable><mtr><mtd><msub><mrow><mi>P</mi></mrow><mrow><mtext>annual</mtext></mrow></msub><mo>=</mo><msub><mrow><mi>V</mi></mrow><mrow><mtext>tot</mtext></mrow></msub><mo>⋅</mo><msub><mrow><mi>ϕ</mi></mrow><mrow><mi>w</mi></mrow></msub><mo>⋅</mo><mi>T</mi><mo>⋅</mo><msub><mrow><mi>η</mi></mrow><mrow><mtext>DSP</mtext></mrow></msub><mo>⋅</mo><mfrac><mrow><msub><mrow><mi>H</mi></mrow><mrow><mtext>op</mtext></mrow></msub></mrow><mrow><msub><mrow><mi>t</mi></mrow><mrow><mtext>ferm</mtext></mrow></msub><mo>+</mo><msub><mrow><mi>t</mi></mrow><mrow><mtext>turn</mtext></mrow></msub></mrow></mfrac></mtd></mtr><mtr><mtd><mi>​</mi><mo>=</mo><msub><mrow><mi>V</mi></mrow><mrow><mtext>tot</mtext></mrow></msub><mo>⋅</mo><msub><mrow><mi>ϕ</mi></mrow><mrow><mi>w</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>q</mi></mrow><mrow><mi>V</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>η</mi></mrow><mrow><mtext>DSP</mtext></mrow></msub><mo>⋅</mo><msub><mrow><mi>H</mi></mrow><mrow><mtext>op</mtext></mrow></msub><mo>⋅</mo><mfrac><mrow><msub><mrow><mi>t</mi></mrow><mrow><mtext>ferm</mtext></mrow></msub></mrow><mrow><msub><mrow><mi>t</mi></mrow><mrow><mtext>ferm</mtext></mrow></msub><mo>+</mo><msub><mrow><mi>t</mi></mrow><mrow><mtext>turn</mtext></mrow></msub></mrow></mfrac></mtd></mtr></mtable></math>"
+    },
+    {
+      "paragraph": 50,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 16.1 Conditional Annualized Cost and Capital Recovery",
+      "ref": "16.2",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>f</mi></mrow><mrow><mtext>CRF</mtext></mrow></msub><mrow><mo>(</mo><mrow><mi>i</mi><mo>,</mo><mi>N</mi></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><msub><mrow><mi>A</mi></mrow><mrow><mtext>cap</mtext></mrow></msub></mrow><mrow><msub><mrow><mtext>CAPEX</mtext></mrow><mrow><mn>0</mn></mrow></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>i</mi><msup><mrow><mrow><mo>(</mo><mrow><mn>1</mn><mo>+</mo><mi>i</mi></mrow><mo>)</mo></mrow></mrow><mrow><mi>N</mi></mrow></msup></mrow><mrow><msup><mrow><mrow><mo>(</mo><mrow><mn>1</mn><mo>+</mo><mi>i</mi></mrow><mo>)</mo></mrow></mrow><mrow><mi>N</mi></mrow></msup><mo>−</mo><mn>1</mn></mrow></mfrac><mo>;</mo><mo> </mo><mtext>for </mtext><mi>i</mi><mo>=</mo><mn>0</mn><mo>,</mo><mo> </mo><msub><mrow><mi>f</mi></mrow><mrow><mtext>CRF</mtext></mrow></msub><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>N</mi></mrow></mfrac><mo>.</mo></math>"
+    },
+    {
+      "paragraph": 55,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 16.1 Conditional Annualized Cost and Capital Recovery",
+      "ref": "16.3",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>c</mi><mo>=</mo><mfrac><mrow><mtext>CRF</mtext><mo> </mo><msub><mrow><mi>C</mi></mrow><mrow><mn>0</mn></mrow></msub><mo>+</mo><msub><mrow><mi>C</mi></mrow><mrow><mtext>fixed</mtext></mrow></msub></mrow><mrow><msub><mrow><mi>Q</mi></mrow><mrow><mtext>annual</mtext></mrow></msub></mrow></mfrac><mo>+</mo><mfrac><mrow><mi>p</mi></mrow><mrow><mi>Y</mi><mi>r</mi></mrow></mfrac><mo>+</mo><msub><mrow><mi>c</mi></mrow><mrow><msub><mrow><mtext>O</mtext></mrow><mrow><mn>2</mn></mrow></msub></mrow></msub><msub><mrow><mi>y</mi></mrow><mrow><msub><mrow><mtext>O</mtext></mrow><mrow><mn>2</mn></mrow></msub></mrow></msub><mo>+</mo><mfrac><mrow><mi>B</mi></mrow><mrow><mi>T</mi><mi>r</mi></mrow></mfrac><mo>+</mo><mi>D</mi></math>"
+    },
+    {
+      "paragraph": 61,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 16.1 Conditional Annualized Cost and Capital Recovery",
+      "ref": "16.4",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable><mtr><mtd><mtext>For </mtext><mi>c</mi><mo>=</mo><mfrac><mrow><mi>p</mi></mrow><mrow><mi>Y</mi><mi>r</mi></mrow></mfrac><mo>+</mo><mfrac><mrow><mi>A</mi></mrow><mrow><mi>q</mi></mrow></mfrac><mo>+</mo><mfrac><mrow><mi>B</mi></mrow><mrow><mi>T</mi><mi>r</mi></mrow></mfrac><mo>+</mo><mi>D</mi><mo>:</mo></mtd></mtr><mtr><mtd><mfrac><mrow><mo>∂</mo><mi>c</mi></mrow><mrow><mo>∂</mo><mi>Y</mi></mrow></mfrac><mo>=</mo><mo>−</mo><mfrac><mrow><mi>p</mi></mrow><mrow><mi>r</mi><msup><mrow><mi>Y</mi></mrow><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mo>;</mo><mo> </mo><mfrac><mrow><mo>∂</mo><mi>c</mi></mrow><mrow><mo>∂</mo><mi>q</mi></mrow></mfrac><mo>=</mo><mo>−</mo><mfrac><mrow><mi>A</mi></mrow><mrow><msup><mrow><mi>q</mi></mrow><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mo>=</mo><mo>−</mo><mfrac><mrow><msub><mrow><mi>c</mi></mrow><mrow><mtext>rate</mtext></mrow></msub></mrow><mrow><mi>q</mi></mrow></mfrac><mo>;</mo><mo> </mo><mfrac><mrow><mo>∂</mo><mi>c</mi></mrow><mrow><mo>∂</mo><mi>T</mi></mrow></mfrac><mo>=</mo><mo>−</mo><mfrac><mrow><mi>B</mi></mrow><mrow><mi>r</mi><msup><mrow><mi>T</mi></mrow><mrow><mn>2</mn></mrow></msup></mrow></mfrac><mo>.</mo></mtd></mtr></mtable></math>"
+    },
+    {
+      "paragraph": 85,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Derivation 16.C Mechanical Vapor Recompression (MVR) Evaporation Thermodynamics, Liquid Liquid Extraction Cascades, and Plant NPV Sensitivity",
+      "ref": "16.25",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtext>COP</mtext><mo>=</mo><mfrac><mrow><mn>2</mn><mo>,</mo><mn>358</mn></mrow><mrow><mn>80</mn></mrow></mfrac><mo>≈</mo><mn>29.5</mn><mo>.</mo></math>"
+    },
+    {
+      "paragraph": 92,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Derivation 16.C Mechanical Vapor Recompression (MVR) Evaporation Thermodynamics, Liquid Liquid Extraction Cascades, and Plant NPV Sensitivity",
+      "ref": "16.26",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable><mtr><mtd><mtext>for </mtext><mi>E</mi><mo>≠</mo><mn>1</mn><mo>,</mo><mo> </mo><mtext>loss</mtext><mo>=</mo><mfrac><mrow><mi>E</mi><mo>−</mo><mn>1</mn></mrow><mrow><msup><mrow><mi>E</mi></mrow><mrow><mi>N</mi><mo>+</mo><mn>1</mn></mrow></msup><mo>−</mo><mn>1</mn></mrow></mfrac><mo>;</mo><mo> </mo><mi>N</mi><mo>=</mo><mfrac><mrow><mtext>ln</mtext><mo>[</mo><mn>1</mn><mo>+</mo><mrow><mo>(</mo><mrow><mi>E</mi><mo>−</mo><mn>1</mn></mrow><mo>)</mo></mrow><mo>/</mo><mtext>loss</mtext><mo>]</mo></mrow><mrow><mtext>ln</mtext><mrow><mo>(</mo><mrow><mi>E</mi></mrow><mo>)</mo></mrow></mrow></mfrac><mo>−</mo><mn>1</mn><mo>.</mo></mtd></mtr><mtr><mtd><mtext>For </mtext><mi>E</mi><mo>=</mo><mn>1</mn><mo>,</mo><mo> </mo><mtext>loss</mtext><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>N</mi><mo>+</mo><mn>1</mn></mrow></mfrac><mo>.</mo></mtd></mtr></mtable></math>"
+    },
+    {
+      "paragraph": 97,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Derivation 16.C Mechanical Vapor Recompression (MVR) Evaporation Thermodynamics, Liquid Liquid Extraction Cascades, and Plant NPV Sensitivity",
+      "ref": "16.27",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mtext>Unit</mtext></mrow><mrow><mtext>CAPEX</mtext></mrow></msub><mrow><mo>(</mo><mrow><mi>S</mi></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><msub><mrow><mi>f</mi></mrow><mrow><mtext>CRF</mtext></mrow></msub><mo>⋅</mo><msub><mrow><mtext>CAPEX</mtext></mrow><mrow><mtext>ref</mtext></mrow></msub></mrow><mrow><msub><mrow><mi>S</mi></mrow><mrow><mtext>ref</mtext></mrow></msub></mrow></mfrac><mo>⋅</mo><msup><mrow><mrow><mo>(</mo><mrow><mfrac><mrow><mi>S</mi></mrow><mrow><msub><mrow><mi>S</mi></mrow><mrow><mtext>ref</mtext></mrow></msub></mrow></mfrac></mrow><mo>)</mo></mrow></mrow><mrow><mo>−</mo><mn>0.4</mn></mrow></msup></math>"
+    },
+    {
+      "paragraph": 106,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 16.D Monte Carlo Techno-Economic Risk Simulation, Price Volatility Sensitivity, and Industrial Scale-Down Design",
+      "ref": "16.28",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable><mtr><mtd><mtext>Var</mtext><mrow><mo>(</mo><mrow><mtext>NPV</mtext></mrow><mo>)</mo></mrow><mo>≈</mo><msup><mrow><mrow><mo>(</mo><mrow><mo>∇</mo><mtext>NPV</mtext></mrow><mo>)</mo></mrow></mrow><mrow><mtext>T</mtext></mrow></msup><mi>Σ</mi><mo>∇</mo><mtext>NPV</mtext><mo>.</mo></mtd></mtr><mtr><mtd><mtext>If NPV is approximated as normal with positive SD,</mtext></mtd></mtr><mtr><mtd><mi>P</mi><mrow><mo>(</mo><mrow><mtext>NPV</mtext><mo>&gt;</mo><mn>0</mn></mrow><mo>)</mo></mrow><mo>=</mo><mi>Φ</mi><mrow><mo>(</mo><mrow><mtext>mean</mtext><mo>/</mo><mtext>SD</mtext></mrow><mo>)</mo></mrow><mo>.</mo></mtd></mtr></mtable></math>"
+    },
+    {
+      "paragraph": 112,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 16.D Monte Carlo Techno-Economic Risk Simulation, Price Volatility Sensitivity, and Industrial Scale-Down Design",
+      "ref": "16.29",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtable><mtr><mtd><msub><mrow><mi>Q</mi></mrow><mrow><mtext>rec</mtext></mrow></msub><mo>=</mo><mfrac><mrow><msub><mrow><mi>V</mi></mrow><mrow><mtext>PFR</mtext></mrow></msub></mrow><mrow><msub><mrow><mi>τ</mi></mrow><mrow><mtext>PFR</mtext></mrow></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>0.40</mn><mo> </mo><mtext>L</mtext></mrow><mrow><mn>18</mn><mo> </mo><mtext>s</mtext></mrow></mfrac><mo>=</mo><mn>0.0222</mn><mo> </mo><mtext>L</mtext><mo>/</mo><mtext>s</mtext><mo>=</mo><mn>1.33</mn><mo> </mo><mtext>L</mtext><mo>/</mo><mtext>min</mtext><mo>,</mo></mtd></mtr><mtr><mtd><mtext>Mean Loop Time</mtext><mo> </mo><msub><mrow><mi>τ</mi></mrow><mrow><mtext>loop</mtext></mrow></msub><mo>=</mo><mfrac><mrow><msub><mrow><mi>V</mi></mrow><mrow><mtext>STR</mtext></mrow></msub><mo>+</mo><msub><mrow><mi>V</mi></mrow><mrow><mtext>PFR</mtext></mrow></msub></mrow><mrow><msub><mrow><mi>Q</mi></mrow><mrow><mtext>rec</mtext></mrow></msub></mrow></mfrac><mo>=</mo><mn>90</mn><mo> </mo><mtext>s</mtext></mtd></mtr></mtable></math>"
+    },
+    {
+      "paragraph": 120,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 16.E Crystallization Recovery and a Carbon-Price-Adjusted Unit-Cost Scenario",
+      "ref": "16.30",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>η</mi></mrow><mrow><mtext>cryst</mtext></mrow></msub><mo>=</mo><mfrac><mrow><msub><mrow><mi>C</mi></mrow><mrow><mtext>feed</mtext></mrow></msub><mo>−</mo><mrow><mo>(</mo><mrow><mn>1</mn><mo>−</mo><msub><mrow><mi>f</mi></mrow><mrow><mtext>evap</mtext></mrow></msub></mrow><mo>)</mo></mrow><mo>⋅</mo><msub><mrow><mi>C</mi></mrow><mrow><mtext>sat</mtext></mrow></msub><mrow><mo>(</mo><mrow><msub><mrow><mi>T</mi></mrow><mrow><mtext>cold</mtext></mrow></msub></mrow><mo>)</mo></mrow></mrow><mrow><msub><mrow><mi>C</mi></mrow><mrow><mtext>feed</mtext></mrow></msub></mrow></mfrac><mo>=</mo><mn>1</mn><mo>−</mo><mrow><mo>(</mo><mrow><mn>1</mn><mo>−</mo><msub><mrow><mi>f</mi></mrow><mrow><mtext>evap</mtext></mrow></msub></mrow><mo>)</mo></mrow><mo>⋅</mo><mfrac><mrow><msub><mrow><mi>C</mi></mrow><mrow><mtext>sat</mtext></mrow></msub><mrow><mo>(</mo><mrow><msub><mrow><mi>T</mi></mrow><mrow><mtext>cold</mtext></mrow></msub></mrow><mo>)</mo></mrow></mrow><mrow><msub><mrow><mi>C</mi></mrow><mrow><mtext>feed</mtext></mrow></msub></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 124,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 16.E Crystallization Recovery and a Carbon-Price-Adjusted Unit-Cost Scenario",
+      "ref": "16.31",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtext>Adjusted advantage</mtext><mo>=</mo><msub><mrow><mi>c</mi></mrow><mrow><mtext>petro</mtext></mrow></msub><mo>−</mo><msub><mrow><mi>c</mi></mrow><mrow><mtext>bio</mtext></mrow></msub><mo>+</mo><mfrac><mrow><mi>P</mi></mrow><mrow><mn>1</mn><mo>,</mo><mn>000</mn></mrow></mfrac><mrow><mo>(</mo><mrow><msub><mrow><mtext>LCA</mtext></mrow><mrow><mtext>petro</mtext></mrow></msub><mo>−</mo><msub><mrow><mtext>LCA</mtext></mrow><mrow><mtext>bio</mtext></mrow></msub></mrow><mo>)</mo></mrow></math>"
+    }
+  ],
+  "inline": {}
+}

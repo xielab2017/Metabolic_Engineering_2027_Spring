@@ -1,0 +1,4 @@
+constraint,b,p,bound
+substrate,1,1,10
+catalytic_resource,2,1,14
+process_resource,1,2,18

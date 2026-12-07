@@ -1,0 +1,138 @@
+[
+  {
+    "week": 1,
+    "figure": "1.1",
+    "path": "assets/course-plates/w1-fig-1-1.png",
+    "source": "reading/en/Chapter_01_Reading_Material_Equations_Revised.docx",
+    "title": {
+      "zh": "沿中心碳代谢追踪产品前体",
+      "en": "Follow product precursors through central metabolism"
+    },
+    "sha256": "472e943489135dbe24871ca448a5d3cb9f1bc36ba7547b04850698302d619959"
+  },
+  {
+    "week": 2,
+    "figure": "3.7",
+    "path": "assets/course-plates/w2-fig-3-7.png",
+    "source": "reading/en/Chapter_03_Reading_Material_Equations_Revised.docx",
+    "title": {
+      "zh": "同一批高丝氨酸，两种产率分母",
+      "en": "One homoserine batch with two yield denominators"
+    },
+    "sha256": "d11f80e781d59f76394bdb71d8f4bd936151de85fb8829b6ddd5383a366c1b19",
+    "alternates": [
+      {
+        "week": 2,
+        "figure": "4.6",
+        "path": "assets/course-plates/w2-fig-4-6.png",
+        "source": "reading/en/Chapter_04_Reading_Material_Equations_Revised.docx",
+        "title": {
+          "zh": "通路蛋白占比与资源代价",
+          "en": "Pathway protein allocation and resource cost"
+        },
+        "sha256": "97384c9ddcffc2b4ad8fc523ab08167fe35b9281256885a2fdf0158d5fda4ebb",
+        "when": {
+          "boundary": "burden"
+        }
+      }
+    ]
+  },
+  {
+    "week": 3,
+    "figure": "6.2",
+    "path": "assets/course-plates/w3-fig-6-2.png",
+    "source": "reading/en/Chapter_06_Reading_Material_Equations_Revised.docx",
+    "title": {
+      "zh": "在氧化支路上逐步清点碳和 NADPH",
+      "en": "Account for carbon and NADPH along the oxidative branch"
+    },
+    "sha256": "77be963709eba970eb63549cebd9243820373286f96823aa9ce918b91a814f49"
+  },
+  {
+    "week": 4,
+    "figure": "7.2",
+    "path": "assets/course-plates/w4-fig-7-2.png",
+    "source": "reading/en/Chapter_07_Reading_Material_Equations_Revised.docx",
+    "title": {
+      "zh": "切换时机和活性衰减如何影响终点",
+      "en": "Switch timing and activity retention shape the endpoint"
+    },
+    "sha256": "773d07828173d42b6627bb529769937133ec93a41ffbf4e27e8353434a7fa572",
+    "alternates": [
+      {
+        "week": 4,
+        "figure": "7.3",
+        "path": "assets/course-plates/w4-fig-7-3.png",
+        "source": "reading/en/Chapter_07_Reading_Material_Equations_Revised.docx",
+        "title": {
+          "zh": "调控信号之后的蛋白响应",
+          "en": "Protein response after a regulatory signal"
+        },
+        "sha256": "3aca58105192fada8364f47dd579797cbf5d46ec99c59ea6dceb42acb35d77c5",
+        "when": {
+          "delay": 6
+        }
+      }
+    ]
+  },
+  {
+    "week": 5,
+    "figure": "9.9",
+    "path": "assets/course-plates/w5-fig-9-9.png",
+    "source": "reading/en/Chapter_09_Reading_Material_Equations_Revised.docx",
+    "title": {
+      "zh": "分别比较摇瓶与发酵罐中的 PHB 结果",
+      "en": "Read PHB comparisons within each cultivation scale"
+    },
+    "sha256": "35c31fb68b0ed5cbb5a8f029317de7f98fae6aedf14d180600a1dab45f45dab0",
+    "alternates": [
+      {
+        "week": 5,
+        "figure": "10.4",
+        "path": "assets/course-plates/w5-fig-10-4.png",
+        "source": "reading/en/Chapter_10_Reading_Material_Equations_Revised.docx",
+        "title": {
+          "zh": "无细胞体系的辅因子再生原理示意",
+          "en": "A schematic example of cofactor regeneration"
+        },
+        "sha256": "784a802f1a86fe5e36ce59ffd1afb6512cbacd2fcad67f466ea52e018a9d112a",
+        "when": {
+          "specimen": "lysate"
+        }
+      }
+    ]
+  },
+  {
+    "week": 6,
+    "figure": "12.2",
+    "path": "assets/course-plates/w6-fig-12-2.png",
+    "source": "reading/en/Chapter_12_Reading_Material_Equations_Revised.docx",
+    "title": {
+      "zh": "三条资源约束共同围成可行域",
+      "en": "Three resource bounds enclose the feasible region"
+    },
+    "sha256": "c383ecd1785c2097d48e395cc2c66544a9ad5212a5035009cb06aba6df1244b4"
+  },
+  {
+    "week": 7,
+    "figure": "13.1",
+    "path": "assets/course-plates/w7-fig-13-1.png",
+    "source": "reading/en/Chapter_13_Reading_Material_Equations_Revised.docx",
+    "title": {
+      "zh": "逐条件对照 RNA、蛋白和通量",
+      "en": "Compare RNA, protein and flux within each condition"
+    },
+    "sha256": "62ead6ff967139f7f4828dd84da2c562590c21fd373f037b3688e3620169df2c"
+  },
+  {
+    "week": 8,
+    "figure": "16.3",
+    "path": "assets/course-plates/w8-fig-16-3.png",
+    "source": "reading/en/Chapter_16_Reading_Material_Equations_Revised.docx",
+    "title": {
+      "zh": "沿回收链追踪同一批产品的质量",
+      "en": "Trace one batch of product through each recovery stage"
+    },
+    "sha256": "cfee6cac333021623e3d40afc2232ffefe6084ac35277c8a6f6135eca8217de2"
+  }
+]

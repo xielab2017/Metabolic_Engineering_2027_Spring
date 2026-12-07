@@ -1,0 +1,318 @@
+{
+  "chapter": 9,
+  "week": 5,
+  "title": {
+    "zh": "在同一台反应器里选底盘",
+    "en": "Choosing a chassis for one reactor"
+  },
+  "sourceTitle": "Chassis Selection and Non Model Hosts",
+  "question": {
+    "zh": "一个候选底盘在摇瓶中滴度最高。如果生产罐的供氧已到上限，怎样判断它还能否胜任？",
+    "en": "One candidate leads on flask titer. How would you decide whether it can still perform in a reactor at its oxygen-transfer limit?"
+  },
+  "concepts": [
+    {
+      "term": {
+        "zh": "先写工艺条件",
+        "en": "Defining the operating conditions"
+      },
+      "body": {
+        "zh": "选底盘前先定产品、原料、设备和回收要求。能耐受某种原料的细胞未必能利用它供碳；在一种培养基中产物较多，也可能来自更多活性细胞或更高的回收率。分别核对底物去向、活性生物量和产物。",
+        "en": "Specify the product, feed, equipment and recovery requirement first. A cell may tolerate a feed without using its carbon. A higher recovered titer may reflect more active biomass or better extraction. Check feed fate, active biomass and product separately."
+      }
+    },
+    {
+      "term": {
+        "zh": "供氧与需求用同一单位",
+        "en": "Putting oxygen supply and demand on one basis"
+      },
+      "body": {
+        "zh": "比耗氧速率描述每克干细胞每小时耗用的氧。乘以每升的活性生物量，才得到可与设备供氧上限比较的体积耗氧速率。只有两者使用同一体积和时间边界，这项筛选才有意义。",
+        "en": "Specific oxygen uptake is the oxygen used per gram of dry cells per hour. Multiply by active biomass per litre to obtain volumetric demand. Compare that rate with reactor oxygen supply on the same volume and time basis."
+      }
+    },
+    {
+      "term": {
+        "zh": "单培养与分工培养",
+        "en": "A single host or a division of labour"
+      },
+      "body": {
+        "zh": "把两步分给两种细胞会多出一个跨细胞的中间体库存。如果一个成员释放得快而另一个消耗得慢，中间体会积累。比较混菌方案还需知道两个成员各有多少活性生物量，单看总菌量容易漏掉成员替换。",
+        "en": "Splitting two steps between hosts introduces an extracellular intermediate inventory. It builds up when release exceeds uptake and removal. A consortium comparison also needs the active biomass of each partner, since total biomass can hide a change in membership."
+      }
+    }
+  ],
+  "figure": {
+    "number": "9.5",
+    "caption": {
+      "zh": "三种假设比耗氧速率遇到同一个供氧上限",
+      "en": "Three hypothetical oxygen demands meet one supply ceiling"
+    },
+    "guide": {
+      "zh": "横轴按干重给出生物量，斜线斜率是比耗氧速率，水平虚线是每升每小时能供给的氧。在同一横坐标处比较斜线与虚线的高度，再沿左右方向找出每种工况能够支持的最大生物量。",
+      "en": "Biomass dry weight per litre runs along the horizontal axis. Each slope is a specific uptake rate and the dashed horizontal line is volumetric supply. At one biomass value, compare demand with the line, then locate the intersections."
+    }
+  },
+  "example": {
+    "title": {
+      "zh": "30 g 干细胞/L 时哪一项需求超限？",
+      "en": "Which demand exceeds supply at 30 g dry cells/L?"
+    },
+    "inputs": {
+      "zh": "从教学图取 X = 30 g 干细胞/L。两种假设比耗氧速率分别为 1.5 和 2.0 mmol O₂/(g 干细胞·h)，设备上限是 50 mmol O₂/(L·h)。",
+      "en": "Read X = 30 g dry cells/L on the teaching plot. Take specific demands of 1.5 and 2.0 mmol O₂/(g dry cells·h). The assumed supply ceiling is 50 mmol O₂/(L·h)."
+    },
+    "reasoning": {
+      "zh": "体积需求分别为 30 × 1.5 = 45 和 30 × 2.0 = 60 mmol O₂/(L·h)。前者余量为 5，后者超出 10。同样的供氧若要满足后一种比耗氧速率，最多可支持 50/2.0 = 25 g 干细胞/L。",
+      "en": "Volumetric demands are 30 × 1.5 = 45 and 30 × 2.0 = 60 mmol O₂/(L·h). The first leaves 5 units of supply and the second exceeds it by 10. At the higher specific demand, this ceiling supports at most 50/2.0 = 25 g dry cells/L."
+    },
+    "interpretation": {
+      "zh": "这是对指定生物量和需求能否同时维持的筛选。图中的斜率没有指代真实物种。低耗氧方案通过这一关后，还要用产品读数判断它是否达到生产目标。",
+      "en": "This checks whether the specified biomass and demand can be sustained together. The slopes represent hypothetical cases. A low-demand candidate still needs a product measurement to qualify for the process."
+    },
+    "source": {
+      "zh": "英文第 9 章 §3，图 9.5 的假设供氧线和比耗氧速率。",
+      "en": "English Ch 9, §3, assumed supply and specific uptake rates in Fig. 9.5."
+    }
+  },
+  "pause": {
+    "prompt": {
+      "zh": "两个底盘在不同摇瓶中终点滴度相差一倍。若打算用供氧解释差异，哪一组读数可能推翻这个解释？",
+      "en": "Two hosts finish with different titers in different flasks. Which observations could overturn the proposed oxygen explanation?"
+    },
+    "feedback": {
+      "zh": "在可比的供氧能力和培养阶段内，同时记录活性生物量、耗氧、底物消耗与产品生成。若两组均留有明确供氧余量，按活性生物量折算的生产差异仍存在，就应优先检查催化能力或回收差异。",
+      "en": "Under comparable oxygen supply and at the same culture stage, track active biomass, oxygen uptake, feed consumption and product formation. If both have clear oxygen headroom yet the biomass-specific production difference persists, examine catalysis or recovery as alternatives."
+    }
+  },
+  "chinese": {
+    "chapter": 12,
+    "section": "§12.3.3",
+    "note": {
+      "zh": "在“混菌体系中运用的主要检测技术”找一种能够区分两个成员的观测。若把两个底盘放入同一罐，这项观测能帮助判断总菌量相近时各自占比是否改变。",
+      "en": "Find a measurement that distinguishes the partners in the section on consortium monitoring. In a shared reactor it could reveal a shift in composition even when total biomass is similar."
+    }
+  },
+  "connection": {
+    "zh": "把一项设备硬约束、它的单位及能推翻首选底盘的读数写进 W5 的 A3 选择矩阵。第 10 章把比较扩展到无细胞体系，需要重新界定能量和回收边界。",
+    "en": "Enter one hard equipment constraint, its units and a result that would reverse your preferred chassis in the W5 A3 matrix. Chapter 10 extends the comparison to cell-free systems with different energy and recovery boundaries."
+  },
+  "foundations": {
+    "overview": {
+      "zh": "底盘选择取决于订单的原料、供氧和回收条件。混菌可以分工，也引入物料交接和组成变化；要把两类方案放在相同尺度上比较可交付产量。",
+      "en": "Chassis selection depends on feed, oxygen supply and recovery requirements. A consortium can divide the work but adds intermediate exchange and changing member abundances. Compare delivered product at the same scale."
+    },
+    "topics": [
+      {
+        "term": {
+          "zh": "耐受原料与利用原料",
+          "en": "Feed tolerance and feed use"
+        },
+        "body": {
+          "zh": "细胞能在某原料存在时存活，只说明耐受。要证明它供碳，还要追踪碳进入生物量或产品，并说明培养中还有哪些碳源。",
+          "en": "Survival in the presence of a feed establishes tolerance. To test carbon assimilation, track feed carbon into biomass or product and account for other carbon sources in the medium."
+        },
+        "book": "en",
+        "chapter": 9,
+        "section": "Case 2 Synthetic C1 assimilation"
+      },
+      {
+        "term": {
+          "zh": "酸性产物与回收",
+          "en": "Acid products and recovery"
+        },
+        "body": {
+          "zh": "培养 pH 影响弱酸的解离状态，进而影响跨膜分布。选耐酸宿主时，需同时比较细胞表现、调节 pH 的用料和下游回收。",
+          "en": "Culture pH changes weak-acid speciation and therefore its distribution across membranes. Compare cell performance, pH-control inputs and downstream recovery when selecting an acid-tolerant host."
+        },
+        "book": "en",
+        "chapter": 9,
+        "section": "Acid tolerance changes a coupled transport and recovery problem"
+      },
+      {
+        "term": {
+          "zh": "含量与聚合物滴度",
+          "en": "Polymer fraction and titer"
+        },
+        "body": {
+          "zh": "胞内聚合物占干重的比例还要与每升干细胞量合读。按干重计占比高的底盘，若每升细胞少，收获的聚合物仍可能较少。",
+          "en": "Read intracellular polymer fraction together with dry cell mass per litre. A host with a higher polymer fraction can still deliver less polymer if it produces less biomass per litre."
+        },
+        "book": "en",
+        "chapter": 9,
+        "section": "Clinic 1 Recovering the amount behind a polymer fraction"
+      },
+      {
+        "term": {
+          "zh": "共培养中的资源竞争",
+          "en": "Resource competition in co-culture"
+        },
+        "body": {
+          "zh": "两种成员可能互供代谢物，也可能争用同一种碳源。解释共培养的收益，需分清哪种交换有利以及哪种资源被共同消耗。",
+          "en": "Two partners can exchange useful metabolites while competing for the same carbon source. Identify the beneficial exchange and the shared resource when interpreting a co-culture result."
+        },
+        "book": "zh",
+        "chapter": 12,
+        "section": "12.2.1"
+      },
+      {
+        "term": {
+          "zh": "追踪各成员的数量",
+          "en": "Tracking community composition"
+        },
+        "body": {
+          "zh": "总浊度上升时，其中一个成员仍可能被另一个取代。区分成员的计数或标记读数能帮助解释分工为何在不同批次发生变化。",
+          "en": "Total turbidity may rise while one partner displaces another. Member-specific counts or marker readings help explain why a division of labour changes between batches."
+        },
+        "book": "zh",
+        "chapter": 12,
+        "section": "12.3.3"
+      }
+    ],
+    "numeracy": {
+      "zh": "在 30 g 干细胞/L 时，候选的需氧为 60 mmol O₂/(L·h)，设备最多提供 50。缺口为 10 mmol O₂/(L·h)。",
+      "en": "At 30 g dry cells/L, the candidate needs 60 mmol O₂/(L·h) and the vessel can supply 50. The shortfall is 10 mmol O₂/(L·h)."
+    },
+    "takeaway": {
+      "zh": "同一装置能覆盖低需氧候选的 45，却覆盖不了另一候选的 60，两者单位均为 mmol O₂/(L·h)。当前供氧边界会改变底盘的可选范围。",
+      "en": "At the same cell density, the vessel covers the lower demand of 45 but falls short of 60 mmol O₂/(L·h). Host suitability depends on the vessel’s oxygen-transfer limit."
+    },
+    "support": [
+      {
+        "term": {
+          "zh": "让两个宿主使用同一个分母",
+          "en": "Matched denominators across hosts"
+        },
+        "body": {
+          "zh": "在比较表上并列产品定义、工作体积、用时和耗料。按体积、时间或底物归一化回答的是不同的生产问题。",
+          "en": "Record product definition, working volume, duration and feed consumed side by side. Normalization by volume, time or substrate addresses different production questions."
+        },
+        "book": "en",
+        "chapter": 9,
+        "section": "Compare conversion boundaries before comparing species"
+      },
+      {
+        "term": {
+          "zh": "有条件的底盘选择",
+          "en": "Conditional chassis selection"
+        },
+        "body": {
+          "zh": "标出设备或回收流程必须满足的条件，再列出仍待核实的一项性能。设定能让备选取代主选的观测结果。",
+          "en": "State the vessel or recovery requirements and identify a performance claim still to verify. Specify the observation that would move a backup ahead of the first choice."
+        },
+        "book": "en",
+        "chapter": 9,
+        "section": "Clinic 3 Designing a host comparison"
+      },
+      {
+        "term": {
+          "zh": "活性连续变化与完全缺失",
+          "en": "Graded activity and complete loss"
+        },
+        "body": {
+          "zh": "相邻的表达水平可能同时改变生长、底物摄取和产物分配。用同一时间窗比较这些量，判断性能随调节程度怎样改变。",
+          "en": "Adjacent expression levels can shift growth, uptake and product allocation together. Compare all three in matched windows to judge how performance varies with activity."
+        },
+        "book": "en",
+        "chapter": 9,
+        "section": "Case 3 Automated isoprenol"
+      },
+      {
+        "term": {
+          "zh": "识别实验内的比较",
+          "en": "Identifying within-study comparisons"
+        },
+        "body": {
+          "zh": "为每个汇总值记录培养方式、菌株、营养条件和统计单位。改变尺度又改变其他条件时，需保留各自的比较组。",
+          "en": "Record cultivation format, strain, nutrients and statistical unit for each summary. If scale and other conditions both change, retain the original comparison groups."
+        },
+        "book": "en",
+        "chapter": 9,
+        "section": "Case 4 Nitrogen regulation"
+      },
+      {
+        "term": {
+          "zh": "生理阶段与证据类别",
+          "en": "Physiological stage and evidence type"
+        },
+        "body": {
+          "zh": "对齐生长阶段后，再区分实测蛋白量、统计汇总和模型预测。把尚未直接测得的调控效果留作待检验判断。",
+          "en": "Align growth phases, then label measured protein abundance, statistical summaries and model predictions separately. Treat an unmeasured regulatory effect as a hypothesis."
+        },
+        "book": "en",
+        "chapter": 9,
+        "section": "Case 6 Growth phase changes"
+      },
+      {
+        "term": {
+          "zh": "约束决定预测范围",
+          "en": "How constraints shape a predicted range"
+        },
+        "body": {
+          "zh": "记录底物、供氧、目标和边界条件。模型允许的通量区间反映这些假设，生物学变异还需要独立重复数据。",
+          "en": "Record substrate, oxygen, objective and bounds. An allowable flux interval reflects those assumptions. Biological variation requires replicate data."
+        },
+        "book": "en",
+        "chapter": 9,
+        "section": "Case 7 Model-predicted host capacity"
+      }
+    ]
+  },
+  "application": {
+    "site": {
+      "zh": "底盘评审的供氧检查 · 教材假设工况，30 g 干细胞/L",
+      "en": "Oxygen check at chassis review · textbook scenario at 30 g dry cells/L"
+    },
+    "readings": [
+      {
+        "station": {
+          "zh": "反应器供氧能力表",
+          "en": "Vessel transfer-capacity sheet"
+        },
+        "value": {
+          "zh": "供氧上限 50 mmol O₂/(L·h)",
+          "en": "Transfer ceiling 50 mmol O₂/(L·h)"
+        }
+      },
+      {
+        "station": {
+          "zh": "候选底盘耗氧记录",
+          "en": "Candidate oxygen-demand record"
+        },
+        "value": {
+          "zh": "需求 60 mmol O₂/(L·h)",
+          "en": "Demand 60 mmol O₂/(L·h)"
+        }
+      }
+    ],
+    "formula": {
+      "zh": "供氧余量 = 50 − 60 mmol O₂/(L·h)",
+      "en": "Oxygen margin = (50 − 60) mmol O₂/(L·h)"
+    },
+    "result": {
+      "zh": "−10 mmol O₂/(L·h)",
+      "en": "−10 mmol O₂/(L·h)"
+    },
+    "decision": {
+      "zh": "在这个细胞浓度下暂缓该候选，先核实实际耗氧量。若使用同一设备，可比较低需氧候选。",
+      "en": "Hold this candidate at the stated cell density pending a demand measurement. Compare the lower-demand candidate in the same vessel."
+    }
+  },
+  "questionCards": {
+    "EN09-Q01": 5,
+    "EN09-Q02": 1,
+    "EN09-Q03": 5,
+    "EN09-Q04": 0,
+    "EN09-Q05": 7,
+    "EN09-Q06": 8,
+    "EN09-Q07": 2,
+    "EN09-Q08": 9,
+    "EN09-Q09": 10,
+    "EN09-Q10": 6,
+    "w5q1": 5,
+    "w5q2": 0,
+    "w5core1": 6,
+    "w5core3": 6,
+    "w5core4": 2
+  }
+}

@@ -1,0 +1,477 @@
+{
+  "groups": [
+    {
+      "id": "delivery",
+      "level": "core",
+      "title": {
+        "zh": "从罐内库存到全年交付",
+        "en": "From reactor inventory to annual delivery"
+      },
+      "entries": [
+        {
+          "id": "amount",
+          "label": {
+            "zh": "变体积工艺的产品库存",
+            "en": "Product inventory at changing volume"
+          },
+          "refs": [],
+          "section": "Keep amount balances separate from concentration comparisons",
+          "use": {
+            "zh": "区分提高浓度与增加目标物总量。",
+            "en": "Distinguish a concentration increase from increased target mass."
+          },
+          "variables": {
+            "zh": "C 为样本代表的浓度，V 为该时点的实际体积，M 为同一物质的质量。",
+            "en": "C is representative concentration, V actual volume at that time and M mass of the same material."
+          },
+          "condition": {
+            "zh": "需要按库存和进出流校正采样及收获损失。",
+            "en": "Account for sampling and withdrawals through inventories and streams."
+          },
+          "industrial": {
+            "zh": "两条路线交接时滴度不同，真正可交给下游的目标物量还取决于工作体积。",
+            "en": "Routes with different transfer titers can deliver different target amounts depending on working volume."
+          },
+          "rules": {
+            "zh": [
+              "按同一批次、同一时点匹配浓度与体积。",
+              "换算目标物质量后再处理阶段间的取样、排放和结存。"
+            ],
+            "en": [
+              "Match concentration and volume at the same time in the same lot.",
+              "Convert to target mass before accounting for sampling, discharge and carryover."
+            ]
+          },
+          "latex": "M_P(t)=C_P(t)\\,V(t)"
+        },
+        {
+          "id": "recovery",
+          "label": {
+            "zh": "分步回收与目标物交付",
+            "en": "Stage recovery and target delivery"
+          },
+          "refs": [],
+          "section": "Recovery changes the amount that can be sold or used",
+          "use": {
+            "zh": "沿下游各步追踪同一目标物质量。",
+            "en": "Follow the mass of the same target through downstream operations."
+          },
+          "variables": {
+            "zh": "η 为目标物回收比例，Y 为每单位底物对应的产品量。",
+            "en": "η is target recovery fraction and Y product amount per unit substrate."
+          },
+          "condition": {
+            "zh": "各阶段目标物身份一致；转化成新的化学物种时需摩尔计量。",
+            "en": "Target identity is unchanged across steps. Chemical conversion needs a molar balance."
+          },
+          "industrial": {
+            "zh": "纯度上升可以伴随交付量下降，方案比较需要把纯度作为独立规格核对。",
+            "en": "Purity can rise while delivered mass falls. Check purity as a separate specification."
+          },
+          "rules": {
+            "zh": [
+              "逐步核对进入和离开的目标物折纯质量。",
+              "同一批次连乘回收率，报告合格产品量与废物流损失。"
+            ],
+            "en": [
+              "Check purity-corrected target mass entering and leaving each step.",
+              "Multiply recoveries along one lot and report in-spec material and losses to waste streams."
+            ]
+          },
+          "latex": "Y_{\\mathrm{rec}}=Y_{\\mathrm{ferm}}\\prod_j\\eta_j"
+        },
+        {
+          "id": "annual",
+          "label": {
+            "zh": "由单批数据估算年度交付",
+            "en": "Annual delivery from batch data"
+          },
+          "refs": [
+            1
+          ],
+          "section": "Mathematical Derivation 16.1 Conditional Annualized Cost and Capital Recovery",
+          "use": {
+            "zh": "估算日历时间和周转占用下可交付的产品量。",
+            "en": "Estimate deliverable product given available time and turnaround occupancy."
+          },
+          "variables": {
+            "zh": "工作体积、滴度、回收率、运行小时、发酵和周转时长共同决定年产量。",
+            "en": "Working volume, titer, recovery, operating hours, fermentation and turnaround determine annual output."
+          },
+          "condition": {
+            "zh": "采用相同批次及稳定的平均占用时间；共享设备可能额外限产。",
+            "en": "Use comparable batches and stable mean occupancy. Shared equipment may impose additional limits."
+          },
+          "industrial": {
+            "zh": "高滴度工艺可能因周转慢或下游回收低而减少全年合格产出。",
+            "en": "High titer can coexist with lower annual in-spec output when turnaround is slow or downstream recovery poor."
+          },
+          "rules": {
+            "zh": [
+              "核对清洗、切换和计划停机归属，避免重复扣减日历时间。",
+              "用实际批次通过率和下游可用时段复核年度交付预测。"
+            ],
+            "en": [
+              "Assign cleaning, changeover and scheduled downtime once in the calendar.",
+              "Cross-check the forecast against actual lot pass rates and downstream availability."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "economics",
+      "level": "extension",
+      "title": {
+        "zh": "成本、能耗与情景",
+        "en": "Cost, energy and scenarios"
+      },
+      "entries": [
+        {
+          "id": "capital",
+          "label": {
+            "zh": "资本年化与回收品单位成本",
+            "en": "Annualized capital and cost per recovered unit"
+          },
+          "refs": [
+            2,
+            3
+          ],
+          "section": "Mathematical Derivation 16.1 Conditional Annualized Cost and Capital Recovery",
+          "use": {
+            "zh": "把初始资本、固定费用和可变物耗转成同一交付基准。",
+            "en": "Put capital, fixed charges and variable usage on one delivery basis."
+          },
+          "variables": {
+            "zh": "i 为年度折现率，N 为年限，分母为年合格交付量。",
+            "en": "i is annual discount rate, N the financial term and the denominator yearly qualifying output."
+          },
+          "condition": {
+            "zh": "年金约定与利率一致，教材对零利率单独处理。",
+            "en": "Use a consistent annuity convention and treat zero interest separately as in the reading."
+          },
+          "industrial": {
+            "zh": "低开工率会使相同设备的资本摊销集中到更少产品上。",
+            "en": "Lower utilization spreads the same equipment charge over less product."
+          },
+          "rules": {
+            "zh": [
+              "列明货币基期、寿命和可用产能的依据。",
+              "逐项区分年费与每千克变动费，防止同项投资重复入账。"
+            ],
+            "en": [
+              "Document currency year, lifetime and the basis for available capacity.",
+              "Separate annual charges from per-kilogram variable costs and count each investment once."
+            ]
+          }
+        },
+        {
+          "id": "elasticity",
+          "label": {
+            "zh": "局部单位成本敏感性",
+            "en": "Local unit-cost sensitivity"
+          },
+          "refs": [
+            4
+          ],
+          "section": "Mathematical Derivation 16.1 Conditional Annualized Cost and Capital Recovery",
+          "use": {
+            "zh": "判断当前基准附近哪些输入的误差最影响成本。",
+            "en": "Identify inputs whose uncertainty most affects cost near the baseline."
+          },
+          "variables": {
+            "zh": "导数以成本变化/输入单位计；弹性按相对改变量计。",
+            "en": "Derivatives are cost change per input unit; elasticities use relative changes."
+          },
+          "condition": {
+            "zh": "局部导数固定其他项，只适用于基准附近。",
+            "en": "Local derivatives hold other inputs fixed and apply near the baseline."
+          },
+          "industrial": {
+            "zh": "价格或回收率变动时，局部敏感性帮助确定预算中优先复查的假设。",
+            "en": "When prices or recoveries shift, local sensitivity flags assumptions worth revisiting first."
+          },
+          "rules": {
+            "zh": [
+              "记录基准点、单位和保持不变的项目。",
+              "对大幅或相关变动重算整个情景，注明排序是否翻转。"
+            ],
+            "en": [
+              "Record baseline, units and quantities held fixed.",
+              "Recalculate whole scenarios for large or correlated changes and report rank reversals."
+            ]
+          }
+        },
+        {
+          "id": "vapor",
+          "label": {
+            "zh": "再压缩热量与功的比例",
+            "en": "Heat-to-work ratio in vapor recompression"
+          },
+          "refs": [
+            5
+          ],
+          "section": "Derivation 16.C Mechanical Vapor Recompression (MVR) Evaporation Thermodynamics, Liquid Liquid Extraction Cascades, and Plant NPV Sensitivity",
+          "use": {
+            "zh": "阅读特定热泵工况的能量杠杆。",
+            "en": "Interpret the energy leverage of a particular heat-pump duty."
+          },
+          "variables": {
+            "zh": "COP 是有用热量与输入功的同单位比值。",
+            "en": "COP is useful heat divided by work supplied in matching energy units."
+          },
+          "condition": {
+            "zh": "同一运行点和系统边界，数值是教材情景。",
+            "en": "Use the same duty and system boundary. The number belongs to the teaching scenario."
+          },
+          "industrial": {
+            "zh": "较高 COP 说明每单位功传递较多热量，实际费用仍与电价、负荷和辅助设备有关。",
+            "en": "Higher COP means more heat transferred per unit of work. Expense also depends on power price, load and auxiliaries."
+          },
+          "rules": {
+            "zh": [
+              "按同一时段核对热负荷与电表边界。",
+              "对照相同蒸发任务，单列外围耗电及停机影响。"
+            ],
+            "en": [
+              "Match heat duty and electricity metering boundary over one interval.",
+              "Compare the same evaporation duty and itemize auxiliary power and downtime."
+            ]
+          }
+        },
+        {
+          "id": "extraction",
+          "label": {
+            "zh": "多级萃取的目标物损失",
+            "en": "Target losses in a staged extraction"
+          },
+          "refs": [
+            6
+          ],
+          "section": "Derivation 16.C Mechanical Vapor Recompression (MVR) Evaporation Thermodynamics, Liquid Liquid Extraction Cascades, and Plant NPV Sensitivity",
+          "use": {
+            "zh": "估算在指定萃取因子下出口残留与理想级数的关系。",
+            "en": "Relate residual loss and ideal stage count at a given extraction factor."
+          },
+          "variables": {
+            "zh": "E 是无量纲萃取因子，N 是理论级数，loss 是进料目标物的残留分数。",
+            "en": "E is the dimensionless extraction factor, N the ideal stage count and loss the residual fraction of feed target."
+          },
+          "condition": {
+            "zh": "采用教材理想级近似；近于 E=1 时需用极限关系。",
+            "en": "Use the reading’s ideal-stage assumptions and the limiting expression near E=1."
+          },
+          "industrial": {
+            "zh": "理论级数能帮助审查一份回收损失预算，但设备级效率也影响可达到的回收量。",
+            "en": "Ideal stage counts help audit a recovery-loss budget. Stage efficiency affects attainable recovery."
+          },
+          "rules": {
+            "zh": [
+              "统一分配系数、相流量和残留分数的定义。",
+              "用同一产品的实测分配或分级出口记录复核理论损失。"
+            ],
+            "en": [
+              "Align definitions of distribution coefficient, phase flow and residual fraction.",
+              "Check theoretical loss against measured partitioning or stage outlet records for the same product."
+            ]
+          }
+        },
+        {
+          "id": "scale-cost",
+          "label": {
+            "zh": "设备规模与单位资本成本",
+            "en": "Scale and unit capital charge"
+          },
+          "refs": [
+            7
+          ],
+          "section": "Derivation 16.C Mechanical Vapor Recompression (MVR) Evaporation Thermodynamics, Liquid Liquid Extraction Cascades, and Plant NPV Sensitivity",
+          "use": {
+            "zh": "估算相似设备条件下的单位规模资本变化。",
+            "en": "Estimate how unit capital charge changes among comparable equipment scales."
+          },
+          "variables": {
+            "zh": "S 是规模，参照投资和资本回收因子决定年化基数。",
+            "en": "S denotes scale, with reference investment and recovery factor setting the annualized basis."
+          },
+          "condition": {
+            "zh": "指数来自教材情景，设备类型、负荷与价格基础要可比。",
+            "en": "The exponent belongs to the stated case. Equipment type, loading and price basis must be comparable."
+          },
+          "industrial": {
+            "zh": "扩容可能降低单位名义产能的资本额；实际交付基准还要乘以利用率。",
+            "en": "Expansion may reduce capital per unit of nominal capacity. A delivery-based comparison must also account for utilization."
+          },
+          "rules": {
+            "zh": [
+              "记录参照规模、设备范围和价格年份。",
+              "检查估计是否越出可比规模范围，分列新增配套投资。"
+            ],
+            "en": [
+              "Record reference capacity, equipment scope and price year.",
+              "Check extrapolation beyond comparable scales and itemize new supporting equipment."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "risk",
+      "level": "extension",
+      "title": {
+        "zh": "风险与放大证据",
+        "en": "Risk and scale evidence"
+      },
+      "entries": [
+        {
+          "id": "npv-risk",
+          "label": {
+            "zh": "相关不确定性与净现值",
+            "en": "Correlated uncertainty and NPV"
+          },
+          "refs": [
+            8
+          ],
+          "section": "Mathematical Derivation 16.D Monte Carlo Techno-Economic Risk Simulation, Price Volatility Sensitivity, and Industrial Scale-Down Design",
+          "use": {
+            "zh": "估算多个不确定输入共同作用时净现值的波动。",
+            "en": "Estimate NPV variation when several uncertain inputs change together."
+          },
+          "variables": {
+            "zh": "梯度衡量局部变化，协方差矩阵记录价格或工艺输入的共同波动。",
+            "en": "The gradient describes local changes, while covariance captures co-variation among prices or process inputs."
+          },
+          "condition": {
+            "zh": "一阶传播依赖局部线性近似，概率判读还依赖分布假设。",
+            "en": "First-order propagation is locally linear. Probability statements also depend on distributional assumptions."
+          },
+          "industrial": {
+            "zh": "单项风险都较小时，正相关的成本项仍可能共同压低项目收益。",
+            "en": "Even modest individual risk factors can depress returns together when costs are positively correlated."
+          },
+          "rules": {
+            "zh": [
+              "按相同时间尺度估计相关性并保存数据来源。",
+              "对不对称或远离基准的情景，检查分布尾部与线性近似的差别。"
+            ],
+            "en": [
+              "Estimate correlations on a common time scale and retain provenance.",
+              "For asymmetric or distant scenarios, check tail behavior against the linear approximation."
+            ]
+          }
+        },
+        {
+          "id": "residence",
+          "label": {
+            "zh": "缩比装置中的停留时间",
+            "en": "Residence time in a scale-down device"
+          },
+          "refs": [
+            9
+          ],
+          "section": "Mathematical Derivation 16.D Monte Carlo Techno-Economic Risk Simulation, Price Volatility Sensitivity, and Industrial Scale-Down Design",
+          "use": {
+            "zh": "检查目标暴露时长与设备体积流量是否相容。",
+            "en": "Check whether the target exposure time is consistent with volume and flow."
+          },
+          "variables": {
+            "zh": "Q 是体积流量，V 是有效体积，τ 是平均停留时间。",
+            "en": "Q is volumetric flow, V effective volume and τ mean residence time."
+          },
+          "condition": {
+            "zh": "按教材理想推流段计算，实际装置可能存在停留时间分布。",
+            "en": "The example assumes ideal plug flow. A real device has a residence-time distribution."
+          },
+          "industrial": {
+            "zh": "即使平均时长相同，装置内的短路或拖尾也会改变物料实际经历的暴露。",
+            "en": "Short circuits or long tails can alter exposure even at the same average residence time."
+          },
+          "rules": {
+            "zh": [
+              "先将秒、分钟和流量单位统一，再核对有效容积。",
+              "以示踪停留时间记录核对均值和分布幅度。"
+            ],
+            "en": [
+              "Align seconds, minutes and flow units before checking effective volume.",
+              "Check both mean and spread against residence-time tracer records."
+            ]
+          }
+        },
+        {
+          "id": "crystal",
+          "label": {
+            "zh": "结晶回收的质量边界",
+            "en": "Mass boundary for crystallization recovery"
+          },
+          "refs": [
+            10
+          ],
+          "section": "Mathematical Derivation 16.E Crystallization Recovery and a Carbon-Price-Adjusted Unit-Cost Scenario",
+          "use": {
+            "zh": "用进料与母液中可溶产品估算可结晶份额。",
+            "en": "Estimate the crystallizable fraction from feed and dissolved material remaining in the mother liquor."
+          },
+          "variables": {
+            "zh": "进料浓度、蒸发比例和冷端饱和浓度决定理想回收。",
+            "en": "Feed concentration, evaporation fraction and cold-end saturation concentration determine ideal recovery."
+          },
+          "condition": {
+            "zh": "达到给定相平衡，按教材体积近似，其他产品损失另记。",
+            "en": "Assume the stated phase equilibrium and volume approximation. Account for other losses separately."
+          },
+          "industrial": {
+            "zh": "实际收率低于平衡估计时，需区分母液溶解损失与固体收集损失。",
+            "en": "If actual yield falls below its equilibrium estimate, distinguish dissolved mother-liquor losses from solids-handling losses."
+          },
+          "rules": {
+            "zh": [
+              "把浓度折到相同化学形态和溶剂基准。",
+              "以母液产品量和干燥后折纯固体量共同核对收支。"
+            ],
+            "en": [
+              "Put concentrations on the same chemical-species and solvent basis.",
+              "Reconcile target in the mother liquor with purity-corrected dry solids."
+            ]
+          }
+        },
+        {
+          "id": "carbon-price",
+          "label": {
+            "zh": "碳价情景下的单位成本差",
+            "en": "Unit cost difference under a carbon price"
+          },
+          "refs": [
+            11
+          ],
+          "section": "Mathematical Derivation 16.E Crystallization Recovery and a Carbon-Price-Adjusted Unit-Cost Scenario",
+          "use": {
+            "zh": "在共同功能单位上比较产品成本与排放费用。",
+            "en": "Compare product costs and emissions charges on one functional unit."
+          },
+          "variables": {
+            "zh": "P 为每吨 CO₂ 当量价格，生命周期指标以每单位产品排放量表示。",
+            "en": "P is price per tonne of CO₂ equivalent and life-cycle intensities are emissions per unit product."
+          },
+          "condition": {
+            "zh": "生命周期系统边界、功能单位和币种基期一致。",
+            "en": "Use consistent life-cycle boundaries, functional units and currency year."
+          },
+          "industrial": {
+            "zh": "碳价情景可能改变两条路线的经济排序，结论取决于使用的排放因子。",
+            "en": "A carbon price can change route ranking, depending on the emissions factors used."
+          },
+          "rules": {
+            "zh": [
+              "核对吨与千克换算，并列出两条路线纳入的上游环节。",
+              "分开呈现未计碳价的成本差与新增碳成本，标记可能的重复计费。"
+            ],
+            "en": [
+              "Check tonne-to-kilogram conversion and identify upstream stages included on each route.",
+              "Show the base cost difference and added carbon charges separately and flag possible double charging."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

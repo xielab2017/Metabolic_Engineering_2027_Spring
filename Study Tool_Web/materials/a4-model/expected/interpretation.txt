@@ -1,0 +1,5 @@
+A4 checks passed.
+Baseline product maximum: b=0, p=9.
+Restricted substrate cap=8: b=0, p=8.
+Product-only optimum allows zero biomass; it is not evidence of a viable production process.
+For the combined objective, report the optimal face, not a unique biological prediction.

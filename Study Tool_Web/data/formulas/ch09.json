@@ -1,0 +1,287 @@
+{
+  "groups": [
+    {
+      "id": "selection",
+      "level": "core",
+      "title": {
+        "zh": "底盘比较与回收边界",
+        "en": "Chassis comparison at the recovery boundary"
+      },
+      "entries": [
+        {
+          "id": "headroom",
+          "label": {
+            "zh": "供氧余量",
+            "en": "Oxygen-transfer headroom"
+          },
+          "refs": [],
+          "section": "Clinic 4 A matched chassis test separates oxygen demand from precursor supply",
+          "use": {
+            "zh": "用同一尺度筛查需氧是否超过设备能力。",
+            "en": "Screen oxygen demand against equipment capacity on a common scale."
+          },
+          "variables": {
+            "zh": "传氧与耗氧以 mmol O₂/(L·h) 计，X 为 g 干重/L。",
+            "en": "Transfer and uptake in mmol O₂/(L·h), X in g dry biomass/L."
+          },
+          "condition": {
+            "zh": "按同一工作体积和溶氧边界比较。",
+            "en": "Compare at the same working-volume and dissolved-oxygen boundary."
+          },
+          "industrial": {
+            "zh": "余量为负提示原假设下供需不匹配，实际批次反应仍需测量。",
+            "en": "Negative headroom flags a mismatch under the assumed conditions. Actual batch response still needs measurement."
+          },
+          "rules": {
+            "zh": [
+              "将比耗氧换算到当时的菌体浓度。",
+              "记录该时段实测传氧能力及其适用条件。"
+            ],
+            "en": [
+              "Scale specific uptake by the biomass concentration at the time.",
+              "Record transfer capacity for that interval and its measurement conditions."
+            ]
+          },
+          "latex": "H=\\mathrm{OTR}_{\\mathrm{available}}-q_{O_2}X"
+        },
+        {
+          "id": "recovered",
+          "label": {
+            "zh": "按已耗原料比较回收得率",
+            "en": "Recovered yield on consumed feed"
+          },
+          "refs": [],
+          "section": "Clinic 4 A matched chassis test separates oxygen demand from precursor supply",
+          "use": {
+            "zh": "把不同底盘放到同一最终产品边界。",
+            "en": "Compare candidate hosts at one final-product boundary."
+          },
+          "variables": {
+            "zh": "r 为目标物质量回收率，产品和底物质量用相容单位。",
+            "en": "r is target mass recovery. Use compatible mass units for product and substrate."
+          },
+          "condition": {
+            "zh": "回收步骤中目标物身份不变，记录实际耗料。",
+            "en": "Target identity is unchanged during recovery. Use actual feed consumed."
+          },
+          "industrial": {
+            "zh": "收罐时领先的路线可能因回收损失在交付时落后。",
+            "en": "A route leading at harvest can lose its lead after recovery."
+          },
+          "rules": {
+            "zh": [
+              "取每条路线自己的目标物回收率，并核对产品规格。",
+              "同时记录发酵得率与回收得率，定位排序改变的环节。"
+            ],
+            "en": [
+              "Use the measured recovery for each route and check product specification.",
+              "Record fermentation and recovered yields to identify where the ranking changes."
+            ]
+          },
+          "latex": "Y_{\\mathrm{rec}/S}=\\frac{r\\,m_P}{m_{S,\\mathrm{cons}}}"
+        },
+        {
+          "id": "exchange",
+          "label": {
+            "zh": "成员比例与中间体交接",
+            "en": "Population ratio and intermediate exchange"
+          },
+          "refs": [
+            1,
+            2,
+            3
+          ],
+          "section": "Mathematical Derivation 9.2 Coupled Differential Equations of Division-of-Labor Synthetic Microbial Consortia",
+          "use": {
+            "zh": "区分中间体收支平衡与成员比例稳定。",
+            "en": "Distinguish balanced intermediate exchange from a stable population ratio."
+          },
+          "variables": {
+            "zh": "成员浓度以菌体质量/体积计，比速率以对应成员菌量折算。",
+            "en": "Member concentrations use biomass per volume. Specific rates use the biomass of the corresponding member."
+          },
+          "condition": {
+            "zh": "按给定模型忽略其他中间体来源与损失，两个成员同时存在。",
+            "en": "Both members are present and other intermediate sources and losses are negligible in the model."
+          },
+          "industrial": {
+            "zh": "总菌量稳定时，成员比例仍可能变化并影响下游交接。",
+            "en": "Total biomass can stay stable while member proportions shift and alter intermediate delivery."
+          },
+          "rules": {
+            "zh": [
+              "并列读取成员丰度时间序列与中间体库存。",
+              "分别核查交接速率是否匹配，以及成员净生长率是否相近。"
+            ],
+            "en": [
+              "Read member abundance time series alongside intermediate inventory.",
+              "Check transfer-rate matching and similarity of member net growth rates separately."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "constraints",
+      "level": "extension",
+      "title": {
+        "zh": "内部速率与环境约束",
+        "en": "Internal rates and environmental constraints"
+      },
+      "entries": [
+        {
+          "id": "inhibition",
+          "label": {
+            "zh": "底物抑制曲线与峰值",
+            "en": "Substrate inhibition and its peak"
+          },
+          "refs": [
+            4,
+            5
+          ],
+          "section": "Mathematical Derivation 9.A Coupled Transmembrane Transport, Haldane Substrate Inhibition, and Product Toxicity Kinetics",
+          "use": {
+            "zh": "标出该模型的胞内浓度峰位与实际速率峰高。",
+            "en": "Locate the model peak on the internal-concentration axis and read its rate."
+          },
+          "variables": {
+            "zh": "底物与两个浓度常数统一为浓度单位，速率归一到相同酶量或菌量。",
+            "en": "Use common concentration units and normalize rates to the same enzyme or biomass basis."
+          },
+          "condition": {
+            "zh": "按教材抑制机制；比较需要相同测定条件。",
+            "en": "Applies to the specified inhibition mechanism under matched assay conditions."
+          },
+          "industrial": {
+            "zh": "培养液浓度与酶实际经历的浓度可不同，活性测定峰位只提供条件性参照。",
+            "en": "Broth and enzyme-site concentrations can differ. The assay peak is a conditional benchmark."
+          },
+          "rules": {
+            "zh": [
+              "核对横轴取自哪一位置。",
+              "注明测量是否覆盖峰的两侧。"
+            ],
+            "en": [
+              "Check where the horizontal-axis concentration was measured.",
+              "State whether observations cover both sides of the peak."
+            ]
+          }
+        },
+        {
+          "id": "transport",
+          "label": {
+            "zh": "跨边界供需与局部恢复",
+            "en": "Transport balance and local recovery"
+          },
+          "refs": [
+            6,
+            7,
+            8
+          ],
+          "section": "Mathematical Derivation 9.A Coupled Transmembrane Transport, Haldane Substrate Inhibition, and Product Toxicity Kinetics",
+          "use": {
+            "zh": "由供给与消耗的交点检查稳态，又由斜率判断小扰动行为。",
+            "en": "Use the supply–demand intersection for steady state and slopes for small deviations."
+          },
+          "variables": {
+            "zh": "运输常数为时间倒数，内部与外部浓度同单位。",
+            "en": "Transport constant in inverse time, internal and external concentrations in common units."
+          },
+          "condition": {
+            "zh": "无抑制时可用显示的正根；稳定性需用所选实际消耗曲线。",
+            "en": "The displayed positive root assumes no inhibition. Assess stability using the actual consumption curve selected."
+          },
+          "industrial": {
+            "zh": "相同胞外读数下，胞内状态和扰动后的恢复可能各异。",
+            "en": "At the same extracellular reading, internal states and recovery from disturbances may differ."
+          },
+          "rules": {
+            "zh": [
+              "将反应速率换算为内部浓度每单位时间的变化。",
+              "检验根的物理范围，并记录交点附近的恢复证据。"
+            ],
+            "en": [
+              "Convert reaction rates to internal concentration per time.",
+              "Check the physical range of the root and record evidence of recovery near that intersection."
+            ]
+          }
+        },
+        {
+          "id": "osmotic",
+          "label": {
+            "zh": "渗透压与保护性溶质的碳代价",
+            "en": "Osmotic pressure and carbon demand of compatible solutes"
+          },
+          "refs": [
+            9,
+            10
+          ],
+          "section": "Derivation 9.C Osmotic Turgor Pressure, Halophilic Compatible-Solute Bioenergetics, and Gas-Fermentation Mass Transfer",
+          "use": {
+            "zh": "把盐环境造成的渗透负荷与细胞内额外碳分配分开记账。",
+            "en": "Account separately for osmotic loading and additional internal carbon allocation."
+          },
+          "variables": {
+            "zh": "温度为 K，浓度与气体常数单位相配，碳份额无量纲。",
+            "en": "Temperature in K, concentrations consistent with the gas constant, carbon fraction dimensionless."
+          },
+          "condition": {
+            "zh": "采用教材近似的渗透系数与生长关联的溶质库存。",
+            "en": "Uses the stated approximate osmotic coefficient and growth-associated solute inventory."
+          },
+          "industrial": {
+            "zh": "能在高盐环境生长的底盘也可能承担额外原料成本。",
+            "en": "A chassis that tolerates saline media may still spend more feed on internal solutes."
+          },
+          "rules": {
+            "zh": [
+              "记录温度、盐浓度及模型近似。",
+              "计算碳份额时以同一时间窗的实际摄取碳为分母。"
+            ],
+            "en": [
+              "Record temperature, salt concentration and model approximation.",
+              "Use actual carbon uptake in the same interval as the denominator."
+            ]
+          }
+        },
+        {
+          "id": "gas-transfer",
+          "label": {
+            "zh": "气体底物的传质上限",
+            "en": "Transfer ceiling for a gaseous substrate"
+          },
+          "refs": [
+            11
+          ],
+          "section": "Derivation 9.C Osmotic Turgor Pressure, Halophilic Compatible-Solute Bioenergetics, and Gas-Fermentation Mass Transfer",
+          "use": {
+            "zh": "把气液传质上限按化学计量折算为理论产品形成上限。",
+            "en": "Translate a gas-transfer ceiling into a stoichiometric upper bound on product formation."
+          },
+          "variables": {
+            "zh": "传质系数用时间倒数，气体溶解浓度用 mol/体积，产品摩尔质量用质量/mol。",
+            "en": "Transfer coefficient in inverse time, dissolved gas in mol/volume, product molar mass in mass/mol."
+          },
+          "condition": {
+            "zh": "采用原式给定的反应计量；还存在生长、维持或副产物流时可达值会下降。",
+            "en": "Uses the stated reaction stoichiometry. Growth, maintenance and by-products reduce attainable output."
+          },
+          "industrial": {
+            "zh": "这个上限可以筛除超出设备传质能力的交付预测。",
+            "en": "The bound can flag delivery projections beyond the equipment's transfer capacity."
+          },
+          "rules": {
+            "zh": [
+              "在相同压力和温度口径下核对浓度推动力。",
+              "将实际产品速率与上限并列，注明额外消耗去向。"
+            ],
+            "en": [
+              "Check the concentration driving force on a common pressure and temperature basis.",
+              "List actual production alongside the upper bound and document other sinks."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

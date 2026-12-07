@@ -1,0 +1,334 @@
+{
+  "groups": [
+    {
+      "id": "phase",
+      "level": "core",
+      "title": {
+        "zh": "从批次曲线辨认阶段",
+        "en": "Read the two production phases"
+      },
+      "entries": [
+        {
+          "id": "amounts",
+          "label": {
+            "zh": "把补料批的浓度还原为库存",
+            "en": "Recover inventories from fed-batch concentrations"
+          },
+          "refs": [],
+          "section": "Amount balances for a changing-volume production phase",
+          "use": {
+            "zh": "判断滴度变化有多少来自工作体积变化。",
+            "en": "Determine how much of a titer change reflects changing volume."
+          },
+          "variables": {
+            "zh": "体积用 L，菌体、底物和产品库存用 g，时间用 h。",
+            "en": "Volume in L, biomass, substrate and product inventories in g, time in h."
+          },
+          "condition": {
+            "zh": "原收支以补料为液体输入；有出料或取样时另计。",
+            "en": "The stated balance assumes liquid feed as input. Account for withdrawals separately."
+          },
+          "industrial": {
+            "zh": "收获罐数相同，装液量不同也会改变可交接的产品质量。",
+            "en": "Equal numbers of harvest vessels can deliver different product masses when fill volumes differ."
+          },
+          "rules": {
+            "zh": [
+              "将样品滴度与同一时刻的实际体积配对。",
+              "对照期初、期末库存及进出料记录，再解释生产期贡献。"
+            ],
+            "en": [
+              "Pair sample titer with the working volume at the same time.",
+              "Compare opening and closing inventories with transfer records before attributing production to a phase."
+            ]
+          },
+          "inline": [
+            162,
+            163,
+            164,
+            165,
+            170
+          ]
+        },
+        {
+          "id": "switch",
+          "label": {
+            "zh": "切换时的菌量与剩余生产时间",
+            "en": "Biomass at switching and time left to produce"
+          },
+          "refs": [
+            1,
+            2
+          ],
+          "section": "Mathematical Derivation 7.1 A conditional finite-horizon switching model",
+          "use": {
+            "zh": "读出增加生长时间与缩短生产窗口之间的权衡。",
+            "en": "Read the trade-off between longer growth and a shorter production window."
+          },
+          "variables": {
+            "zh": "切换时间与终点用 h，衰减常数用 h⁻¹。",
+            "en": "Switch and finish times in h, decay constant in h⁻¹."
+          },
+          "condition": {
+            "zh": "固定总时长，按教材两段速率模型计算。",
+            "en": "Fixed total duration under the two-phase rate model in the reading."
+          },
+          "industrial": {
+            "zh": "同样的终点产量可以来自菌体较多或产物形成维持较久。",
+            "en": "The same harvest output can reflect more biomass or more sustained activity."
+          },
+          "rules": {
+            "zh": [
+              "在批次图上标实际切换时刻和有效生产起点。",
+              "分别核对切换时菌量和后段产物轨迹。"
+            ],
+            "en": [
+              "Mark the observed switch and onset of productive activity on the batch chart.",
+              "Check biomass at the switch and the later product trajectory separately."
+            ]
+          }
+        },
+        {
+          "id": "cycle",
+          "label": {
+            "zh": "整批产出与设备周转",
+            "en": "Full-cycle output and equipment turnaround"
+          },
+          "refs": [
+            8,
+            9,
+            10
+          ],
+          "section": "Derivation 7.C Fed-Batch Productivity and Yield Optimization Under Biphasic Specific Rate Decay",
+          "use": {
+            "zh": "比较额外一小时培养的边际产出与整周期平均产出。",
+            "en": "Compare the extra output of one more hour with cycle-average output."
+          },
+          "variables": {
+            "zh": "产品浓度用 g/L，生产及周转时间用 h。",
+            "en": "Product concentration in g/L, production and turnaround time in h."
+          },
+          "condition": {
+            "zh": "假定催化活性按一阶衰减，周转时间明确。",
+            "en": "Assumes first-order loss of activity and a defined turnaround duration."
+          },
+          "industrial": {
+            "zh": "单批终点表现优良，仍可能因占罐过久降低排产能力。",
+            "en": "A strong batch endpoint can still tie up a reactor and lower its scheduled output."
+          },
+          "rules": {
+            "zh": [
+              "从占罐记录中纳入清场等周转时间。",
+              "用同一日历时间边界比较批次，并注明模型对后段衰减的假定。"
+            ],
+            "en": [
+              "Include documented turnaround in reactor occupancy.",
+              "Compare batches on the same calendar-time boundary and state the assumed late-phase decay."
+            ]
+          }
+        },
+        {
+          "id": "phase-yield",
+          "label": {
+            "zh": "末段的瞬时得率",
+            "en": "Late-phase instantaneous yield"
+          },
+          "refs": [
+            11
+          ],
+          "section": "Derivation 7.C Fed-Batch Productivity and Yield Optimization Under Biphasic Specific Rate Decay",
+          "use": {
+            "zh": "判断活性下降时维持消耗对这段耗糖效率的影响。",
+            "en": "Assess how maintenance affects substrate efficiency as activity falls."
+          },
+          "variables": {
+            "zh": "比产物速率和维持耗糖以同一菌体干重为基准；得率用 g/g。",
+            "en": "Use one dry-biomass basis for specific production and maintenance. Yield in g/g."
+          },
+          "condition": {
+            "zh": "沿用教材维持项与一阶产物速率衰减。",
+            "en": "Uses the stated maintenance term and first-order production-rate decay."
+          },
+          "industrial": {
+            "zh": "高峰时段得率不能直接代表一整班的原料利用率。",
+            "en": "A peak-period yield need not describe feed use over an entire shift."
+          },
+          "rules": {
+            "zh": [
+              "按相同采样窗对齐产物形成与耗料。",
+              "整批得率用总净产物除以总耗料复核。"
+            ],
+            "en": [
+              "Align product formation and consumption over matching windows.",
+              "Check batch yield from total net product and total feed consumed."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "balances",
+      "level": "extension",
+      "title": {
+        "zh": "时间、能量与尾气模型",
+        "en": "Time, energy and off-gas models"
+      },
+      "entries": [
+        {
+          "id": "time-bound",
+          "label": {
+            "zh": "受批次边界限制的切换模型",
+            "en": "Switch-time model with a finite batch horizon"
+          },
+          "refs": [
+            3,
+            4
+          ],
+          "section": "Mathematical Derivation 7.1 A conditional finite-horizon switching model",
+          "use": {
+            "zh": "判断数学极值能否落在允许的生长窗口。",
+            "en": "Check whether a mathematical optimum lies inside the allowed growth window."
+          },
+          "variables": {
+            "zh": "生长与衰减常数用 h⁻¹，时间上限用 h。",
+            "en": "Growth and decay constants in h⁻¹, time limits in h."
+          },
+          "condition": {
+            "zh": "分别对应无衰减近似与有衰减、菌量有上限的模型。",
+            "en": "The expressions distinguish negligible decay from finite decay with a biomass cap."
+          },
+          "industrial": {
+            "zh": "模型最优时刻会随催化剂寿命和可用罐时改变。",
+            "en": "A modeled optimum depends on catalyst lifetime and available vessel time."
+          },
+          "rules": {
+            "zh": [
+              "先记录原案例的终点及菌量边界。",
+              "把预测时刻与该边界比较，另记真实批次的转换延迟。"
+            ],
+            "en": [
+              "Record the finish time and biomass boundary of the case.",
+              "Compare the predicted time with those bounds and record the observed transition lag separately."
+            ]
+          }
+        },
+        {
+          "id": "energy",
+          "label": {
+            "zh": "停长阶段的 ATP 收支",
+            "en": "ATP balance in a non-growing phase"
+          },
+          "refs": [
+            5,
+            6,
+            7
+          ],
+          "section": "Mathematical Derivation 7.2 A conditional ATP-demand ledger for a non-growing catalyst",
+          "use": {
+            "zh": "核对观察到的底物和氧消耗能否覆盖模型中的能量需求。",
+            "en": "Check whether observed substrate and oxygen use can cover modeled energy demand."
+          },
+          "variables": {
+            "zh": "ATP、耗氧与耗糖的比速率需用相同时间和菌体基准。",
+            "en": "Express specific ATP, oxygen and substrate rates on a common biomass and time basis."
+          },
+          "condition": {
+            "zh": "ATP 池近似稳态，采用声明的氧化磷酸化换算约定。",
+            "en": "Assumes a quasi-steady ATP pool and a stated oxidative phosphorylation convention."
+          },
+          "industrial": {
+            "zh": "停长后的耗糖可以由维持等多项支出解释，账本残差提供核查线索。",
+            "en": "Several demands including maintenance can explain sugar use after growth stops. A residual identifies where to investigate."
+          },
+          "rules": {
+            "zh": [
+              "注明耗氧以氧分子还是氧原子计，再换算 ATP。",
+              "把维持与额外 ATP 消耗分列，检查是否重复计入。"
+            ],
+            "en": [
+              "State whether oxygen is counted as molecules or atoms before converting to ATP.",
+              "Separate maintenance from additional ATP demand and check for double counting."
+            ]
+          }
+        },
+        {
+          "id": "off-gas",
+          "label": {
+            "zh": "由尾气比值检验产品得率假设",
+            "en": "Test yield assumptions with the respiratory quotient"
+          },
+          "refs": [
+            12,
+            13
+          ],
+          "section": "Mathematical Derivation 7.D Two-Stage Fed-Batch Substrate-Feeding Trajectory and Respiratory Quotient (RQ) Soft-Sensor Equations",
+          "use": {
+            "zh": "用二氧化碳释放和耗氧比值检验碳、电子收支是否自洽。",
+            "en": "Use the ratio of carbon dioxide evolution to oxygen uptake to check carbon and electron accounting."
+          },
+          "variables": {
+            "zh": "气体速率用相同摩尔单位，呼吸商无量纲。",
+            "en": "Use matched molar gas rates. The respiratory quotient is dimensionless."
+          },
+          "condition": {
+            "zh": "产率反推针对教材产物构成和近似无生长的阶段。",
+            "en": "Yield inversion assumes the stated products and a phase with negligible growth."
+          },
+          "industrial": {
+            "zh": "相近的尾气比值可能对应不同的副产物分配。",
+            "en": "Similar off-gas quotients can coexist with different by-product distributions."
+          },
+          "rules": {
+            "zh": [
+              "对齐进出气测量时间、流量基准和仪器延迟。",
+              "反推值与独立产物测量对照，分母接近零时标记推断不稳定。"
+            ],
+            "en": [
+              "Match gas timing, flow basis and instrument delay.",
+              "Compare the inferred yield with independent product measurements and flag a near-zero inversion denominator."
+            ]
+          }
+        },
+        {
+          "id": "feed-check",
+          "label": {
+            "zh": "后段供料与活性菌体账",
+            "en": "Late-phase feed and viable-biomass ledger"
+          },
+          "refs": [
+            14,
+            15,
+            16
+          ],
+          "section": "Mathematical Derivation 7.E Fed-Batch Feeding Profiles for Two-Stage Processes and Maintenance-Driven Viability Decay",
+          "use": {
+            "zh": "区分模型推算的底物需求与批记录中的实际供料。",
+            "en": "Distinguish modeled substrate demand from delivery in the batch record."
+          },
+          "variables": {
+            "zh": "比耗糖率用 g/(g·h)，进料流量用 L/h，活性菌体为质量。",
+            "en": "Specific uptake in g/(g·h), feed flow in L/h and viable biomass as mass."
+          },
+          "condition": {
+            "zh": "使用教材的维持、活性衰减和经验性失活假设。",
+            "en": "Uses the stated maintenance, activity-decay and empirical viability assumptions."
+          },
+          "industrial": {
+            "zh": "即使总菌量稳定，能维持产物形成的菌体份额也可能变化。",
+            "en": "The fraction that remains productively active can change even with steady total biomass."
+          },
+          "rules": {
+            "zh": [
+              "同一时间窗比对供料称重、残糖与产品库存。",
+              "将活性读数与总干重分列，再评估模型的失活解释。"
+            ],
+            "en": [
+              "Compare feed weights, residual sugar and product inventory over one window.",
+              "List activity measurements separately from total dry weight before evaluating the loss model."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

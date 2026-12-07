@@ -1,0 +1,303 @@
+{
+  "chapter": 12,
+  "week": 6,
+  "title": {
+    "zh": "在可行域中选择目标",
+    "en": "Choosing an objective within a feasible region"
+  },
+  "sourceTitle": "Flux Balance Analysis and Genome Scale Models",
+  "question": {
+    "zh": "一套约束可以容纳多少生产方案？模型给出最高产物通量时，哪部分结论来自你选择的目标？",
+    "en": "How many production states can the same constraints support, and which part of a maximum-product prediction comes from the objective you chose?"
+  },
+  "concepts": [
+    {
+      "term": {
+        "zh": "可行域由约束定义",
+        "en": "Constraints define feasibility"
+      },
+      "body": {
+        "zh": "把每组生物量相关通量 b 与产品通量 p 画成一个点。只有同时满足非负性和每一项资源预算的点可以保留。收紧底物预算会排除一部分原来可行的点，模型的评分规则可以保持原样。",
+        "en": "Plot each pair of biomass-associated flux b and product flux p as a point. Keep only points satisfying nonnegativity and every resource budget. Tightening the substrate budget can remove previously feasible states even if the scoring rule stays the same."
+      }
+    },
+    {
+      "term": {
+        "zh": "目标函数选择状态",
+        "en": "An objective selects a state"
+      },
+      "body": {
+        "zh": "在同一可行域上，最大化 b 与最大化 p 回答的是两个不同的问题。有时整条边上的点得分相同。解释一个求解器结果前，应说明它按什么评分、是否允许零生物量通量，以及是否检查过其他同分解。",
+        "en": "Maximizing b and maximizing p pose different questions within the same feasible region. Sometimes a whole edge ties for the best score. Before interpreting one solver output, state the objective, whether zero biomass drain is allowed and whether other points could tie."
+      }
+    },
+    {
+      "term": {
+        "zh": "给定生长要求的产品范围",
+        "en": "Product range at a specified growth requirement"
+      },
+      "body": {
+        "zh": "可以只要求生物量通量至少达到其最大值的一定比例，再问 p 最低和最高各是多少。两个端点对应可实现的不同方案。这一范围描述约束允许的变化，不能当作重复测量的不确定度。",
+        "en": "Require biomass flux to reach at least a stated fraction of its maximum, then ask for the smallest and largest possible p. The endpoints describe different feasible states. This range comes from constraints and cannot be interpreted as uncertainty across replicate measurements."
+      }
+    }
+  ],
+  "figure": {
+    "number": "12.3",
+    "caption": {
+      "zh": "放宽生物量门槛，产品的可行上限随之上升",
+      "en": "Relaxing the biomass requirement raises the feasible product ceiling"
+    },
+    "guide": {
+      "zh": "在横轴找到 0.95 和 0.80，分别沿竖线读上下端点。两个下端都为零。向左移动放宽的是对生物量通量的要求，图中没有改变培养物的测量误差。",
+      "en": "Locate 0.95 and 0.80 on the horizontal axis and read both endpoints at each position. Both lower ends are zero. Moving left relaxes a biomass-flux requirement while the measurement procedure stays outside this model."
+    }
+  },
+  "example": {
+    "title": {
+      "zh": "保留 95% 的最大生物量通量，产品最多多少？",
+      "en": "How much product is possible at 95% of maximum biomass flux?"
+    },
+    "inputs": {
+      "zh": "教学模型中 b、p 均非负，单位为缩放通量单位。三个预算为 b+p ≤ 10、2b+p ≤ 14、b+2p ≤ 18。最大 b 为 7；现在要求 b ≥ 0.95 × 7 = 6.65。",
+      "en": "The nonnegative b and p are in scaled flux units. Their budgets are b+p ≤ 10, 2b+p ≤ 14 and b+2p ≤ 18. The largest b is 7. Require b ≥ 0.95 × 7 = 6.65."
+    },
+    "reasoning": {
+      "zh": "在允许的最低 b = 6.65 处，三个预算给 p 的上限分别为 3.35、0.70、5.675。最紧的是 0.70；提高 b 只会使这三个上限更低。取 p = 0 也满足预算，因此整个区间为 [0,0.70]。",
+      "en": "At the smallest allowed b = 6.65, the three product ceilings are 3.35, 0.70 and 5.675. The tightest is 0.70. Raising b only reduces these ceilings. Since p = 0 also satisfies the budgets, the interval is [0,0.70]."
+    },
+    "interpretation": {
+      "zh": "模型允许少量产品，却未保证任何正的最低生产量。“95%”修饰生物量门槛。两条通量均为教学变量，将 p 换算为实际 g/L 还需要菌株、时间和体积等数据。",
+      "en": "Some product is possible, but the model guarantees no positive minimum. The 95% refers to the biomass threshold. Converting these teaching fluxes to a real titer in g/L would require additional strain, time and volume information."
+    },
+    "source": {
+      "zh": "英文第 12 章 §5 算例 2 与图 12.3；手算限于教材二维模型。",
+      "en": "English Ch 12, §5 clinic 2 and Fig. 12.3. The arithmetic applies to this two-variable model."
+    }
+  },
+  "pause": {
+    "prompt": {
+      "zh": "把生物量门槛放宽到 80% 后，图中产品上限由 0.70 升至 2.8。能据此承诺实际产品提高四倍吗？",
+      "en": "At the 80% biomass threshold the product ceiling rises from 0.70 to 2.8. Does this support a promise of fourfold higher actual production?"
+    },
+    "feedback": {
+      "zh": "两个数字都是各自可行域的上限。放宽门槛后，p = 0 的方案仍可行，也未指定能让细胞到达上限的实际干预。应先写明目标和边界，再用独立产物读数检验预测。",
+      "en": "Both numbers are ceilings within their respective feasible sets. Zero product is still feasible after relaxation, and no intervention has been specified that would move cells to the ceiling. State the objective and bounds, then test the prediction against an independent product readout."
+    }
+  },
+  "chinese": {
+    "chapter": 3,
+    "section": "§3.2.2",
+    "note": {
+      "zh": "在“基于线性规划的代谢通量分析”中逐一圈出决策变量、约束和目标。把图 12.3 的生物量门槛对应到约束，把求 p 两个端点对应到两次不同方向的优化。",
+      "en": "Identify the variables, constraints and objective in the section on linear-programming flux analysis. Map the biomass floor in Fig. 12.3 to a constraint and the two endpoints to two different optimization directions."
+    }
+  },
+  "connection": {
+    "zh": "回到 A4 的浏览器与 R 基线，保持产品最大化目标，将第一项预算从 10 收紧到 8，记录两次可行最优点和有效约束。这个课堂扰动与图中的生物量门槛是两种不同的改动。",
+    "en": "In the A4 browser and R baseline, keep the product-maximizing objective and tighten the first budget from 10 to 8. Record each optimum and its binding constraints. This classroom perturbation changes a different constraint from the biomass floor in the figure."
+  },
+  "foundations": {
+    "overview": {
+      "zh": "交换边界和资源上限共同确定可行空间，目标函数从中选择最优状态。同一最优值可对应多套通量，各反应分别达到的上限也可能来自不同的解。",
+      "en": "Exchange bounds and resource limits define the feasible set. The objective selects optimal states within it. Several flux patterns may share an optimum, and different reactions may reach their maxima in different solutions."
+    },
+    "topics": [
+      {
+        "book": "en",
+        "chapter": 12,
+        "section": "Gene protein reaction logic is a biological mapping layer",
+        "term": {
+          "zh": "酶复合体与同工酶",
+          "en": "Complexes and alternative enzymes"
+        },
+        "body": {
+          "zh": "两个必需亚基凑齐，复合体才能工作。同一步若还有另一种酶可催化，缺少一个基因时反应仍可能进行。",
+          "en": "A complex needs both required subunits. If a different enzyme can catalyse the same step, the reaction may still operate when one gene is absent."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 12,
+        "section": "Flux variability analysis reports what the objective leaves unresolved",
+        "term": {
+          "zh": "逐条读通量范围",
+          "en": "Read flux ranges one reaction at a time"
+        },
+        "body": {
+          "zh": "固定生长要求，分别求出一条反应可取的最低和最高通量。各条反应的最高值可能动用了同一份资源，不能直接拼成一个生产方案。",
+          "en": "At a fixed growth requirement, find the lowest and highest possible rate of one reaction. Two reactions may each reach their maximum by using the same limited resource."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 12,
+        "section": "Model objectives should be compared against independent phenotypes",
+        "term": {
+          "zh": "用独立批次检验模型",
+          "en": "Test a model against independent observations"
+        },
+        "body": {
+          "zh": "把另一批培养物的生长和分泌读数与模型比较。生长吻合而分泌不符时，应重新检查目标选择和培养边界。",
+          "en": "Compare predicted growth and secretion with a culture reserved for evaluation. Agreement on growth alongside a secretion mismatch gives a reason to revisit the objective and culture bounds."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 4,
+        "section": "4.3.2",
+        "term": {
+          "zh": "从反应清单到物料账",
+          "en": "Turn a reaction list into a material balance"
+        },
+        "body": {
+          "zh": "同一代谢物可以在多条反应中生成或消耗。把这些反应的贡献排在同一行，就能检查细胞内该物质的净收支。",
+          "en": "Several reactions can make or consume one metabolite. Putting their contributions in one row lets you check the net balance for that intracellular pool."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 4,
+        "section": "4.4.2",
+        "term": {
+          "zh": "给有限的酶留出预算",
+          "en": "Allow for a limited enzyme supply"
+        },
+        "body": {
+          "zh": "细胞能分配给各反应的酶总量有限。两条路线即使耗糖相同，若其中一条需要更多酶来维持同一速率，它的可行产量也会受限。",
+          "en": "The cell has a limited amount of enzyme to distribute. Two routes may use the same glucose, yet the one that needs more enzyme to sustain a given rate can face a tighter capacity limit."
+        }
+      }
+    ],
+    "numeracy": {
+      "zh": "模型的最大生物量通量为 7。若至少保留 95%，下限就是 7 × 0.95 = 6.65 个缩放通量单位。",
+      "en": "A maximum biomass flux of 7 gives a minimum of 7 × 0.95 = 6.65 scaled flux units when 95% must be retained."
+    },
+    "takeaway": {
+      "zh": "在这个生长门槛下，教材模型的产品通量允许落在 0 至 0.70 之间。排产若要求保底交付，必须单独检查区间下端。",
+      "en": "At this growth floor, the teaching model permits product fluxes from 0 to 0.70. A delivery commitment depends on the lower end of that range."
+    },
+    "support": [
+      {
+        "book": "en",
+        "chapter": 12,
+        "section": "The optimization problem begins after the feasible set is defined",
+        "term": {
+          "zh": "先画预算，再找最优点",
+          "en": "Sketch the budget before locating an optimum"
+        },
+        "body": {
+          "zh": "先把每条约束画成边界，标出它允许的一侧。两个边界的交点还要逐一与其他约束核对。",
+          "en": "Draw each budget boundary and mark its permitted side. Test any candidate intersection against the remaining budgets."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 12,
+        "section": "Shadow prices are local sensitivities within a mathematical problem",
+        "term": {
+          "zh": "约束放宽一点会怎样",
+          "en": "Relaxing a bound locally"
+        },
+        "body": {
+          "zh": "影子价格描述在当前最优点附近放宽一个预算的影响。预算逐步放宽时，观察哪一项资源开始用尽。",
+          "en": "A shadow price describes the local effect of loosening a bound. As the budget rises, watch for a change in which resource is exhausted."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 12,
+        "section": "Research case 5 Cofactor swapping changes chemistry before it changes an optimum",
+        "term": {
+          "zh": "辅因子选择与独立读数",
+          "en": "Cofactor choice and independent readouts"
+        },
+        "body": {
+          "zh": "给反应中的氧化还原载体标上化学身份。再分别列出能检查载体偏好、酶量与培养表现的读数。",
+          "en": "Identify the redox carrier in the reaction. List separate measurements of carrier preference, enzyme abundance and culture performance."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 12,
+        "section": "Research case 3 GECKO makes catalytic capacity explicit but its units must close",
+        "term": {
+          "zh": "从酶量看容量的单位",
+          "en": "Units in an enzyme capacity estimate"
+        },
+        "body": {
+          "zh": "在酶量旁写明物质的量和干重基准，在周转数旁写上时间基准。两条反应若共用同一批酶，要共用这项预算。",
+          "en": "Write the amount and dry-mass basis beside the enzyme measurement and the time basis beside turnover. Reactions using the same enzyme draw on one budget."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 12,
+        "section": "Quantitative parameter ensembles should preserve their biological provenance",
+        "term": {
+          "zh": "参数从哪来",
+          "en": "Trace the origin of model parameters"
+        },
+        "body": {
+          "zh": "把关键参数逐项标成实测、拟合、预测或假设，再问哪一项留出的生物学读数能区分这些设定。",
+          "en": "Tag each parameter as measured, fitted, predicted or assumed. Identify a held-out biological observation that could distinguish the settings."
+        }
+      }
+    ]
+  },
+  "application": {
+    "site": {
+      "zh": "排产模型工作站 · 教学情境",
+      "en": "Production planning workstation · teaching scenario"
+    },
+    "readings": [
+      {
+        "station": {
+          "zh": "基线模型运行记录",
+          "en": "Baseline model run"
+        },
+        "value": {
+          "zh": "7 个缩放通量单位",
+          "en": "7 scaled flux units"
+        }
+      },
+      {
+        "station": {
+          "zh": "排产单的最低生长要求",
+          "en": "Minimum growth on the planning sheet"
+        },
+        "value": {
+          "zh": "保留基线的 95%",
+          "en": "95% of baseline"
+        }
+      }
+    ],
+    "formula": {
+      "zh": "最低生物量通量 = 7 × 0.95",
+      "en": "Minimum biomass flux = 7 × 0.95"
+    },
+    "result": {
+      "zh": "6.65 个缩放通量单位",
+      "en": "6.65 scaled flux units"
+    },
+    "decision": {
+      "zh": "把 6.65 写入模型的生长下限，再读产品通量范围。换成出货质量还需培养量和时间。",
+      "en": "Set the model’s growth floor to 6.65 and read the product flux range. Converting to shipment mass also requires the culture amount and duration."
+    }
+  },
+  "questionCards": {
+    "EN12-Q01": 3,
+    "EN12-Q02": 5,
+    "EN12-Q03": 1,
+    "EN12-Q04": 6,
+    "EN12-Q05": 0,
+    "EN12-Q06": 8,
+    "EN12-Q07": 1,
+    "EN12-Q08": 9,
+    "EN12-Q09": 7,
+    "EN12-Q10": 2,
+    "w6q2": 1,
+    "w6core1": 2,
+    "w6core3": 5
+  }
+}

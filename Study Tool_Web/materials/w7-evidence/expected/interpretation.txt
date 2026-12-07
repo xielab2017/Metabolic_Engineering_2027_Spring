@@ -1,0 +1,5 @@
+All values are deterministic teaching simulations, not biological observations.
+RNA_A increases twofold while Protein_A is unchanged.
+A metabolite pool increase can reflect supply, consumption, compartment or measurement changes.
+No flux measurement, replicate uncertainty or causal validation is provided. Do not infer a flux increase or statistical significance.
+Propose at least two competing mechanisms and an independent discriminating measurement.

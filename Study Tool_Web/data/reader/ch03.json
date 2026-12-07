@@ -1,0 +1,316 @@
+{
+  "chapter": 3,
+  "week": 2,
+  "title": {
+    "zh": "高丝氨酸的两种产率",
+    "en": "Two yields for one homoserine process"
+  },
+  "sourceTitle": "Stoichiometry Mass Balance and Production Metrics",
+  "question": {
+    "zh": "同一份批记录为什么可以同时支持 0.58 g/g 和 0.35 g/g？",
+    "en": "Why can the same batch record support both 0.58 g/g and 0.35 g/g?"
+  },
+  "concepts": [
+    {
+      "term": {
+        "zh": "控制体积与物料库存",
+        "en": "Control volume and inventory"
+      },
+      "body": {
+        "zh": "先列出进入、离开和留在控制体积中的物料，再讨论被消耗的底物。补料批中加进罐的底物，可能仍有一部分留在培养液里。\n\n体积若随时间变化，要用浓度乘各时刻的体积来计算库存。只相减两个浓度会把稀释效应误算成生成或消耗。",
+        "en": "List what enters, leaves and remains in the control volume before estimating consumption. Some supplied substrate can remain in a fed-batch vessel.\n\nWhen volume changes, calculate inventory using the volume at each sampling time. Subtracting concentrations alone can mistake dilution for formation or uptake."
+      }
+    },
+    {
+      "term": {
+        "zh": "质量口径与碳摩尔口径",
+        "en": "Mass basis and carbon-mole basis"
+      },
+      "body": {
+        "zh": "克产品/克原料可以用于原料核算。若要问原料的碳去了哪里，先把每种物质的质量除以其摩尔质量，再乘每分子的碳原子数。\n\n葡萄糖、乙酸和高丝氨酸每个分子分别含 6、2 和 4 个碳。混合进料要逐项换算，再合并到同一个碳账。",
+        "en": "Grams of product per gram of feed describe material use. To trace carbon, divide each mass by its molar mass, then multiply by its number of carbon atoms per molecule.\n\nGlucose, acetate and homoserine have six, two and four carbons per molecule. Convert each feed separately before combining their carbon contributions."
+      }
+    },
+    {
+      "term": {
+        "zh": "解释衡算残差",
+        "en": "Interpreting a balance residual"
+      },
+      "body": {
+        "zh": "产品只占离开底物池的部分碳。生物量、副产物与排出的 CO₂ 也可能带走碳。只凭两种进料和一个产品，可以算出部分转化比例。\n\n若要核对闭合，需要把所有相关去向及库存变化放在相同时间、体积和化学基准下，还要考虑测量不确定性。",
+        "en": "Product accounts for only some carbon leaving the substrate pool. Biomass, by-products and emitted CO₂ are also possible destinations. Two feeds and one product suffice for a partial conversion ratio.\n\nClosure requires the relevant outlets and inventory changes on matched time, volume and chemical bases, with measurement uncertainty taken into account."
+      }
+    }
+  ],
+  "figure": {
+    "number": "3.7",
+    "caption": {
+      "zh": "给同一份产物换两个原料分母",
+      "en": "One product amount, two feed denominators"
+    },
+    "guide": {
+      "zh": "在两种算法中圈出完全不变的分子，再写出每个分母包含的原料。图中数据均来自论文的同一策略，第二个分母把已消耗乙酸也纳入计算。",
+      "en": "Circle the unchanged numerator, then list the feeds in each denominator. Both calculations use the same published strategy. The second denominator includes consumed acetate."
+    }
+  },
+  "example": {
+    "title": {
+      "zh": "复算双进料的报告产率",
+      "en": "Recalculate the reported co-feed yields"
+    },
+    "inputs": {
+      "zh": "Wang 等的策略 2 报告 70.54 g/L 高丝氨酸、消耗 121.39 g/L 葡萄糖及 80 g/L 乙酸。沿用论文的共同体积口径。",
+      "en": "Wang and colleagues reported 70.54 g/L homoserine, 121.39 g/L glucose consumed and 80 g/L acetate consumed for Strategy 2. Retain their shared volume basis."
+    },
+    "reasoning": {
+      "zh": "只以葡萄糖为分母：70.54/121.39 ≈ 0.581 g/g 葡萄糖。按两种已消耗原料的总质量：70.54/(121.39+80) ≈ 0.350 g/g 混合原料。",
+      "en": "On glucose alone, 70.54/121.39 ≈ 0.581 g/g glucose. On both consumed feeds, 70.54/(121.39+80) ≈ 0.350 g/g combined feed."
+    },
+    "interpretation": {
+      "zh": "第二次计算增加了分母中的原料。生产过程和观测到的产品量均未改变。两个比值均未单独说明某条胞内通路的通量。",
+      "en": "The second calculation includes more feed in its denominator. The process and the observed product amount are unchanged. Neither ratio alone identifies the flux in an intracellular pathway."
+    },
+    "source": {
+      "zh": "英文第 3 章 §4 案例 2、图 3.7；Wang 等，策略 2",
+      "en": "English Ch 3 §4, Case 2 and Fig 3.7; Wang et al., Strategy 2"
+    }
+  },
+  "pause": {
+    "prompt": {
+      "zh": "若向另一家工厂报告“产率 0.58”，这份交接记录还缺哪三项信息？",
+      "en": "What three pieces of information should accompany the number 0.58 in a plant handover?"
+    },
+    "feedback": {
+      "zh": "写明每克已消耗葡萄糖形成的高丝氨酸质量、使用的体积与采样边界，以及同时使用了乙酸。这样接收方才能选择相同口径做对照。",
+      "en": "Specify grams of homoserine per gram of glucose consumed, the volume and sampling boundary, and the accompanying acetate feed. The receiving team can then match the basis."
+    }
+  },
+  "chinese": {
+    "chapter": 9,
+    "section": "§9.3.4",
+    "note": {
+      "zh": "中文教材用酶支架讨论通路组装。把组装前后报告的产品增幅当作比较问题：还需哪些时间、底物消耗和体积记录，才能进一步声称产率提高？",
+      "en": "The Chinese text discusses enzyme scaffolds for pathway assembly. For any reported product increase, ask which time, consumed-feed and volume records would also be needed to establish an improved yield."
+    }
+  },
+  "connection": {
+    "zh": "先给 A2 的干预方案写下产品和原料口径。第 4 章再提出会改变这一指标的控制手段及其对照。",
+    "en": "Define the product and feed basis in A2 before choosing an intervention. Chapter 4 then specifies a control and comparator that could change that metric."
+  },
+  "foundations": {
+    "overview": {
+      "zh": "混合原料批次的质量得率要计入实际消耗的每种原料。碳和电子收支给出可行上限，分支和酶的配比还会影响实际有多少中间体到达产品。",
+      "en": "Mass yield on a mixed feed includes every feedstock consumed. Carbon and electron balances bound what is possible. Branching and the balance between enzymes help determine how much intermediate reaches the product."
+    },
+    "topics": [
+      {
+        "book": "en",
+        "chapter": 3,
+        "section": "Write chemical identity before calculating a yield",
+        "term": {
+          "zh": "先认清称的是什么",
+          "en": "Identify the weighed chemical"
+        },
+        "body": {
+          "zh": "游离酸、盐和水合物的摩尔质量不同。同样克数折算成的产品摩尔数可能不同，比较前要写清报告形式。",
+          "en": "A free acid, its salt and its hydrate have different molar masses. State the reported form before converting grams to moles."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 3,
+        "section": "An elemental ceiling is weaker than a feasible pathway prediction",
+        "term": {
+          "zh": "守恒给出生产上限",
+          "en": "An elemental ceiling bounds production"
+        },
+        "body": {
+          "zh": "碳和电子守恒可排除无法实现的产率。细胞还要兼顾生长、能量供应与副产物，实际产率可以更低。",
+          "en": "Carbon and electron conservation rule out impossible yields. Growth, energy requirements and side products can lower the attainable yield."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 3,
+        "section": "Derive the changing volume concentration equation from amounts",
+        "term": {
+          "zh": "补料改变体积",
+          "en": "Feeding changes volume"
+        },
+        "body": {
+          "zh": "补料会稀释培养液。比较两个时点时，先用各自体积乘浓度换成总量，再清点期间的输入与输出。",
+          "en": "Feeding can dilute the broth. Convert each concentration to amount using its own volume, then account for inputs and withdrawals during the interval."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 9,
+        "section": "9.3.4",
+        "term": {
+          "zh": "酶支架与产物读数",
+          "en": "Enzyme scaffolds and product measurements"
+        },
+        "body": {
+          "zh": "支架可使连续反应的酶靠近。比较有无支架时，记录同一时间窗内的产品量和耗料量，才能评价这种空间安排的生产收益。",
+          "en": "A scaffold can bring consecutive enzymes together. Compare product formed and feed consumed over matched intervals to evaluate its manufacturing benefit."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 9,
+        "section": "9.3.5",
+        "term": {
+          "zh": "区室划出采样边界",
+          "en": "Compartments define sampling boundaries"
+        },
+        "body": {
+          "zh": "区室把途径酶及局部中间体集中在一起。报告产物时标明取样位置，区分区室形成量和培养液中的回收量。",
+          "en": "A compartment houses pathway enzymes and local intermediates. Specify where product was sampled when comparing formation inside with recovery from the broth."
+        }
+      }
+    ],
+    "numeracy": {
+      "zh": "把两种原料计入分母，70.54 ÷ 201.39 ≈ 0.350 g/g。",
+      "en": "Including both feeds gives 70.54 ÷ 201.39 ≈ 0.350 g/g."
+    },
+    "takeaway": {
+      "zh": "两次报告沿用同一份产品数据。按耗糖计适合回答葡萄糖利用问题，按总耗料计才能比较这批混合原料的质量效率。",
+      "en": "Both reports use the same product measurement. Glucose-based yield answers a glucose-use question; mixed-feed mass yield accounts for all consumed feed."
+    },
+    "support": [
+      {
+        "book": "en",
+        "chapter": 3,
+        "section": "Case 2 Two yield denominators describe one acetate supported homoserine process",
+        "term": {
+          "zh": "产率的输入基准",
+          "en": "Specify the yield denominator"
+        },
+        "body": {
+          "zh": "把所有碳源写成独立列，说明每列是加入量还是耗用量。比较质量或碳摩尔效率时，先换到同一单位。",
+          "en": "List carbon sources separately and distinguish amount charged from amount consumed. Convert to a common unit before comparing mass or carbon-molar efficiency."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 3,
+        "section": "Reconciliation needs independent constraints and an uncertainty model",
+        "term": {
+          "zh": "衡算残差与测量不确定度",
+          "en": "Balance residuals and uncertainty"
+        },
+        "body": {
+          "zh": "给每个交换量标出测量误差，再把这些误差传播到收支差额。边界遗漏和测量偏差都值得排查。",
+          "en": "Assign uncertainty to each exchange measurement and propagate it to the residual. Investigate missing streams as well as measurement bias."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 3,
+        "section": "Case 4 Isotope evidence strengthens a carbon source claim without identifying every flux",
+        "term": {
+          "zh": "标记碳的证据范围",
+          "en": "What labelled carbon establishes"
+        },
+        "body": {
+          "zh": "在样品中找到标记能支持碳源贡献。要定位内部分支，还需结合具体标记位置、稳态假设与网络模型。",
+          "en": "Label in a sample supports a source contribution. Resolving internal branches also depends on label position, steady-state assumptions and the network model."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 3,
+        "section": "Case 5 CORE cycle growth rescue is a functional test rather than a complete carbon balance",
+        "term": {
+          "zh": "逐级核查碳源声明",
+          "en": "Audit carbon-source claims in stages"
+        },
+        "body": {
+          "zh": "给每种声明画出取样边界。局部反应、整细胞同化、生长和净气体收支要分别有相应观测。",
+          "en": "Draw the sampling boundary for each claim. A local reaction, cellular assimilation, growth and net gas exchange each require corresponding observations."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 3,
+        "section": "Case 10 Energy assisted chemistry changes the external ledger",
+        "term": {
+          "zh": "全流程资源比较",
+          "en": "Whole-process resource accounting"
+        },
+        "body": {
+          "zh": "划开能量输入、碳转化和分离阶段，再选相同交付产品作比较。登记跨边界的外加电子与耗料。",
+          "en": "Separate energy input, carbon conversion and recovery. Compare the same delivered product and account for external electrons and feed that cross each boundary."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 3,
+        "section": "Macroscopic Electron Conservation",
+        "term": {
+          "zh": "可用电子约束",
+          "en": "Available-electron bound"
+        },
+        "body": {
+          "zh": "在同一氮参照态下比较每碳摩尔的还原度。追踪电子供受体，判断给定的产品量能否由所列输入支持。",
+          "en": "Compare degrees of reduction per carbon mole on one nitrogen reference. Trace donors and acceptors to assess whether the stated inputs support the proposed product amount."
+        }
+      }
+    ]
+  },
+  "application": {
+    "site": {
+      "zh": "进料与成品质控台 · 教材按原研究同一体积口径重算的高丝氨酸记录",
+      "en": "Feed and product review · textbook reanalysis of the reported homoserine batch on a common volume basis"
+    },
+    "readings": [
+      {
+        "station": {
+          "zh": "产品分析记录",
+          "en": "Product assay record"
+        },
+        "value": {
+          "zh": "70.54 g/L 高丝氨酸",
+          "en": "70.54 g/L homoserine"
+        }
+      },
+      {
+        "station": {
+          "zh": "双原料消耗记录",
+          "en": "Mixed-feed consumption record"
+        },
+        "value": {
+          "zh": "201.39 g/L（葡萄糖 121.39 + 乙酸 80）",
+          "en": "201.39 g/L (121.39 glucose + 80 acetate)"
+        }
+      }
+    ],
+    "formula": {
+      "zh": "混合原料质量产率 = 70.54 ÷ 201.39",
+      "en": "Mixed-feed mass yield = 70.54 ÷ 201.39"
+    },
+    "result": {
+      "zh": "0.350 g 产品/g 已消耗混合原料",
+      "en": "0.350 g product/g mixed feed consumed"
+    },
+    "decision": {
+      "zh": "比较两条共进料路线时，先统一总耗料口径；按碳原子比较时另行换算碳摩尔。",
+      "en": "Use the same total-consumed-feed basis across co-feeding routes. Convert to carbon moles for an atom-based comparison."
+    }
+  },
+  "questionCards": {
+    "EN03-Q01": 0,
+    "EN03-Q02": 1,
+    "EN03-Q04": 2,
+    "EN03-Q03": 5,
+    "EN03-Q05": 5,
+    "w2q1": 5,
+    "w2core3": 5,
+    "EN03-Q06": 6,
+    "EN03-Q07": 6,
+    "EN03-Q08": 7,
+    "EN03-Q09": 8,
+    "EN03-Q10": 9,
+    "w2q2": 10
+  }
+}

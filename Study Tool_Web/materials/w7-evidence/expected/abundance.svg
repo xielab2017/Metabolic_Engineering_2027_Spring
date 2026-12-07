@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img">
+<title>W7 teaching simulation: abundance is not flux</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="14" fill="#203044">
+<text x="90" y="30" font-size="18">W7 teaching simulation: abundance is not flux</text>
+<path d="M 90 405.769231 H 810" stroke="#e5e8ee"/><text x="78" y="410.769231" text-anchor="end">-1</text>
+<path d="M 90 355.180787 H 810" stroke="#e5e8ee"/><text x="78" y="360.180787" text-anchor="end">-0.5</text>
+<path d="M 90 304.592343 H 810" stroke="#e5e8ee"/><text x="78" y="309.592343" text-anchor="end">0</text>
+<path d="M 90 254.003899 H 810" stroke="#e5e8ee"/><text x="78" y="259.003899" text-anchor="end">0.5</text>
+<path d="M 90 203.415455 H 810" stroke="#e5e8ee"/><text x="78" y="208.415455" text-anchor="end">1</text>
+<path d="M 90 152.827011 H 810" stroke="#e5e8ee"/><text x="78" y="157.827011" text-anchor="end">1.5</text>
+<rect x="140.000" y="203.415" width="40.500" height="101.177" fill="#4f8bbf"/>
+<text transform="translate(162.500 470) rotate(35)" text-anchor="start">RNA_A</text>
+<rect x="255.000" y="304.592" width="40.500" height="101.177" fill="#4f8bbf"/>
+<text transform="translate(277.500 470) rotate(35)" text-anchor="start">RNA_B</text>
+<rect x="370.000" y="304.592" width="40.500" height="0.000" fill="#4f8bbf"/>
+<text transform="translate(392.500 470) rotate(35)" text-anchor="start">Protein_A</text>
+<rect x="485.000" y="245.408" width="40.500" height="59.185" fill="#4f8bbf"/>
+<text transform="translate(507.500 470) rotate(35)" text-anchor="start">Protein_B</text>
+<rect x="600.000" y="144.231" width="40.500" height="160.362" fill="#4f8bbf"/>
+<text transform="translate(622.500 470) rotate(35)" text-anchor="start">Metabolite_X</text>
+<rect x="715.000" y="304.592" width="40.500" height="52.063" fill="#4f8bbf"/>
+<text transform="translate(737.500 470) rotate(35)" text-anchor="start">Metabolite_Y</text>
+<rect x="100" y="55" width="13" height="13" fill="#4f8bbf"/><text x="120" y="67">Abundance ratio</text>
+<path d="M 90 304.592 H 810" stroke="#203044" stroke-dasharray="5 4"/>
+<text transform="translate(24 285) rotate(-90)" text-anchor="middle">log2(candidate / reference)</text>
+</g></svg>

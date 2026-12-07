@@ -1,0 +1,395 @@
+{
+  "groups": [
+    {
+      "id": "operations",
+      "level": "core",
+      "title": {
+        "zh": "检测质量、产能与队列",
+        "en": "Assay quality, capacity and queues"
+      },
+      "entries": [
+        {
+          "id": "valid-records",
+          "label": {
+            "zh": "预计可用记录数",
+            "en": "Expected usable records"
+          },
+          "refs": [],
+          "section": "Stage yields determine how many usable labels a campaign produces",
+          "use": {
+            "zh": "估算一轮工作能交付多少条通过各阶段质控的记录。",
+            "en": "Estimate usable records after successive quality gates."
+          },
+          "variables": {
+            "zh": "N 是起始项目数，p 是在上一环节已通过的条件下通过下一环节的概率。",
+            "en": "N counts attempted items and each p is conditional on passing the preceding stages."
+          },
+          "condition": {
+            "zh": "通过率须适用于本轮样本组合。",
+            "en": "Conditional rates must apply to the current mix of items."
+          },
+          "industrial": {
+            "zh": "已排满的检测板仍可能只产生少量完整、可追溯的结果。",
+            "en": "A full assay plate can still yield few complete, traceable results."
+          },
+          "rules": {
+            "zh": [
+              "依同一批身份统计每级进入数和通过数。",
+              "预算用期望值，交接时另列实际计数、失败原因和重做量。"
+            ],
+            "en": [
+              "Count entrants and passes by stage using the same item identities.",
+              "Budget with expectations, then hand over actual counts, failures and rework."
+            ]
+          },
+          "latex": "E[N_{\\mathrm{valid}}]=96(0.90)(0.95)(0.90)=73.872"
+        },
+        {
+          "id": "little",
+          "label": {
+            "zh": "在制数量与平均周转时间",
+            "en": "Work in progress and mean lead time"
+          },
+          "refs": [],
+          "section": "Throughput and lead time answer different questions",
+          "use": {
+            "zh": "由平均积压与完成速率估计端到端等待和处理时长。",
+            "en": "Relate mean backlog and completion rate to end-to-end residence time."
+          },
+          "variables": {
+            "zh": "L 为平均在制项目数，λ 为平均完成量/时间，W 为平均停留时间。",
+            "en": "L is average work in progress, λ completions per time and W mean time in the system."
+          },
+          "condition": {
+            "zh": "使用稳定核算窗口和相同的进入、离开边界。",
+            "en": "Use a stable accounting window and the same entry and exit boundaries."
+          },
+          "industrial": {
+            "zh": "局部仪器更快，整轮完成时间仍可能受排队和交接等待支配。",
+            "en": "Faster instruments need not shorten lead time when queuing and handoffs dominate."
+          },
+          "rules": {
+            "zh": [
+              "统一按项目或按板计数，明确定义重做的去向。",
+              "核查窗口内积压是否持续增加，再解释长期平均值。"
+            ],
+            "en": [
+              "Count items or plates consistently and specify how rework is handled.",
+              "Check for sustained backlog growth before interpreting long-run averages."
+            ]
+          },
+          "latex": "L=\\lambda W"
+        },
+        {
+          "id": "controls",
+          "label": {
+            "zh": "板内对照分离度",
+            "en": "Within-plate control separation"
+          },
+          "refs": [
+            5
+          ],
+          "section": "Mathematical Derivation 15.1 Gaussian Process (GP) Posterior Inference, Expected Improvement (EI), and Z prime as a control-separation statistic",
+          "use": {
+            "zh": "判断两组对照相对于各自波动能否分开。",
+            "en": "Assess the separation of control groups relative to their spreads."
+          },
+          "variables": {
+            "zh": "Z′ 无量纲，由正负对照均值与标准差计算。",
+            "en": "Z′ is dimensionless, based on positive and negative control means and standard deviations."
+          },
+          "condition": {
+            "zh": "对照采用相同信号尺度且均值不同。",
+            "en": "Controls use a common signal scale and have distinct means."
+          },
+          "industrial": {
+            "zh": "控制样本分离良好支持本板的判别性能；产品身份和浓度仍要另行验证。",
+            "en": "Well-separated controls support within-plate discrimination. Product identity and concentration need separate verification."
+          },
+          "rules": {
+            "zh": [
+              "按板保留孔位、重复、原始读数与缺失记录。",
+              "隔离不满足预设对照准则的板，记录复核结果后再合并。"
+            ],
+            "en": [
+              "Retain wells, replicates, raw readings and missingness by plate.",
+              "Segregate plates that miss the prespecified control criterion and record review outcomes before pooling."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "decisions",
+      "level": "extension",
+      "title": {
+        "zh": "不确定度与信息价值",
+        "en": "Uncertainty and information value"
+      },
+      "entries": [
+        {
+          "id": "upper-score",
+          "label": {
+            "zh": "均值与不确定度的加权评分",
+            "en": "A score combining mean and uncertainty"
+          },
+          "refs": [
+            1
+          ],
+          "section": "Mathematical Logic of Bayesian Active Learning Exploration vs. Exploitation",
+          "use": {
+            "zh": "检查偏好不确定性时顺序如何变化。",
+            "en": "Check how rankings change when uncertainty receives extra weight."
+          },
+          "variables": {
+            "zh": "μ 为预测均值，σ 为同尺度不确定度，κ 为权重。",
+            "en": "μ is the predictive mean, σ uncertainty on the same scale and κ its weight."
+          },
+          "condition": {
+            "zh": "候选共享测量目标和评分约定。",
+            "en": "Candidates must share the measurement objective and score convention."
+          },
+          "industrial": {
+            "zh": "评分能说明一份清单体现的取舍，实际达标率需另从独立记录估计。",
+            "en": "The score describes tradeoffs embodied in a list. Estimate actual pass rates from independent records."
+          },
+          "rules": {
+            "zh": [
+              "保存评分时已知的信息和权重。",
+              "在等额预算下对照实际验证结果，记录未验证数。"
+            ],
+            "en": [
+              "Archive information known at scoring time and the weight.",
+              "Compare verified outcomes at equal budgets and report unverified counts."
+            ]
+          }
+        },
+        {
+          "id": "gp",
+          "label": {
+            "zh": "高斯过程预测及其不确定度",
+            "en": "Gaussian process predictions and uncertainty"
+          },
+          "refs": [
+            2,
+            3
+          ],
+          "section": "Mathematical Derivation 15.1 Gaussian Process (GP) Posterior Inference, Expected Improvement (EI), and Z prime as a control-separation statistic",
+          "use": {
+            "zh": "区分已观测区域内插值与陌生工况的预测。",
+            "en": "Distinguish interpolation within observed conditions from extrapolation."
+          },
+          "variables": {
+            "zh": "K 为核矩阵，噪声方差与观测误差相关，μ 和 σ² 是条件预测的矩。",
+            "en": "K is the kernel matrix, noise variance models measurement error, and μ and σ² are predictive moments."
+          },
+          "condition": {
+            "zh": "核、噪声和训练样本须与任务相容。",
+            "en": "Kernel, noise and training data must suit the task."
+          },
+          "industrial": {
+            "zh": "预测方差依赖已有样本分布，无法代替对新批次的实测。",
+            "en": "Predicted variance reflects the sampled conditions. New lots still require measurements."
+          },
+          "rules": {
+            "zh": [
+              "按独立批次留出评价数据，区分潜在响应与带测量误差的预测。",
+              "分条件报告误差覆盖，核查置信范围过窄的区域。"
+            ],
+            "en": [
+              "Hold out independent lots and distinguish latent response from noisy-observation prediction.",
+              "Report uncertainty coverage by condition and flag regions with narrow intervals."
+            ]
+          }
+        },
+        {
+          "id": "improvement",
+          "label": {
+            "zh": "相对基线的期望改善",
+            "en": "Expected improvement over a baseline"
+          },
+          "refs": [
+            4
+          ],
+          "section": "Mathematical Derivation 15.1 Gaussian Process (GP) Posterior Inference, Expected Improvement (EI), and Z prime as a control-separation statistic",
+          "use": {
+            "zh": "量化给定预测分布下超过参照值的正向改善期望。",
+            "en": "Quantify expected positive improvement over a reference under a predictive distribution."
+          },
+          "variables": {
+            "zh": "参照值、均值和标准差都采用同一评价单位。",
+            "en": "Reference, mean and deviation use the same outcome units."
+          },
+          "condition": {
+            "zh": "原式采用正态预测并区分方差为零的情形。",
+            "en": "The formula assumes normal predictions and treats zero variance separately."
+          },
+          "industrial": {
+            "zh": "较高期望改善可来自较大的波动，不能直接写作已实现的性能增益。",
+            "en": "Large uncertainty can raise expected improvement. Realized gains require observations."
+          },
+          "rules": {
+            "zh": [
+              "记录基准观测的不确定度及预测所针对的批次。",
+              "在相同预算下分别报告预计改善和实测改善。"
+            ],
+            "en": [
+              "Record baseline measurement uncertainty and the target batch.",
+              "Report expected and realized gains separately under matched budgets."
+            ]
+          }
+        },
+        {
+          "id": "capacity-design",
+          "label": {
+            "zh": "组合数与模型参数数量",
+            "en": "Combination counts and model size"
+          },
+          "refs": [
+            6,
+            7
+          ],
+          "section": "Derivation 15.C Combinatorial Library Size, Response-Surface Parameter Count and Liquid-Handling Error Propagation",
+          "use": {
+            "zh": "比较潜在条件数、模型参数数与可用独立观测数。",
+            "en": "Compare possible conditions and model size with available independent observations."
+          },
+          "variables": {
+            "zh": "G 是因子数，各级数决定组合数，p 为含二次项模型的参数数目。",
+            "en": "G is factor count, levels determine combinations, and p counts parameters in the quadratic model."
+          },
+          "condition": {
+            "zh": "乘积计数假定组合可区分；模型矩阵还需有足够秩。",
+            "en": "Product counting assumes distinct combinations. The model matrix also needs sufficient rank."
+          },
+          "industrial": {
+            "zh": "名义容量足够时，重复条件和失效数据仍可能使某些效应无法估计。",
+            "en": "Repeated conditions and failed records can leave effects unestimable even with adequate nominal capacity."
+          },
+          "rules": {
+            "zh": [
+              "剔除不可区分的重复编号时保留原始映射。",
+              "核对独立样本数与设计矩阵秩，单列缺测导致的不确定项。"
+            ],
+            "en": [
+              "Retain the original mapping when collapsing duplicate identifiers.",
+              "Compare independent sample count with design rank and flag terms unresolved by missing observations."
+            ]
+          }
+        },
+        {
+          "id": "dispense",
+          "label": {
+            "zh": "重复分配与误差累积",
+            "en": "Dispensing variance across repeated deliveries"
+          },
+          "refs": [
+            8
+          ],
+          "section": "Derivation 15.C Combinatorial Library Size, Response-Surface Parameter Count and Liquid-Handling Error Propagation",
+          "use": {
+            "zh": "判断分配量波动可否由多次独立随机误差解释。",
+            "en": "Assess whether dispense variability is compatible with independent random errors."
+          },
+          "variables": {
+            "zh": "液滴体积、标准差和相对变异系数均按相同液体与仪器定义。",
+            "en": "Define drop volume, standard deviation and relative variation for the same liquid and device."
+          },
+          "condition": {
+            "zh": "方差相加假定独立；共同校准偏差可能持续存在。",
+            "en": "Variance addition assumes independence. A shared calibration bias can persist."
+          },
+          "industrial": {
+            "zh": "批次出现统一偏高时，应先查系统偏差，而非期望重复次数抵消它。",
+            "en": "A uniform lot-wide shift calls for a bias check before assuming averaging will remove it."
+          },
+          "rules": {
+            "zh": [
+              "分别查看校准记录中的均值偏差和重复波动。",
+              "比较不同孔位或工作时段的重复误差相关性。"
+            ],
+            "en": [
+              "Inspect calibration bias and repeatability separately.",
+              "Compare error correlations across positions or operating intervals."
+            ]
+          }
+        },
+        {
+          "id": "pareto",
+          "label": {
+            "zh": "多目标覆盖与重复信息",
+            "en": "Multi-objective coverage and redundant information"
+          },
+          "refs": [
+            9,
+            10
+          ],
+          "section": "Mathematical Derivation 15.D Multi-Objective Pareto Frontier Optimization (Titer, Yield and Productivity) and Batch Diversity Penalization",
+          "use": {
+            "zh": "判断不同指标间的取舍和相似观测带来的信息重叠。",
+            "en": "Assess tradeoffs between objectives and redundancy among related observations."
+          },
+          "variables": {
+            "zh": "超体积参考点、各指标方向及预测协方差决定结果。",
+            "en": "The hypervolume reference, objective directions and predictive covariance affect the result."
+          },
+          "condition": {
+            "zh": "比较使用一致的单位、参考和评价边界。",
+            "en": "Use consistent units, reference and evaluation boundary."
+          },
+          "industrial": {
+            "zh": "多样本批次即使数量较多，也可能对同一片已知区域反复提供证据。",
+            "en": "A large batch can repeatedly add evidence about the same region."
+          },
+          "rules": {
+            "zh": [
+              "固定尺度和参考点后报告各指标原值。",
+              "用批次关联和观测噪声审查信息独立性。"
+            ],
+            "en": [
+              "Fix scales and reference point, then report each objective in its original units.",
+              "Examine batch correlations and observation noise before treating records as independent."
+            ]
+          }
+        },
+        {
+          "id": "plate-drift",
+          "label": {
+            "zh": "板位漂移与内标校正",
+            "en": "Plate-position drift and internal standards"
+          },
+          "refs": [
+            11
+          ],
+          "section": "Mathematical Derivation 15.E Automated Biofoundry Scheduling Queue Theory (Little's Law), Throughput Optimization, and Plate Drift Correction",
+          "use": {
+            "zh": "区分候选信号差异与板位或仪器漂移。",
+            "en": "Distinguish sample variation from position or instrument drift."
+          },
+          "variables": {
+            "zh": "原读数、板位基线和内标读数决定校正输出。",
+            "en": "Raw signal, position-specific baseline and internal standard determine the corrected output."
+          },
+          "condition": {
+            "zh": "参考必须稳定且量程有效，乘性校正需与漂移性质相符。",
+            "en": "References must be stable and in range, and drift must suit multiplicative correction."
+          },
+          "industrial": {
+            "zh": "排布不均时，板边缘效应可被误读为样本间差异。",
+            "en": "Unbalanced layouts can turn edge effects into apparent sample differences."
+          },
+          "rules": {
+            "zh": [
+              "保存板图、孔位、对照和未经校正的数值。",
+              "独立核对校正前后对照的空间残差，保留两份结果。"
+            ],
+            "en": [
+              "Save the plate map, positions, controls and raw signals.",
+              "Compare spatial residuals of independent checks before and after correction and retain both outputs."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

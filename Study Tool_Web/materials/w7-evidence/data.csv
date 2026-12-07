@@ -1,0 +1,7 @@
+feature,layer,reference,candidate
+RNA_A,RNA,100,200
+RNA_B,RNA,100,50
+Protein_A,protein,100,100
+Protein_B,protein,100,150
+Metabolite_X,metabolite,100,300
+Metabolite_Y,metabolite,100,70

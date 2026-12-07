@@ -1,0 +1,146 @@
+[
+  {
+    "chapter": 1,
+    "number": "1.1",
+    "path": "assets/course-plates/w1-fig-1-1.png",
+    "source": "reading/en/Chapter_01_Reading_Material_Equations_Revised.docx",
+    "sha256": "472e943489135dbe24871ca448a5d3cb9f1bc36ba7547b04850698302d619959",
+    "docxSha256": "eff5c75d194e3b2e6aac36848600291959e93ec6847f4b0f356bfc87f610e6f7",
+    "sourceCaption": "Figure 1.1. Selected connections among glycolysis, the oxidative pentose-phosphate pathway, the TCA cycle and product entry points. Solid arrows represent selected reaction connections; dashed arrows compress multiple steps. Zwf and Pgl link glucose 6-phosphate to 6-phosphogluconate. Glycine and succinyl-CoA provide the C4 entry route to tetrapyrroles. Cofactor labels identify selected resource demands and outputs rather than a complete stoichiometric balance. Arrow widths do not represent measured flux. Original educational diagram based on established pathway chemistry [13,14]."
+  },
+  {
+    "chapter": 2,
+    "number": "2.4",
+    "path": "assets/reader-plates/fig-2-4.png",
+    "source": "reading/en/Chapter_02_Reading_Material_Equations_Revised.docx",
+    "sha256": "396f86272eba3b37faa975f65cf0d784292c905b6e276e1619f8184cfa860869",
+    "docxSha256": "7950620cd0c86ec78678d84da817e6c3dd2fbd659270e5e89aa78f1af4e8cec0",
+    "sourceCaption": "Figure 2.4. Hypothetical one-pool model with a pool size of 10 arbitrary amount units and balanced inflow/outflow of 1 or 4 units per second. Panel A normalizes both steady pools to one. Panel B follows an ideal tracer switch with unlabeled fraction . The model assumes instantaneous homogeneous mixing and no parallel inputs or isotope effects. It illustrates identifiability, not an isotope-tracing experiment or a universal intracellular time constant [12,13]."
+  },
+  {
+    "chapter": 3,
+    "number": "3.7",
+    "path": "assets/course-plates/w2-fig-3-7.png",
+    "source": "reading/en/Chapter_03_Reading_Material_Equations_Revised.docx",
+    "sha256": "d11f80e781d59f76394bdb71d8f4bd936151de85fb8829b6ddd5383a366c1b19",
+    "docxSha256": "345d5dd3ab194ff54333f0df76129aaa69d319e8d444b49265e137b2573e16f0",
+    "sourceCaption": "Figure 3.7. Reanalysis of reported Strategy 2 values in Wang et al. [7], not a new experiment. The Results state 70.54 g/L homoserine, 121.39 g/L glucose and 80 g/L acetate consumed. Thus 70.54/(121.39 + 80) = 0.350 g/g total two-feed mass, agreeing with the authors’ reported 0.35 g/g carbon-source yield. The reported glucose-only yield is 0.58 g/g. These are different denominators for the same strategy, not contradictory estimates and not a full carbon closure. Calculation assumes the common volume conventions used by the authors. doi:10.1016/j.synbio.2025.07.012."
+  },
+  {
+    "chapter": 4,
+    "number": "4.6",
+    "path": "assets/course-plates/w2-fig-4-6.png",
+    "source": "reading/en/Chapter_04_Reading_Material_Equations_Revised.docx",
+    "sha256": "97384c9ddcffc2b4ad8fc523ab08167fe35b9281256885a2fdf0158d5fda4ebb",
+    "docxSha256": "86365d61212b66281230e6645a6643ed11a8937b462ced885324538168d9bc78",
+    "sourceCaption": "Figure 4.6. Teaching resource-allocation model , with pathway protein fraction a and  or 0.30. The model produces an expression optimum whose location depends on the assumed capacity parameter. These curves are not measured proteome limits or reconstructions of Mannan et al. [4]. They illustrate why a model-specific optimum must not become a universal expression cap."
+  },
+  {
+    "chapter": 5,
+    "number": "5.2",
+    "path": "assets/reader-plates/fig-5-2.png",
+    "source": "reading/en/Chapter_05_Reading_Material_Equations_Revised.docx",
+    "sha256": "f7265ce6b0ac0cbc217f136de5c58f70769cc6a5742bdba46970cb0201d4457e",
+    "docxSha256": "a9b5d7c4325f4e5c4c0271963888b94ad319c602250e6a314b069f0e817fdee0",
+    "sourceCaption": "Figure 5.2. Exact results for the specified linear two-step model. At fixed , flux normalized to the  baseline is , with  set to 1. Control coefficients are  and . Their sum is 1 within this model, and control of the amplified reaction declines. The plotted finite-response curve is not a universal consequence of a baseline MCA coefficient. No experimental data are shown."
+  },
+  {
+    "chapter": 6,
+    "number": "6.2",
+    "path": "assets/course-plates/w3-fig-6-2.png",
+    "source": "reading/en/Chapter_06_Reading_Material_Equations_Revised.docx",
+    "sha256": "77be963709eba970eb63549cebd9243820373286f96823aa9ce918b91a814f49",
+    "docxSha256": "bbe5b53c9667277c725a471de4df931608b656a697754aec750007bffa930989",
+    "sourceCaption": "Figure 6.2. Reaction-level carbon and NADPH ledger for one oxidative sequence. Zwf and Gnd each generate one NADPH; Gnd releases one CO2. The lactonase step produces no NADPH. The complete nonoxidative network and carbon recycling are omitted and must be included for a whole-cell yield."
+  },
+  {
+    "chapter": 7,
+    "number": "7.4",
+    "path": "assets/reader-plates/fig-7-4.png",
+    "source": "reading/en/Chapter_07_Reading_Material_Equations_Revised.docx",
+    "sha256": "c83f74ea26574141dc6264322ef9343406b36023a4e9c981f856adc323a3d748",
+    "docxSha256": "fad02f8bb28b7f3986075d35f627f2c2ec49fbda42a83cc0f5bab96dcbb28af6",
+    "sourceCaption": "Figure 7.4. Product amount and concentration are different in fed-batch operation. The hypothetical culture forms100g/h product; initial volume is100L and feed2L/h. A, Product amount. B, Concentration in growing volume compared with a constant100L boundary. The plot isolates dilution and does not model a biological change in specific activity."
+  },
+  {
+    "chapter": 8,
+    "number": "8.1",
+    "path": "assets/reader-plates/fig-8-1.png",
+    "source": "reading/en/Chapter_08_Reading_Material_Equations_Revised.docx",
+    "sha256": "fbf62ea027b752d6f21df4aba78415881d18a0ef61d777f34b9ac9e02df3facc",
+    "docxSha256": "27a68697a17e32108b14977f82f4df1767dab0ad55dc1d638bdb0f7ae03a7253",
+    "sourceCaption": "Figure 8.1. Four regulatory signs must be distinguished. Activating a downstream I-consuming enzyme or repressing an upstream I-producing enzyme can give negative feedback. Activating the source or repressing the sink can give positive feedback. The curved return uses an inhibitory connection for a consuming sink. These are functional sign diagrams, not measured molecular structures or a stability proof."
+  },
+  {
+    "chapter": 9,
+    "number": "9.5",
+    "path": "assets/reader-plates/fig-9-5.png",
+    "source": "reading/en/Chapter_09_Reading_Material_Equations_Revised.docx",
+    "sha256": "599d40e0ba5bcaf0cf451d902ac9879ded7ae1398723fec01fa56f40c3f6bba5",
+    "docxSha256": "3b5232f44749d3ae9a1c85fad9af9ff8e46a8ae410035c365c67328ba7231c90",
+    "sourceCaption": "Figure 9.5. Illustrative oxygen-demand lines for three assumed specific oxygen uptake rates and a hypothetical volumetric supply ceiling. Values are teaching inputs, not measured properties of any named species. A host ranking can change when reactor oxygen capacity changes. Product formation, growth and viability require additional constraints."
+  },
+  {
+    "chapter": 10,
+    "number": "10.3",
+    "path": "assets/reader-plates/fig-10-3.png",
+    "source": "reading/en/Chapter_10_Reading_Material_Equations_Revised.docx",
+    "sha256": "c4a458f58f5fbcc0a36b8d688a283f81215e7e9a779102886630ad6e9de1fe15",
+    "docxSha256": "bd24a8f8a1bc5d98bf85a89735bba4c84655d1585dc16779223f814a0f233b8a",
+    "sourceCaption": "Figure 10.3. Calculated total-rate ratio for a two-phase, first-order teaching model at fixed total enzyme, uniform substrate and dense-phase volume fraction f = 0.10. KE is enzyme enrichment and ν is relative enzyme activity in the dense phase. At ν = 1, enrichment alone leaves total rate unchanged under these assumptions. This is an original didactic model motivated by the distinction between enrichment and activity in Lee et al. [3], not a fit to their measurements."
+  },
+  {
+    "chapter": 11,
+    "number": "11.6",
+    "path": "assets/reader-plates/fig-11-6.png",
+    "source": "reading/en/Chapter_11_Reading_Material_Equations_Revised.docx",
+    "sha256": "b1c3e10fe5f704e9ce1890a6fd88ebe9f2b3281982379a3a3f45a378ec76af5a",
+    "docxSha256": "7c67876eaeb94ab58423fc205fa7caed7106caa6c5a69839a25c03170b6268ec",
+    "sourceCaption": "Figure 11.6. Balance residuals for valid  and invalid  teaching vectors. Both have the same uptake and exports, but the invalid vector produces residuals (0,−1,+1). External closure and nonnegative fluxes are insufficient for intracellular steady-state feasibility. Values computed independently from S and named row balances."
+  },
+  {
+    "chapter": 12,
+    "number": "12.3",
+    "path": "assets/reader-plates/fig-12-3.png",
+    "source": "reading/en/Chapter_12_Reading_Material_Equations_Revised.docx",
+    "sha256": "42885ea4e8a1c525db4c615f4ca14ebf4ebd3f62b27146e1bbe2dee79e12a180",
+    "docxSha256": "23565d68037e11c224c0570c57b752939c127d928a3b03b71991cdb1cbf30cb2",
+    "sourceCaption": "Figure 12.3. Product variability under progressively relaxed minimum biomass requirements. The lower product bound is 0; upper bounds are solved independently by linear programming. At 95% maximal b the interval is[0,0.70]; at 80% it is[0,2.8]. These are feasible ranges, not confidence intervals."
+  },
+  {
+    "chapter": 13,
+    "number": "13.1",
+    "path": "assets/course-plates/w7-fig-13-1.png",
+    "source": "reading/en/Chapter_13_Reading_Material_Equations_Revised.docx",
+    "sha256": "62ead6ff967139f7f4828dd84da2c562590c21fd373f037b3688e3620169df2c",
+    "docxSha256": "e3741015b783e100be5581ba966458df12a050ae2dc868a71404d42d2eae9e19",
+    "sourceCaption": "Figure 13.1. Three hypothetical conditions demonstrate that RNA, protein and net flux need not change proportionally. Values are stipulated teaching inputs, not experimental data; no biological uncertainty or significance is implied. The pattern motivates competing hypotheses rather than assigning a confirmed bottleneck."
+  },
+  {
+    "chapter": 14,
+    "number": "14.6",
+    "path": "assets/reader-plates/fig-14-6.png",
+    "source": "reading/en/Chapter_14_Reading_Material_Equations_Revised.docx",
+    "sha256": "96f07dc18a2c7d5dccbcf5533be1beabf5874d5ddfb2ea0c7404e374595fe09f",
+    "docxSha256": "52e3670f26ad9596d42769f31459cbbceadc2424d0836ab800830f1f529ad558",
+    "sourceCaption": "Figure 14.6. Hypothetical mean activity predictions and supplied uncertainty summaries for three candidates. Mean-minus-uncertainty values illustrate a risk-sensitive selection rule. These illustrative bars are not experimental SD, SEM or validated confidence intervals."
+  },
+  {
+    "chapter": 15,
+    "number": "15.4",
+    "path": "assets/reader-plates/fig-15-4.png",
+    "source": "reading/en/Chapter_15_Reading_Material_Equations_Revised.docx",
+    "sha256": "8bd99b0cb45181f044a949aa4f3d1d7a673c34db596facf21ddae8de47222be1",
+    "docxSha256": "3d98db9880b8f9e37804de3316ea171cf2248e280f46957d34c8a5a444d4b0fb",
+    "sourceCaption": "Figure 15.4. Expected counts from 96 attempted designs and successive conditional yields 0.90, 0.95, 0.90. The counts are expectations, not actual observed samples. For these fixed conditional rates, the expected final count is 73.872 without an independence assumption. Correlation across designs affects the count distribution and variance. If conditional rates differ by design, sum the design-specific success probabilities; marginal stage rates cannot generally be multiplied."
+  },
+  {
+    "chapter": 16,
+    "number": "16.3",
+    "path": "assets/course-plates/w8-fig-16-3.png",
+    "source": "reading/en/Chapter_16_Reading_Material_Equations_Revised.docx",
+    "sha256": "cfee6cac333021623e3d40afc2232ffefe6084ac35277c8a6f6135eca8217de2",
+    "docxSha256": "aba2b860d82ad1a7089f05b9356837efff4d95cc7ca810e702956903ed90b169",
+    "sourceCaption": "Figure 16.3. Hypothetical product amount 40 kg passes through step recoveries 0.95, 0.90 and 0.92 to give 31.464 kg. Overall recovery 0.7866 is based on product mass; purity has a different denominator."
+  }
+]

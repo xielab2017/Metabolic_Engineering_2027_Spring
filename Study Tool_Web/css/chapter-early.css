@@ -1,0 +1,70 @@
+.early-stage {
+  --early-accent: #81edc7;
+  color: #e9f2f4;
+  min-width: 0;
+  background: #101e28;
+}
+.early-week-2 { --early-accent: #ffce79; }
+.early-week-3 { --early-accent: #d3a4ff; }
+.early-week-4 { --early-accent: #80caff; }
+.early-drawing {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 720/322;
+  overflow: visible;
+  color: #89a3ad;
+  background: #10232d;
+}
+.early-week-1 .early-drawing {
+  background: linear-gradient(90deg, #0c212876, #0a1e24b3), url('../assets/gen-fermenter-hall.jpg') center 52% / cover;
+}
+.early-week-2 .early-drawing { background: radial-gradient(ellipse at 30% 70%, #282b24, #102029 70%); }
+.early-week-3 .early-drawing { background: radial-gradient(ellipse at 22% 60%, #38334e, #172331 64%, #111d29); }
+.early-week-4 .early-drawing { background: linear-gradient(150deg, #182d39, #0c1b27); }
+.early-drawing text {
+  font: 15px/1.4 ui-sans-serif, system-ui, sans-serif;
+  pointer-events: none;
+}
+.early-drawing text:not([fill]) { fill: #e1edf0; }
+.early-drawing .early-major { font-size: 20px; font-weight: 700; }
+.early-drawing .early-cap { font-size: 17px; font-weight: 620; }
+.early-drawing .early-small { font-size: 13px; fill:#b9cdd4; }
+.early-drawing .early-num { font: 19px/1.3 ui-monospace, monospace; letter-spacing:-.02em; }
+.early-metal { fill:none; stroke: #c4d4d9; stroke-width:3px; stroke-linecap:round; }
+.early-hot { cursor:pointer; outline:none; }
+.early-hot:is(:hover,:focus-visible) > rect:first-child { stroke:white; stroke-width:3; }
+.early-result { display:grid; grid-template-columns:repeat(auto-fit,minmax(100px,1fr)); padding:15px 20px; gap:16px; background: linear-gradient(100deg,#192f38,#132630 66%); border-top:1px solid #36525c; }
+.early-result > span { min-width:0; }
+.early-result small { display:block; font-size:.76rem; color:#abc1ca; margin-bottom:3px; }
+.early-result strong { color:var(--early-accent); font-weight:600; font-size:clamp(.92rem,1.5vw,1.28rem); line-height:1.35; font-variant-numeric:tabular-nums; }
+.early-controls { padding:13px 20px 7px; display:flex; align-items:center; flex-wrap:wrap; gap:7px; }
+.early-controls button {
+  background:#172b37; border:1px solid #3a5261; color:#c4d6dc; min-height:36px;
+  padding:7px 11px; border-radius:7px; font-size:.83rem;
+}
+.early-controls button[aria-pressed=true] { border-color:var(--early-accent); color:var(--early-accent); background:#253640; }
+.early-range { display:flex; align-items:center; flex-wrap:wrap; gap:5px 10px; margin:0; padding:2px; color:#d3e3e8; font-size:.84rem; }
+.early-range output { color:var(--early-accent); font-variant-numeric:tabular-nums; }
+.early-stage [hidden] { display:none!important; }
+.early-range input { width:clamp(90px,12vw,170px); padding:5px 0; accent-color:var(--early-accent); }
+.early-note { font-size:.74rem; line-height:1.6; color:#a7bbc5; margin:0; padding:1px 20px 13px; }
+.early-stage[data-playing=true] .early-stream { animation:early-traffic 1.1s linear infinite; }
+.early-stage[data-playing=true] .early-bubble { animation:early-rise 2.8s var(--offset,0s) ease-out infinite; }
+.early-stage[data-playing=true] .early-pulse { animation:early-pulse 1.7s ease-in-out infinite alternate; }
+.early-stage .early-scan { opacity:0; }
+.early-stage[data-playing=true] .early-scan { opacity:1; animation:early-sweep 3.5s linear infinite; }
+@keyframes early-sweep { to { transform:translateX(616px) } }
+@keyframes early-rise { 0% { transform:translateY(7px); opacity:.24 } 50% { opacity:1 } 100% { transform:translateY(-17px); opacity:.2 } }
+@keyframes early-traffic { to { stroke-dashoffset:-34 } }
+@keyframes early-pulse { to { opacity:.25 } }
+@media(max-width:700px){
+  .early-drawing .early-small{font-size:16px}
+  .early-result { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px 14px; padding:11px 14px; }
+  .early-controls { padding:10px 13px 7px; }
+  .early-note { padding:0 14px 11px; }
+  .early-range input { width:130px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .early-stage .early-stream,.early-stage .early-bubble,.early-stage .early-pulse,.early-stage .early-scan { animation:none!important; }
+}

@@ -1,0 +1,359 @@
+{
+  "chapter": 1,
+  "week": 1,
+  "title": {
+    "zh": "从代谢反应到一批产品",
+    "en": "From metabolism to one production batch"
+  },
+  "sourceTitle": "From Metabolism to Cell Factories",
+  "question": {
+    "zh": "糖进了罐，怎样知道工厂把它有效地变成了产品？",
+    "en": "Once sugar enters a reactor, how can we tell how effectively it became product?"
+  },
+  "concepts": [
+    {
+      "term": {
+        "zh": "先画边界，再定义转化",
+        "en": "Define the conversion boundary"
+      },
+      "body": {
+        "zh": "画出底物进入培养液、进入细胞、形成前体和产品的路径，并标出实际取样的位置。胞内形成的产品与下游收集到的产品可以有不同的量。\n\n若对照批次的采样阶段或工作体积不同，先列出差别，再解释瓶中浓度的高低。",
+        "en": "Trace the feed from the broth through cellular uptake to a precursor and then to product. Mark where the sample was taken. Formation inside the cell and recovery downstream can give different amounts.\n\nCheck the sampling stage and working volume of both batches before interpreting their endpoint concentrations."
+      }
+    },
+    {
+      "term": {
+        "zh": "滴度、生产强度和产率",
+        "en": "Titer, productivity and yield"
+      },
+      "body": {
+        "zh": "滴度给出终点每升培养液含多少产品。平均体积生产强度用产品浓度的净增量除以培养时间。质量产率再换一个分母，问每克已消耗底物形成了多少克产品。\n\n排班时罐时可能紧张，原料采购时底物可能紧张。先指出约束，才能解释同一对批次为什么会有两种排序。",
+        "en": "Titer gives product concentration at the endpoint. Average volumetric productivity divides the net concentration gain by elapsed time. Mass yield measures grams of product formed per gram of substrate consumed.\n\nScheduling can be limited by vessel hours, whereas purchasing can be limited by feedstock. Naming the constraint explains why the same batches can rank differently."
+      }
+    },
+    {
+      "term": {
+        "zh": "把设计主张改写成可检查的预测",
+        "en": "Turn a design claim into a testable prediction"
+      },
+      "body": {
+        "zh": "从图上选一个产品前体，沿上游追到碳源，再标出可能供应还原力或参与竞争的支路。箭头表明生化连接；画出路线还不能确定实际有多少碳流向产品。\n\n把“这个前体限制生产”写成一个能被推翻的预期。例如在相同产品和取样窗口下，若前体供应改善而产品形成速率没有提高，就需要检查其他限制。",
+        "en": "Choose a product precursor on the map. Trace it back to the carbon source and mark branches that might supply reducing power or compete for carbon. Connectivity alone leaves the actual flow undetermined.\n\nMake the proposed limitation falsifiable. For example, if precursor supply improves but product formation rate stays flat over the same sampling window, another constraint needs attention."
+      }
+    }
+  ],
+  "figure": {
+    "number": "1.1",
+    "caption": {
+      "zh": "中央碳代谢怎样接到产品前体",
+      "en": "How central carbon metabolism connects to product precursors"
+    },
+    "guide": {
+      "zh": "从葡萄糖-6-磷酸处分岔，沿糖酵解或氧化磷酸戊糖途径走，再找通向目标前体的连接。虚线把多步反应压在了一起。箭头宽度没有通量单位。",
+      "en": "Start at glucose 6-phosphate and follow either glycolysis or the oxidative pentose phosphate pathway. Find a connection to a product precursor. Dashed lines compress several reactions. Arrow widths have no flux units."
+    }
+  },
+  "example": {
+    "title": {
+      "zh": "两批发酵如何排班",
+      "en": "Scheduling two fermentation batches"
+    },
+    "inputs": {
+      "zh": "相同工作体积，两批初始产品都是 0 g/L。A 在 48 h 达到 24 g/L，消耗葡萄糖 60 g/L；B 在 24 h 达到 18 g/L，消耗 36 g/L。为教材假设数据。",
+      "en": "Both teaching batches start at 0 g/L product and share a working volume. A reaches 24 g/L in 48 h using 60 g/L glucose. B reaches 18 g/L in 24 h using 36 g/L glucose."
+    },
+    "reasoning": {
+      "zh": "A 的平均体积生产强度为 24/48 = 0.50 g/(L·h)，B 为 18/24 = 0.75 g/(L·h)。A 的葡萄糖质量产率为 24/60 = 0.40 g/g，B 为 18/36 = 0.50 g/g。",
+      "en": "A averages 24/48 = 0.50 g/(L·h), and B averages 18/24 = 0.75 g/(L·h). The glucose mass yields are 24/60 = 0.40 g/g for A and 18/36 = 0.50 g/g for B."
+    },
+    "interpretation": {
+      "zh": "回收线若只收一升，A 每升含更多产品。若瓶颈是培养罐时，B 每罐时产出更多。实际排班还需知道换批时长与下游损失。",
+      "en": "A delivers more product in a single litre of broth. B gives more product per reactor hour of cultivation. Turnaround time and recovery losses would also be needed for a plant schedule."
+    },
+    "source": {
+      "zh": "英文第 1 章，Worked Example 1，计算 TRY 的教学数据表",
+      "en": "English Ch 1, Worked Example 1, teaching table for the TRY calculation"
+    }
+  },
+  "pause": {
+    "prompt": {
+      "zh": "要在汇报中使用“提高了生产效率”，你会先追问哪个分母？",
+      "en": "A report claims improved production efficiency. Which denominator would you ask for first?"
+    },
+    "feedback": {
+      "zh": "要求注明受限资源、采样时刻、工作体积及单位。若对方回答的是罐时，就比较平均体积生产强度；若回答的是糖耗，就比较已消耗葡萄糖的质量产率。",
+      "en": "Ask for the limiting resource, sampling time, working volume and unit. Compare volumetric productivity for reactor time and mass yield on consumed glucose for feed use."
+    }
+  },
+  "chinese": {
+    "chapter": 1,
+    "section": "§1.1.4",
+    "note": {
+      "zh": "对读“代谢工程的主要研究方法”。把理性设计中的改造假说写到碳流图上，再为它配一个能观察的生产表型。",
+      "en": "Read the section on metabolic engineering methods. Put a rational-design hypothesis on the carbon map and pair it with one observable production phenotype."
+    }
+  },
+  "connection": {
+    "zh": "A1 的产品碳流图要标清采样边界。本周第 2 章将为图上的前体补上 ATP 与还原力需求。",
+    "en": "Mark the sampling boundary on the A1 carbon map. Chapter 2 adds ATP and reducing-power demands to its precursor branches."
+  },
+  "foundations": {
+    "overview": {
+      "zh": "同一批糖分给了生长、产品和副产物。比较两批发酵时，滴度看每升有多少产品，得率看每克原料换来多少产品，生产强度看每升罐容每小时产出多少。",
+      "en": "Cells divide the feed among growth, product and by-products. Titer tells you how much product a liter contains, yield how much each gram of feed delivers, and volumetric productivity how much each liter of reactor produces per hour."
+    },
+    "topics": [
+      {
+        "book": "en",
+        "chapter": 1,
+        "section": "1 Chassis selection is a design decision",
+        "term": {
+          "zh": "底盘要与产品匹配",
+          "en": "Match host to product"
+        },
+        "body": {
+          "zh": "选底盘时，查它能否供应产品前体、耐受产品积累，并把产品送到便于回收的位置。",
+          "en": "Check whether a host supplies the precursor, tolerates accumulating product and places it where it can be recovered."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 1,
+        "section": "Growth maintenance and non growth associated production",
+        "term": {
+          "zh": "糖也供养细胞",
+          "en": "Cells also consume feed"
+        },
+        "body": {
+          "zh": "培养液中糖减少，一部分用于新细胞和维持生命。结合生物量与产品的变化，才能解释这一批糖的去向。",
+          "en": "Feed can support new biomass and cellular maintenance. Compare biomass and product over time to interpret sugar disappearance."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 1,
+        "section": "Recovery and dilution accounting",
+        "term": {
+          "zh": "发酵与回收",
+          "en": "Fermentation and recovery"
+        },
+        "body": {
+          "zh": "过滤和纯化中的每一步都可能损失产品。高滴度批次是否多交货，要看收罐总量及各段回收率。",
+          "en": "Filtration and purification can each lose material. A concentrated broth delivers more product only if harvest amount and downstream recovery support that conclusion."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 1,
+        "section": "1.1.4",
+        "term": {
+          "zh": "从机理或表型出发",
+          "en": "Start from mechanism or phenotype"
+        },
+        "body": {
+          "zh": "理性设计从已知通路提出改动；反向代谢工程从已有优良表型寻找原因。两条路线都需要验证因果关系。",
+          "en": "Rational design starts with a pathway hypothesis. Inverse metabolic engineering starts with a useful phenotype and works back toward its cause."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 1,
+        "section": "1.2.3",
+        "term": {
+          "zh": "零件到系统",
+          "en": "From parts to systems"
+        },
+        "body": {
+          "zh": "启动子属于调控零件。把零件连成模块后，还要检查它在完整细胞里如何响应，才能评价系统性能。",
+          "en": "A promoter is a regulatory part. Once parts form a module, its response in the whole cell determines whether it serves the larger system."
+        }
+      }
+    ],
+    "numeracy": {
+      "zh": "同体积、初始无产品时，18 g/L 除以 24 h 得 0.75 g/(L·h)。",
+      "en": "At fixed volume with zero starting product, 18 g/L divided by 24 h gives 0.75 g/(L·h)."
+    },
+    "takeaway": {
+      "zh": "A 批终点更浓，B 批每占用一小时罐时形成的产品更多。排产时先说明受限的是哪种资源。",
+      "en": "Batch A finishes at a higher concentration. Batch B forms more product per reactor hour. Rank them against the resource the schedule limits."
+    },
+    "support": [
+      {
+        "book": "en",
+        "chapter": 1,
+        "section": "4 Worked Example 1: calculate TRY transparently",
+        "term": {
+          "zh": "三个生产指标各在比较什么",
+          "en": "Choose the denominator"
+        },
+        "body": {
+          "zh": "圈出产品净增量，然后分别找出工作体积、占罐时间与实际耗料。用结果的单位检查每一次除法。",
+          "en": "Identify net product formed, working volume, vessel time and consumed feed. Use the units to check what each division measures."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 1,
+        "section": "Amount balances for batch fed batch and continuous culture",
+        "term": {
+          "zh": "体积变化时记总量",
+          "en": "Track amount when volume changes"
+        },
+        "body": {
+          "zh": "先将每个采样点的浓度和当时体积配对，再画出进料与取走的物料。记录单位可避免把质量流和浓度直接相加。",
+          "en": "Pair each sample concentration with its volume, then trace feeds and removals. Label units before adding streams to inventories."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 1,
+        "section": "Oxygen transfer and a conditional biomass ceiling",
+        "term": {
+          "zh": "供氧能力与细胞需求",
+          "en": "Oxygen supply and demand"
+        },
+        "body": {
+          "zh": "在同一体积与时间基准上比较传氧能力和细胞总需氧。把临界溶氧与比耗氧率视为给定工况的假设。",
+          "en": "Put oxygen transfer and total demand on one volume and time basis. Treat critical dissolved oxygen and specific demand as operating assumptions."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 1,
+        "section": "Case 1 Porphyrin production and the choice of a hybrid process",
+        "term": {
+          "zh": "分阶段追踪产品身份",
+          "en": "Track product identity across stages"
+        },
+        "body": {
+          "zh": "读工艺案例时，分栏记录每阶段的起始物、产出物、容器规模与证据来源。若阶段间改变分子身份，须标出转换节点。",
+          "en": "For each stage, record input, output, vessel scale and source of evidence. Mark every point where the molecular identity changes."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 1,
+        "section": "Case 6 A biosensor is a measurement and control component",
+        "term": {
+          "zh": "信号与产品测量",
+          "en": "Screen signals and product assays"
+        },
+        "body": {
+          "zh": "列出传感读数受哪些非产品因素影响，再选择一个测量原理不同的产品检测作对照。",
+          "en": "List factors other than product that can affect a sensor signal, then choose an independent product assay based on a different measurement principle."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 1,
+        "section": "Case 2 Host selection as a conditional model comparison",
+        "term": {
+          "zh": "模型结果的比较边界",
+          "en": "Boundaries of host predictions"
+        },
+        "body": {
+          "zh": "比较模型排名前，记录底物交换、维持需求、生长要求与优化目标。改变一项边界，检查排名是否随之改变。",
+          "en": "Record substrate exchange, maintenance, growth requirements and the objective before comparing model rankings. Vary one boundary to check whether the ranking persists."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 1,
+        "section": "6 Reproducible R calculations and an AI audit",
+        "term": {
+          "zh": "用证据迭代设计",
+          "en": "Revise a design using evidence"
+        },
+        "body": {
+          "zh": "为一次工程循环记录预测、可区分预测的观测和修订条件。保留失败记录，可帮助下一轮识别同样的假设。",
+          "en": "Record a prediction, a discriminating observation and a revision criterion. Keep failed attempts so the next round can recognize repeated assumptions."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 1,
+        "section": "The cell factory: an engineered system rather than a modified gene",
+        "term": {
+          "zh": "产物类型与生产任务",
+          "en": "Product type changes the production task"
+        },
+        "body": {
+          "zh": "比较蛋白产物和由多步反应形成的小分子时，分别画出形成产品所需的步骤，再标出与宿主生长共享的资源。",
+          "en": "For a protein product and a small molecule made through several reactions, sketch the steps needed and mark the resources shared with host growth."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 1,
+        "section": "1.3.2",
+        "term": {
+          "zh": "技术发展要解决哪个瓶颈",
+          "en": "Link a development to a bottleneck"
+        },
+        "body": {
+          "zh": "从原料、转化或回收中选一个具体限制，再追问一种新工具可以改变哪项观测。把预期收益与尚需验证的条件写在一起。",
+          "en": "Choose a concrete feedstock, conversion or recovery constraint, then identify which measurement a new tool could change. State the expected benefit and a condition that still needs testing."
+        }
+      }
+    ]
+  },
+  "application": {
+    "site": {
+      "zh": "发酵排产台 · 教材假设的 B 批，定容且起始无产品",
+      "en": "Fermentation scheduling desk · hypothetical batch B at constant volume, zero initial product"
+    },
+    "readings": [
+      {
+        "station": {
+          "zh": "收罐产品检测",
+          "en": "Harvest product assay"
+        },
+        "value": {
+          "zh": "18 g/L",
+          "en": "18 g/L"
+        }
+      },
+      {
+        "station": {
+          "zh": "批记录计时",
+          "en": "Batch clock"
+        },
+        "value": {
+          "zh": "24 h",
+          "en": "24 h"
+        }
+      }
+    ],
+    "formula": {
+      "zh": "平均体积生产率 = 18 g/L ÷ 24 h",
+      "en": "Mean volumetric productivity = 18 g/L ÷ 24 h"
+    },
+    "result": {
+      "zh": "0.75 g/(L·h)",
+      "en": "0.75 g/(L·h)"
+    },
+    "decision": {
+      "zh": "与 A 批的 0.50 g/(L·h) 比，罐时紧张时优先考虑 B；回收损失须另计。",
+      "en": "Compare with 0.50 g/(L·h) for A. Favour B when vessel hours are scarce and account for downstream losses separately."
+    }
+  },
+  "questionCards": {
+    "EN01-Q01": 0,
+    "EN01-Q05": 2,
+    "t1-1": 3,
+    "w1-c2": 3,
+    "t1-2": 4,
+    "w1-c3": 4,
+    "EN01-Q02": 5,
+    "EN01-Q03": 6,
+    "EN01-Q04": 7,
+    "EN01-Q06": 8,
+    "EN01-Q08": 8,
+    "EN01-Q07": 9,
+    "EN01-Q09": 10,
+    "EN01-Q10": 11,
+    "w1-c4": 11,
+    "t1-3": 13,
+    "w1-c1": 12
+  }
+}

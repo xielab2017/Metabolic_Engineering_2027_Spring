@@ -1,0 +1,330 @@
+{
+  "chapter": 16,
+  "week": 8,
+  "title": {
+    "zh": "细胞工厂最后能交付多少合格产品？",
+    "en": "How much product can the cell factory deliver to specification?"
+  },
+  "sourceTitle": "Cell Factory Challenge Design and Industrial Translation",
+  "question": {
+    "zh": "三支团队分别采用人工设计、模型优化和 AI 推荐。如果发酵终点、回收损失与纯度要求都不同，依据什么决定继续哪条路线？",
+    "en": "One team designs by hand, one uses an optimization model and one follows AI recommendations. How can their routes be assessed when fermentation endpoints, recovery losses and purity requirements differ?"
+  },
+  "concepts": [
+    {
+      "term": {
+        "zh": "比较的交付边界",
+        "en": "A shared delivery boundary"
+      },
+      "body": {
+        "zh": "先约定同一种最终化合物、相同规格与时间范围。滴度的分母是体积，原料产率的分母是投入或耗用的原料，交付质量则要乘上工作体积并经过回收。若中途把前体转化为另一化合物，还要按各自摩尔质量和转化计量交接。",
+        "en": "Agree on the final chemical, specification and time horizon. Titer is per unit volume, substrate yield is per amount of feed supplied or consumed, and delivered mass depends on working volume and recovery. If a precursor becomes a different chemical, account for conversion stoichiometry and the two molecular masses at the handoff."
+      }
+    },
+    {
+      "term": {
+        "zh": "回收率与纯度",
+        "en": "Recovery and purity"
+      },
+      "body": {
+        "zh": "段回收率以进入这一段的目标产品质量为分母。纯度以该段所得混合物的总质量为分母。若回收率已用分析测定的目标产品质量计算，就不应在同一笔目标质量上重复乘纯度。最终还要单独检查产品是否达标。",
+        "en": "A stage recovery divides target mass leaving that stage by target mass entering it. Purity divides target mass by total mass of the isolated mixture. If recovery already uses analytically measured target mass, multiplying that target mass by purity again double-counts the correction. Check the purity specification separately."
+      }
+    },
+    {
+      "term": {
+        "zh": "在不确定性下作放行决定",
+        "en": "Deciding whether to proceed"
+      },
+      "body": {
+        "zh": "模型最优值、实测终点和暂定假设应在记录中分列。先约定过线条件与可接受的不确定范围，再比较多条路线；还要指出哪个未测量的参数最可能让决定反转。若缺少纯度或回收证据，可以先决定下一笔测量预算投向哪里。",
+        "en": "Record model optima, measured endpoints and assumptions separately. Set the acceptance criterion and acceptable uncertainty before comparing routes. Identify an unresolved parameter that could reverse the decision. If purity or recovery has not been measured, the immediate decision can be where to spend the next measurement budget."
+      }
+    }
+  ],
+  "figure": {
+    "number": "16.3",
+    "caption": {
+      "zh": "同一目标产品从发酵液经过三段回收的质量变化，单位为 kg。",
+      "en": "Mass of the same target product in broth and after three recovery stages, in kg."
+    },
+    "guide": {
+      "zh": "每个点表示该处剩余的目标产品库存。第二段从 38 减至 34.2 kg，损失应按 38 kg 计。图中没有混合物总量，因此无法从这条折线读出纯度。横轴是工艺步骤，没有给出工艺耗时。",
+      "en": "Each point is the target inventory remaining at one stage. In stage two it falls from 38 to 34.2 kg, so the loss is calculated against 38 kg. Purity would require the total mixture mass. The horizontal axis lists operations and provides no elapsed times."
+    }
+  },
+  "example": {
+    "title": {
+      "zh": "从发酵液中的 40 kg 核算到交付端",
+      "en": "Account for 40 kg from broth to delivery"
+    },
+    "inputs": {
+      "zh": "假设发酵终点含目标产品 40 kg，后续三段对同一产品的回收率分别为 95%、90%、92%。各段都按前一段实际转入的目标产品计。",
+      "en": "At harvest the broth contains 40 kg of target. The three subsequent stages recover 95%, 90% and 92% of that same target, each relative to the target mass entering its own stage."
+    },
+    "reasoning": {
+      "zh": "第一段剩余 40×0.95 = 38 kg，第二段为 38×0.90 = 34.2 kg，第三段为 34.2×0.92 = 31.464 kg。总回收率为 31.464/40 = 78.66%，沿程损失共 8.536 kg。",
+      "en": "The first stage leaves 40×0.95 = 38 kg. The second leaves 38×0.90 = 34.2 kg, and the third 34.2×0.92 = 31.464 kg. Overall recovery is 31.464/40 = 78.66%, and total target loss is 8.536 kg."
+    },
+    "interpretation": {
+      "zh": "31.464 kg 是这组假设下的目标物质量。若交付还要求纯度或规定期限，该算例尚未提供足够数据。把最不确定的段回收率改动一次，观察团队决定是否改变，并记录需要哪项测量来确认它。",
+      "en": "The 31.464 kg is the target mass under these assumptions. If delivery also requires a purity specification or a deadline, additional measurements are needed. Change the least certain stage recovery once, check whether the team decision changes and record which measurement could settle it."
+    },
+    "source": {
+      "zh": "英文第 16 章图 16.3、§5 Worked clinic 1 的教学回收算例。",
+      "en": "English Chapter 16, Figure 16.3 and the teaching recovery calculation in §5 Worked clinic 1."
+    }
+  },
+  "pause": {
+    "prompt": {
+      "zh": "同一批 50 kg 目标产品，路线 A 回收 90%、纯度 80%，路线 B 回收 75%、纯度 98%。合同规格要求纯度至少 95%。哪条路线已满足这项规格？",
+      "en": "The same 50 kg of target is available to either route. A recovers 90% at 80% purity, B recovers 75% at 98% purity. Which route currently satisfies a minimum purity specification of 95%?"
+    },
+    "feedback": {
+      "zh": "按目标质量定义回收率，A 可收得 45 kg 目标物，但纯度未过线。B 的目标物为 37.5 kg，已达到这项纯度要求。A 是否值得追加精制取决于精制后的回收率、成本与测试结果。此处的数字来自本章另一独立教学案例。",
+      "en": "With recovery defined on target mass, A yields 45 kg of target but falls below the purity threshold. B yields 37.5 kg and meets this purity requirement. Additional polishing of A would require its own recovery, cost and purity evidence. These values come from the chapter’s separate Worked clinic 5."
+    }
+  },
+  "chinese": {
+    "chapter": 1,
+    "section": "§1.1.4",
+    "note": {
+      "zh": "“代谢工程的主要研究方法”介绍了由途径设计出发的理性方法，也介绍了由目标表型反推因素的反向方法。把团队三条路线各自的出发点写清，再用同一交付指标检验其最后的主张。",
+      "en": "The section on metabolic engineering methods describes rational design starting from a pathway and inverse approaches starting from a desired phenotype. State where each team route starts, then evaluate its final claim against the same delivery metric."
+    }
+  },
+  "connection": {
+    "zh": "第 15 章交付可追溯的样本及物料，本章把它们换算为符合规格的产品。提交 A5 和团队档案时，附一张同边界路线比较表、一个继续或停止的理由，以及最可能改变决定的下一项观测。",
+    "en": "Chapter 15 hands over traceable samples and material. This chapter accounts for their conversion into product meeting specification. Submit A5 and the team dossier with a matched-boundary route comparison, a reason to proceed or stop, and the next observation most likely to change that decision."
+  },
+  "foundations": {
+    "overview": {
+      "zh": "比较三条路线，要先统一产品规格和交付边界。沿批次追踪原料、收罐产品和各步回收损失，最后以合格产品的交付量和事先约定的停止标准判断。",
+      "en": "Compare the three routes against one product specification and delivery boundary. Track feed, harvest mass and losses through recovery, then judge each route by in-spec product delivered and the agreed stopping criteria."
+    },
+    "topics": [
+      {
+        "book": "en",
+        "chapter": 16,
+        "section": "Define the product before optimizing production",
+        "term": {
+          "zh": "先定义交付品",
+          "en": "Define the product for delivery"
+        },
+        "body": {
+          "zh": "同一种分子可以作为下游转化的中间体，也可以作为有纯度要求的成品。比较路线前先统一交接位置、产品形态和规格。",
+          "en": "The same molecule can be an intermediate for a downstream reaction or a finished product with a purity specification. Align the handover point, product form and specification across routes."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 16,
+        "section": "Process scale changes histories as well as vessel volume",
+        "term": {
+          "zh": "放大改变细胞经历的环境",
+          "en": "Scale changes what cells experience"
+        },
+        "body": {
+          "zh": "大罐中的细胞会随流动经历不同的底物和氧水平。一个平均溶氧值可能掩盖这些起伏，比较小试和放大结果时要看波动持续多久。",
+          "en": "Cells moving through a large vessel may encounter changing substrate and oxygen levels. A mean oxygen value can hide these fluctuations. Check their duration when comparing scales."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 16,
+        "section": "Environmental comparison needs a functional unit and a boundary",
+        "term": {
+          "zh": "为环境比较定一个单位",
+          "en": "Choose a unit for environmental comparisons"
+        },
+        "body": {
+          "zh": "若考察每千克合格产品的负担，两条路线都要计入对应的原料、能耗和回收损失。改变交付边界会改变每千克分摊的负担。",
+          "en": "For an impact per kilogram of specification-grade product, account consistently for inputs, energy and recovery losses. Moving the delivery boundary changes the burden assigned to each kilogram."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 1,
+        "section": "1.1.4",
+        "term": {
+          "zh": "路线选择要同时看原料与资源",
+          "en": "Compare the demands of candidate routes"
+        },
+        "body": {
+          "zh": "同一产品可由不同路线形成。路线步骤、底物得率以及 ATP 或还原力需求共同影响可行性，可先用这些条件解释为什么保留某个备选。",
+          "en": "Routes to the same product differ in step count, substrate yield and demand for ATP or reducing power. Use these criteria to explain why an alternative deserves consideration."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 12,
+        "section": "12.1.2",
+        "term": {
+          "zh": "多成员分工的交接边界",
+          "en": "Account for division of labour"
+        },
+        "body": {
+          "zh": "多种微生物可分别承担不同转化。若产品路线依靠成员间传递中间体，就要把它的形成、传递和下游利用一起计入对照。",
+          "en": "Different microorganisms can perform different parts of a conversion. If a route depends on an intermediate transfer, include its formation, transfer and downstream use in the comparison."
+        }
+      }
+    ],
+    "numeracy": {
+      "zh": "末段接收 34.2 kg 目标物，回收率为 92%。可交出的目标物质量为 34.2 × 0.92 = 31.464 kg。",
+      "en": "The final stage receives 34.2 kg of target and recovers 92%. It passes on 34.2 × 0.92 = 31.464 kg of target."
+    },
+    "takeaway": {
+      "zh": "发酵液中的 40 kg 经过三段后只剩约 31.5 kg 目标物。出货前还需把纯度与交付规格对照。",
+      "en": "The 40 kg present at harvest becomes about 31.5 kg of target after three stages. Compare the purity with the delivery specification before release."
+    },
+    "support": [
+      {
+        "book": "en",
+        "chapter": 16,
+        "section": "Worked clinic 1 From broth yield to recovered product",
+        "term": {
+          "zh": "产品质量与回收分母",
+          "en": "Product mass and the recovery denominator"
+        },
+        "body": {
+          "zh": "给每一步产品质量标记进入和离开的位置。比较比值之前，注明分母是投入底物、收获产品还是进入本段的产品。",
+          "en": "Label where product mass enters and leaves each step. Identify whether the denominator is substrate, harvested product or target entering the current stage."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 16,
+        "section": "Worked clinic 2 Annualized cost is a declared model",
+        "term": {
+          "zh": "把资本支出换到年度边界",
+          "en": "Putting capital costs on an annual basis"
+        },
+        "body": {
+          "zh": "给支出和交付量画一条时间线，标记一次性投入、每年的支付及期间内的合格产量。用统一的时间口径比较单位成本。",
+          "en": "Draw a timeline showing capital outlay, annual payments and qualified output within each period. Compare unit costs on a consistent time basis."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 16,
+        "section": "Worked clinic 3 Correcting an ideal extraction stage count",
+        "term": {
+          "zh": "理想级与实际回收线",
+          "en": "Ideal stages and an actual recovery line"
+        },
+        "body": {
+          "zh": "先列出相平衡、流量和级效率的假设。对所选整数级数重新计算回收，检查它在假设下能否满足要求。",
+          "en": "List the equilibrium, flow and stage-efficiency assumptions. Re-evaluate recovery at the chosen whole number of stages to check the requirement."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 16,
+        "section": "Clinic 9 Oxygen demand, heat and a conditional transfer requirement",
+        "term": {
+          "zh": "把单位细胞需求换到整罐",
+          "en": "From cell-specific demand to the vessel"
+        },
+        "body": {
+          "zh": "依次写清每克干重、每升和整罐三种基准；再注明所采用的时间单位。画一处局部环境来检查平均值遗漏的信息。",
+          "en": "Distinguish per dry mass, per litre and whole-vessel bases and keep the time unit explicit. Sketch a local region to check what vessel averages hide."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 16,
+        "section": "The final comparison should preserve a meaningful alternative",
+        "term": {
+          "zh": "给备选路线同等条件",
+          "en": "Give the alternative a fair comparison"
+        },
+        "body": {
+          "zh": "先选能回答同一生产问题的备选路线，再核对两边拥有的测量、时间和验证预算。说明什么结果会让团队改选。",
+          "en": "Choose an alternative that addresses the same production question. Match information, time and validation budgets, and identify a result that would change the choice."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 16,
+        "section": "A cell-factory dossier is an argument with linked evidence",
+        "term": {
+          "zh": "项目结论的证据类型",
+          "en": "Evidence types in a design dossier"
+        },
+        "body": {
+          "zh": "给决定所依赖的每个数字注明来源和适用边界；追问它来自测量、带条件的模型计算，还是有待检验的设想。",
+          "en": "Record the source and boundary of each decision-relevant quantity. Ask whether it comes from a measurement, a conditional model or an assumption awaiting a test."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 16,
+        "section": "Case 4 Carbon-dioxide reduction requires an electron and energy argument",
+        "term": {
+          "zh": "分别追踪碳、电子和能量",
+          "en": "Trace carbon, electrons and energy separately"
+        },
+        "body": {
+          "zh": "标出哪一种物料提供了产品中的碳，再问还原所需电子和过程所需能量从哪里来。标记三类输入中实际计量了哪些。",
+          "en": "Trace the material supplying product carbon, the electron source for reduction and the energy source for the process. Mark which of these inputs were actually measured."
+        }
+      }
+    ]
+  },
+  "application": {
+    "site": {
+      "zh": "下游回收车间 · 教材批次物料账",
+      "en": "Downstream recovery area · teaching batch ledger"
+    },
+    "readings": [
+      {
+        "station": {
+          "zh": "末段进料交接单",
+          "en": "Final-stage feed ledger"
+        },
+        "value": {
+          "zh": "34.2 kg 目标物",
+          "en": "34.2 kg of target"
+        }
+      },
+      {
+        "station": {
+          "zh": "末段回收率记录",
+          "en": "Final-stage recovery record"
+        },
+        "value": {
+          "zh": "目标物回收率 92%",
+          "en": "92% target recovery"
+        }
+      }
+    ],
+    "formula": {
+      "zh": "末段目标物出口质量 = 34.2 kg × 0.92",
+      "en": "Target mass leaving final stage = 34.2 kg × 0.92"
+    },
+    "result": {
+      "zh": "31.464 kg 目标物",
+      "en": "31.464 kg of target"
+    },
+    "decision": {
+      "zh": "把 31.464 kg 记入交付账，再用独立质量检测核对纯度。只有满足约定规格的物料计入合格交付量。",
+      "en": "Enter 31.464 kg in the delivery ledger and verify purity independently. Count material toward qualified delivery once it meets the agreed specification."
+    }
+  },
+  "questionCards": {
+    "EN16-Q01": 0,
+    "EN16-Q02": 5,
+    "EN16-Q03": 6,
+    "EN16-Q04": 7,
+    "EN16-Q05": 1,
+    "EN16-Q06": 8,
+    "EN16-Q07": 0,
+    "EN16-Q08": 11,
+    "EN16-Q09": 9,
+    "EN16-Q10": 10,
+    "w8q2": 5,
+    "w8core1": 0,
+    "w8core3": 5,
+    "w8core4": 10
+  }
+}

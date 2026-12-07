@@ -1,0 +1,204 @@
+{
+  "chapter": 5,
+  "docxSha256": "a9b5d7c4325f4e5c4c0271963888b94ad319c602250e6a314b069f0e817fdee0",
+  "displays": [
+    {
+      "paragraph": 24,
+      "section": "2 Core concepts and quantitative foundations",
+      "subsection": "Quantitative Theory Enzyme Kinetics and Metabolic Control Analysis (MCA)",
+      "ref": "",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msubsup><mrow><mi>C</mi></mrow><mrow><mi>i</mi></mrow><mrow><mi>J</mi></mrow></msubsup><mo>=</mo><mfrac><mrow><mi>d</mi><mi>J</mi><mo>/</mo><mi>J</mi></mrow><mrow><mi>d</mi><msub><mrow><mi>E</mi></mrow><mrow><mi>i</mi></mrow></msub><mo>/</mo><msub><mrow><mi>E</mi></mrow><mrow><mi>i</mi></mrow></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>d</mi><mrow><mo>(</mo><mrow><mtext>ln</mtext><mi>J</mi></mrow><mo>)</mo></mrow></mrow><mrow><mi>d</mi><mrow><mo>(</mo><mrow><mtext>ln</mtext><msub><mrow><mi>E</mi></mrow><mrow><mi>i</mi></mrow></msub></mrow><mo>)</mo></mrow></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 29,
+      "section": "2 Core concepts and quantitative foundations",
+      "subsection": "Quantitative Theory Enzyme Kinetics and Metabolic Control Analysis (MCA)",
+      "ref": "",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><munderover><mo stretchy=\"false\">∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi>n</mi></mrow></munderover><mrow><msubsup><mrow><mi>C</mi></mrow><mrow><mi>i</mi></mrow><mrow><mi>J</mi></mrow></msubsup></mrow></mrow><mo>=</mo><mn>1.0</mn></math>"
+    },
+    {
+      "paragraph": 86,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 5.1 Exact Derivation of the MCA Summation Theorem, Connectivity Theorem, and 2-Step Control Equations",
+      "ref": "5.1",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><munderover><mo stretchy=\"false\">∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi>n</mi></mrow></munderover><mrow><msubsup><mrow><mi>C</mi></mrow><mrow><mi>i</mi></mrow><mrow><mi>J</mi></mrow></msubsup></mrow></mrow><mo>=</mo><mn>1.0</mn><mo>,</mo><mo> </mo><mtext>and</mtext><mo> </mo><mrow><munderover><mo stretchy=\"false\">∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi>n</mi></mrow></munderover><mrow><msubsup><mrow><mi>C</mi></mrow><mrow><mi>i</mi></mrow><mrow><msub><mrow><mi>S</mi></mrow><mrow><mi>k</mi></mrow></msub></mrow></msubsup></mrow></mrow><mo>=</mo><mn>0</mn></math>"
+    },
+    {
+      "paragraph": 91,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 5.1 Exact Derivation of the MCA Summation Theorem, Connectivity Theorem, and 2-Step Control Equations",
+      "ref": "5.2",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><munderover><mo stretchy=\"false\">∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi>n</mi></mrow></munderover><mrow><msubsup><mrow><mi>C</mi></mrow><mrow><mi>i</mi></mrow><mrow><mi>J</mi></mrow></msubsup></mrow></mrow><mo>⋅</mo><msubsup><mrow><mi>ε</mi></mrow><mrow><msub><mrow><mi>S</mi></mrow><mrow><mi>k</mi></mrow></msub></mrow><mrow><msub><mrow><mi>v</mi></mrow><mrow><mi>i</mi></mrow></msub></mrow></msubsup><mo>=</mo><mn>0</mn></math>"
+    },
+    {
+      "paragraph": 96,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 5.1 Exact Derivation of the MCA Summation Theorem, Connectivity Theorem, and 2-Step Control Equations",
+      "ref": "5.3",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msubsup><mrow><mi>C</mi></mrow><mrow><mn>1</mn></mrow><mrow><mi>J</mi></mrow></msubsup><mo>=</mo><mfrac><mrow><msubsup><mrow><mi>ε</mi></mrow><mrow><msub><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow></msub></mrow><mrow><msub><mrow><mi>v</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></msubsup></mrow><mrow><msubsup><mrow><mi>ε</mi></mrow><mrow><msub><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow></msub></mrow><mrow><msub><mrow><mi>v</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></msubsup><mo>−</mo><msubsup><mrow><mi>ε</mi></mrow><mrow><msub><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow></msub></mrow><mrow><msub><mrow><mi>v</mi></mrow><mrow><mn>1</mn></mrow></msub></mrow></msubsup></mrow></mfrac><mo>,</mo><mo> </mo><msubsup><mrow><mi>C</mi></mrow><mrow><mn>2</mn></mrow><mrow><mi>J</mi></mrow></msubsup><mo>=</mo><mfrac><mrow><mo>−</mo><msubsup><mrow><mi>ε</mi></mrow><mrow><msub><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow></msub></mrow><mrow><msub><mrow><mi>v</mi></mrow><mrow><mn>1</mn></mrow></msub></mrow></msubsup></mrow><mrow><msubsup><mrow><mi>ε</mi></mrow><mrow><msub><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow></msub></mrow><mrow><msub><mrow><mi>v</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></msubsup><mo>−</mo><msubsup><mrow><mi>ε</mi></mrow><mrow><msub><mrow><mi>X</mi></mrow><mrow><mn>1</mn></mrow></msub></mrow><mrow><msub><mrow><mi>v</mi></mrow><mrow><mn>1</mn></mrow></msub></mrow></msubsup></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 120,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 5.2 Factorized Reversible Briggs Haldane Rate Law and Thermodynamic Kinetic Elasticity Decomposition",
+      "ref": "5.5",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>v</mi><mo>=</mo><mfrac><mrow><msubsup><mrow><mi>V</mi></mrow><mrow><mtext>max</mtext></mrow><mrow><mo>+</mo></mrow></msubsup><mo>⋅</mo><mrow><mo>(</mo><mrow><mo>[</mo><mi>S</mi><mo>]</mo><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>S</mi></mrow></msub></mrow><mo>)</mo></mrow><mo>−</mo><msubsup><mrow><mi>V</mi></mrow><mrow><mtext>max</mtext></mrow><mrow><mo>−</mo></mrow></msubsup><mo>⋅</mo><mrow><mo>(</mo><mrow><mo>[</mo><mi>P</mi><mo>]</mo><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>P</mi></mrow></msub></mrow><mo>)</mo></mrow></mrow><mrow><mn>1</mn><mo>+</mo><mo>[</mo><mi>S</mi><mo>]</mo><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>S</mi></mrow></msub><mo>+</mo><mo>[</mo><mi>P</mi><mo>]</mo><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>P</mi></mrow></msub></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 124,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 5.2 Factorized Reversible Briggs Haldane Rate Law and Thermodynamic Kinetic Elasticity Decomposition",
+      "ref": "5.6",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>v</mi><mo>=</mo><mo>[</mo><mi>E</mi><mo>]</mo><mo>⋅</mo><msubsup><mrow><mi>k</mi></mrow><mrow><mtext>cat</mtext></mrow><mrow><mo>+</mo></mrow></msubsup><mo>×</mo><msub><mrow><mo>[</mo><mfrac><mrow><mo>[</mo><mi>S</mi><mo>]</mo><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>S</mi></mrow></msub></mrow><mrow><mn>1</mn><mo>+</mo><mo>[</mo><mi>S</mi><mo>]</mo><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>S</mi></mrow></msub><mo>+</mo><mo>[</mo><mi>P</mi><mo>]</mo><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>P</mi></mrow></msub></mrow></mfrac><mo>]</mo></mrow><mrow><mtext>Saturation</mtext></mrow></msub><mo>×</mo><msub><mrow><mo>[</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mi>Γ</mi></mrow><mrow><msub><mrow><mi>K</mi></mrow><mrow><mtext>eq</mtext></mrow></msub></mrow></mfrac><mo>]</mo></mrow><mrow><mtext>Thermodynamic</mtext></mrow></msub></math>"
+    },
+    {
+      "paragraph": 128,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 5.2 Factorized Reversible Briggs Haldane Rate Law and Thermodynamic Kinetic Elasticity Decomposition",
+      "ref": "5.7",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msubsup><mrow><mi>ε</mi></mrow><mrow><mi>S</mi></mrow><mrow><mi>v</mi></mrow></msubsup><mo>=</mo><msub><mrow><mo>[</mo><mfrac><mrow><mn>1</mn><mo>+</mo><mo>[</mo><mi>P</mi><mo>]</mo><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>P</mi></mrow></msub></mrow><mrow><mn>1</mn><mo>+</mo><mo>[</mo><mi>S</mi><mo>]</mo><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>S</mi></mrow></msub><mo>+</mo><mo>[</mo><mi>P</mi><mo>]</mo><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>P</mi></mrow></msub></mrow></mfrac><mo>]</mo></mrow><mrow><mtext>Kinetic</mtext></mrow></msub><mo>+</mo><msub><mrow><mo>[</mo><mfrac><mrow><mi>Γ</mi><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mtext>eq</mtext></mrow></msub></mrow><mrow><mn>1</mn><mo>−</mo><mi>Γ</mi><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mtext>eq</mtext></mrow></msub></mrow></mfrac><mo>]</mo></mrow><mrow><mtext>Thermo</mtext></mrow></msub></math>"
+    },
+    {
+      "paragraph": 131,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 5.2 Factorized Reversible Briggs Haldane Rate Law and Thermodynamic Kinetic Elasticity Decomposition",
+      "ref": "5.8",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msubsup><mrow><mi>ε</mi></mrow><mrow><mi>P</mi></mrow><mrow><mi>v</mi></mrow></msubsup><mo>=</mo><mo>−</mo><msub><mrow><mo>[</mo><mfrac><mrow><mo>[</mo><mi>P</mi><mo>]</mo><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>P</mi></mrow></msub></mrow><mrow><mn>1</mn><mo>+</mo><mo>[</mo><mi>S</mi><mo>]</mo><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>S</mi></mrow></msub><mo>+</mo><mo>[</mo><mi>P</mi><mo>]</mo><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>P</mi></mrow></msub></mrow></mfrac><mo>]</mo></mrow><mrow><mtext>Kinetic</mtext></mrow></msub><mo>−</mo><msub><mrow><mo>[</mo><mfrac><mrow><mi>Γ</mi><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mtext>eq</mtext></mrow></msub></mrow><mrow><mn>1</mn><mo>−</mo><mi>Γ</mi><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mtext>eq</mtext></mrow></msub></mrow></mfrac><mo>]</mo></mrow><mrow><mtext>Thermo</mtext></mrow></msub></math>"
+    },
+    {
+      "paragraph": 163,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 5.A Coupled Transmembrane Transport, Haldane Substrate Inhibition, and Product Toxicity Kinetics",
+      "ref": "5.17",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>v</mi></mrow><mrow><mtext>enz</mtext></mrow></msub><mrow><mo>(</mo><mrow><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><msub><mrow><mi>V</mi></mrow><mrow><mtext>max</mtext><mo>,</mo><mtext>enz</mtext></mrow></msub><mo>⋅</mo><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub></mrow><mrow><msub><mrow><mi>K</mi></mrow><mrow><mi>m</mi></mrow></msub><mo>+</mo><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub><mo>+</mo><msubsup><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow><mrow><mn>2</mn></mrow></msubsup><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mtext>SI</mtext></mrow></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mrow><mi>V</mi></mrow><mrow><mtext>max</mtext><mo>,</mo><mtext>enz</mtext></mrow></msub></mrow><mrow><mn>1</mn><mo>+</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>m</mi></mrow></msub><mo>/</mo><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub><mo>+</mo><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mtext>SI</mtext></mrow></msub></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 167,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 5.A Coupled Transmembrane Transport, Haldane Substrate Inhibition, and Product Toxicity Kinetics",
+      "ref": "5.18",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>S</mi></mrow><mrow><mtext>opt</mtext></mrow></msub><mo>=</mo><msqrt><msub><mrow><mi>K</mi></mrow><mrow><mi>m</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>K</mi></mrow><mrow><mtext>SI</mtext></mrow></msub></msqrt><mo>,</mo><mo> </mo><msub><mrow><mi>v</mi></mrow><mrow><mtext>peak</mtext></mrow></msub><mo>=</mo><mfrac><mrow><msub><mrow><mi>V</mi></mrow><mrow><mtext>max</mtext><mo>,</mo><mtext>enz</mtext></mrow></msub></mrow><mrow><mn>1</mn><mo>+</mo><mn>2</mn><mo>⋅</mo><msqrt><msub><mrow><mi>K</mi></mrow><mrow><mi>m</mi></mrow></msub><mo>/</mo><msub><mrow><mi>K</mi></mrow><mrow><mtext>SI</mtext></mrow></msub></msqrt></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 171,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 5.A Coupled Transmembrane Transport, Haldane Substrate Inhibition, and Product Toxicity Kinetics",
+      "ref": "5.19",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>k</mi></mrow><mrow><mtext>tr</mtext></mrow></msub><mo>⋅</mo><mrow><mo>(</mo><mrow><msub><mrow><mi>S</mi></mrow><mrow><mtext>ext</mtext></mrow></msub><mo>−</mo><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><msub><mrow><mi>V</mi></mrow><mrow><mtext>max</mtext><mo>,</mo><mtext>enz</mtext></mrow></msub><mo>⋅</mo><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub></mrow><mrow><msub><mrow><mi>K</mi></mrow><mrow><mi>m</mi></mrow></msub><mo>+</mo><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub></mrow></mfrac><mo>⇒</mo><msubsup><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow><mrow><mn>2</mn></mrow></msubsup><mo>+</mo><mrow><mo>(</mo><mrow><msub><mrow><mi>K</mi></mrow><mrow><mi>m</mi></mrow></msub><mo>+</mo><mfrac><mrow><msub><mrow><mi>V</mi></mrow><mrow><mtext>max</mtext><mo>,</mo><mtext>enz</mtext></mrow></msub></mrow><mrow><msub><mrow><mi>k</mi></mrow><mrow><mtext>tr</mtext></mrow></msub></mrow></mfrac><mo>−</mo><msub><mrow><mi>S</mi></mrow><mrow><mtext>ext</mtext></mrow></msub></mrow><mo>)</mo></mrow><mo>⋅</mo><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub><mo>−</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>m</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>S</mi></mrow><mrow><mtext>ext</mtext></mrow></msub><mo>=</mo><mn>0</mn></math>"
+    },
+    {
+      "paragraph": 175,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 5.A Coupled Transmembrane Transport, Haldane Substrate Inhibition, and Product Toxicity Kinetics",
+      "ref": "5.20",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mfrac><mrow><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub></mrow><mrow><msub><mrow><mi>K</mi></mrow><mrow><mi>m</mi></mrow></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>⋅</mo><mo>[</mo><mrow><mo>(</mo><mrow><msub><mrow><mi>σ</mi></mrow><mrow><mtext>ext</mtext></mrow></msub><mo>−</mo><mn>1</mn><mo>−</mo><msub><mrow><mtext>Da</mtext></mrow><mrow><mtext>tr</mtext></mrow></msub></mrow><mo>)</mo></mrow><mo>+</mo><msqrt><msup><mrow><mrow><mo>(</mo><mrow><msub><mrow><mi>σ</mi></mrow><mrow><mtext>ext</mtext></mrow></msub><mo>−</mo><mn>1</mn><mo>−</mo><msub><mrow><mtext>Da</mtext></mrow><mrow><mtext>tr</mtext></mrow></msub></mrow><mo>)</mo></mrow></mrow><mrow><mn>2</mn></mrow></msup><mo>+</mo><mn>4</mn><mo>⋅</mo><msub><mrow><mi>σ</mi></mrow><mrow><mtext>ext</mtext></mrow></msub></msqrt><mo>]</mo></math>"
+    },
+    {
+      "paragraph": 179,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 5.A Coupled Transmembrane Transport, Haldane Substrate Inhibition, and Product Toxicity Kinetics",
+      "ref": "5.21",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mfrac><mrow><mo>∂</mo><mrow><mo>(</mo><mrow><mi>d</mi><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub><mo>/</mo><mi>d</mi><mi>t</mi></mrow><mo>)</mo></mrow></mrow><mrow><mo>∂</mo><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mo>−</mo><msub><mrow><mi>k</mi></mrow><mrow><mtext>tr</mtext></mrow></msub><mo>−</mo><mi>d</mi><msub><mrow><mi>v</mi></mrow><mrow><mtext>enz</mtext></mrow></msub><mo>/</mo><mi>d</mi><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub></mrow><mrow><msub><mrow><mi>V</mi></mrow><mrow><mtext>cell</mtext></mrow></msub></mrow></mfrac><mo>&lt;</mo><mn>0</mn><mo> </mo><mo>⇔</mo><mo> </mo><mfrac><mrow><mi>d</mi><msub><mrow><mi>v</mi></mrow><mrow><mtext>enz</mtext></mrow></msub></mrow><mrow><mi>d</mi><msub><mrow><mi>S</mi></mrow><mrow><mtext>in</mtext></mrow></msub></mrow></mfrac><mo>&gt;</mo><mo>−</mo><msub><mrow><mi>k</mi></mrow><mrow><mtext>tr</mtext></mrow></msub><mo>,</mo><mo> </mo><mtext>for constant </mtext><msub><mrow><mi>V</mi></mrow><mrow><mtext>cell</mtext></mrow></msub><mo>&gt;</mo><mn>0</mn><mo>.</mo></math>"
+    },
+    {
+      "paragraph": 189,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 5.B Fisher Information Matrix, Parameter Identifiability, and Optimal Experimental Design",
+      "ref": "5.22",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mtext>FIM</mtext><mrow><mo>(</mo><mrow><mi>θ</mi></mrow><mo>)</mo></mrow><mo>=</mo><msubsup><mrow><mi>S</mi></mrow><mrow><mi>θ</mi></mrow><mrow><mtext>T</mtext></mrow></msubsup><mo>⋅</mo><msubsup><mrow><mi>Σ</mi></mrow><mrow><mi>y</mi></mrow><mrow><mo>−</mo><mn>1</mn></mrow></msubsup><mo>⋅</mo><msub><mrow><mi>S</mi></mrow><mrow><mi>θ</mi></mrow></msub><mo>,</mo><mo> </mo><mtext>where</mtext><mo> </mo><msub><mrow><mo>[</mo><mtext>FIM</mtext><mo>]</mo></mrow><mrow><mi>i</mi><mo>,</mo><mi>j</mi></mrow></msub><mo>=</mo><mrow><munderover><mo stretchy=\"false\">∑</mo><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi>M</mi></mrow></munderover><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><msubsup><mrow><mi>σ</mi></mrow><mrow><mi>k</mi></mrow><mrow><mn>2</mn></mrow></msubsup></mrow></mfrac></mrow></mrow><mo>⋅</mo><mfrac><mrow><mo>∂</mo><mi>y</mi><mrow><mo>(</mo><mrow><msub><mrow><mi>t</mi></mrow><mrow><mi>k</mi></mrow></msub></mrow><mo>)</mo></mrow></mrow><mrow><mo>∂</mo><msub><mrow><mi>θ</mi></mrow><mrow><mi>i</mi></mrow></msub></mrow></mfrac><mo>⋅</mo><mfrac><mrow><mo>∂</mo><mi>y</mi><mrow><mo>(</mo><mrow><msub><mrow><mi>t</mi></mrow><mrow><mi>k</mi></mrow></msub></mrow><mo>)</mo></mrow></mrow><mrow><mo>∂</mo><msub><mrow><mi>θ</mi></mrow><mrow><mi>j</mi></mrow></msub></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 195,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 5.B Fisher Information Matrix, Parameter Identifiability, and Optimal Experimental Design",
+      "ref": "5.24",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msup><mrow><mi>u</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup><mo> </mo><mtext>maximizes</mtext><mo> </mo><mtext>logdetFIM</mtext><mrow><mo>(</mo><mrow><mi>θ</mi><mo>;</mo><mi>u</mi></mrow><mo>)</mo></mrow><mo> </mo><mtext>over </mtext><mi>u</mi><mtext> in </mtext><msub><mrow><mi>U</mi></mrow><mrow><mi>B</mi></mrow></msub><mo>.</mo></math>"
+    },
+    {
+      "paragraph": 204,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Derivation 5.C Branched Pathway Flux Control Coefficients",
+      "ref": "5.25",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msubsup><mrow><mi>C</mi></mrow><mrow><msub><mrow><mi>E</mi></mrow><mrow><mn>0</mn></mrow></msub></mrow><mrow><msub><mrow><mi>J</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></msubsup><mo>+</mo><msubsup><mrow><mi>C</mi></mrow><mrow><msub><mrow><mi>E</mi></mrow><mrow><mn>1</mn></mrow></msub></mrow><mrow><msub><mrow><mi>J</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></msubsup><mo>+</mo><msubsup><mrow><mi>C</mi></mrow><mrow><msub><mrow><mi>E</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow><mrow><msub><mrow><mi>J</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></msubsup><mo>=</mo><mn>1.0</mn><mo>,</mo><mo> </mo><msubsup><mrow><mi>C</mi></mrow><mrow><msub><mrow><mi>E</mi></mrow><mrow><mn>0</mn></mrow></msub></mrow><mrow><msub><mrow><mi>J</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></msubsup><mo>⋅</mo><msubsup><mrow><mi>ε</mi></mrow><mrow><mi>M</mi></mrow><mrow><msub><mrow><mi>v</mi></mrow><mrow><mn>0</mn></mrow></msub></mrow></msubsup><mo>+</mo><msubsup><mrow><mi>C</mi></mrow><mrow><msub><mrow><mi>E</mi></mrow><mrow><mn>1</mn></mrow></msub></mrow><mrow><msub><mrow><mi>J</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></msubsup><mo>⋅</mo><msubsup><mrow><mi>ε</mi></mrow><mrow><mi>M</mi></mrow><mrow><msub><mrow><mi>v</mi></mrow><mrow><mn>1</mn></mrow></msub></mrow></msubsup><mo>+</mo><msubsup><mrow><mi>C</mi></mrow><mrow><msub><mrow><mi>E</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow><mrow><msub><mrow><mi>J</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></msubsup><mo>⋅</mo><msubsup><mrow><mi>ε</mi></mrow><mrow><mi>M</mi></mrow><mrow><msub><mrow><mi>v</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></msubsup><mo>=</mo><mn>0</mn></math>"
+    },
+    {
+      "paragraph": 208,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Derivation 5.C Branched Pathway Flux Control Coefficients",
+      "ref": "5.26",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mrow><mo>(</mo><mrow><msub><mrow><mi>f</mi></mrow><mrow><mn>1</mn></mrow></msub><mo>⋅</mo><msubsup><mrow><mi>ε</mi></mrow><mrow><mi>M</mi></mrow><mrow><msub><mrow><mi>v</mi></mrow><mrow><mn>1</mn></mrow></msub></mrow></msubsup><mo>+</mo><msub><mrow><mi>f</mi></mrow><mrow><mn>2</mn></mrow></msub><mo>⋅</mo><msubsup><mrow><mi>ε</mi></mrow><mrow><mi>M</mi></mrow><mrow><msub><mrow><mi>v</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></msubsup><mo>−</mo><msubsup><mrow><mi>ε</mi></mrow><mrow><mi>M</mi></mrow><mrow><msub><mrow><mi>v</mi></mrow><mrow><mn>0</mn></mrow></msub></mrow></msubsup></mrow><mo>)</mo></mrow><mo>⋅</mo><msubsup><mrow><mi>C</mi></mrow><mrow><msub><mrow><mi>E</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow><mrow><msub><mrow><mi>J</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></msubsup><mo>=</mo><msubsup><mrow><mi>ε</mi></mrow><mrow><mi>M</mi></mrow><mrow><msub><mrow><mi>v</mi></mrow><mrow><mn>1</mn></mrow></msub></mrow></msubsup><mo>⋅</mo><msub><mrow><mi>f</mi></mrow><mrow><mn>1</mn></mrow></msub><mo>−</mo><msubsup><mrow><mi>ε</mi></mrow><mrow><mi>M</mi></mrow><mrow><msub><mrow><mi>v</mi></mrow><mrow><mn>0</mn></mrow></msub></mrow></msubsup></math>"
+    },
+    {
+      "paragraph": 212,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Derivation 5.C Branched Pathway Flux Control Coefficients",
+      "ref": "5.27",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msubsup><mrow><mi>C</mi></mrow><mrow><msub><mrow><mi>E</mi></mrow><mrow><mn>0</mn></mrow></msub></mrow><mrow><msub><mrow><mi>J</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></msubsup><mo>=</mo><mfrac><mrow><msubsup><mrow><mi>ε</mi></mrow><mrow><mi>M</mi></mrow><mrow><msub><mrow><mi>v</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></msubsup></mrow><mrow><mi>D</mi></mrow></mfrac><mo>,</mo><mo> </mo><msubsup><mrow><mi>C</mi></mrow><mrow><msub><mrow><mi>E</mi></mrow><mrow><mn>1</mn></mrow></msub></mrow><mrow><msub><mrow><mi>J</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></msubsup><mo>=</mo><mo>−</mo><mfrac><mrow><msub><mrow><mi>f</mi></mrow><mrow><mn>1</mn></mrow></msub><mo>⋅</mo><msubsup><mrow><mi>ε</mi></mrow><mrow><mi>M</mi></mrow><mrow><msub><mrow><mi>v</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></msubsup></mrow><mrow><mi>D</mi></mrow></mfrac><mo>,</mo><mo> </mo><msubsup><mrow><mi>C</mi></mrow><mrow><msub><mrow><mi>E</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow><mrow><msub><mrow><mi>J</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></msubsup><mo>=</mo><mfrac><mrow><msub><mrow><mi>f</mi></mrow><mrow><mn>1</mn></mrow></msub><mo>⋅</mo><msubsup><mrow><mi>ε</mi></mrow><mrow><mi>M</mi></mrow><mrow><msub><mrow><mi>v</mi></mrow><mrow><mn>1</mn></mrow></msub></mrow></msubsup><mo>−</mo><msubsup><mrow><mi>ε</mi></mrow><mrow><mi>M</mi></mrow><mrow><msub><mrow><mi>v</mi></mrow><mrow><mn>0</mn></mrow></msub></mrow></msubsup></mrow><mrow><mi>D</mi></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 216,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Derivation 5.C Branched Pathway Flux Control Coefficients",
+      "ref": "5.28",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msubsup><mrow><mi>C</mi></mrow><mrow><msub><mrow><mi>E</mi></mrow><mrow><mn>0</mn></mrow></msub></mrow><mrow><msub><mrow><mi>J</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></msubsup><mo>+</mo><msubsup><mrow><mi>C</mi></mrow><mrow><msub><mrow><mi>E</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow><mrow><msub><mrow><mi>J</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></msubsup><mo>=</mo><mn>1</mn><mo>+</mo><mo>|</mo><msubsup><mrow><mi>C</mi></mrow><mrow><msub><mrow><mi>E</mi></mrow><mrow><mn>1</mn></mrow></msub></mrow><mrow><msub><mrow><mi>J</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></msubsup><mo>|</mo><mo>≥</mo><mn>1</mn><mo>.</mo><mo> </mo><mtext>Strict inequality holds when </mtext><msub><mrow><mi>f</mi></mrow><mrow><mn>1</mn></mrow></msub><mo>&gt;</mo><mn>0</mn><mtext> and </mtext><msubsup><mrow><mi>ε</mi></mrow><mrow><mi>M</mi></mrow><mrow><msub><mrow><mi>v</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></msubsup><mo>&gt;</mo><mn>0</mn><mo>.</mo></math>"
+    },
+    {
+      "paragraph": 222,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 5.D Mechanism Specific Bisubstrate Kinetics and an Effective MWC Model",
+      "ref": "5.31",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>v</mi></mrow><mrow><mtext>Sequential Bi-Bi</mtext></mrow></msub><mo>=</mo><mfrac><mrow><msub><mrow><mi>V</mi></mrow><mrow><mtext>max</mtext></mrow></msub><mo>⋅</mo><mo>[</mo><mi>A</mi><mo>]</mo><mo>⋅</mo><mo>[</mo><mi>B</mi><mo>]</mo></mrow><mrow><msub><mrow><mi>K</mi></mrow><mrow><mtext>ia</mtext></mrow></msub><mo>⋅</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>b</mi></mrow></msub><mo>+</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>b</mi></mrow></msub><mo>⋅</mo><mo>[</mo><mi>A</mi><mo>]</mo><mo>+</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>a</mi></mrow></msub><mo>⋅</mo><mo>[</mo><mi>B</mi><mo>]</mo><mo>+</mo><mo>[</mo><mi>A</mi><mo>]</mo><mo>⋅</mo><mo>[</mo><mi>B</mi><mo>]</mo></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 226,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 5.D Mechanism Specific Bisubstrate Kinetics and an Effective MWC Model",
+      "ref": "5.32",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>v</mi></mrow><mrow><mtext>Ping-Pong Bi-Bi</mtext></mrow></msub><mo>=</mo><mfrac><mrow><msub><mrow><mi>V</mi></mrow><mrow><mtext>max</mtext></mrow></msub><mo>⋅</mo><mo>[</mo><mi>A</mi><mo>]</mo><mo>⋅</mo><mo>[</mo><mi>B</mi><mo>]</mo></mrow><mrow><msub><mrow><mi>K</mi></mrow><mrow><mi>b</mi></mrow></msub><mo>⋅</mo><mo>[</mo><mi>A</mi><mo>]</mo><mo>+</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>a</mi></mrow></msub><mo>⋅</mo><mo>[</mo><mi>B</mi><mo>]</mo><mo>+</mo><mo>[</mo><mi>A</mi><mo>]</mo><mo>⋅</mo><mo>[</mo><mi>B</mi><mo>]</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mrow><mi>V</mi></mrow><mrow><mtext>max</mtext></mrow></msub></mrow><mrow><mn>1</mn><mo>+</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>a</mi></mrow></msub><mo>/</mo><mo>[</mo><mi>A</mi><mo>]</mo><mo>+</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>b</mi></mrow></msub><mo>/</mo><mo>[</mo><mi>B</mi><mo>]</mo></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 230,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 5.D Mechanism Specific Bisubstrate Kinetics and an Effective MWC Model",
+      "ref": "5.33",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>Y</mi></mrow><mrow><mi>S</mi></mrow></msub><mrow><mo>(</mo><mrow><mo>[</mo><mi>S</mi><mo>]</mo><mo>,</mo><mo>[</mo><mi>I</mi><mo>]</mo></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mi>α</mi><mo>⋅</mo><msup><mrow><mrow><mo>(</mo><mrow><mn>1</mn><mo>+</mo><mi>α</mi></mrow><mo>)</mo></mrow></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup><mo>+</mo><mi>L</mi><mrow><mo>(</mo><mrow><mi>I</mi></mrow><mo>)</mo></mrow><mo>⋅</mo><mi>c</mi><mo>⋅</mo><mi>α</mi><mo>⋅</mo><msup><mrow><mrow><mo>(</mo><mrow><mn>1</mn><mo>+</mo><mi>c</mi><mo>⋅</mo><mi>α</mi></mrow><mo>)</mo></mrow></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup></mrow><mrow><msup><mrow><mrow><mo>(</mo><mrow><mn>1</mn><mo>+</mo><mi>α</mi></mrow><mo>)</mo></mrow></mrow><mrow><mi>n</mi></mrow></msup><mo>+</mo><mi>L</mi><mrow><mo>(</mo><mrow><mi>I</mi></mrow><mo>)</mo></mrow><mo>⋅</mo><msup><mrow><mrow><mo>(</mo><mrow><mn>1</mn><mo>+</mo><mi>c</mi><mo>⋅</mo><mi>α</mi></mrow><mo>)</mo></mrow></mrow><mrow><mi>n</mi></mrow></msup></mrow></mfrac><mo>,</mo><mo> </mo><mtext>where </mtext><mi>α</mi><mo>=</mo><mfrac><mrow><mo>[</mo><mi>S</mi><mo>]</mo></mrow><mrow><msub><mrow><mi>K</mi></mrow><mrow><mi>R</mi></mrow></msub></mrow></mfrac><mo>,</mo><mo> </mo><mi>c</mi><mo>=</mo><mfrac><mrow><msub><mrow><mi>K</mi></mrow><mrow><mi>R</mi></mrow></msub></mrow><mrow><msub><mrow><mi>K</mi></mrow><mrow><mi>T</mi></mrow></msub></mrow></mfrac><mo>≪</mo><mn>1</mn></math>"
+    },
+    {
+      "paragraph": 235,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 5.D Mechanism Specific Bisubstrate Kinetics and an Effective MWC Model",
+      "ref": "5.34",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>v</mi><mo>=</mo><mfrac><mrow><msub><mrow><mi>V</mi></mrow><mrow><mtext>max</mtext></mrow></msub><mo>[</mo><mi>S</mi><mo>]</mo></mrow><mrow><msub><mrow><mi>K</mi></mrow><mrow><mi>R</mi></mrow></msub><mo>+</mo><mo>[</mo><mi>S</mi><mo>]</mo></mrow></mfrac><mo>.</mo></math>"
+    }
+  ],
+  "inline": {
+    "257": {
+      "paragraph": 395,
+      "section": "5 Worked engineering clinic and validation",
+      "subsection": "Worked clinic Local control and a finite expression change",
+      "ref": "",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>X</mi><mo>=</mo><mfrac><mrow><msub><mrow><mi>k</mi></mrow><mrow><mn>1</mn></mrow></msub><msub><mrow><mi>S</mi></mrow><mrow><mn>0</mn></mrow></msub></mrow><mrow><msub><mrow><mi>k</mi></mrow><mrow><mn>1</mn></mrow></msub><mo>+</mo><msub><mrow><mi>k</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></mfrac></math>"
+    },
+    "258": {
+      "paragraph": 395,
+      "section": "5 Worked engineering clinic and validation",
+      "subsection": "Worked clinic Local control and a finite expression change",
+      "ref": "",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>J</mi><mo>=</mo><mfrac><mrow><msub><mrow><mi>k</mi></mrow><mrow><mn>1</mn></mrow></msub><msub><mrow><mi>k</mi></mrow><mrow><mn>2</mn></mrow></msub><msub><mrow><mi>S</mi></mrow><mrow><mn>0</mn></mrow></msub></mrow><mrow><msub><mrow><mi>k</mi></mrow><mrow><mn>1</mn></mrow></msub><mo>+</mo><msub><mrow><mi>k</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></mfrac></math>"
+    },
+    "265": {
+      "paragraph": 396,
+      "section": "5 Worked engineering clinic and validation",
+      "subsection": "Worked clinic Local control and a finite expression change",
+      "ref": "",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>C</mi></mrow><mrow><mn>1</mn></mrow></msub><mo>=</mo><mfrac><mrow><msub><mrow><mi>k</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow><mrow><msub><mrow><mi>k</mi></mrow><mrow><mn>1</mn></mrow></msub><mo>+</mo><msub><mrow><mi>k</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></mfrac></math>"
+    },
+    "266": {
+      "paragraph": 396,
+      "section": "5 Worked engineering clinic and validation",
+      "subsection": "Worked clinic Local control and a finite expression change",
+      "ref": "",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>C</mi></mrow><mrow><mn>2</mn></mrow></msub><mo>=</mo><mfrac><mrow><msub><mrow><mi>k</mi></mrow><mrow><mn>1</mn></mrow></msub></mrow><mrow><msub><mrow><mi>k</mi></mrow><mrow><mn>1</mn></mrow></msub><mo>+</mo><msub><mrow><mi>k</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow></mfrac></math>"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "fluxlab-ch12-two-variable-v1",
+  "variables": ["b", "p"],
+  "units": "scaled flux units",
+  "coefficients": [[1, 1], [2, 1], [1, 2]],
+  "bounds": [10, 14, 18],
+  "objective": [0, 1],
+  "scenarios": [
+    {"id": "baseline", "substrate_cap": 10},
+    {"id": "restricted", "substrate_cap": 8}
+  ],
+  "nonnegative": true,
+  "teaching_only": true,
+  "source": "English Ch12 §2 and worked clinic: explicitly hypothetical resource-allocation polygon; EN12-Q02. The cap=8 perturbation is a declared teaching intervention on the same model, not a measured strain.",
+  "limitation": "The variables are scaled biomass-associated and product drains, not measured growth rates, fermentation titers or a genome-scale model. Maximizing product alone permits b=0 and does not establish a viable production process."
+}

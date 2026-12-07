@@ -1,0 +1,367 @@
+{
+  "groups": [
+    {
+      "id": "readouts",
+      "level": "core",
+      "title": {
+        "zh": "从信号读出浓度与时间",
+        "en": "Read concentration and time from signals"
+      },
+      "entries": [
+        {
+          "id": "calibration",
+          "label": {
+            "zh": "激活型与抑制型刻度",
+            "en": "Increasing and decreasing calibrations"
+          },
+          "refs": [
+            1,
+            2
+          ],
+          "section": "Quantitative Biosensor Physics The Hill Transfer Function",
+          "use": {
+            "zh": "判断浓度升高时读数应向哪一侧变化。",
+            "en": "Determine the expected direction of signal change as concentration rises."
+          },
+          "variables": {
+            "zh": "配体浓度与半响应浓度共用单位；输出用仪器信号单位。",
+            "en": "Ligand and half-response concentrations share units. Output uses instrument signal units."
+          },
+          "condition": {
+            "zh": "稳态标定覆盖所比较的输入范围。",
+            "en": "The steady-state calibration spans the compared inputs."
+          },
+          "industrial": {
+            "zh": "相同的高读数在两种传感模式中可以有相反含义。",
+            "en": "The same high signal can have opposite meanings in the two sensor modes."
+          },
+          "rules": {
+            "zh": [
+              "先对照零点和高输入对照，确定响应方向。",
+              "在标定图上标出未知样品，落在平台的样品只报告可分辨范围。"
+            ],
+            "en": [
+              "Use low- and high-input controls to establish direction.",
+              "Mark unknown samples on the calibration curve and report a resolvable range for plateau readings."
+            ]
+          }
+        },
+        {
+          "id": "range",
+          "label": {
+            "zh": "响应窗口与动态范围",
+            "en": "Operating window and dynamic range"
+          },
+          "refs": [
+            3,
+            4
+          ],
+          "section": "Mathematical Derivation 8.1 Calculus of the Hill Dose Response Function Dynamic Range, Logarithmic Gain, and Switching Bandwidth",
+          "use": {
+            "zh": "把输出幅度与输入可分辨的浓度跨度分开。",
+            "en": "Distinguish output span from the concentration range the sensor resolves."
+          },
+          "variables": {
+            "zh": "输出上下限为信号值，两端输入浓度比和 Hill 指数无量纲。",
+            "en": "Signal limits use readout units. The input ratio and Hill exponent are dimensionless."
+          },
+          "condition": {
+            "zh": "以扣除基线后的响应跨度定义 10% 和 90% 位置。",
+            "en": "The 10% and 90% points are defined on the response span above baseline."
+          },
+          "industrial": {
+            "zh": "两种传感器输出幅度相似，能覆盖的料液浓度范围仍可能大不相同。",
+            "en": "Sensors with similar signal spans can cover very different broth concentration ranges."
+          },
+          "rules": {
+            "zh": [
+              "从同一标定曲线读取上下限。",
+              "把过程样本的浓度区间叠到窗口上，注明超界时段。"
+            ],
+            "en": [
+              "Take both limits from one calibration.",
+              "Overlay the sampled concentration range and flag intervals outside the window."
+            ]
+          }
+        },
+        {
+          "id": "memory",
+          "label": {
+            "zh": "成熟、清除与报告信号记忆",
+            "en": "Maturation, clearance and signal memory"
+          },
+          "refs": [],
+          "section": "A prospective reporter and product validation clinic",
+          "use": {
+            "zh": "区分当下的输入变化与既有报告蛋白留下的信号。",
+            "en": "Distinguish current input changes from signal retained in existing reporter protein."
+          },
+          "variables": {
+            "zh": "未成熟与成熟报告量以同一菌量基准计，周转及生长速率用 h⁻¹。",
+            "en": "Use one biomass basis for immature and mature reporter. Turnover and growth rates in h⁻¹."
+          },
+          "condition": {
+            "zh": "教材的成熟和清除模型，测量背景另计。",
+            "en": "Uses the reading's maturation and clearance model with background measured separately."
+          },
+          "industrial": {
+            "zh": "停长后读数持续偏高，可能反映稀释减弱。",
+            "en": "A persistent signal after growth arrest can reflect slower dilution."
+          },
+          "rules": {
+            "zh": [
+              "对齐输入、菌体生长及荧光记录的时间戳。",
+              "用独立的产品检测核对生产状态，注明报告系统的滞后。"
+            ],
+            "en": [
+              "Align input, growth and fluorescence timestamps.",
+              "Check production with an independent product assay and report reporter lag."
+            ]
+          },
+          "inline": [
+            170,
+            171
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inference",
+      "level": "extension",
+      "title": {
+        "zh": "反馈、噪声与模型边界",
+        "en": "Feedback, noise and model limits"
+      },
+      "entries": [
+        {
+          "id": "sensitivity",
+          "label": {
+            "zh": "小变化的相对灵敏度",
+            "en": "Relative sensitivity to small changes"
+          },
+          "refs": [
+            5,
+            6
+          ],
+          "section": "Mathematical Derivation 8.1 Calculus of the Hill Dose Response Function Dynamic Range, Logarithmic Gain, and Switching Bandwidth",
+          "use": {
+            "zh": "考察浓度略变时输出能改变多少比例。",
+            "en": "Estimate fractional signal change for a small fractional change in concentration."
+          },
+          "variables": {
+            "zh": "输入和输出按各自基线归一化，灵敏度无量纲。",
+            "en": "Normalize input and output to their own baselines. Sensitivity is dimensionless."
+          },
+          "condition": {
+            "zh": "基线输出为正，基于同一稳态曲线。",
+            "en": "Requires positive baseline output on one steady-state curve."
+          },
+          "industrial": {
+            "zh": "局部灵敏度较高的区段可以更清楚地辨认趋势，但仍受仪器噪声限制。",
+            "en": "A sensitive part of the curve may resolve trends more clearly, subject to detector noise."
+          },
+          "rules": {
+            "zh": [
+              "在实际输入处计算斜率。",
+              "将预测信号变化与重复读数波动对照。"
+            ],
+            "en": [
+              "Evaluate the slope at the observed input.",
+              "Compare the predicted signal change with repeat-readout variation."
+            ]
+          }
+        },
+        {
+          "id": "feedback",
+          "label": {
+            "zh": "三级回路的局部稳定性",
+            "en": "Local stability of a three-stage loop"
+          },
+          "refs": [
+            7,
+            8,
+            9
+          ],
+          "section": "Mathematical Derivation 8.2 Local linear stability of a three-stage negative loop",
+          "use": {
+            "zh": "根据线性化模型检查反馈后的扰动是否衰减。",
+            "en": "Use the linearized model to check whether feedback disturbances decay."
+          },
+          "variables": {
+            "zh": "三级周转系数为时间倒数，归一化增益无量纲。",
+            "en": "The three turnover coefficients have inverse-time units. Normalized gain is dimensionless."
+          },
+          "condition": {
+            "zh": "在指定稳态附近，结构和时滞符合教材三状态模型。",
+            "en": "Local to the stated steady state under the three-state model and its delay assumptions."
+          },
+          "industrial": {
+            "zh": "相近稳态输出可以伴随不同的振荡或恢复轨迹。",
+            "en": "Similar steady outputs can accompany different oscillations or recovery traces."
+          },
+          "rules": {
+            "zh": [
+              "核对各阶段读数的时钟和响应速度。",
+              "把模型局部稳定的判定与实测恢复曲线分列。"
+            ],
+            "en": [
+              "Verify timing and response rates for all stages.",
+              "Report the local stability result separately from observed recovery."
+            ]
+          }
+        },
+        {
+          "id": "binding",
+          "label": {
+            "zh": "表观半响应浓度",
+            "en": "Apparent half-response concentration"
+          },
+          "refs": [
+            10
+          ],
+          "section": "Derivation 8.C Transcription-Factor Titration ('Sponge Effect'), Operator Competition, and Microfluidic Droplet Poisson Statistics",
+          "use": {
+            "zh": "判断结合组分增多时标定曲线的中点为何移动。",
+            "en": "Explain a shift in calibration midpoint when binding component abundance changes."
+          },
+          "variables": {
+            "zh": "解离常数、总结合组分与半响应值为浓度。",
+            "en": "Dissociation constant, total binding component and midpoint are concentrations."
+          },
+          "condition": {
+            "zh": "教材的简化结合与滴定平衡。",
+            "en": "Assumes the simplified binding and titration balance."
+          },
+          "industrial": {
+            "zh": "用总量标定的阈值可能随测量系统的结合容量改变。",
+            "en": "A threshold calibrated to total analyte can shift with the binding capacity of the measurement system."
+          },
+          "rules": {
+            "zh": [
+              "核对报告的是游离量还是总量。",
+              "跨批比较中点时连同结合组分测量一起记录。"
+            ],
+            "en": [
+              "Check whether the result is free or total analyte.",
+              "Record measured binding-component abundance alongside midpoint comparisons."
+            ]
+          }
+        },
+        {
+          "id": "occupancy",
+          "label": {
+            "zh": "占据数与条件分母",
+            "en": "Occupancy counts and conditional denominators"
+          },
+          "refs": [
+            11,
+            12
+          ],
+          "section": "Derivation 8.C Transcription-Factor Titration ('Sponge Effect'), Operator Competition, and Microfluidic Droplet Poisson Statistics",
+          "use": {
+            "zh": "区分所有分区中的多重占据与非空分区内的多重占据。",
+            "en": "Distinguish multiple occupancy across all partitions from that among occupied partitions."
+          },
+          "variables": {
+            "zh": "平均每区个数与条件概率均无量纲。",
+            "en": "Mean count per partition and conditional probability are dimensionless."
+          },
+          "condition": {
+            "zh": "独立随机分配，分区具有相同平均占据数。",
+            "en": "Independent random allocation across partitions with the same mean occupancy."
+          },
+          "industrial": {
+            "zh": "分母不同会使同一张计数表给出不同的混合读数风险。",
+            "en": "The same count table gives different mixed-readout risks depending on the denominator."
+          },
+          "rules": {
+            "zh": [
+              "分别列出空区、单占据区与多占据区。",
+              "检查空间聚集或批间差异是否违背随机分配。"
+            ],
+            "en": [
+              "Separate empty, singly occupied and multiply occupied partitions.",
+              "Check for clustering or batch differences that violate random allocation."
+            ]
+          }
+        },
+        {
+          "id": "noise",
+          "label": {
+            "zh": "单体读数的相对波动",
+            "en": "Relative variation of individual readouts"
+          },
+          "refs": [
+            13
+          ],
+          "section": "Mathematical Derivation 8.D Stochastic Gene Expression Noise (Intrinsic vs. Extrinsic CV2) and Dynamic Circuit Signal Fidelity",
+          "use": {
+            "zh": "解释平均信号相近而分布宽度不同的情形。",
+            "en": "Interpret different distribution widths at similar mean signal."
+          },
+          "variables": {
+            "zh": "CV 平方无量纲，平均计数和两种周转速率分别核对。",
+            "en": "Squared CV is dimensionless. Check mean count and both turnover rates."
+          },
+          "condition": {
+            "zh": "教材随机表达模型，简式还要求所示时间尺度排序。",
+            "en": "The stochastic expression model applies. The approximation also needs the stated time-scale ordering."
+          },
+          "industrial": {
+            "zh": "宽分布可能包含生物波动、仪器噪声和不同状态的混合。",
+            "en": "A broad distribution may combine biological variation, detector noise and mixed states."
+          },
+          "rules": {
+            "zh": [
+              "先扣除或估算空白与仪器波动。",
+              "在相同采样阶段比较均值和分布宽度。"
+            ],
+            "en": [
+              "Estimate blank and instrument variation first.",
+              "Compare means and widths at matched sampling stages."
+            ]
+          }
+        },
+        {
+          "id": "integral",
+          "label": {
+            "zh": "累积偏差与理想设定值",
+            "en": "Accumulated error and the ideal setpoint"
+          },
+          "refs": [
+            14,
+            15,
+            16
+          ],
+          "section": "Mathematical Derivation 8.E An ideal antithetic-controller balance",
+          "use": {
+            "zh": "由两个记忆变量的差读出模型对长期偏差的约束。",
+            "en": "Read the model constraint on long-run error from the difference of its two memory states."
+          },
+          "variables": {
+            "zh": "记忆变量按浓度计，参考项与测量项同为浓度变化率。",
+            "en": "Memory states are concentrations. Reference and measurement terms have matched concentration-rate units."
+          },
+          "condition": {
+            "zh": "理想方程达到可行、稳定的稳态。",
+            "en": "The ideal equations reach a feasible, stable steady state."
+          },
+          "industrial": {
+            "zh": "理论设定值提供对照；持续跟踪误差可能来自饱和、稀释或未收敛。",
+            "en": "The theoretical setpoint is a benchmark. Persistent tracking error can reflect saturation, dilution or unsettled dynamics."
+          },
+          "rules": {
+            "zh": [
+              "对齐目标和实际受控量的单位。",
+              "分别检查过渡段和稳定段并核对执行器范围。"
+            ],
+            "en": [
+              "Match target units to those of the controlled measurement.",
+              "Review transient and settled intervals separately and check actuator range."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

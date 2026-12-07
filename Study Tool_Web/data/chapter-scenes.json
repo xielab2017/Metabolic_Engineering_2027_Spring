@@ -1,0 +1,478 @@
+[
+  {
+    "week": 1,
+    "title": {
+      "zh": "两批发酵的成绩单",
+      "en": "Two fermentation batches"
+    },
+    "question": {
+      "zh": "A 批终点浓度更高。如果设备按小时计费，或原料按克计价，你会选哪一批？",
+      "en": "Batch A finishes at a higher concentration. Which batch would you choose if reactor time or glucose were the limiting resource?"
+    },
+    "learningOutcome": {
+      "zh": "分别用浓度、单位时间产量和单位耗糖产量解释批次表现。",
+      "en": "Compare batches by final concentration, production per hour and product per gram of glucose consumed."
+    },
+    "takeaway": {
+      "zh": "A 的滴度较高，B 的平均体积生产率和耗糖产率较高。三者回答不同的生产问题。",
+      "en": "A has the higher titer. B has the higher average volumetric productivity and yield on consumed glucose."
+    },
+    "artifact": {
+      "zh": "A1 产品碳流图，标出一项可能的限制和检验它的测量。",
+      "en": "A1 carbon-flow map for one product, with a possible limitation and a measurement to test it."
+    },
+    "readings": [
+      {
+        "book": "en",
+        "path": "reading/en/Chapter_01_Reading_Material_Equations_Revised.docx",
+        "section": {
+          "zh": "第 1 章 · Worked Example 1（TRY）及图 1.1",
+          "en": "Ch 1 · Worked Example 1 (TRY) and Fig. 1.1"
+        },
+        "cue": {
+          "zh": "在例题中圈出耗糖量和生产时长，再用图 1.1 为所选产品标出一个前体来源。",
+          "en": "Identify glucose consumed and elapsed time in the example, then use Fig. 1.1 to locate one precursor source."
+        }
+      },
+      {
+        "book": "zh",
+        "path": "reading/zh/第02章 细胞代谢反应与黑箱模型.docx",
+        "section": {
+          "zh": "第 2 章 §2.2.2 · 表 2-3，相对通量分布",
+          "en": "Ch 2 §2.2.2 · Table 2-3, relative flux distributions"
+        },
+        "cue": {
+          "zh": "比较表中不同微生物的 EMP 与 PPP 份额，为碳流图选择一个有出处的分支例子。",
+          "en": "Compare EMP and PPP shares across organisms and choose one documented branch pattern for your map."
+        }
+      }
+    ]
+  },
+  {
+    "week": 2,
+    "title": {
+      "zh": "高丝氨酸的两张原料账",
+      "en": "Two feed ledgers for homoserine"
+    },
+    "question": {
+      "zh": "同一批高丝氨酸为什么既能报告 0.58 g/g，又能报告 0.35 g/g？",
+      "en": "How can the same homoserine batch yield both 0.58 and 0.35 g/g?"
+    },
+    "learningOutcome": {
+      "zh": "按相同分母核算产率，在番茄红素设计卡中说明候选干预的资源代价和对照。",
+      "en": "Recalculate yield on a common basis and give a resource cost and a control for a proposed lycopene intervention."
+    },
+    "takeaway": {
+      "zh": "只计葡萄糖得到约 0.58 g/g，两种已消耗原料合计得到约 0.35 g/g。设计之间比较前要先统一分母。",
+      "en": "The glucose-only yield is about 0.58 g/g. Counting glucose and acetate gives about 0.35 g/g. Use one denominator across designs."
+    },
+    "artifact": {
+      "zh": "A2 设计卡，列出 2–3 项候选干预、共同的产率分母、对照及一项被否决的 AI 建议。",
+      "en": "A2 design card with 2–3 candidate interventions, a common yield denominator, controls and one rejected AI suggestion."
+    },
+    "readings": [
+      {
+        "book": "en",
+        "path": "reading/en/Chapter_03_Reading_Material_Equations_Revised.docx",
+        "section": {
+          "zh": "第 3 章 §4 案例 2 · 图 3.7，高丝氨酸双原料产率",
+          "en": "Ch 3 §4 Case 2 · Fig. 3.7, two-feed homoserine yield"
+        },
+        "cue": {
+          "zh": "用同一个 70.54 g/L 产品数，依次按耗糖量及耗糖与乙酸之和计算产率。",
+          "en": "Keep 70.54 g/L product fixed. Divide first by glucose consumed, then by the sum of glucose and acetate consumed."
+        }
+      },
+      {
+        "book": "en",
+        "path": "reading/en/Chapter_04_Reading_Material_Equations_Revised.docx",
+        "section": {
+          "zh": "第 4 章 · 图 4.6，通路蛋白与资源分配",
+          "en": "Ch 4 · Fig. 4.6, pathway protein and resource allocation"
+        },
+        "cue": {
+          "zh": "比较图中三条资源分配曲线的峰值位置。把某一生长条件下的设计用于另一条件前，需要测量什么？",
+          "en": "Compare the peaks of the three resource-allocation curves. What would you measure before carrying a design from one growth condition to another?"
+        }
+      },
+      {
+        "book": "zh",
+        "path": "reading/zh/第10章 基因表达调控与优化.docx",
+        "section": {
+          "zh": "第 10 章 §10.3.1 · 调控元件与基因表达优化",
+          "en": "Ch 10 §10.3.1 · Regulatory elements and expression tuning"
+        },
+        "cue": {
+          "zh": "读“启动子工程”开头对表达强度和代谢负担的讨论，在设计卡上注明计划比较的生产表型。",
+          "en": "Read the opening discussion of promoter strength and metabolic burden. Name the production phenotype to compare on your design card."
+        }
+      }
+    ]
+  },
+  {
+    "week": 3,
+    "title": {
+      "zh": "辅因子为何在 40 分钟时耗尽",
+      "en": "Why the cofactor pool runs out at 40 minutes"
+    },
+    "question": {
+      "zh": "加大起始辅因子池和提高再生速率，哪种改变能消除持续的收支缺口？",
+      "en": "Which change can close a persistent deficit, a larger starting cofactor pool or a higher regeneration rate?"
+    },
+    "learningOutcome": {
+      "zh": "区分资源池大小与再生速率，给两个竞争瓶颈假说各指定可判别的观测。",
+      "en": "Distinguish pool size from regeneration rate and identify a discriminating observation for two competing bottleneck hypotheses."
+    },
+    "takeaway": {
+      "zh": "例题的消耗比再生快 0.15 mM/h。增加初始储量延后耗尽时间，匹配通量才可维持池量。",
+      "en": "Demand exceeds regeneration by 0.15 mM/h in the example. A larger reserve delays depletion. Matched rates can maintain a steady pool."
+    },
+    "artifact": {
+      "zh": "A3 诊断矩阵，写出至少两个解释、区分性测量和会改变判断的结果。",
+      "en": "A3 diagnostic matrix with competing explanations, a discriminating measurement and a result that would change the diagnosis."
+    },
+    "readings": [
+      {
+        "book": "en",
+        "path": "reading/en/Chapter_06_Reading_Material_Equations_Revised.docx",
+        "section": {
+          "zh": "第 6 章 §5 Worked clinic 1 · 还原型辅因子池；图 6.2",
+          "en": "Ch 6 §5 Worked clinic 1 · Reduced-cofactor balance and Fig. 6.2"
+        },
+        "cue": {
+          "zh": "把 0.10 mM 的初始池与 0.40、0.55 mM/h 两个速率分别标出。图 6.2 给出 PPP 生成 NADPH 的反应实例。",
+          "en": "Separate the 0.10 mM initial pool from the 0.40 and 0.55 mM/h rates. Fig. 6.2 locates the reactions producing NADPH in oxidative PPP."
+        }
+      },
+      {
+        "book": "en",
+        "path": "reading/en/Chapter_05_Reading_Material_Equations_Revised.docx",
+        "section": {
+          "zh": "第 5 章 §4 案例 1 · 丙二酰辅酶 A 供给与酶选择性",
+          "en": "Ch 5 §4 Case 1 · Malonyl-CoA supply and enzyme selectivity"
+        },
+        "cue": {
+          "zh": "从案例中找出可以区分前体供给和酶选择性两种解释的证据。",
+          "en": "Find evidence that separates precursor availability from enzyme selectivity."
+        }
+      },
+      {
+        "book": "zh",
+        "path": "reading/zh/第06章 蛋白质组学.docx",
+        "section": {
+          "zh": "第 6 章 §6.4.1 · 例 6-3，游离脂肪酸候选靶点",
+          "en": "Ch 6 §6.4.1 · Example 6-3, candidate targets for free fatty acids"
+        },
+        "cue": {
+          "zh": "区分蛋白组观察到的变化与随后验证的表型，给诊断矩阵注明证据来自哪一步。",
+          "en": "Distinguish the proteomic observation from the subsequent phenotype test. Identify which step supports your diagnosis."
+        }
+      }
+    ]
+  },
+  {
+    "week": 4,
+    "title": {
+      "zh": "从切换指令到实际产物",
+      "en": "From a switch command to product formation"
+    },
+    "question": {
+      "zh": "同样在 48 小时收罐，如果切换后需要 6 小时才开始生产，哪个时间窗口被占用了？",
+      "en": "For a 48-hour harvest, which productive hours are lost if activity starts six hours after the command?"
+    },
+    "learningOutcome": {
+      "zh": "标出切换指令、实际响应及收罐时间，在相同批时下比较生产窗口并设计静态对照。",
+      "en": "Mark command, response and harvest times. Compare productive windows at the same horizon and define a static control."
+    },
+    "takeaway": {
+      "zh": "提前切换会减少已经形成的催化生物量，延迟响应会缩短剩余生产窗口。实际产物测量用于判断两者的净影响。",
+      "en": "An earlier switch limits accumulated catalyst. A delayed response shortens the production window. Measure product to assess the combined effect."
+    },
+    "artifact": {
+      "zh": "A3 控制图，注明 Sense–Decide–Act、延迟、静态对照及独立产物读数。",
+      "en": "A3 control diagram with sensing, decision, actuation, delay, a static comparator and an independent product readout."
+    },
+    "readings": [
+      {
+        "book": "en",
+        "path": "reading/en/Chapter_07_Reading_Material_Equations_Revised.docx",
+        "section": {
+          "zh": "第 7 章 §5 · 固定体积切换算例，图 7.2–7.3",
+          "en": "Ch 7 §5 · Fixed-volume switching clinic and Figs. 7.2–7.3"
+        },
+        "cue": {
+          "zh": "固定收罐时刻，先比较不同切换点，再加入 6 小时延迟。用图 7.3 解释指令发出后原有酶的去向。",
+          "en": "Keep harvest fixed, vary the switch time and then include the six-hour lag. Use Fig. 7.3 to explain what happens to existing enzyme."
+        }
+      },
+      {
+        "book": "en",
+        "path": "reading/en/Chapter_08_Reading_Material_Equations_Revised.docx",
+        "section": {
+          "zh": "第 8 章 · 图 8.1，传感与执行的反馈方向",
+          "en": "Ch 8 · Fig. 8.1, feedback sign from sensing and actuation"
+        },
+        "cue": {
+          "zh": "沿中间体、传感器、执行器、生成或消耗反应走一圈，判定扰动会被放大还是抵消。",
+          "en": "Trace a change through intermediate, sensor, actuator and production or consumption to determine whether it is amplified or opposed."
+        }
+      },
+      {
+        "book": "zh",
+        "path": "reading/zh/第10章 基因表达调控与优化.docx",
+        "section": {
+          "zh": "第 10 章 §10.3.4 · 图 10-15，温敏双向回路",
+          "en": "Ch 10 §10.3.4 · Fig. 10-15, temperature-responsive circuit"
+        },
+        "cue": {
+          "zh": "在图中找出控制输入和两个输出，用它们标注你的控制图，并另列产物测量。",
+          "en": "Identify the input and the two outputs. Use these roles in your control diagram and add a separate product measurement."
+        }
+      }
+    ]
+  },
+  {
+    "week": 5,
+    "title": {
+      "zh": "PHB 发酵与无细胞苹果酸",
+      "en": "PHB fermentation and cell-free malate"
+    },
+    "question": {
+      "zh": "换了容器、产物或催化体系后，哪些数据仍可支持底盘选择？",
+      "en": "Which observations still support a chassis choice after changing vessel, product or catalyst system?"
+    },
+    "learningOutcome": {
+      "zh": "在同一规模内比较 PHB 端点，再为无细胞方案列出供能、催化与回收的必要条件。",
+      "en": "Compare PHB endpoints within a vessel scale and identify requirements for energy, catalysis and recovery in a cell-free route."
+    },
+    "takeaway": {
+      "zh": "PHB 的摇瓶与 7 L 数据各有自己的对照。苹果酸的 64 µM 是 8 小时原型端点，两个产品需要各自的判定标准。",
+      "en": "Each scale in the PHB case has its own comparator. The 64 µM malate result is an eight-hour prototype endpoint. The two products need distinct decision criteria."
+    },
+    "artifact": {
+      "zh": "A3 底盘选择矩阵，给出主选、备选、硬性排除条件和一个能推翻选择的实验。",
+      "en": "A3 chassis matrix with first and second choices, hard exclusions and an experiment that could reverse the choice."
+    },
+    "readings": [
+      {
+        "book": "en",
+        "path": "reading/en/Chapter_09_Reading_Material_Equations_Revised.docx",
+        "section": {
+          "zh": "第 9 章 §4 案例 4 · 图 9.9，盐单胞菌 PHB",
+          "en": "Ch 9 §4 Case 4 · Fig. 9.9, PHB in Halomonas"
+        },
+        "cue": {
+          "zh": "分别在图 A、B 内读取对照与改造组。给每对数据写明培养规模，避免把尺度差异归给菌株。",
+          "en": "Read the comparison inside panels A and B separately. Label each pair by culture scale before attributing a difference to the strain."
+        }
+      },
+      {
+        "book": "en",
+        "path": "reading/en/Chapter_10_Reading_Material_Equations_Revised.docx",
+        "section": {
+          "zh": "第 10 章 §4 案例 1 · 无细胞苹果酸；图 10.4",
+          "en": "Ch 10 §4 Case 1 · Cell-free malate and Fig. 10.4"
+        },
+        "cue": {
+          "zh": "找到 8 小时端点，检查外部电子供体、辅因子循环和产物测定各在系统边界哪一侧。",
+          "en": "Locate the eight-hour endpoint, then account for the external donor, cofactor recycling and product measurement at the system boundary."
+        }
+      },
+      {
+        "book": "zh",
+        "path": "reading/zh/第12章 人工混菌体系.docx",
+        "section": {
+          "zh": "第 12 章 §12.3.1 · 图 12-5，混菌体系的设计原则",
+          "en": "Ch 12 §12.3.1 · Fig. 12-5, design of microbial consortia"
+        },
+        "cue": {
+          "zh": "把分工、物质交换和稳定性列入底盘矩阵。作为互补案例，解释多细胞之间的交接成本。",
+          "en": "Add division of labor, material exchange and stability to your chassis matrix. Use the consortium case to explain intercellular handoff costs."
+        }
+      }
+    ]
+  },
+  {
+    "week": 6,
+    "title": {
+      "zh": "预算线如何改变可行域",
+      "en": "How a budget changes the feasible region"
+    },
+    "question": {
+      "zh": "底物预算从 10 降到 8，哪些方案还可行？改按生物量评分，最优点会移到哪里？",
+      "en": "When the substrate budget falls from 10 to 8, which points remain feasible? Where does the optimum move under a biomass objective?"
+    },
+    "learningOutcome": {
+      "zh": "分别改变约束与目标，用图和 A4 的 R 输出解释可行解、最优解及其成立条件。",
+      "en": "Change the budget and objective separately. Use the plot and A4 R output to explain feasible solutions, optima and their assumptions."
+    },
+    "takeaway": {
+      "zh": "改变评分目标会选择可行域中的不同位置。改变约束会改变可行域的边界，角点和整条边都有可能成为最优解。",
+      "en": "Changing an objective can select another point in the same feasible region. A changed bound can reshape the region. An optimum can be a vertex or a whole edge."
+    },
+    "artifact": {
+      "zh": "A4 模型审计卡，记录模型边界、目标、一次预算扰动及相应 R 输出。",
+      "en": "A4 model audit with model boundary, objective, one budget perturbation and matching R output."
+    },
+    "readings": [
+      {
+        "book": "en",
+        "path": "reading/en/Chapter_12_Reading_Material_Equations_Revised.docx",
+        "section": {
+          "zh": "第 12 章 · 图 12.1–12.2，目标函数与五个顶点",
+          "en": "Ch 12 · Figs. 12.1–12.2, objectives and the five vertices"
+        },
+        "cue": {
+          "zh": "把图上三个资源约束与 R 文件逐行对应。先保持预算切换目标，再固定目标收紧第一项预算。",
+          "en": "Match each of the three constraints to the R input. Switch objectives at fixed budget, then tighten the first budget with the objective held fixed."
+        }
+      },
+      {
+        "book": "en",
+        "path": "reading/en/Chapter_11_Reading_Material_Equations_Revised.docx",
+        "section": {
+          "zh": "第 11 章 · 图 11.6，稳态残差",
+          "en": "Ch 11 · Fig. 11.6, steady-state residuals"
+        },
+        "cue": {
+          "zh": "比较相同总输入和总输出下的两组内部通量，检查哪一行残差偏离零。",
+          "en": "Inspect the internal balances of two flux vectors with the same exchange totals. Identify the nonzero row residuals."
+        }
+      },
+      {
+        "book": "zh",
+        "path": "reading/zh/第04章 基因组学与基因组尺度代谢网络模型.docx",
+        "section": {
+          "zh": "第 4 章 §4.3.3 · 图 4-5，FBA 的组成",
+          "en": "Ch 4 §4.3.3 · Fig. 4-5, elements of FBA"
+        },
+        "cue": {
+          "zh": "把目标、约束和通量输出分别对应到图中的步骤，在审计卡写明哪个量来自你的假设。",
+          "en": "Locate the objective, constraints and flux output in the workflow. Identify an assumed input on the audit card."
+        }
+      }
+    ]
+  },
+  {
+    "week": 7,
+    "title": {
+      "zh": "丰度升高以后，通量证据在哪里？",
+      "en": "What evidence links abundance to flux?"
+    },
+    "question": {
+      "zh": "RNA_A 加倍而 Protein_A 持平，可以接受 AI 提出的“该反应通量加倍”吗？",
+      "en": "RNA_A doubles while Protein_A stays level. What measurement would justify the AI claim that reaction flux doubled?"
+    },
+    "learningOutcome": {
+      "zh": "把六条模拟丰度分层，识别缺失的通量测量，并为 AI 主张指定独立验证。",
+      "en": "Sort six simulated abundance records by layer, identify the missing flux measurement and specify an independent test of the AI claim."
+    },
+    "takeaway": {
+      "zh": "RNA、蛋白和代谢物丰度有不同的测量对象。通量取决于单位时间内的转化，读出一组丰度以后仍需独立证据。",
+      "en": "RNA, protein and metabolite abundances measure different quantities. Establishing flux requires evidence of conversion per unit time."
+    },
+    "artifact": {
+      "zh": "A5 证据链与至少三项 AI 输出审计，逐项记录接受、修订或拒绝的依据。",
+      "en": "A5 evidence chain and an audit of at least three AI outputs, with reasons to accept, revise or reject each one."
+    },
+    "readings": [
+      {
+        "book": "en",
+        "path": "reading/en/Chapter_13_Reading_Material_Equations_Revised.docx",
+        "section": {
+          "zh": "第 13 章 · 图 13.1，RNA、蛋白与净通量",
+          "en": "Ch 13 · Fig. 13.1, RNA, protein and net flux"
+        },
+        "cue": {
+          "zh": "先读图中三个假设情景，再检查配套 R 表实际提供了哪些层。找不到通量列时，将它标为待测。",
+          "en": "Read the three hypothetical cases, then check which layers the companion R table provides. Mark flux as unmeasured where it is absent."
+        }
+      },
+      {
+        "book": "en",
+        "path": "reading/en/Chapter_14_Reading_Material_Equations_Revised.docx",
+        "section": {
+          "zh": "第 14 章 · 图 14.6，候选评分与不确定性",
+          "en": "Ch 14 · Fig. 14.6, candidate scores and uncertainty"
+        },
+        "cue": {
+          "zh": "把一个模型预测改写成可检验主张，并列出影响候选排序的假设。",
+          "en": "Rephrase a prediction as a testable claim and identify an assumption that affects the candidate ranking."
+        }
+      },
+      {
+        "book": "zh",
+        "path": "reading/zh/第08章 代谢组学.docx",
+        "section": {
+          "zh": "第 8 章 §8.3.2 · 例 8-3、图 8-11，谷氨酸棒杆菌木糖利用",
+          "en": "Ch 8 §8.3.2 · Example 8-3 and Fig. 8-11, xylose use in C. glutamicum"
+        },
+        "cue": {
+          "zh": "区分木糖案例中的多组学线索、表型验证及作者提出的机制，标注各自支持的结论。",
+          "en": "Separate multi-omics clues, phenotype tests and the proposed mechanism in the xylose case. State what each can support."
+        }
+      }
+    ]
+  },
+  {
+    "week": 8,
+    "title": {
+      "zh": "40 kg 产品能交付多少？",
+      "en": "How much of a 40 kg product lot can be delivered?"
+    },
+    "question": {
+      "zh": "如果团队用最终交付量选路线，回收链的哪一段足以改变继续或停止的决定？",
+      "en": "If the team chooses a route by mass delivered, which recovery step could change its decision to continue or stop?"
+    },
+    "learningOutcome": {
+      "zh": "把逐段回收连接到交付量，用相同产品、时间和回收边界比较人工、模型和 AI 三条设计路线。",
+      "en": "Relate step recovery to delivered mass and compare manual, model and AI designs on the same product, time and recovery basis."
+    },
+    "takeaway": {
+      "zh": "教材的三段回收把 40 kg 变成 31.464 kg。改变任一段都要重算下游交付量，并依据事先声明的停止标准判断。",
+      "en": "In the reading, three recovery steps turn 40 kg into 31.464 kg. Recompute downstream mass after each change and apply a stated stopping criterion."
+    },
+    "artifact": {
+      "zh": "提交 A5 与团队设计档案，附三路线同边界比较、停止标准及下一轮 DBTL 决定。",
+      "en": "Submit A5 and the team dossier with a common-boundary comparison of three routes, a stopping criterion and the next DBTL decision."
+    },
+    "readings": [
+      {
+        "book": "en",
+        "path": "reading/en/Chapter_16_Reading_Material_Equations_Revised.docx",
+        "section": {
+          "zh": "第 16 章 · 图 16.3，三段回收；§4 案例 12",
+          "en": "Ch 16 · Fig. 16.3, three-step recovery, and §4 Case 12"
+        },
+        "cue": {
+          "zh": "以产品质量为分母逐段算回收，再读案例 12，给三条路线标出相同的计时起点和回收终点。",
+          "en": "Calculate recovery step by step on a product-mass basis. Use Case 12 to specify a common start time and recovery endpoint for all three routes."
+        }
+      },
+      {
+        "book": "en",
+        "path": "reading/en/Chapter_15_Reading_Material_Equations_Revised.docx",
+        "section": {
+          "zh": "第 15 章 §4 案例 9 · 发酵与生物催化的物料交接",
+          "en": "Ch 15 §4 Case 9 · Material handoff between fermentation and biocatalysis"
+        },
+        "cue": {
+          "zh": "沿着中间产品的批次往下游追踪，决定在团队档案中应保留哪些物料标识和结果。",
+          "en": "Trace the intermediate lot downstream and decide which material identifiers and outcomes the dossier should retain."
+        }
+      },
+      {
+        "book": "zh",
+        "path": "reading/zh/第01章 绪论.docx",
+        "section": {
+          "zh": "第 1 章 §1.1.4 · 代谢工程的主要研究方法",
+          "en": "Ch 1 §1.1.4 · Methods in metabolic engineering"
+        },
+        "cue": {
+          "zh": "回看分析与设计如何衔接，用这段总论说明本轮测量将怎样改变下一轮设计。",
+          "en": "Revisit the connection between analysis and design. Explain how a measurement from this round will change the next design."
+        }
+      }
+    ]
+  }
+]

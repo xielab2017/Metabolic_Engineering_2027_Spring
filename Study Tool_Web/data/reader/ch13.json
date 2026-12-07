@@ -1,0 +1,342 @@
+{
+  "chapter": 13,
+  "week": 7,
+  "title": {
+    "zh": "多组学能告诉我们哪一步变了？",
+    "en": "What changed across the molecular layers?"
+  },
+  "sourceTitle": "Multi-Omics and Context-Specific Metabolic Models",
+  "question": {
+    "zh": "同一反应的酶蛋白增加了一倍，产品仍没有增加。怎样区分蛋白容量、净通量和产品积累这三个问题？",
+    "en": "An enzyme doubles in abundance while product accumulation stays flat. What evidence would distinguish catalytic capacity, net reaction flux and a change in the product pool?"
+  },
+  "concepts": [
+    {
+      "term": {
+        "zh": "测量层与单位",
+        "en": "What each layer measures"
+      },
+      "body": {
+        "zh": "RNA 丰度反映采样时的转录本数量，蛋白丰度给出酶量的线索。净通量则是单位时间内正向与逆向反应量之差。即使蛋白充足，底物不足、辅因子受限或逆向反应增强都可能压低净通量。比较前先对齐菌株、时刻和归一化基准。",
+        "en": "RNA abundance describes the sampled transcript pool. Protein abundance helps estimate how much enzyme is present. Net flux is the difference between forward and reverse reaction rates. Limited substrate or cofactor availability, or a larger reverse rate, can keep net flux low even with abundant enzyme. Match strain, sampling time and normalization basis before comparing layers."
+      }
+    },
+    {
+      "term": {
+        "zh": "池量与周转",
+        "en": "Pools and turnover"
+      },
+      "body": {
+        "zh": "某中间体升高意味着这段时间内净流入超过净流出。流入加快、流出变慢都能造成同一现象。一张浓度快照不能把两者拆开。时间序列有助于估计净积累；要区分来源与去向，还需要匹配的摄取、排出或示踪证据。",
+        "en": "An intermediate accumulates when total inflow exceeds total outflow over the interval. Faster inflow and slower outflow can produce the same concentration snapshot. A time course can estimate net accumulation. Matched uptake, secretion or tracer observations can help separate particular sources and sinks."
+      }
+    },
+    {
+      "term": {
+        "zh": "条件特异的通量模型",
+        "en": "A model conditioned on the sample"
+      },
+      "body": {
+        "zh": "把组学映射到反应时，先检查该反应是否有同工酶，蛋白读数能否区分它们，再用同一培养条件的交换速率和物料守恒缩小可行范围。即便一种通量分配能解释数据，也可能有别的分配同样可行。保留能被不同解释预测出不同结果的读数。",
+        "en": "When mapping measurements to reactions, check for alternative enzymes and ask whether the protein measurement distinguishes them. Use exchanges from the same culture and mass balance to narrow the possible fluxes. Several flux distributions may still explain the observations. Seek a measurement on which those explanations disagree."
+      }
+    }
+  ],
+  "figure": {
+    "number": "13.1",
+    "caption": {
+      "zh": "三个假设条件下的 RNA、蛋白和净通量，各自以条件 A 为相对基线。",
+      "en": "RNA, protein and net flux in three hypothetical conditions, each measured relative to its own baseline in condition A."
+    },
+    "guide": {
+      "zh": "从 A 读到 B，RNA 和蛋白都从 1 变成 2，净通量仍为 1。再比较 B 与 C，蛋白保持 2，净通量却从 1 变为 2。先用一句话描述柱子的变化，再提出两种生物学解释。三个相对量不能相加。",
+      "en": "From A to B, both RNA and protein go from 1 to 2 while net flux stays at 1. From B to C, protein stays at 2 while net flux rises from 1 to 2. Describe the bars before proposing two biological explanations. Adding bars across layers has no physical meaning."
+    }
+  },
+  "example": {
+    "title": {
+      "zh": "每单位酶量对应多少净反应量？",
+      "en": "How much net reaction is observed per unit of enzyme?"
+    },
+    "inputs": {
+      "zh": "教材假设同一反应在两种条件下的净通量均为 1 mmol/(g 干重·h)，测得的酶量分别为 0.02 和 0.04 µmol/g 干重。",
+      "en": "The chapter gives a hypothetical net flux of 1 mmol/(g dry biomass·h) in each condition, with measured enzyme amounts of 0.02 and 0.04 µmol/g dry biomass."
+    },
+    "reasoning": {
+      "zh": "先把分子的 1 mmol 换成 1,000 µmol。再除以对应酶量，两个条件的表观比值为 1,000/0.02 = 50,000 h⁻¹ 和 1,000/0.04 = 25,000 h⁻¹。干重基准相消。",
+      "en": "Convert the numerator from 1 mmol to 1,000 µmol. Divide by the enzyme amount in the same condition. The apparent ratios are 1,000/0.02 = 50,000 h⁻¹ and 1,000/0.04 = 25,000 h⁻¹. The dry-biomass basis cancels."
+    },
+    "interpretation": {
+      "zh": "按总酶量折算的净通量减半。测到的蛋白中有多少处于活性状态、底物是否充足、逆向反应贡献多大，均未确定。由这个比值推断纯酶的 kcat 还缺少活性酶量和饱和条件等证据。",
+      "en": "Net flux per unit of measured enzyme has halved. The active fraction, substrate availability and reverse reaction remain unresolved. Inferring a purified-enzyme kcat would require additional evidence about active enzyme and saturation."
+    },
+    "source": {
+      "zh": "英文第 13 章，图 13.1 前关于分子层测量的假设算例。",
+      "en": "English Chapter 13, hypothetical enzyme-abundance example in the discussion of molecular layers immediately before Figure 13.1."
+    }
+  },
+  "pause": {
+    "prompt": {
+      "zh": "RNA 翻倍，蛋白持平，通量一栏缺测。组员把通量填为“无变化”。你会如何改写结论？",
+      "en": "RNA doubles, protein stays constant and flux was not measured. A teammate enters “unchanged” for flux. How would you revise the conclusion?"
+    },
+    "feedback": {
+      "zh": "报告两个已测变化并将通量保留为未知。写出与数据相容的两种通量变化，例如底物供应不变时净通量持平，或底物供应上升时净通量提高。再说明需要怎样的独立通量估计才能区分两种情况。",
+      "en": "Report the two measured changes and leave flux unknown. Describe two compatible outcomes, such as unchanged net flux under unchanged substrate supply, or higher net flux if more substrate becomes available. Specify an independent flux estimate that could distinguish the alternatives."
+    }
+  },
+  "chinese": {
+    "chapter": 8,
+    "section": "§8.3.2",
+    "note": {
+      "zh": "例 8-3 对比谷氨酸棒杆菌利用木糖的表型、组学观察及后续验证。读时划出哪项证据直接测了木糖利用，哪项只提出了调控解释，以及作者如何继续检验。",
+      "en": "In Example 8-3, compare measurements of xylose utilization by Corynebacterium glutamicum with the omics observations and subsequent validation. Identify the direct phenotype measurement, the proposed regulatory explanation and the follow-up evidence."
+    }
+  },
+  "connection": {
+    "zh": "将 W7 的每项观察写成“测了什么、支持什么、还缺什么”。把这张证据表交给第 14 章，用它审核 A5 中的三条 AI 主张。",
+    "en": "In W7, record what each observation measured, which claim it supports and what evidence is missing. Carry this evidence table into Chapter 14 to audit three AI claims for A5."
+  },
+  "foundations": {
+    "overview": {
+      "zh": "RNA、蛋白和代谢物浓度分别反映表达、催化容量线索和池量。推断通量需要对齐样本、时刻与单位，再用示踪或交换速率区分可能的解释。",
+      "en": "RNA, protein and metabolite levels describe expression, clues to catalytic capacity and pool sizes. Flux inference requires matched samples, times and units, followed by labeling or exchange-rate measurements that distinguish competing explanations."
+    },
+    "topics": [
+      {
+        "book": "en",
+        "chapter": 13,
+        "section": "Matched samples require a biological and temporal design",
+        "term": {
+          "zh": "采样时刻要能配对",
+          "en": "Match the biological time point"
+        },
+        "body": {
+          "zh": "诱导刚开始的 RNA 和数小时后的蛋白，记录的是两个阶段。给样本同时标明培养批次、取样时间与干重基准，才能解释两个变化的先后。",
+          "en": "RNA taken at induction and protein sampled hours later describe different stages. Record the culture, sampling time and biomass basis before interpreting the order of changes."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 13,
+        "section": "Mapping molecular identifiers to reactions is a scientific step",
+        "term": {
+          "zh": "一份蛋白信号可能对应多个反应",
+          "en": "Map protein evidence to the right reactions"
+        },
+        "body": {
+          "zh": "一段共享肽可能来自几种蛋白，一种酶也可能催化数个反应。在图上保留这些可能的连线，才能看清哪一步还缺独立证据。",
+          "en": "A shared peptide may come from several proteins, and one enzyme may catalyse multiple reactions. Keep the possible links visible to identify which step still needs independent evidence."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 13,
+        "section": "What isotope labeling adds beyond molecular abundance",
+        "term": {
+          "zh": "用同位素追踪碳的去向",
+          "en": "Follow carbon with an isotope label"
+        },
+        "body": {
+          "zh": "来自不同支路的碳可能留下不同的标记分布。把实测分布与各路线的预期比较，可检验哪些支路组合与数据相容。",
+          "en": "Carbon arriving through different branches can leave different labelling patterns. Compare the measured pattern with route predictions to test which combinations fit the data."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 5,
+        "section": "5.3.1",
+        "term": {
+          "zh": "RNA 测序读的是转录本",
+          "en": "RNA sequencing measures transcripts"
+        },
+        "body": {
+          "zh": "将测得的序列归到对应的转录本，可比较两个样本中哪些基因的 RNA 较丰富。由此提出表达变化的候选，再查看相应蛋白。",
+          "en": "Assign sequence reads to transcripts to compare RNA abundance across samples. Use the changes to nominate genes and examine their corresponding proteins."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 6,
+        "section": "6.2.3",
+        "term": {
+          "zh": "蛋白质组如何比较丰度",
+          "en": "How proteomics compares abundance"
+        },
+        "body": {
+          "zh": "质谱可根据肽信号比较蛋白丰度。相对丰度能回答“多了多少倍”，计算每单位酶量的通量还需要可换算为物质的量的蛋白读数。",
+          "en": "Peptide signals can indicate how protein abundance differs between samples. Fold change answers how many times higher it is. Flux per unit enzyme requires protein abundance on a molar scale."
+        }
+      }
+    ],
+    "numeracy": {
+      "zh": "两批的净通量同为 1 mmol/(g 干重·h)。酶量由 0.02 增至 0.04 µmol/g 干重，每单位酶量分到的净通量减半。",
+      "en": "Both batches carry 1 mmol/(g dry biomass·h). As enzyme rises from 0.02 to 0.04 µmol/g dry biomass, the net flux per unit enzyme halves."
+    },
+    "takeaway": {
+      "zh": "把更多蛋白投到同一反应并未带来更高的净通量。先检查蛋白活性和底物供应，再解释这一批的变化。",
+      "en": "More measured protein accompanied the same net flux. Check active enzyme and substrate supply to distinguish explanations for this batch."
+    },
+    "support": [
+      {
+        "book": "en",
+        "chapter": 13,
+        "section": "Worked clinic 5 Effective enzyme use and a targeted perturbation",
+        "term": {
+          "zh": "蛋白容量与实际反应速率",
+          "en": "Enzyme capacity and observed rate"
+        },
+        "body": {
+          "zh": "分别圈出总酶量、活性酶量和净反应速率。不同读数可能在底物受限或逆反应增强时出现分歧。",
+          "en": "Mark total enzyme, active enzyme and net reaction rate separately. They can diverge when substrate is limiting or reverse flux changes."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 13,
+        "section": "Worked clinic 2 EMU convolution with an explicit independence assumption",
+        "term": {
+          "zh": "标记数如何合在一起",
+          "en": "Combining label counts"
+        },
+        "body": {
+          "zh": "先确定产物的碳原子来自哪两个片段，再列举能给出同一总标记数的组合。检查所假设的独立性。",
+          "en": "Identify the two contributing carbon fragments. List combinations that produce each label count and check the assumed independence."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 13,
+        "section": "Worked clinic 1 A labeling fraction is not automatically a glucose split",
+        "term": {
+          "zh": "明确标记分数的分母",
+          "en": "Identify the denominator of a labelling fraction"
+        },
+        "body": {
+          "zh": "给标记分数写上测的是底物还是产物。比较两条支路每消耗一份底物能形成几份被测产物。",
+          "en": "Name the substrate or product to which the labelling fraction applies. Compare how much measured product each route makes per unit of substrate."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 13,
+        "section": "Worked clinic 3 A carbon-only natural-abundance correction matrix",
+        "term": {
+          "zh": "自然丰度与片段成分",
+          "en": "Natural abundance and fragment composition"
+        },
+        "body": {
+          "zh": "质谱记录的质量偏移可以来自示踪碳，也可以来自天然同位素。先写明被测片段的元素组成，再确定校正范围。",
+          "en": "A measured mass shift can reflect tracer carbon or naturally occurring isotopes. List the fragment’s elemental composition before choosing the correction scope."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 13,
+        "section": "Worked clinic 4 Transient labeling identifies a ratio before it identifies two quantities",
+        "term": {
+          "zh": "时间曲线能辨识哪些量",
+          "en": "Which quantities a time course resolves"
+        },
+        "body": {
+          "zh": "一个池更替的快慢同时受池量和通过速率影响。画两种成比例变化的条件，检查曲线是否能将它们分开。",
+          "en": "A pool’s replacement time depends on its size and the flow through it. Sketch two conditions with proportional changes and ask whether their curves separate."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 13,
+        "section": "Recent evidence clinic 11 A prospective multi-omics and isotope validation design",
+        "term": {
+          "zh": "为竞争解释挑一项观测",
+          "en": "Choose a discriminating observation"
+        },
+        "body": {
+          "zh": "给两个候选机制各写一个可观察的预期。寻找二者预期不同的读数，并保留独立培养物来验证。",
+          "en": "Write an observable expectation for each of two mechanisms. Find a measurement on which their expectations diverge and reserve independent cultures to test it."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 13,
+        "section": "Recent evidence clinic 12 What would qualify as a tested digital cell factory",
+        "term": {
+          "zh": "模型评估中的数据角色",
+          "en": "Data roles in model evaluation"
+        },
+        "body": {
+          "zh": "沿数据流程标记哪些样本影响了拟合、调参或选模。为最终判断留一组独立样本，并写清要核对的是哪种输出。",
+          "en": "Mark the samples used for fitting, calibration or model selection. Reserve independent samples for the final assessment and name the model output under test."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 13,
+        "section": "Context models distinguish evidence penalties from physical impossibilities",
+        "term": {
+          "zh": "组学信息进入模型的哪一层",
+          "en": "Where omics evidence enters a model"
+        },
+        "body": {
+          "zh": "先辨认模型读入了核糖体信号、蛋白量还是代谢物，再追踪它改变了哪些反应的评分或通量边界。用未参与建模的测量检验输出。",
+          "en": "Identify whether the model takes ribosome signal, protein amount or metabolite data as input. Trace which reaction scores or flux bounds change, then test the output with observations withheld from modelling."
+        }
+      }
+    ]
+  },
+  "application": {
+    "site": {
+      "zh": "同批样本的通量与蛋白分析台 · 教学数据",
+      "en": "Same-batch flux and protein analysis · teaching data"
+    },
+    "readings": [
+      {
+        "station": {
+          "zh": "通量分析报告",
+          "en": "Net flux report"
+        },
+        "value": {
+          "zh": "1,000 µmol/(g 干重·h)",
+          "en": "1,000 µmol/(g dry biomass·h)"
+        }
+      },
+      {
+        "station": {
+          "zh": "蛋白定量报告",
+          "en": "Enzyme amount report"
+        },
+        "value": {
+          "zh": "0.04 µmol/g 干重",
+          "en": "0.04 µmol/g dry biomass"
+        }
+      }
+    ],
+    "formula": {
+      "zh": "单位酶量的净通量 = 1,000 ÷ 0.04",
+      "en": "Net flux per unit enzyme = 1,000 ÷ 0.04"
+    },
+    "result": {
+      "zh": "25,000 h⁻¹",
+      "en": "25,000 h⁻¹"
+    },
+    "decision": {
+      "zh": "与另一批的 50,000 h⁻¹ 对照，优先追查活性酶比例或底物可用性。这个比值按样本中的总酶量折算。",
+      "en": "Compare with 50,000 h⁻¹ in the other batch and investigate active enzyme fraction or substrate availability. The denominator here is total measured enzyme."
+    }
+  },
+  "questionCards": {
+    "EN13-Q01": 5,
+    "EN13-Q02": 0,
+    "EN13-Q03": 1,
+    "EN13-Q04": 6,
+    "EN13-Q05": 7,
+    "EN13-Q06": 8,
+    "EN13-Q07": 9,
+    "EN13-Q08": 12,
+    "EN13-Q09": 11,
+    "EN13-Q10": 10,
+    "w7q1": 5,
+    "w7core1": 5,
+    "w7core4": 10
+  }
+}

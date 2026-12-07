@@ -1,0 +1,1486 @@
+[
+  {
+    "id": "t1-1",
+    "week": 1,
+    "chapter": 1,
+    "level": "core",
+    "kind": "open",
+    "type": "concept",
+    "source": {
+      "book": "zh",
+      "chapter": 1,
+      "section": "§1.1.4 代谢工程的主要研究方法",
+      "label": "Chinese textbook Ch1; §1.1.4"
+    },
+    "title": {
+      "zh": "第 1 章 · 思考题 1",
+      "en": "Chinese Ch1 · Reflection 1"
+    },
+    "stem": {
+      "zh": "代谢工程的主要研究方法包括哪些？",
+      "en": "What are the main methods of metabolic engineering?"
+    },
+    "explanation": {
+      "zh": "共六种：理性代谢工程、反向代谢工程、多元模块代谢工程、动态代谢工程、组合代谢工程、系统代谢工程（教材 §1.1.4）。\n理性代谢工程：设计从底物到产品的合成途径 → 寻找编码酶基因 → 导入宿主细胞 → 优化，是传统路线。\n反向代谢工程：先获得（筛选/进化出）理想表型，再反推其遗传基础，绕开「机理不清、预测不准」。\n多元模块代谢工程（MMME）：把产品合成途径拆成模块，用调控元件等协调各模块的表达强度。\n动态代谢工程：通量分配随环境与胞内代谢物水平动态调整，用动态调控而非静态恒定表达。\n组合代谢工程：构建组合文库 + 高通量筛选，在机理不清时以组合搜索代替理性设计。\n系统代谢工程：传统代谢工程与系统生物学、合成生物学、进化工程相结合，做全网络层面的菌株研发。",
+      "en": "The chapter lists six methods: rational, inverse, multivariate modular, dynamic, combinatorial and systems metabolic engineering (§1.1.4).\nRational engineering designs a substrate-to-product pathway, identifies enzyme genes, introduces them into a host and optimizes the system.\nInverse engineering begins from an improved selected/evolved phenotype and infers its genetic basis when mechanisms or predictions are insufficient.\nMultivariate modular metabolic engineering divides the production pathway into modules and coordinates their expression with regulatory elements.\nDynamic metabolic engineering adjusts flux allocation as the environment and intracellular metabolites change.\nCombinatorial engineering constructs perturbation libraries and screens combinations, requiring adequate construction and screening capacity.\nSystems metabolic engineering integrates metabolic engineering with systems biology, synthetic biology and evolutionary engineering at a network scale."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "概念或功能层级需复核",
+        "en": "Review concepts and functional levels"
+      },
+      "text": {
+        "zh": "只答出「理性设计 + 基因工程」两点，或把合成生物学的方法混进本题。",
+        "en": "Distinguish functional categories, engineering levels and the evidence needed for the requested claim. Revisit the linked activity before reassessment."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "c2",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [
+      {
+        "zh": "共六种：理性代谢工程、反向代谢工程、多元模块代谢工程、动态代谢工程、组合代谢工程、系统代谢工程（教材 §1.1.4）。",
+        "en": "The chapter lists six methods: rational, inverse, multivariate modular, dynamic, combinatorial and systems metabolic engineering (§1.1.4)."
+      },
+      {
+        "zh": "理性代谢工程：设计从底物到产品的合成途径 → 寻找编码酶基因 → 导入宿主细胞 → 优化，是传统路线。",
+        "en": "Rational engineering designs a substrate-to-product pathway, identifies enzyme genes, introduces them into a host and optimizes the system."
+      },
+      {
+        "zh": "反向代谢工程：先获得（筛选/进化出）理想表型，再反推其遗传基础，绕开「机理不清、预测不准」。",
+        "en": "Inverse engineering begins from an improved selected/evolved phenotype and infers its genetic basis when mechanisms or predictions are insufficient."
+      },
+      {
+        "zh": "多元模块代谢工程（MMME）：把产品合成途径拆成模块，用调控元件等协调各模块的表达强度。",
+        "en": "Multivariate modular metabolic engineering divides the production pathway into modules and coordinates their expression with regulatory elements."
+      },
+      {
+        "zh": "动态代谢工程：通量分配随环境与胞内代谢物水平动态调整，用动态调控而非静态恒定表达。",
+        "en": "Dynamic metabolic engineering adjusts flux allocation as the environment and intracellular metabolites change."
+      },
+      {
+        "zh": "组合代谢工程：构建组合文库 + 高通量筛选，在机理不清时以组合搜索代替理性设计。",
+        "en": "Combinatorial engineering constructs perturbation libraries and screens combinations, requiring adequate construction and screening capacity."
+      },
+      {
+        "zh": "系统代谢工程：传统代谢工程与系统生物学、合成生物学、进化工程相结合，做全网络层面的菌株研发。",
+        "en": "Systems metabolic engineering integrates metabolic engineering with systems biology, synthetic biology and evolutionary engineering at a network scale."
+      }
+    ],
+    "rubric": [
+      {
+        "zh": "先独立作答，再对照要点逐项自评。",
+        "en": "Answer independently, then assess each reference point."
+      }
+    ],
+    "hints": [
+      {
+        "zh": "先按两个维度分类：是「先设计再构建」还是「先筛选再反推」？是「管一条途径」还是「管全细胞网络」？六种方法正好落在这张分类图里。",
+        "en": "Think in two dimensions: design before construction versus selection before reverse inference, and one pathway versus the whole cellular network."
+      },
+      {
+        "zh": "六个名额：理＿、反＿、多元＿＿、动＿、组＿、系＿ 代谢工程——先把名字补全，再逐个说它补的是前一种方法的什么短板。",
+        "en": "Complete the six categories: rational, inverse, multivariate modular, dynamic, combinatorial and systems metabolic engineering; explain the limitation each addresses."
+      },
+      {
+        "zh": "从理性代谢工程的四步（设计途径→找基因→导入宿主→优化）出发：预测不准→反向；途径内部不协调→模块化；环境在变→动态；机理不清→组合搜索；要全局最优→系统整合。",
+        "en": "Start with design pathway→find genes→introduce into host→optimize. Uncertain prediction motivates inverse approaches, internal imbalance motivates modules, changing environments motivate dynamic control, unknown mechanisms motivate combinatorial search, and network integration motivates systems approaches."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "t1-2",
+    "week": 1,
+    "chapter": 1,
+    "level": "core",
+    "kind": "open",
+    "type": "concept",
+    "source": {
+      "book": "zh",
+      "chapter": 1,
+      "section": "§1.2.3 合成生物学的研究策略",
+      "label": "Chinese textbook Ch1; §1.2.3"
+    },
+    "title": {
+      "zh": "第 1 章 · 思考题 2",
+      "en": "Chinese Ch1 · Reflection 2"
+    },
+    "stem": {
+      "zh": "合成生物学的研究策略包括哪些？",
+      "en": "What research strategies organize synthetic biology?"
+    },
+    "explanation": {
+      "zh": "先有层次结构（Endy, 2005）：生物系统分为 DNA、零件、装置、系统四个层次，工程方法为标准化、复杂系统解耦、概念抽象化（教材 §1.2.3）。\n策略一 · 自上而下法（top-down）：对现有生物重新设计——去掉不必要的零件、取代或添加特定零件；代表路线有最小基因组、基因组简化/减小，目标是构建简单、灵活、可预测、可编程、可控的生物底盘，再增添零件与线路服务具体应用。\n策略二 · 自下而上法（bottom-up）：以非生命组分为原材料构建生命系统（合成生命/合成细胞）；当前主要工作是构建标准零件、基因调控线路与人工合成系统，起步较晚、挑战更大。",
+      "en": "Endy’s four-level framework is DNA, parts, devices and systems; engineering principles include standardization, decoupling and abstraction (§1.2.3).\nTop-down redesigns an existing organism by removing unnecessary parts and replacing or adding specified parts. Minimal/reduced genomes seek a simpler, predictable and controllable chassis for adding application-specific circuits.\nBottom-up assembles biological systems from nonliving components. Current work emphasizes standard parts, regulatory circuits and artificial systems; constructing synthetic cells remains a broader challenge."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "概念或功能层级需复核",
+        "en": "Review concepts and functional levels"
+      },
+      "text": {
+        "zh": "只答「自上而下、自下而上」两个名词而不展开各自做什么，或漏掉四层结构这个组织框架。",
+        "en": "Distinguish functional categories, engineering levels and the evidence needed for the requested claim. Revisit the linked activity before reassessment."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "c3",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [
+      {
+        "zh": "先有层次结构（Endy, 2005）：生物系统分为 DNA、零件、装置、系统四个层次，工程方法为标准化、复杂系统解耦、概念抽象化（教材 §1.2.3）。",
+        "en": "Endy’s four-level framework is DNA, parts, devices and systems; engineering principles include standardization, decoupling and abstraction (§1.2.3)."
+      },
+      {
+        "zh": "策略一 · 自上而下法（top-down）：对现有生物重新设计——去掉不必要的零件、取代或添加特定零件；代表路线有最小基因组、基因组简化/减小，目标是构建简单、灵活、可预测、可编程、可控的生物底盘，再增添零件与线路服务具体应用。",
+        "en": "Top-down redesigns an existing organism by removing unnecessary parts and replacing or adding specified parts. Minimal/reduced genomes seek a simpler, predictable and controllable chassis for adding application-specific circuits."
+      },
+      {
+        "zh": "策略二 · 自下而上法（bottom-up）：以非生命组分为原材料构建生命系统（合成生命/合成细胞）；当前主要工作是构建标准零件、基因调控线路与人工合成系统，起步较晚、挑战更大。",
+        "en": "Bottom-up assembles biological systems from nonliving components. Current work emphasizes standard parts, regulatory circuits and artificial systems; constructing synthetic cells remains a broader challenge."
+      }
+    ],
+    "rubric": [
+      {
+        "zh": "先独立作答，再对照要点逐项自评。",
+        "en": "Answer independently, then assess each reference point."
+      }
+    ],
+    "hints": [
+      {
+        "zh": "先想组织框架：合成生物学先把生物系统分成几个层次？再想动手路线：改造现成的生物，还是从零拼装？",
+        "en": "First identify the organizational levels, then ask whether the intervention redesigns an existing organism or builds from nonliving components."
+      },
+      {
+        "zh": "框架是 Endy 提出的四层：DNA → ＿＿ → ＿＿ → 系统；路线有两条：自＿而＿ 与 自＿而＿。",
+        "en": "Use the four levels DNA→parts→devices→systems, and the two directions top-down and bottom-up."
+      },
+      {
+        "zh": "自上而下：删/换/加零件，最小基因组与基因组简化造底盘；自下而上：用非生命组分从标准零件、基因线路起步，目标是合成细胞/合成生命。",
+        "en": "Top-down deletes, replaces or adds parts in an existing genome. Bottom-up starts from nonliving components, standard parts and circuits toward synthetic cellular systems."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "t1-3",
+    "week": 1,
+    "chapter": 1,
+    "level": "core",
+    "kind": "open",
+    "type": "concept",
+    "source": {
+      "book": "zh",
+      "chapter": 1,
+      "section": "§1.3.2 代谢工程与合成生物学的发展趋势",
+      "label": "Chinese textbook Ch1; §1.3.2"
+    },
+    "title": {
+      "zh": "第 1 章 · 思考题 3",
+      "en": "Chinese Ch1 · Reflection 3"
+    },
+    "stem": {
+      "zh": "未来代谢工程与合成生物学可能取得的重要进展包括哪些方面？",
+      "en": "What important advances does the chapter envisage for metabolic engineering and synthetic biology?"
+    },
+    "explanation": {
+      "zh": "教材 §1.3.2 列出五个方面：\n（1）标准化、复杂、定量、可控的生物元件与基因回路的设计与开发：更多零件被表征与标准化，更复杂精细的合成基因回路在原核与真核生物中应用。\n（2）定制化人工基因组合成：沿 JCVI-syn1.0（2010）→ JCVI-syn3.0（2016）路线，DNA 合成、组装、转移技术推动人工基因组进入「设计并合成定制化基因组」阶段。\n（3）助力生物智造产业化：按「量体裁衣」原则构建微生物——零件表征 → CAD 设计途径/酶/线路 → FAB 工厂合成 DNA → 整合到底盘，得到新的生物催化剂（Keasling 2010）。\n（4）人工智能助力：以 AlphaFold 为标志，AI 将推动新酶分子设计、数字细胞建模、合成途径设计与重构、代谢通量优化。\n（5）自动化、高通量平台建设：机器人、自动化液体处理与高通量筛选支撑上万次测试，快速、低成本、多循环地完成 DBTL 循环。",
+      "en": "The chapter organizes its outlook into five areas (§1.3.2).\nDesign and development of standardized, complex, quantitative and controllable parts and circuits, with characterization supporting applications in prokaryotic and eukaryotic systems.\nCustomized synthetic genomes: the chapter traces JCVI-syn1.0 (2010) and syn3.0 (2016), together with DNA synthesis, assembly and transfer methods.\nIndustrial biomanufacturing: characterize parts, use CAD for pathways/enzymes/circuits, fabricate DNA and integrate it into a tailored chassis (the chapter cites Keasling 2010).\nAI support for enzyme design, digital-cell models, pathway design/reconstruction and flux optimization; predictions require validation.\nRobotics, liquid handling and high-throughput screening support many tests and rapid repeated DBTL cycles."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "概念或功能层级需复核",
+        "en": "Review concepts and functional levels"
+      },
+      "text": {
+        "zh": "泛泛而谈「应用更广、效率更高」，说不出教材的五个具体方面。",
+        "en": "Distinguish functional categories, engineering levels and the evidence needed for the requested claim. Revisit the linked activity before reassessment."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "c4",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [
+      {
+        "zh": "教材 §1.3.2 列出五个方面：",
+        "en": "The chapter organizes its outlook into five areas (§1.3.2)."
+      },
+      {
+        "zh": "（1）标准化、复杂、定量、可控的生物元件与基因回路的设计与开发：更多零件被表征与标准化，更复杂精细的合成基因回路在原核与真核生物中应用。",
+        "en": "Design and development of standardized, complex, quantitative and controllable parts and circuits, with characterization supporting applications in prokaryotic and eukaryotic systems."
+      },
+      {
+        "zh": "（2）定制化人工基因组合成：沿 JCVI-syn1.0（2010）→ JCVI-syn3.0（2016）路线，DNA 合成、组装、转移技术推动人工基因组进入「设计并合成定制化基因组」阶段。",
+        "en": "Customized synthetic genomes: the chapter traces JCVI-syn1.0 (2010) and syn3.0 (2016), together with DNA synthesis, assembly and transfer methods."
+      },
+      {
+        "zh": "（3）助力生物智造产业化：按「量体裁衣」原则构建微生物——零件表征 → CAD 设计途径/酶/线路 → FAB 工厂合成 DNA → 整合到底盘，得到新的生物催化剂（Keasling 2010）。",
+        "en": "Industrial biomanufacturing: characterize parts, use CAD for pathways/enzymes/circuits, fabricate DNA and integrate it into a tailored chassis (the chapter cites Keasling 2010)."
+      },
+      {
+        "zh": "（4）人工智能助力：以 AlphaFold 为标志，AI 将推动新酶分子设计、数字细胞建模、合成途径设计与重构、代谢通量优化。",
+        "en": "AI support for enzyme design, digital-cell models, pathway design/reconstruction and flux optimization; predictions require validation."
+      },
+      {
+        "zh": "（5）自动化、高通量平台建设：机器人、自动化液体处理与高通量筛选支撑上万次测试，快速、低成本、多循环地完成 DBTL 循环。",
+        "en": "Robotics, liquid handling and high-throughput screening support many tests and rapid repeated DBTL cycles."
+      }
+    ],
+    "rubric": [
+      {
+        "zh": "先独立作答，再对照要点逐项自评。",
+        "en": "Answer independently, then assess each reference point."
+      }
+    ],
+    "hints": [
+      {
+        "zh": "按教材的组织方式想：元件层、基因组层、产业层、工具层（AI）、平台层——五个层面各一条。",
+        "en": "Use five levels: parts, genomes, industrial applications, AI tools and experimental platforms."
+      },
+      {
+        "zh": "五条线索：标准化＿＿与回路、定制化＿＿＿＿合成、＿＿产业化、＿＿助力、自动化＿＿平台。",
+        "en": "Look for standardized parts/circuits, customized genomes, industrial translation, AI support and automated high-throughput platforms."
+      },
+      {
+        "zh": "逐条落点：元件与回路更标准定量可控；基因组从 syn1.0/syn3.0 走向定制合成；产业按「量体裁衣」构建微生物；AI 做新酶设计与数字细胞；自动化平台让 DBTL 快速多循环。",
+        "en": "Connect characterization and quantitative circuits to custom genome design; connect CAD and DNA fabrication to tailored catalysts; connect AI and automation to faster repeated DBTL."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "t2-1",
+    "week": 1,
+    "chapter": 2,
+    "level": "core",
+    "kind": "open",
+    "type": "concept",
+    "source": {
+      "book": "zh",
+      "chapter": 2,
+      "section": "§2.2 细胞的代谢反应（五类反应）",
+      "label": "Chinese textbook Ch2; §2.2"
+    },
+    "title": {
+      "zh": "第 2 章 · 思考题 1",
+      "en": "Chinese Ch2 · Reflection 1"
+    },
+    "stem": {
+      "zh": "细胞代谢反应有哪些基本类型？其主要功能是什么？",
+      "en": "What are the basic functional classes of cellular metabolic reactions, and what does each do?"
+    },
+    "explanation": {
+      "zh": "教材 §2.2 按功能分五类：\n（1）运输反应：底物输入、代谢产物及酶的输出，即物质跨原生质膜的进出。\n（2）供能反应（分解代谢）：将底物分解、转化为前体代谢物，为生物量合成提供碳骨架、能量（ATP）和还原力（NADH、NADPH）。\n（3）生物合成反应（合成代谢）：将前体代谢物转化成结构单元（氨基酸、核苷酸、磷脂、肽聚糖等）、辅酶及信号分子。\n（4）聚合反应（合成代谢）：将结构单元聚合成蛋白质、DNA、RNA 等生物大分子。\n（5）装配反应：将生物大分子组装成细胞壁、细胞膜、细胞核、鞭毛等细胞结构物质。\n此外，基因表达调控与信号转导对代谢起总体控制作用，属细胞调节反应。",
+      "en": "The chapter classifies reactions by function, rather than pathway name (§2.2).\nTransport moves substrates, products and enzymes across the cytoplasmic membrane.\nEnergy-supplying catabolism converts substrates to carbon precursors, ATP and NADH/NADPH for biomass synthesis.\nBiosynthesis forms amino acids, nucleotides, phospholipids, peptidoglycan building blocks, cofactors and signaling molecules.\nPolymerization joins building blocks into proteins, DNA, RNA and other macromolecules.\nAssembly organizes macromolecules into cellular structures such as walls, membranes and appendages.\nGene-expression regulation and signal transduction coordinate these reactions globally."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "概念或功能层级需复核",
+        "en": "Review concepts and functional levels"
+      },
+      "text": {
+        "zh": "把五类答成「糖酵解、TCA、PPP……」具体途径——分类维度是功能，不是途径名。",
+        "en": "Distinguish functional categories, engineering levels and the evidence needed for the requested claim. Revisit the linked activity before reassessment."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "sim-w1-dual",
+      "action": "judge"
+    },
+    "steps": [],
+    "referencePoints": [
+      {
+        "zh": "教材 §2.2 按功能分五类：",
+        "en": "The chapter classifies reactions by function, rather than pathway name (§2.2)."
+      },
+      {
+        "zh": "（1）运输反应：底物输入、代谢产物及酶的输出，即物质跨原生质膜的进出。",
+        "en": "Transport moves substrates, products and enzymes across the cytoplasmic membrane."
+      },
+      {
+        "zh": "（2）供能反应（分解代谢）：将底物分解、转化为前体代谢物，为生物量合成提供碳骨架、能量（ATP）和还原力（NADH、NADPH）。",
+        "en": "Energy-supplying catabolism converts substrates to carbon precursors, ATP and NADH/NADPH for biomass synthesis."
+      },
+      {
+        "zh": "（3）生物合成反应（合成代谢）：将前体代谢物转化成结构单元（氨基酸、核苷酸、磷脂、肽聚糖等）、辅酶及信号分子。",
+        "en": "Biosynthesis forms amino acids, nucleotides, phospholipids, peptidoglycan building blocks, cofactors and signaling molecules."
+      },
+      {
+        "zh": "（4）聚合反应（合成代谢）：将结构单元聚合成蛋白质、DNA、RNA 等生物大分子。",
+        "en": "Polymerization joins building blocks into proteins, DNA, RNA and other macromolecules."
+      },
+      {
+        "zh": "（5）装配反应：将生物大分子组装成细胞壁、细胞膜、细胞核、鞭毛等细胞结构物质。",
+        "en": "Assembly organizes macromolecules into cellular structures such as walls, membranes and appendages."
+      },
+      {
+        "zh": "此外，基因表达调控与信号转导对代谢起总体控制作用，属细胞调节反应。",
+        "en": "Gene-expression regulation and signal transduction coordinate these reactions globally."
+      }
+    ],
+    "rubric": [
+      {
+        "zh": "先独立作答，再对照要点逐项自评。",
+        "en": "Answer independently, then assess each reference point."
+      }
+    ],
+    "hints": [
+      {
+        "zh": "沿着一个葡萄糖分子进细胞后的旅程想：先过膜，再被拆，再被组装——一共五站。",
+        "en": "Follow glucose into the cell: cross the membrane, break down, synthesize building blocks, polymerize and assemble."
+      },
+      {
+        "zh": "五类：运＿、供＿、生物＿＿、聚＿、装＿。前两类偏分解与供给，后三类偏合成与建造。",
+        "en": "The five functional categories are transport, energy supply, biosynthesis, polymerization and assembly."
+      },
+      {
+        "zh": "运输负责进出；供能（分解代谢）出前体+ATP+还原力；生物合成把前体做成结构单元；聚合把结构单元拼成大分子；装配把大分子建成细胞结构。另有调控反应总控全局。",
+        "en": "Transport handles exchange; catabolism supplies precursors, ATP and reducing power; biosynthesis makes building blocks; polymerization makes macromolecules; assembly builds cellular structures. Regulation coordinates them."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "t2-2",
+    "week": 1,
+    "chapter": 2,
+    "level": "core",
+    "kind": "open",
+    "type": "concept",
+    "source": {
+      "book": "zh",
+      "chapter": 2,
+      "section": "§2.2.4 流通代谢物",
+      "label": "Chinese textbook Ch2; §2.2.4"
+    },
+    "title": {
+      "zh": "第 2 章 · 思考题 2",
+      "en": "Chinese Ch2 · Reflection 2"
+    },
+    "stem": {
+      "zh": "什么是流通代谢物？其在细胞代谢中的主要作用是什么？",
+      "en": "What are currency metabolites, and what roles do they play in cellular metabolism?"
+    },
+    "explanation": {
+      "zh": "定义（教材 §2.2.4）：流通代谢物（currency metabolites）是可在细胞全局范围内流通、参与细胞内许多反应的代谢物。\n最重要的是传递能量的 ATP 和传递还原力的 NADH、NADPH。\n主要作用：充当调节信号，协调细胞的代谢通量和反应方向，使受它们控制的途径成为代谢网络整体的一部分——即协调合成代谢与分解代谢。\n其调节信号主要有三个量化指标：能荷（energy charge）、分解代谢还原荷、合成代谢还原荷（式 2-17～2-19）。",
+      "en": "Currency metabolites circulate broadly through the cell and participate in many reactions (§2.2.4).\nATP is a major energy currency, while NADH and NADPH carry reducing equivalents.\nThey also serve as regulatory signals coordinating fluxes and reaction directions, integrating anabolism with catabolism.\nThe chapter uses energy charge, catabolic reduction charge and anabolic reduction charge as state summaries (Eq. 2-17–2-19); these are not direct flux measurements."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "概念或功能层级需复核",
+        "en": "Review concepts and functional levels"
+      },
+      "text": {
+        "zh": "把流通代谢物答成「中间代谢物」或具体途径中间体——区别在全局流通性与信号功能。",
+        "en": "Distinguish functional categories, engineering levels and the evidence needed for the requested claim. Revisit the linked activity before reassessment."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "v7",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [
+      {
+        "zh": "定义（教材 §2.2.4）：流通代谢物（currency metabolites）是可在细胞全局范围内流通、参与细胞内许多反应的代谢物。",
+        "en": "Currency metabolites circulate broadly through the cell and participate in many reactions (§2.2.4)."
+      },
+      {
+        "zh": "最重要的是传递能量的 ATP 和传递还原力的 NADH、NADPH。",
+        "en": "ATP is a major energy currency, while NADH and NADPH carry reducing equivalents."
+      },
+      {
+        "zh": "主要作用：充当调节信号，协调细胞的代谢通量和反应方向，使受它们控制的途径成为代谢网络整体的一部分——即协调合成代谢与分解代谢。",
+        "en": "They also serve as regulatory signals coordinating fluxes and reaction directions, integrating anabolism with catabolism."
+      },
+      {
+        "zh": "其调节信号主要有三个量化指标：能荷（energy charge）、分解代谢还原荷、合成代谢还原荷（式 2-17～2-19）。",
+        "en": "The chapter uses energy charge, catabolic reduction charge and anabolic reduction charge as state summaries (Eq. 2-17–2-19); these are not direct flux measurements."
+      }
+    ],
+    "rubric": [
+      {
+        "zh": "先独立作答，再对照要点逐项自评。",
+        "en": "Answer independently, then assess each reference point."
+      }
+    ],
+    "hints": [
+      {
+        "zh": "关键词是「全局流通」：哪些分子在几乎所有反应里都出现、又同时是调节信号？想 ATP 和 NAD(P)H 的双重身份。",
+        "en": "Look for molecules used widely throughout the cell that also act as regulatory signals: ATP and NAD(P)H."
+      },
+      {
+        "zh": "定义抓两点：能在细胞＿＿范围内流通、参与＿＿反应；代表分子：传能量的＿＿＿、传还原力的＿＿＿ 与 ＿＿＿。",
+        "en": "The definition involves global cellular circulation and participation in many reactions; ATP transfers energy and NADH/NADPH transfer reducing equivalents."
+      },
+      {
+        "zh": "作用落在「协调」二字：它们既是货币又是信号，用三个荷来量化——能荷、分解代谢还原荷、合成代谢还原荷。",
+        "en": "The central role is coordination. The chapter summarizes it through energy charge, catabolic reduction charge and anabolic reduction charge."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "t2-3",
+    "week": 1,
+    "chapter": 2,
+    "level": "extension",
+    "kind": "open",
+    "type": "concept",
+    "source": {
+      "book": "zh",
+      "chapter": 2,
+      "section": "§2.1.2 生物量化学式",
+      "label": "Chinese textbook Ch2; §2.1.2"
+    },
+    "title": {
+      "zh": "第 2 章 · 思考题 3",
+      "en": "Chinese Ch2 · Reflection 3"
+    },
+    "stem": {
+      "zh": "简述生物量化学式的主要确定方法。",
+      "en": "How are empirical biomass formulae mainly determined?"
+    },
+    "explanation": {
+      "zh": "主要两种方法（教材 §2.1.2）：\n（1）元素分析法：直接测定细胞中 C、H、O、N 等元素的含量，得到平均化学式。例 2-1 即此法：酿酒酵母 X = CH₁.₈O₀.₆N₀.₁₈；全章平均的标准化学式为 CH₁.₈O₀.₅N₀.₂（M_X = 24.6 g/C-mol），适用于碳源限制条件。\n（2）组分分析法：先确定蛋白质、RNA、DNA、磷脂等大分子的化学式，再分别测定它们在细胞中的含量，加权得到生物量化学式。酿酒酵母由此得 CH₁.₅₉₆O₀.₃₉₆N₀.₂₁₆，另需加上 0.1 mol 结晶水，才与元素分析法结果接近。\n注意：生物量化学式随物种、生长环境与生理状态变化（如氮限制下积累 PHB、生长速率改变 N/O 含量），不是固定常数；干重中的灰分需单独测定并校正。",
+      "en": "Two major routes are described (§2.1.2).\nElemental analysis measures C,H,O,N to obtain an average formula. Example 2-1 gives yeast CH1.8O0.6N0.18. The chapter’s carbon-limited standard average is CH1.8O0.5N0.2, M=24.6 g/C-mol.\nComponent analysis combines empirical formulae of protein, RNA,DNA and lipids using measured fractions. The chapter gives yeast CH1.596O0.396N0.216 and separately adds 0.1 mol crystal water.\nFormulae vary with organism, environment and physiology, including PHB accumulation and growth-related composition shifts. Measure and correct dry-weight ash separately."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "概念或功能层级需复核",
+        "en": "Review concepts and functional levels"
+      },
+      "text": {
+        "zh": "只答元素分析法一种；或把化学式当作该物种的固定常数。",
+        "en": "Distinguish functional categories, engineering levels and the evidence needed for the requested claim. Revisit the linked activity before reassessment."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "v2",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [
+      {
+        "zh": "主要两种方法（教材 §2.1.2）：",
+        "en": "Two major routes are described (§2.1.2)."
+      },
+      {
+        "zh": "（1）元素分析法：直接测定细胞中 C、H、O、N 等元素的含量，得到平均化学式。例 2-1 即此法：酿酒酵母 X = CH₁.₈O₀.₆N₀.₁₈；全章平均的标准化学式为 CH₁.₈O₀.₅N₀.₂（M_X = 24.6 g/C-mol），适用于碳源限制条件。",
+        "en": "Elemental analysis measures C,H,O,N to obtain an average formula. Example 2-1 gives yeast CH1.8O0.6N0.18. The chapter’s carbon-limited standard average is CH1.8O0.5N0.2, M=24.6 g/C-mol."
+      },
+      {
+        "zh": "（2）组分分析法：先确定蛋白质、RNA、DNA、磷脂等大分子的化学式，再分别测定它们在细胞中的含量，加权得到生物量化学式。酿酒酵母由此得 CH₁.₅₉₆O₀.₃₉₆N₀.₂₁₆，另需加上 0.1 mol 结晶水，才与元素分析法结果接近。",
+        "en": "Component analysis combines empirical formulae of protein, RNA,DNA and lipids using measured fractions. The chapter gives yeast CH1.596O0.396N0.216 and separately adds 0.1 mol crystal water."
+      },
+      {
+        "zh": "注意：生物量化学式随物种、生长环境与生理状态变化（如氮限制下积累 PHB、生长速率改变 N/O 含量），不是固定常数；干重中的灰分需单独测定并校正。",
+        "en": "Formulae vary with organism, environment and physiology, including PHB accumulation and growth-related composition shifts. Measure and correct dry-weight ash separately."
+      }
+    ],
+    "rubric": [
+      {
+        "zh": "先独立作答，再对照要点逐项自评。",
+        "en": "Answer independently, then assess each reference point."
+      }
+    ],
+    "hints": [
+      {
+        "zh": "两条路线：一条直接测元素，一条先拆大分子再加权。例 2-1 走的是哪条？",
+        "en": "One route measures elements directly; the other measures macromolecular composition and combines their formulae."
+      },
+      {
+        "zh": "方法一：＿＿分析法（例 2-1）；方法二：＿＿分析法——先定蛋白质/RNA/DNA/磷脂等各自的化学式，再测＿＿加权汇总。",
+        "en": "Use elemental analysis and component analysis; the latter weights protein, RNA, DNA and lipid formulae by measured abundance."
+      },
+      {
+        "zh": "补两个易漏点：组分法要另计结晶水（0.1 mol H₂O）；化学式不是常数，随物种、环境、生理状态变，灰分要单独校正。",
+        "en": "Account for crystal water where specified, physiological variability and ash separately."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "t2-4",
+    "week": 1,
+    "chapter": 2,
+    "level": "extension",
+    "kind": "open",
+    "type": "concept",
+    "source": {
+      "book": "zh",
+      "chapter": 2,
+      "section": "§2.4.2 还原度平衡 · §2.4.4 系统分析方法",
+      "label": "Chinese textbook Ch2; §2.4.2"
+    },
+    "title": {
+      "zh": "第 2 章 · 思考题 4",
+      "en": "Chinese Ch2 · Reflection 4"
+    },
+    "stem": {
+      "zh": "什么是还原度平衡？简述黑箱化学计量模型的系统分析方法。",
+      "en": "What is a degree-of-reduction balance, and how is a black-box stoichiometric system analyzed?"
+    },
+    "explanation": {
+      "zh": "还原度平衡（教材 §2.4.2）：为每种元素定义以还原度为 0 的中性化合物（O→H₂O、C→CO₂、N→NH₃、S→H₂SO₄、P→H₃PO₄），得元素还原度 O=−2、C=4、H=1、N=−3、S=6、P=5；任一化合物的还原度 κ = Σ（元素还原度 × 其下标）。\n稳态下底物被氧化释放的还原力必被产物接受，故黑箱方程中所有底物的总还原度与所有产物的总还原度相等——这是元素平衡之外检验模型是否遗漏物质的独立约束（例 2-5 算 κ、例 2-6 验平衡）。\n系统分析方法（教材 §2.4.4）：把黑箱化学方程式写成矩阵形式 Eq = 0，其中 E 是 4×(N+M) 元素矩阵（行对应 C、H、O、N 四元素，列对应各底物与产物，元素值为该化合物碳-摩尔式中的下标），q 是各物质体积反应速率向量。\n四元素平衡给出 4 个约束：测出 N+M−4 个速率（q_m），其余 4 个（q_c）由 q_c = −E_c⁻¹E_m·q_m 解出，前提是 E_c 行列式不为 0（例 2-8）；若 E_c 退化（如仅有的含氮物都被测），自由度增加，须再多测速率。\n当测量数多于自由度（超定系统）时，改用最小二乘/最大似然估计并做一致性检验（§2.4.5）。",
+      "en": "The reference neutral compounds are H₂O,CO₂,NH₃,H₂SO₄,H₃PO₄, giving O=−2,C=4,H=1,N=−3,S=6,P=5; compound κ is the sum of elemental equivalents times subscripts (§2.4.2).\nUnder the stated steady-state boundary, substrate reducing equivalents equal those accepted by outputs. This provides a useful complementary consistency check; its independence depends on the included element/charge constraints and boundary.\nWrite E q=0 with a 4×(N+M) matrix of C,H,O,N composition columns and a vector of volumetric rates (§2.4.4).\nMeasuring N+M−4 independent rates leaves four rates to determine. Partitioning gives Ec qc=−Em qm; a unique solution needs nonsingular Ec. If the unknown block loses rank—for example all nitrogen-containing compounds were measured—additional observations are required.\nWith more observations than degrees of freedom, use a stated least-squares/likelihood model and consistency checks (§2.4.5). Numerically solve linear systems rather than explicitly forming an inverse."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "概念或功能层级需复核",
+        "en": "Review concepts and functional levels"
+      },
+      "text": {
+        "zh": "把还原度平衡与元素平衡混为一谈；或系统分析只说「列方程求解」，说不出 Eq=0 与 N+M−4 这个自由度账。",
+        "en": "Distinguish functional categories, engineering levels and the evidence needed for the requested claim. Revisit the linked activity before reassessment."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "v8",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [
+      {
+        "zh": "还原度平衡（教材 §2.4.2）：为每种元素定义以还原度为 0 的中性化合物（O→H₂O、C→CO₂、N→NH₃、S→H₂SO₄、P→H₃PO₄），得元素还原度 O=−2、C=4、H=1、N=−3、S=6、P=5；任一化合物的还原度 κ = Σ（元素还原度 × 其下标）。",
+        "en": "The reference neutral compounds are H₂O,CO₂,NH₃,H₂SO₄,H₃PO₄, giving O=−2,C=4,H=1,N=−3,S=6,P=5; compound κ is the sum of elemental equivalents times subscripts (§2.4.2)."
+      },
+      {
+        "zh": "稳态下底物被氧化释放的还原力必被产物接受，故黑箱方程中所有底物的总还原度与所有产物的总还原度相等——这是元素平衡之外检验模型是否遗漏物质的独立约束（例 2-5 算 κ、例 2-6 验平衡）。",
+        "en": "Under the stated steady-state boundary, substrate reducing equivalents equal those accepted by outputs. This provides a useful complementary consistency check; its independence depends on the included element/charge constraints and boundary."
+      },
+      {
+        "zh": "系统分析方法（教材 §2.4.4）：把黑箱化学方程式写成矩阵形式 Eq = 0，其中 E 是 4×(N+M) 元素矩阵（行对应 C、H、O、N 四元素，列对应各底物与产物，元素值为该化合物碳-摩尔式中的下标），q 是各物质体积反应速率向量。",
+        "en": "Write E q=0 with a 4×(N+M) matrix of C,H,O,N composition columns and a vector of volumetric rates (§2.4.4)."
+      },
+      {
+        "zh": "四元素平衡给出 4 个约束：测出 N+M−4 个速率（q_m），其余 4 个（q_c）由 q_c = −E_c⁻¹E_m·q_m 解出，前提是 E_c 行列式不为 0（例 2-8）；若 E_c 退化（如仅有的含氮物都被测），自由度增加，须再多测速率。",
+        "en": "Measuring N+M−4 independent rates leaves four rates to determine. Partitioning gives Ec qc=−Em qm; a unique solution needs nonsingular Ec. If the unknown block loses rank—for example all nitrogen-containing compounds were measured—additional observations are required."
+      },
+      {
+        "zh": "当测量数多于自由度（超定系统）时，改用最小二乘/最大似然估计并做一致性检验（§2.4.5）。",
+        "en": "With more observations than degrees of freedom, use a stated least-squares/likelihood model and consistency checks (§2.4.5). Numerically solve linear systems rather than explicitly forming an inverse."
+      }
+    ],
+    "rubric": [
+      {
+        "zh": "先独立作答，再对照要点逐项自评。",
+        "en": "Answer independently, then assess each reference point."
+      }
+    ],
+    "hints": [
+      {
+        "zh": "本题两问：先给还原度一把「标尺」（元素各值几分），再给黑箱模型一套「矩阵解法」。例 2-5、例 2-6、例 2-8 分别对应哪一问？",
+        "en": "First assign element reduction equivalents, then express the black-box balance as a matrix system."
+      },
+      {
+        "zh": "标尺：以中性化合物为基准，C=＿、H=＿、O=＿、N=＿；化合物 κ = Σ(元素还原度 × 下标)。系统分析：把方程写成 ＿q = 0。",
+        "en": "For neutral compounds use C=4,H=1,O=−2,N=−3; sum element equivalents times subscripts. Write the element-balance matrix equation E q=0."
+      },
+      {
+        "zh": "系统分析三步：建元素矩阵 E（4 行 × (N+M) 列）→ 测 N+M−4 个速率 → q_c = −E_c⁻¹E_m·q_m 解其余 4 个（前提 det E_c ≠ 0）；测多了则转超定处理。",
+        "en": "Construct the 4×(N+M) elemental matrix, measure N+M−4 independent rates and solve for the remaining four only if the unknown block is nonsingular. Redundant measurements allow consistency tests."
+      }
+    ],
+    "status": "published",
+    "notice": {
+      "zh": "在相同物种集与化学计量基准下，还原度行是元素/电荷行的线性组合，不额外增加矩阵秩；此处将其作为补充测量一致性检查。",
+      "en": "For the same species set and stoichiometric basis, a degree-of-reduction row is a linear combination of elemental/charge rows and does not add matrix rank; here it serves as a complementary measurement-consistency check."
+    }
+  },
+  {
+    "id": "t2-5",
+    "week": 1,
+    "chapter": 2,
+    "level": "extension",
+    "kind": "open",
+    "type": "concept",
+    "source": {
+      "book": "zh",
+      "chapter": 2,
+      "section": "§2.4.5 最大似然估计与 h 检验",
+      "label": "Chinese textbook Ch2; §2.4.5"
+    },
+    "title": {
+      "zh": "第 2 章 · 思考题 5",
+      "en": "Chinese Ch2 · Reflection 5"
+    },
+    "stem": {
+      "zh": "简述如何应用 h 检验确定测量数据的误差来源。",
+      "en": "How can the h test help locate sources of measurement error?"
+    },
+    "explanation": {
+      "zh": "前提（教材 §2.4.5）：测量数据个数 L 大于黑箱模型自由度 N+M−4，系统超定，才有冗余信息可用于检验；否则计算结果的准确性完全依赖测量本身，无从检验。\n步骤一：由元素平衡与测量结构构造冗余矩阵 R（及其减缩形式 R_r），计算残差向量 ε = R_r·q_m。\n步骤二：由各测量值的标准误差构造协方差矩阵 F，进而得残差协方差 P = R_r·F·R_rᵀ，计算统计量 h = εᵀP⁻¹ε。\n步骤三 · 判定：h 与相应自由度、95% 置信度的 χ² 分布值比较。例 2-9：h = 8.84 > χ²₀.₉₅(2) = 5.99，判定数据中很可能含有较大的系统误差或过失误差。\n步骤四 · 定位误差来源：逐个去掉一个测量值后重算 h（此时与 χ²₀.₉₅(1) = 3.84 比较）——去掉 CO₂ 后 h ≈ 8.2×10⁻⁵，远小于临界值；去掉其余四者 h 仍超标（7.08 / 7.80 / 8.80 / 4.97），故确信 CO₂ 测量值含较大系统误差。\n后续处理：剔除问题数据后，对其余测量值作最大似然估计，再计算未测物质的体积反应速率（例 2-9 第 (2) 问）。",
+      "en": "With L measurements greater than N+M−4 model degrees of freedom, the overdetermined system contains redundancy for a consistency test (§2.4.5). Without redundancy, the balance cannot itself check the measurements.\nConstruct R and its reduced form Rr from balances and measurement structure, then residual ε=Rr qm.\nUse measurement standard errors to form covariance F, residual covariance P=Rr F Rrᵀ, and h=εᵀP⁻¹ε.\nCompare h with the χ² distribution for the residual degrees of freedom. Example 2-9 has h=8.84>χ²0.95(2)=5.99, indicating inconsistency under the model.\nOn leaving out one observation, compare with χ²0.95(1)=3.84: omitting CO₂ gives about 8.2×10⁻⁵, whereas the others give 7.08,7.80,8.80,4.97. This flags CO₂ for investigation rather than proving the instrument cause by the test alone.\nAfter investigating the flagged observation, estimate the retained rates and infer unmeasured rates. The extracted fitted vector for part (2) remains omitted; consult the original book."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "概念或功能层级需复核",
+        "en": "Review concepts and functional levels"
+      },
+      "text": {
+        "zh": "只说「h 大就是有误差」，答不出定位靠逐一剔除重算；或忘了超定（多测）这个前提。",
+        "en": "Distinguish functional categories, engineering levels and the evidence needed for the requested claim. Revisit the linked activity before reassessment."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "v8",
+      "action": "slider"
+    },
+    "steps": [],
+    "referencePoints": [
+      {
+        "zh": "前提（教材 §2.4.5）：测量数据个数 L 大于黑箱模型自由度 N+M−4，系统超定，才有冗余信息可用于检验；否则计算结果的准确性完全依赖测量本身，无从检验。",
+        "en": "With L measurements greater than N+M−4 model degrees of freedom, the overdetermined system contains redundancy for a consistency test (§2.4.5). Without redundancy, the balance cannot itself check the measurements."
+      },
+      {
+        "zh": "步骤一：由元素平衡与测量结构构造冗余矩阵 R（及其减缩形式 R_r），计算残差向量 ε = R_r·q_m。",
+        "en": "Construct R and its reduced form Rr from balances and measurement structure, then residual ε=Rr qm."
+      },
+      {
+        "zh": "步骤二：由各测量值的标准误差构造协方差矩阵 F，进而得残差协方差 P = R_r·F·R_rᵀ，计算统计量 h = εᵀP⁻¹ε。",
+        "en": "Use measurement standard errors to form covariance F, residual covariance P=Rr F Rrᵀ, and h=εᵀP⁻¹ε."
+      },
+      {
+        "zh": "步骤三 · 判定：h 与相应自由度、95% 置信度的 χ² 分布值比较。例 2-9：h = 8.84 > χ²₀.₉₅(2) = 5.99，判定数据中很可能含有较大的系统误差或过失误差。",
+        "en": "Compare h with the χ² distribution for the residual degrees of freedom. Example 2-9 has h=8.84>χ²0.95(2)=5.99, indicating inconsistency under the model."
+      },
+      {
+        "zh": "步骤四 · 定位误差来源：逐个去掉一个测量值后重算 h（此时与 χ²₀.₉₅(1) = 3.84 比较）——去掉 CO₂ 后 h ≈ 8.2×10⁻⁵，远小于临界值；去掉其余四者 h 仍超标（7.08 / 7.80 / 8.80 / 4.97），故确信 CO₂ 测量值含较大系统误差。",
+        "en": "On leaving out one observation, compare with χ²0.95(1)=3.84: omitting CO₂ gives about 8.2×10⁻⁵, whereas the others give 7.08,7.80,8.80,4.97. This flags CO₂ for investigation rather than proving the instrument cause by the test alone."
+      },
+      {
+        "zh": "后续处理：剔除问题数据后，对其余测量值作最大似然估计，再计算未测物质的体积反应速率（例 2-9 第 (2) 问）。",
+        "en": "After investigating the flagged observation, estimate the retained rates and infer unmeasured rates. The extracted fitted vector for part (2) remains omitted; consult the original book."
+      }
+    ],
+    "rubric": [
+      {
+        "zh": "先独立作答，再对照要点逐项自评。",
+        "en": "Answer independently, then assess each reference point."
+      }
+    ],
+    "hints": [
+      {
+        "zh": "先决条件：数据要「多测」才有冗余可检验。例 2-9 里 7 种化合物、4 个平衡、测了 5 个速率——自由度与冗余各是多少？",
+        "en": "You need redundant measurements. With seven compounds, four independent balances and five measured rates, distinguish model degrees of freedom from residual degrees of freedom."
+      },
+      {
+        "zh": "流程四步：建冗余矩阵 R → 算残差 ε 与其协方差 P → 统计量 h = ＿ → 与 ＿ 分布临界值比大小。",
+        "en": "Construct the reduced redundancy matrix, residual and residual covariance; calculate h=εᵀP⁻¹ε and compare with the relevant χ² cutoff."
+      },
+      {
+        "zh": "定位靠「逐一剔除」：去掉哪个测量值后 h 骤降到临界值以下，误差就藏在哪个测量里（例 2-9 的答案是 CO₂）。",
+        "en": "Recompute after omitting each measurement in turn. A sharp reduction after excluding CO₂ identifies it as a priority for instrument/stream investigation, conditional on the error model."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "e21",
+    "week": 1,
+    "chapter": 2,
+    "level": "core",
+    "kind": "worked",
+    "type": "worked",
+    "source": {
+      "book": "zh",
+      "chapter": 2,
+      "section": "§2.1.2 生物量化学式",
+      "label": "Chinese textbook Ch2; Example 2-1"
+    },
+    "title": {
+      "zh": "例 2-1",
+      "en": "Worked example 2-1"
+    },
+    "stem": {
+      "zh": "通过元素分析法确定酿酒酵母的生物量化学式为 X = CH₁.₈O₀.₆N₀.₁₈，灰分占细胞干重的 9%，求 60 g 干细胞的物质的量 n。",
+      "en": "Elemental analysis gives yeast X=CH1.8O0.6N0.18. Ash is 9% of dry weight. Calculate the amount n in 60 g dry cells."
+    },
+    "explanation": {
+      "zh": "第 1 步 · 读题面\n化学式由元素分析法得到（C-mol 基准）：X = CH1.8O0.6N0.18；灰分 9% 不是生物量，算物质的量之前必须先扣掉。\n第 2 步 · C-mol 摩尔质量\nM_X = 12 + 1.8×1 + 0.6×16 + 0.18×14 = 25.92 g/mol\n第 3 步 · 灰分校正\n有效生物量 = 60 × (1 − 9%) = 54.6 g\n第 4 步 · 物质的量\nn = 54.6 / 25.92 = 2.11 mol",
+      "en": "The elemental formula is on a C-mol basis. Remove the 9% inorganic ash before calculating the organic biomass amount.\nMx=12+1.8+0.6×16+0.18×14=25.92 g/C-mol.\nOrganic biomass=60×(1−0.09)=54.6 g.\nn=54.6/25.92=2.11 C-mol."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "量基、灰分或衡算需复核",
+        "en": "Review normalization, ash and balances"
+      },
+      "text": {
+        "zh": "先核对题面与原书的量基和待核标注，再逐项重算。",
+        "en": "Check normalization and source caveats before recomputing each ledger."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "v2",
+      "action": "slider"
+    },
+    "answer": null,
+    "steps": [
+      {
+        "zh": "第 1 步 · 读题面\n化学式由元素分析法得到（C-mol 基准）：X = CH1.8O0.6N0.18；灰分 9% 不是生物量，算物质的量之前必须先扣掉。",
+        "en": "The elemental formula is on a C-mol basis. Remove the 9% inorganic ash before calculating the organic biomass amount."
+      },
+      {
+        "zh": "第 2 步 · C-mol 摩尔质量\nM_X = 12 + 1.8×1 + 0.6×16 + 0.18×14 = 25.92 g/mol",
+        "en": "Mx=12+1.8+0.6×16+0.18×14=25.92 g/C-mol."
+      },
+      {
+        "zh": "第 3 步 · 灰分校正\n有效生物量 = 60 × (1 − 9%) = 54.6 g",
+        "en": "Organic biomass=60×(1−0.09)=54.6 g."
+      },
+      {
+        "zh": "第 4 步 · 物质的量\nn = 54.6 / 25.92 = 2.11 mol",
+        "en": "n=54.6/25.92=2.11 C-mol."
+      }
+    ],
+    "referencePoints": [],
+    "rubric": [
+      {
+        "zh": "写出自己的计算结果，核对每一步的量基、单位和假设。",
+        "en": "Write your own result and check the basis, units and assumptions at each step."
+      }
+    ],
+    "hints": [
+      {
+        "zh": "先分清：60 g 干细胞里，灰分算不算生物量？",
+        "en": "Does ash belong to the organic biomass formula?"
+      },
+      {
+        "zh": "C-mol 摩尔质量 = 12 + 1.8×1 + 0.6×16 + 0.18×14；再用 (1 − 灰分分数) 校正有效质量；n = 有效质量 / M_X。",
+        "en": "C-molar mass=12+1.8×1+0.6×16+0.18×14; correct organic mass by 1−ash, then divide by Mx."
+      },
+      {
+        "zh": "M_X = 25.92 g/mol；有效质量 = 60×0.91 = 54.6 g；末步 n = 54.6 / 25.92 自己算。",
+        "en": "Mx=25.92 g/C-mol; organic mass=60×0.91=54.6 g. Complete the final division yourself."
+      }
+    ],
+    "status": "published",
+    "notice": null
+  },
+  {
+    "id": "e22",
+    "week": 1,
+    "chapter": 2,
+    "level": "extension",
+    "kind": "worked",
+    "type": "worked",
+    "source": {
+      "book": "zh",
+      "chapter": 2,
+      "section": "§2.3.1 间歇培养",
+      "label": "Chinese textbook Ch2; Example 2-2"
+    },
+    "title": {
+      "zh": "例 2-2",
+      "en": "Worked example 2-2"
+    },
+    "stem": {
+      "zh": "通过下表中摇瓶间歇培养的实验数据求葡萄糖的体积消耗速率。数据：t = 0/1/2/4/8/16 h；培养液体积 V = 50/49/48/46/42/34 L；葡萄糖浓度 c_s = 170.0/170.3/170.5/170.7/169.5/157.0 mmol·L⁻¹。",
+      "en": "Use the batch-culture data to calculate volumetric glucose consumption. t=0,1,2,4,8,16 h; V=50,49,48,46,42,34 L; glucose=170.0,170.3,170.5,170.7,169.5,157.0 mmol/L."
+    },
+    "explanation": {
+      "zh": "第 1 步 · 先算总量，别被浓度骗了\n浓度 c_s 几乎不变（170 上下），但体积 V 从 50 L 缩到 34 L（取样与蒸发）。消耗必须用总量差算：W_s = V·c_s。\n第 2 步 · 各时刻葡萄糖总量\nW_s = 8.500, 8.345, 8.184, 7.852, 7.119, 5.338 mol（t = 0, 1, 2, 4, 8, 16 h）\n第 3 步 · 区间平均体积消耗速率\nq_s = 1000 × (W₂ − W₁) / (V_a × Δt)，V_a = (V₁ + V₂)/2\n第 4 步 · 结果（mmol·L⁻¹·h⁻¹）\n0~1 h：−3.137；1~2 h：−3.313；2~4 h：−3.530；4~8 h：−4.166；8~16 h：−5.859。负号表示消耗；绝对值随培养进行而增大——菌在长，单位体积吃糖越来越快。原书用未修约总量计算（如 49×170.3 = 8.3447 mol），故与修约值手算差最后一位，属正常。",
+      "en": "Glucose concentration is nearly constant at first while volume falls from 50 to 34 L. Use the amount difference Ws=Vcs rather than concentration alone; interpret stream/volume assumptions explicitly.\nAmounts at the six times are 8.500,8.345,8.184,7.852,7.119,5.338 mol.\nInterval-average volumetric rate is qs=1,000(W₂−W₁)/(Va Δt), with Va=(V₁+V₂)/2.\nRates for 0–1,1–2,2–4,4–8,8–16 h are −3.137,−3.313,−3.530,−4.166,−5.859 mmol/L/h. Negative denotes disappearance under the stated calculation. Using unrounded amounts, such as 49×170.3=8.3447 mol, explains last-digit differences."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "量基、灰分或衡算需复核",
+        "en": "Review normalization, ash and balances"
+      },
+      "text": {
+        "zh": "先核对题面与原书的量基和待核标注，再逐项重算。",
+        "en": "Check normalization and source caveats before recomputing each ledger."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "v1",
+      "action": "slider"
+    },
+    "answer": null,
+    "steps": [
+      {
+        "zh": "第 1 步 · 先算总量，别被浓度骗了\n浓度 c_s 几乎不变（170 上下），但体积 V 从 50 L 缩到 34 L（取样与蒸发）。消耗必须用总量差算：W_s = V·c_s。",
+        "en": "Glucose concentration is nearly constant at first while volume falls from 50 to 34 L. Use the amount difference Ws=Vcs rather than concentration alone; interpret stream/volume assumptions explicitly."
+      },
+      {
+        "zh": "第 2 步 · 各时刻葡萄糖总量\nW_s = 8.500, 8.345, 8.184, 7.852, 7.119, 5.338 mol（t = 0, 1, 2, 4, 8, 16 h）",
+        "en": "Amounts at the six times are 8.500,8.345,8.184,7.852,7.119,5.338 mol."
+      },
+      {
+        "zh": "第 3 步 · 区间平均体积消耗速率\nq_s = 1000 × (W₂ − W₁) / (V_a × Δt)，V_a = (V₁ + V₂)/2",
+        "en": "Interval-average volumetric rate is qs=1,000(W₂−W₁)/(Va Δt), with Va=(V₁+V₂)/2."
+      },
+      {
+        "zh": "第 4 步 · 结果（mmol·L⁻¹·h⁻¹）\n0~1 h：−3.137；1~2 h：−3.313；2~4 h：−3.530；4~8 h：−4.166；8~16 h：−5.859。负号表示消耗；绝对值随培养进行而增大——菌在长，单位体积吃糖越来越快。原书用未修约总量计算（如 49×170.3 = 8.3447 mol），故与修约值手算差最后一位，属正常。",
+        "en": "Rates for 0–1,1–2,2–4,4–8,8–16 h are −3.137,−3.313,−3.530,−4.166,−5.859 mmol/L/h. Negative denotes disappearance under the stated calculation. Using unrounded amounts, such as 49×170.3=8.3447 mol, explains last-digit differences."
+      }
+    ],
+    "referencePoints": [],
+    "rubric": [
+      {
+        "zh": "写出自己的计算结果，核对每一步的量基、单位和假设。",
+        "en": "Write your own result and check the basis, units and assumptions at each step."
+      }
+    ],
+    "hints": [
+      {
+        "zh": "浓度几乎没变，为什么葡萄糖还在被消耗？盯住体积。",
+        "en": "Concentration hardly changes, but volume does. Track amount before interpreting consumption."
+      },
+      {
+        "zh": "先算总量 W_s = V·c_s，再对每个时间区间用 q_s = 1000(W₂ − W₁)/(V_a·Δt)，V_a 取区间平均体积。",
+        "en": "Compute Ws=Vcs; for each interval use qs=1,000(W₂−W₁)/(Va Δt), Va=(V₁+V₂)/2."
+      },
+      {
+        "zh": "总量依次 8.500/8.345/8.184/7.852/7.119/5.338 mol；注意用未修约的总量算，修约后会差出最后一位。",
+        "en": "Amounts are 8.500,8.345,8.184,7.852,7.119,5.338 mol; use unrounded products for the final rate calculation."
+      }
+    ],
+    "status": "published",
+    "notice": null
+  },
+  {
+    "id": "e23",
+    "week": 1,
+    "chapter": 2,
+    "level": "extension",
+    "kind": "worked",
+    "type": "worked",
+    "source": {
+      "book": "zh",
+      "chapter": 2,
+      "section": "§2.3.3 比反应速率与得率系数",
+      "label": "Chinese textbook Ch2; Example 2-3"
+    },
+    "title": {
+      "zh": "例 2-3",
+      "en": "Worked example 2-3"
+    },
+    "stem": {
+      "zh": "酿酒酵母连续稳态厌氧发酵：碳源葡萄糖、氮源 NH₃，工作体积 V = 1.35 L；流加液葡萄糖 c_s,f = 20 g·L⁻¹，稀释率 D = 0.05 h⁻¹ 稳态下测得 c_s ≈ 0、乙醇 c_E = 4.6 g·L⁻¹、甘油 c_G = 1.58 g·L⁻¹、生物量 c_x = 2.43 g·L⁻¹。通入 N₂ 保持厌氧，气体进出速度 6 L·h⁻¹，尾气乙醇 c_E,out = 1.58 mmol·L⁻¹、CO₂ c_C,out = 2.06 mmol·L⁻¹（均以碳-摩尔式为基准）。生物量 X = CH₁.₇₄O₀.₆₀N₀.₁₂，灰分占干重 5%。（1）求乙醇、CO₂、生物量、甘油相对于葡萄糖的得率系数；（2）写出黑箱模型。",
+      "en": "Anaerobic steady-state yeast chemostat: V=1.35 L, feed glucose 20 g/L, D=0.05 h⁻¹; residual glucose≈0, ethanol 4.6 g/L, glycerol 1.58 g/L, dry biomass 2.43 g/L. N₂ inlet/outlet gas flow=6 L/h; outlet ethanol=1.58 and CO₂=2.06 mmol/L on the stated C-mol basis. Biomass is CH1.74O0.60N0.12 with 5% ash. (1) Calculate ethanol, CO₂, biomass and glycerol yields relative to glucose; (2) write the black-box model. The book solution uses 6% ash despite the 5% question: retain that discrepancy explicitly."
+    },
+    "explanation": {
+      "zh": "第 1 步 · 葡萄糖体积消耗速率（标尺）\n葡萄糖 C-mol 式 CH₂O，摩尔质量 30 g·mol⁻¹：\nq_s = −D(c_s,f − c_s)/M = −0.05 × (20 − 0)/30 = −33.33 mmol·L⁻¹·h⁻¹\n第 2 步 · 乙醇：液相 + 气相两笔账\n乙醇 C-mol 式 CH₃O₀.₅，M = 23。先算被尾气带走的传质速率，再算液相生成：\nq_E^t = −(6×1.58 − 0)/1.35 = −7.0；q_E = −0.05×(0 − 4.6)/23×1000 − q_E^t = 10 + 7 = 17 mmol·L⁻¹·h⁻¹\n第 3 步 · CO₂：只在气相出账\n补料与培养液中 CO₂ 近似为 0，进气 CO₂ 为 0：\nq_C^t = −(6×2.06 − 0)/1.35 = −9.16；q_C = −q_C^t = 9.16 mmol·L⁻¹·h⁻¹\n第 4 步 · 生物量（注意待核对标注）\n生物量 C-mol 摩尔质量 M_x = 12 + 1.74 + 0.6×16 + 0.12×14 = 25.02 g·mol⁻¹。原书此式写作 (1 − 6%) 得 4.57；题面灰分为 5%，按 5% 应得 4.61——见本题上方黄色标注。\nq_x = D × (1 − 灰分) × c_x / M_x = 4.57（原书值，对应 6%）/ 4.61（按题面 5%）mmol·L⁻¹·h⁻¹\n第 5 步 · 甘油\n甘油 C-mol 式 CH₈/₃O，M = 30.67：\nq_G = D × c_G / M = 0.05 × 1.58/30.67 × 1000 = 2.57 mmol·L⁻¹·h⁻¹\n第 6 步 · 得率系数与黑箱模型\n得率 = 各产物速率 / |q_s|：\nY_sE = 0.510；Y_sC = 0.275；Y_sx = 0.137；Y_sG = 0.077\n黑箱模型：−CH₂O − Y_sN·NH₃ + 0.510 CH₃O₁/₂ + 0.275 CO₂ + 0.137 x + 0.077 CH₈/₃O = 0（Y_sN 待例 2-4 由氮平衡求出）",
+      "en": "Glucose CH₂O has C-molar mass 30 g/C-mol, so qs=−0.05×20/30×1,000=−33.33 mmol/L/h.\nEthanol CH₃O0.5 has M=23. Off-gas removal is −6×1.58/1.35≈−7.0; liquid production is 0.05×4.6/23×1,000=10.0, giving qE≈17.0 mmol/L/h.\nCO₂ feed and dissolved concentrations are approximated zero. Gas removal=−6×2.06/1.35=−9.16, hence qC≈9.16 mmol/L/h.\nBiomass Mx=12+1.74+0.60×16+0.12×14=25.02. At 5% ash qx=0.05×0.95×2.43/25.02×1,000≈4.61. The printed 6% solution reports 4.57; direct recomputation is about 4.56, a rounding discrepancy. Do not mix these bases.\nGlycerol CH8/3O has M≈30.67, so qG=0.05×1.58/30.67×1,000≈2.57 mmol/L/h.\nDivide product rates by |qs|. The printed model uses YE=0.510,YC=0.275,Yx=0.137,YG=0.077 and leaves ammonia for Example 2-4. Its Yx follows the book’s ash basis; the 5% calculator requires its own biomass yield."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "量基、灰分或衡算需复核",
+        "en": "Review normalization, ash and balances"
+      },
+      "text": {
+        "zh": "先核对题面与原书的量基和待核标注，再逐项重算。",
+        "en": "Check normalization and source caveats before recomputing each ledger."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "v8",
+      "action": "slider"
+    },
+    "answer": null,
+    "steps": [
+      {
+        "zh": "第 1 步 · 葡萄糖体积消耗速率（标尺）\n葡萄糖 C-mol 式 CH₂O，摩尔质量 30 g·mol⁻¹：\nq_s = −D(c_s,f − c_s)/M = −0.05 × (20 − 0)/30 = −33.33 mmol·L⁻¹·h⁻¹",
+        "en": "Glucose CH₂O has C-molar mass 30 g/C-mol, so qs=−0.05×20/30×1,000=−33.33 mmol/L/h."
+      },
+      {
+        "zh": "第 2 步 · 乙醇：液相 + 气相两笔账\n乙醇 C-mol 式 CH₃O₀.₅，M = 23。先算被尾气带走的传质速率，再算液相生成：\nq_E^t = −(6×1.58 − 0)/1.35 = −7.0；q_E = −0.05×(0 − 4.6)/23×1000 − q_E^t = 10 + 7 = 17 mmol·L⁻¹·h⁻¹",
+        "en": "Ethanol CH₃O0.5 has M=23. Off-gas removal is −6×1.58/1.35≈−7.0; liquid production is 0.05×4.6/23×1,000=10.0, giving qE≈17.0 mmol/L/h."
+      },
+      {
+        "zh": "第 3 步 · CO₂：只在气相出账\n补料与培养液中 CO₂ 近似为 0，进气 CO₂ 为 0：\nq_C^t = −(6×2.06 − 0)/1.35 = −9.16；q_C = −q_C^t = 9.16 mmol·L⁻¹·h⁻¹",
+        "en": "CO₂ feed and dissolved concentrations are approximated zero. Gas removal=−6×2.06/1.35=−9.16, hence qC≈9.16 mmol/L/h."
+      },
+      {
+        "zh": "第 4 步 · 生物量（注意待核对标注）\n生物量 C-mol 摩尔质量 M_x = 12 + 1.74 + 0.6×16 + 0.12×14 = 25.02 g·mol⁻¹。原书此式写作 (1 − 6%) 得 4.57；题面灰分为 5%，按 5% 应得 4.61——见本题上方黄色标注。\nq_x = D × (1 − 灰分) × c_x / M_x = 4.57（原书值，对应 6%）/ 4.61（按题面 5%）mmol·L⁻¹·h⁻¹",
+        "en": "Biomass Mx=12+1.74+0.60×16+0.12×14=25.02. At 5% ash qx=0.05×0.95×2.43/25.02×1,000≈4.61. The printed 6% solution reports 4.57; direct recomputation is about 4.56, a rounding discrepancy. Do not mix these bases."
+      },
+      {
+        "zh": "第 5 步 · 甘油\n甘油 C-mol 式 CH₈/₃O，M = 30.67：\nq_G = D × c_G / M = 0.05 × 1.58/30.67 × 1000 = 2.57 mmol·L⁻¹·h⁻¹",
+        "en": "Glycerol CH8/3O has M≈30.67, so qG=0.05×1.58/30.67×1,000≈2.57 mmol/L/h."
+      },
+      {
+        "zh": "第 6 步 · 得率系数与黑箱模型\n得率 = 各产物速率 / |q_s|：\nY_sE = 0.510；Y_sC = 0.275；Y_sx = 0.137；Y_sG = 0.077\n黑箱模型：−CH₂O − Y_sN·NH₃ + 0.510 CH₃O₁/₂ + 0.275 CO₂ + 0.137 x + 0.077 CH₈/₃O = 0（Y_sN 待例 2-4 由氮平衡求出）",
+        "en": "Divide product rates by |qs|. The printed model uses YE=0.510,YC=0.275,Yx=0.137,YG=0.077 and leaves ammonia for Example 2-4. Its Yx follows the book’s ash basis; the 5% calculator requires its own biomass yield."
+      }
+    ],
+    "referencePoints": [],
+    "rubric": [
+      {
+        "zh": "写出自己的计算结果，核对每一步的量基、单位和假设。",
+        "en": "Write your own result and check the basis, units and assumptions at each step."
+      }
+    ],
+    "hints": [
+      {
+        "zh": "一切速率都以葡萄糖的 q_s 为标尺：先把 q_s 算出来。",
+        "en": "Use glucose disappearance as the reference: calculate qs first."
+      },
+      {
+        "zh": "逐物质套体积反应速率式：液相物质用 D 与浓度差（注意除以各自 C-mol 摩尔质量）；乙醇、CO₂ 还要加气相传质项 q^t。",
+        "en": "For liquid species use D and concentration differences divided by C-molar mass; ethanol and CO₂ also need gas-transfer terms."
+      },
+      {
+        "zh": "q_s = −33.33；q_E = 17（液相 10 + 气相带出 7）；q_C = 9.16；q_G = 2.57；得率 = q_i / |q_s|。生物量那步先看本页的待核对标注再动手。",
+        "en": "qs=−33.33,qE≈17 (10 liquid+7 off-gas),qC≈9.16,qG≈2.57; divide by |qs|. Check the ash discrepancy before the biomass calculation."
+      }
+    ],
+    "status": "published",
+    "notice": {
+      "zh": "题面灰分写作 5%，原书解中生物量速率式写作 (1 − 6%)，原书结果 q_x = 4.57 与 6% 口径接近（按式重算 4.56，差 0.01 应系原书中间舍入）；按题面 5% 计算应为 4.61。此一处标注「数据待人工核对」，下方计算器默认按题面 5%，请对照判读。",
+      "en": "The question states 5% ash; the printed solution uses 6%. The 5% calculator gives qx≈4.61; the book reports 4.57 using its other basis. Keep subsequent printed coefficients separate from the 5% calculation."
+    }
+  },
+  {
+    "id": "e24",
+    "week": 1,
+    "chapter": 2,
+    "level": "extension",
+    "kind": "worked",
+    "type": "worked",
+    "source": {
+      "book": "zh",
+      "chapter": 2,
+      "section": "§2.4.2 元素平衡与还原度平衡",
+      "label": "Chinese textbook Ch2; Example 2-4"
+    },
+    "title": {
+      "zh": "例 2-4",
+      "en": "Worked example 2-4"
+    },
+    "stem": {
+      "zh": "根据元素平衡求出例 2-3 中 NH₃ 的体积消耗速率 q_N 以及得率系数 Y_sN，并检测模型的准确性。",
+      "en": "Use elemental balances to obtain ammonia disappearance qN and yield YsN for Example 2-3, and check model consistency. This walkthrough follows the printed Example 2-3 coefficients."
+    },
+    "explanation": {
+      "zh": "第 1 步 · 氮平衡求 Y_sN\n氮只出现在 NH₃ 与生物量（下标 0.12）中：\n−Y_sN × 1 + Y_sx × 0.12 = 0 → Y_sN = 0.137 × 0.12 = 0.0164；q_N = q_s × Y_sN = −33.33 × 0.0164 = −0.547 mmol·L⁻¹·h⁻¹\n第 2 步 · 碳平衡验完整性\n−1 + Y_sE + Y_sC + Y_sx + Y_sG = −0.001 ≈ 0\n第 3 步 · 氢、氧平衡找遗漏物\nH 账左边 = −0.0756，O 账左边 = −0.0358，均不为零 → 有物质被遗漏。该物质不能含 C、N（两账已平），也不可能是 H₂、O₂，推断为 H₂O。\n第 4 步 · 水的得率：两路互证\n由 H 平衡：Y_sw = 0.0378；由 O 平衡：Y_sw = 0.0358；取平均 0.0368 → q_w = 33.33 × 0.0368 = 1.23 mmol·L⁻¹·h⁻¹\n第 5 步 · 修正后的黑箱模型\n原模型补入 NH₃ 与 H₂O 两项后，四种元素平衡全部闭合（在测量误差内）。原书附注：30 g 葡萄糖（1 C-mol）完全代谢仅产 0.0368 mol 水 ≈ 每升培养液多 0.66 mL，水量极小，这也是水难以直接测量的原因。",
+      "en": "Nitrogen gives YsN=0.137×0.12=0.0164 and qN=−33.33×0.0164≈−0.547 mmol/L/h.\nCarbon check: −1+YE+YC+Yx+YG≈−0.001.\nHydrogen and oxygen residuals are −0.0756 and −0.0358. Under the stated model, the missing non-C/non-N term is assigned as water.\nH balance gives Ysw=0.0378, O gives 0.0358; average=0.0368 and qw≈33.33×0.0368=1.23 mmol/L/h.\nAdding NH₃ and H₂O closes the four elemental ledgers within the stated rounding/measurement assumptions. The book notes 1 C-mol glucose produces only 0.0368 mol water, about 0.66 mL, making direct water measurement difficult."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "量基、灰分或衡算需复核",
+        "en": "Review normalization, ash and balances"
+      },
+      "text": {
+        "zh": "先核对题面与原书的量基和待核标注，再逐项重算。",
+        "en": "Check normalization and source caveats before recomputing each ledger."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "v8",
+      "action": "slider"
+    },
+    "answer": null,
+    "steps": [
+      {
+        "zh": "第 1 步 · 氮平衡求 Y_sN\n氮只出现在 NH₃ 与生物量（下标 0.12）中：\n−Y_sN × 1 + Y_sx × 0.12 = 0 → Y_sN = 0.137 × 0.12 = 0.0164；q_N = q_s × Y_sN = −33.33 × 0.0164 = −0.547 mmol·L⁻¹·h⁻¹",
+        "en": "Nitrogen gives YsN=0.137×0.12=0.0164 and qN=−33.33×0.0164≈−0.547 mmol/L/h."
+      },
+      {
+        "zh": "第 2 步 · 碳平衡验完整性\n−1 + Y_sE + Y_sC + Y_sx + Y_sG = −0.001 ≈ 0",
+        "en": "Carbon check: −1+YE+YC+Yx+YG≈−0.001."
+      },
+      {
+        "zh": "第 3 步 · 氢、氧平衡找遗漏物\nH 账左边 = −0.0756，O 账左边 = −0.0358，均不为零 → 有物质被遗漏。该物质不能含 C、N（两账已平），也不可能是 H₂、O₂，推断为 H₂O。",
+        "en": "Hydrogen and oxygen residuals are −0.0756 and −0.0358. Under the stated model, the missing non-C/non-N term is assigned as water."
+      },
+      {
+        "zh": "第 4 步 · 水的得率：两路互证\n由 H 平衡：Y_sw = 0.0378；由 O 平衡：Y_sw = 0.0358；取平均 0.0368 → q_w = 33.33 × 0.0368 = 1.23 mmol·L⁻¹·h⁻¹",
+        "en": "H balance gives Ysw=0.0378, O gives 0.0358; average=0.0368 and qw≈33.33×0.0368=1.23 mmol/L/h."
+      },
+      {
+        "zh": "第 5 步 · 修正后的黑箱模型\n原模型补入 NH₃ 与 H₂O 两项后，四种元素平衡全部闭合（在测量误差内）。原书附注：30 g 葡萄糖（1 C-mol）完全代谢仅产 0.0368 mol 水 ≈ 每升培养液多 0.66 mL，水量极小，这也是水难以直接测量的原因。",
+        "en": "Adding NH₃ and H₂O closes the four elemental ledgers within the stated rounding/measurement assumptions. The book notes 1 C-mol glucose produces only 0.0368 mol water, about 0.66 mL, making direct water measurement difficult."
+      }
+    ],
+    "referencePoints": [],
+    "rubric": [
+      {
+        "zh": "写出自己的计算结果，核对每一步的量基、单位和假设。",
+        "en": "Write your own result and check the basis, units and assumptions at each step."
+      }
+    ],
+    "hints": [
+      {
+        "zh": "四个元素四本账：先挑只有两个未知量的那本——氮账里只有 NH₃ 与生物量。",
+        "en": "Start from the nitrogen ledger, which contains only NH₃ and biomass."
+      },
+      {
+        "zh": "N 平衡：−Y_sN + 0.12×Y_sx = 0，Y_sx = 0.137 已知。C 平衡用来验「碳漏没漏」，H/O 平衡的缺口指向一种不含 C、N 的物质。",
+        "en": "Nitrogen: −YsN+0.12Ysx=0, with printed Ysx=0.137. Use carbon as a check; hydrogen/oxygen residuals may indicate a compound without C or N."
+      },
+      {
+        "zh": "Y_sN = 0.0164，q_N = −0.547；C 账缺口 −0.001（约 0.1%）；缺口物质是 H₂O，Y_sw 两路算得 0.0378 与 0.0358，取平均 0.0368。",
+        "en": "YsN=0.0164,qN≈−0.547. Carbon residual≈−0.001; water estimates from H and O are 0.0378 and 0.0358, averaging 0.0368."
+      }
+    ],
+    "status": "published",
+    "notice": null
+  },
+  {
+    "id": "e25",
+    "week": 1,
+    "chapter": 2,
+    "level": "extension",
+    "kind": "worked",
+    "type": "worked",
+    "source": {
+      "book": "zh",
+      "chapter": 2,
+      "section": "§2.4.2 还原度",
+      "label": "Chinese textbook Ch2; Example 2-5"
+    },
+    "title": {
+      "zh": "例 2-5",
+      "en": "Worked example 2-5"
+    },
+    "stem": {
+      "zh": "计算下列物质的还原度：CH₂O（葡萄糖和其它己糖、乙酸、乳酸和甲醛），CH₃O₀.₅（乙醇），CH₄ON₂（尿素），CH₁.₈O₀.₅N₀.₂（标准生物量）。",
+      "en": "Calculate degree of reduction for CH₂O (glucose/other hexoses, acetate/lactate/formaldehyde on this empirical basis), ethanol CH₃O0.5, urea CH₄ON₂ and standard biomass CH1.8O0.5N0.2."
+    },
+    "explanation": {
+      "zh": "第 1 步 · 元素还原度标尺\n以还原度为 0 的中性化合物为基准（O→H₂O、C→CO₂、N→NH₃、S→H₂SO₄、P→H₃PO₄），得：\nC = 4，H = 1，O = −2，N = −3，S = 6，P = 5\n第 2 步 · CH₂O\nκ = 4×1 + 1×2 + (−2)×1 = 4\n第 3 步 · 乙醇 CH₃O₀.₅\nκ = 4×1 + 1×3 + (−2)×0.5 = 6\n第 4 步 · 尿素 CH₄ON₂\nκ = 4×1 + 1×4 + (−2)×1 + (−3)×2 = 0\n第 5 步 · 标准生物量 CH₁.₈O₀.₅N₀.₂\nκ = 4×1 + 1×1.8 + (−2)×0.5 + (−3)×0.2 = 4.2\n第 6 步 · 辅因子的约定\nNADH、NADPH、FADH₂ 不按化学式算：规定还原形式还原度等价于 H₂，即辅因子对的还原度差均为 2（氧化形式为 0）；ATP/ADP 对差值为 0，还原度平衡中不考虑。",
+      "en": "Relative to the chapter reference compounds, C=4,H=1,O=−2,N=−3,S=6,P=5.\nCH₂O: κ=4+2−2=4.\nEthanol CH₃O0.5: κ=4+3−1=6.\nUrea CH₄ON₂: κ=4+4−2−6=0.\nStandard biomass CH1.8O0.5N0.2: κ=4+1.8−1−0.6=4.2.\nFor the cofactor-pair convention, reduced NAD(P)H/FADH₂ differs from the oxidized form by two reduction equivalents, equivalent to H₂. ATP/ADP has zero redox-equivalent difference and is not included as an electron source."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "量基、灰分或衡算需复核",
+        "en": "Review normalization, ash and balances"
+      },
+      "text": {
+        "zh": "先核对题面与原书的量基和待核标注，再逐项重算。",
+        "en": "Check normalization and source caveats before recomputing each ledger."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "v8",
+      "action": "slider"
+    },
+    "answer": null,
+    "steps": [
+      {
+        "zh": "第 1 步 · 元素还原度标尺\n以还原度为 0 的中性化合物为基准（O→H₂O、C→CO₂、N→NH₃、S→H₂SO₄、P→H₃PO₄），得：\nC = 4，H = 1，O = −2，N = −3，S = 6，P = 5",
+        "en": "Relative to the chapter reference compounds, C=4,H=1,O=−2,N=−3,S=6,P=5."
+      },
+      {
+        "zh": "第 2 步 · CH₂O\nκ = 4×1 + 1×2 + (−2)×1 = 4",
+        "en": "CH₂O: κ=4+2−2=4."
+      },
+      {
+        "zh": "第 3 步 · 乙醇 CH₃O₀.₅\nκ = 4×1 + 1×3 + (−2)×0.5 = 6",
+        "en": "Ethanol CH₃O0.5: κ=4+3−1=6."
+      },
+      {
+        "zh": "第 4 步 · 尿素 CH₄ON₂\nκ = 4×1 + 1×4 + (−2)×1 + (−3)×2 = 0",
+        "en": "Urea CH₄ON₂: κ=4+4−2−6=0."
+      },
+      {
+        "zh": "第 5 步 · 标准生物量 CH₁.₈O₀.₅N₀.₂\nκ = 4×1 + 1×1.8 + (−2)×0.5 + (−3)×0.2 = 4.2",
+        "en": "Standard biomass CH1.8O0.5N0.2: κ=4+1.8−1−0.6=4.2."
+      },
+      {
+        "zh": "第 6 步 · 辅因子的约定\nNADH、NADPH、FADH₂ 不按化学式算：规定还原形式还原度等价于 H₂，即辅因子对的还原度差均为 2（氧化形式为 0）；ATP/ADP 对差值为 0，还原度平衡中不考虑。",
+        "en": "For the cofactor-pair convention, reduced NAD(P)H/FADH₂ differs from the oxidized form by two reduction equivalents, equivalent to H₂. ATP/ADP has zero redox-equivalent difference and is not included as an electron source."
+      }
+    ],
+    "referencePoints": [],
+    "rubric": [
+      {
+        "zh": "写出自己的计算结果，核对每一步的量基、单位和假设。",
+        "en": "Write your own result and check the basis, units and assumptions at each step."
+      }
+    ],
+    "hints": [
+      {
+        "zh": "只需要一把标尺：四种元素的还原度各是多少？想想它们各自的「中性化合物」。",
+        "en": "Recall the elemental reduction equivalents relative to the stated neutral reference compounds."
+      },
+      {
+        "zh": "标尺：C = 4、H = 1、O = −2、N = −3（中性化合物分别为 CO₂、H₂O、H₂O、NH₃）。κ = Σ（元素还原度 × 下标）。",
+        "en": "Use C=4,H=1,O=−2,N=−3 and sum equivalent×subscript."
+      },
+      {
+        "zh": "尿素算出来是 0——它正是含氮中性化合物家族的一员，这个结果本身就是检验。",
+        "en": "Urea should give zero under this convention, providing a useful internal check."
+      }
+    ],
+    "status": "published",
+    "notice": null
+  },
+  {
+    "id": "e26",
+    "week": 1,
+    "chapter": 2,
+    "level": "extension",
+    "kind": "worked",
+    "type": "worked",
+    "source": {
+      "book": "zh",
+      "chapter": 2,
+      "section": "§2.4.2 还原度平衡验模",
+      "label": "Chinese textbook Ch2; Example 2-6"
+    },
+    "title": {
+      "zh": "例 2-6",
+      "en": "Worked example 2-6"
+    },
+    "stem": {
+      "zh": "根据还原度平衡检测例 2-3 中黑箱模型的准确性。",
+      "en": "Check the black-box model in Example 2-3 using its degree-of-reduction ledger. This walkthrough retains the book’s qx=4.57 ash basis rather than substituting the 5% calculator value."
+    },
+    "explanation": {
+      "zh": "第 1 步 · 圈定进账物质\nNH₃、CO₂、H₂O 是还原度为 0 的中性物质，不计。进账四种：葡萄糖 κ = 4、乙醇 κ = 6、甘油 κ = 4.67、生物量（CH₁.₇₄O₀.₆₀N₀.₁₂）κ = 4.18。\n第 2 步 · 底物总还原度\nq_s × κ_s = 33.33 × 4 = 133.32\n第 3 步 · 产物总还原度\nq_E κ_E + q_x κ_x + q_G κ_G = 17×6 + 4.57×4.18 + 2.57×4.67 = 133.1\n第 4 步 · 判定\n两者之差 0.22，仅占总还原度的 0.17% → 还原度平衡成立。结合例 2-4 的碳平衡（缺口约 0.1%），可判定：没有重要物质被遗漏，各物质测量误差都很小，黑箱模型能准确反映该厌氧培养状态。\n判读边界：小残差仅表示与假设衡算相容，不能单凭闭合证明不存在未测物质。",
+      "en": "Count glucose κ=4,ethanol 6,glycerol 4.67 and biomass 4.18. NH₃,CO₂,H₂O have zero equivalents under the stated convention.\nInput reducing equivalents=33.33×4=133.32.\nPrinted output=17×6+4.57×4.18+2.57×4.67≈133.1.\nThe difference is about 0.22, or 0.17%. Alongside the small carbon residual this is compatible with the stated black-box accounting. Compatibility alone does not prove no unmeasured compound exists or uniquely validate every measurement."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "量基、灰分或衡算需复核",
+        "en": "Review normalization, ash and balances"
+      },
+      "text": {
+        "zh": "先核对题面与原书的量基和待核标注，再逐项重算。",
+        "en": "Check normalization and source caveats before recomputing each ledger."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "v8",
+      "action": "slider"
+    },
+    "answer": null,
+    "steps": [
+      {
+        "zh": "第 1 步 · 圈定进账物质\nNH₃、CO₂、H₂O 是还原度为 0 的中性物质，不计。进账四种：葡萄糖 κ = 4、乙醇 κ = 6、甘油 κ = 4.67、生物量（CH₁.₇₄O₀.₆₀N₀.₁₂）κ = 4.18。",
+        "en": "Count glucose κ=4,ethanol 6,glycerol 4.67 and biomass 4.18. NH₃,CO₂,H₂O have zero equivalents under the stated convention."
+      },
+      {
+        "zh": "第 2 步 · 底物总还原度\nq_s × κ_s = 33.33 × 4 = 133.32",
+        "en": "Input reducing equivalents=33.33×4=133.32."
+      },
+      {
+        "zh": "第 3 步 · 产物总还原度\nq_E κ_E + q_x κ_x + q_G κ_G = 17×6 + 4.57×4.18 + 2.57×4.67 = 133.1",
+        "en": "Printed output=17×6+4.57×4.18+2.57×4.67≈133.1."
+      },
+      {
+        "zh": "第 4 步 · 判定\n两者之差 0.22，仅占总还原度的 0.17% → 还原度平衡成立。结合例 2-4 的碳平衡（缺口约 0.1%），可判定：没有重要物质被遗漏，各物质测量误差都很小，黑箱模型能准确反映该厌氧培养状态。\n判读边界：小残差仅表示与假设衡算相容，不能单凭闭合证明不存在未测物质。",
+        "en": "The difference is about 0.22, or 0.17%. Alongside the small carbon residual this is compatible with the stated black-box accounting. Compatibility alone does not prove no unmeasured compound exists or uniquely validate every measurement."
+      }
+    ],
+    "referencePoints": [],
+    "rubric": [
+      {
+        "zh": "写出自己的计算结果，核对每一步的量基、单位和假设。",
+        "en": "Write your own result and check the basis, units and assumptions at each step."
+      }
+    ],
+    "hints": [
+      {
+        "zh": "先把 κ = 0 的物质剔出去：NH₃、CO₂、H₂O 不进这本账。剩下四种物质的 κ 分别是多少（例 2-5 + 甘油、生物量按其化学式算）？",
+        "en": "Exclude NH₃,CO₂,H₂O, whose reduction equivalents are zero under this convention."
+      },
+      {
+        "zh": "底物侧只有葡萄糖一项：q_s × κ_s。产物侧三项：乙醇、生物量、甘油，速率用例 2-3 的结果。",
+        "en": "The substrate side is glucose qsκs; the product side has ethanol, biomass and glycerol using the printed rates."
+      },
+      {
+        "zh": "葡萄糖 κ=4、乙醇 6、甘油 4.67、生物量（CH₁.₇₄O₀.₆₀N₀.₁₂）κ=4.18；两边都约 133，差 0.22。",
+        "en": "Use glucose 4,ethanol 6,glycerol 4.67 and biomass CH1.74O0.60N0.12 4.18; both sides are about 133."
+      }
+    ],
+    "status": "published",
+    "notice": null
+  },
+  {
+    "id": "e27",
+    "week": 1,
+    "chapter": 2,
+    "level": "extension",
+    "kind": "worked",
+    "type": "worked",
+    "source": {
+      "book": "zh",
+      "chapter": 2,
+      "section": "§2.4.3 测量数据的一致性检验",
+      "label": "Chinese textbook Ch2; Example 2-7"
+    },
+    "title": {
+      "zh": "例 2-7",
+      "en": "Worked example 2-7"
+    },
+    "stem": {
+      "zh": "厌氧条件下恒化培养酿酒酵母，培养液体积 V = 1 L，稳态液体流加速度 v = 0.1 L·h⁻¹。流加液含 128 mmol·L⁻¹ 葡萄糖和 58.8 mmol·L⁻¹ NH₃，生物量分子式 CH₁.₇₆O₀.₅₆N₀.₁₇。流出液浓度：葡萄糖 0.27、NH₃ 42.8、生物量 94、乙醇 192.4、甘油 26（单位均为 mmol·L⁻¹）。进出气均为 1 atm、30 °C、15 L·h⁻¹，尾气含 CO₂ 2.88%（体积比，进气 CO₂ 忽略）。（1）建立黑箱模型；（2）进行一致性检验并推测误差来源。（注：乙醇测量已按挥发量校正）",
+      "en": "Anaerobic yeast chemostat: V=1 L,liquid feed 0.1 L/h; feed glucose 128 and NH₃ 58.8 mmol/L. Biomass CH1.76O0.56N0.17. Outlet concentrations glucose 0.27,NH₃ 42.8,biomass 94,ethanol 192.4,glycerol 26 mmol/L. Gas at 1 atm,30°C,15 L/h contains 2.88% CO₂; inlet CO₂ negligible. Ethanol measurement is evaporation-corrected. (1) Build the black-box model; (2) check consistency and investigate the likely error source."
+    },
+    "explanation": {
+      "zh": "第 1 步 · 基本量\nD = v/V = 0.1 h⁻¹；κ_x = 4 + 1.76 − 2×0.56 − 3×0.17 = 4.13；M_x = 12 + 1.76 + 16×0.56 + 14×0.17 = 25.10 g·mol⁻¹\n第 2 步 · 各物质体积反应速率（注意 C-mol 换算）\n题面浓度以分子计，乘含碳数换到 C-mol 基准：\nq_s = −0.1×(128 − 0.27)×6 = −76.6；q_E = −0.1×(0 − 192.4)×2 = 38.5；q_x = 0.1×94 = 9.4；q_G = 0.1×26×3 = 7.8；q_N = −0.1×(58.8 − 42.8) = −1.6（单位 mmol·L⁻¹·h⁻¹）\nq_C = 15×0.0288/(1×0.082×303) = 17.4（由尾气分压 0.0288 atm 经气体状态方程换算）\n单位核对：气体状态方程先给出mol，再乘1000换算为mmol。\n第 3 步 · 得率与黑箱模型\nY_sx = 0.1227；Y_sE = 0.5026；Y_sG = 0.1018；Y_sC = 0.2271；Y_sN = 0.0209\n−CH₂O − 0.0209 NH₃ + 0.5026 CH₃O₁/₂ + 0.2271 CO₂ + 0.1227 X + 0.1018 CH₈/₃O = 0\n第 4 步 · 一致性检验：碳账先露馅\n碳衡算：−1 + 0.5026 + 0.2271 + 0.1227 + 0.1018 = −0.0458 → 遗漏一种含碳化合物，占总碳 4.58%\n氮衡算：−0.02089 + 0.1227×0.17 = −0.00003 → 氮账几乎完美（遗漏仅占 0.14%）\n第 5 步 · 还原度账指认遗漏物\n设遗漏物得率 0.0458、还原度 κ_i，列还原度衡算解得 κ_i ≈ 0 → 遗漏物是 CO₂（κ = 0 的含碳物）。修正 Y_sC = 0.2271 + 0.0458 = 0.2729；再由 H、O 两账算水的得率 0.0337 与 0.0324，两路接近，互相印证。修正模型：\n−CH₂O − 0.0209 NH₃ + 0.5026 CH₃O₁/₂ + 0.2729 CO₂ + 0.1227 X + 0.1018 CH₈/₃O + 0.0329 H₂O = 0\n第 6 步 · 误差来源推断\nCO₂ 数据来自气体分析仪 + 气体流量计两台仪器：分析仪精度通常很高，而低流速下流量计精度较差 → 误差很可能出在气体流量计。这与思考题 5 的 h 检验将在例 2-9 中被定量证实。\n判读边界：流量计为待核实的原因假说，须回查仪器与流记录。",
+      "en": "D=0.1 h⁻¹; biomass κx=4+1.76−2×0.56−3×0.17=4.13 and Mx=25.10 g/C-mol.\nOn the stated C-mol rate basis: qs=−0.1(128−0.27)×6≈−76.6;qE=0.1×192.4×2≈38.5;qx=9.4;qG=0.1×26×3=7.8;qN=−0.1(58.8−42.8)=−1.6 mmol/L/h. CO₂=15×0.0288/(0.082×303)≈17.4 mmol/L/h after mol-to-mmol conversion.\nNormalize to |qs|: Yx=0.1227,YE=0.5026,YG=0.1018,YC=0.2271,YN=0.0209. Initial model: −CH₂O−0.0209NH₃+0.5026CH₃O0.5+0.2271CO₂+0.1227X+0.1018CH8/3O=0.\nCarbon residual=−0.0458, or 4.58% of input carbon; nitrogen residual≈−0.00003, about 0.14% on its basis.\nUnder the chapter’s assumed missing-term model, the electron ledger assigns the missing carbon term κ≈0, suggesting CO₂. Corrected YC=0.2729; H/O water estimates 0.0337/0.0324 are close, giving mean 0.0329. Add these terms to the normalized model.\nThe book proposes the low-flow gas meter as a likely instrument cause. Treat this as a hypothesis for instrument/stream checks; the balance alone does not uniquely prove that cause."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "量基、灰分或衡算需复核",
+        "en": "Review normalization, ash and balances"
+      },
+      "text": {
+        "zh": "先核对题面与原书的量基和待核标注，再逐项重算。",
+        "en": "Check normalization and source caveats before recomputing each ledger."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "v8",
+      "action": "slider"
+    },
+    "answer": null,
+    "steps": [
+      {
+        "zh": "第 1 步 · 基本量\nD = v/V = 0.1 h⁻¹；κ_x = 4 + 1.76 − 2×0.56 − 3×0.17 = 4.13；M_x = 12 + 1.76 + 16×0.56 + 14×0.17 = 25.10 g·mol⁻¹",
+        "en": "D=0.1 h⁻¹; biomass κx=4+1.76−2×0.56−3×0.17=4.13 and Mx=25.10 g/C-mol."
+      },
+      {
+        "zh": "第 2 步 · 各物质体积反应速率（注意 C-mol 换算）\n题面浓度以分子计，乘含碳数换到 C-mol 基准：\nq_s = −0.1×(128 − 0.27)×6 = −76.6；q_E = −0.1×(0 − 192.4)×2 = 38.5；q_x = 0.1×94 = 9.4；q_G = 0.1×26×3 = 7.8；q_N = −0.1×(58.8 − 42.8) = −1.6（单位 mmol·L⁻¹·h⁻¹）\nq_C = 15×0.0288/(1×0.082×303) = 17.4（由尾气分压 0.0288 atm 经气体状态方程换算）\n单位核对：气体状态方程先给出mol，再乘1000换算为mmol。",
+        "en": "On the stated C-mol rate basis: qs=−0.1(128−0.27)×6≈−76.6;qE=0.1×192.4×2≈38.5;qx=9.4;qG=0.1×26×3=7.8;qN=−0.1(58.8−42.8)=−1.6 mmol/L/h. CO₂=15×0.0288/(0.082×303)≈17.4 mmol/L/h after mol-to-mmol conversion."
+      },
+      {
+        "zh": "第 3 步 · 得率与黑箱模型\nY_sx = 0.1227；Y_sE = 0.5026；Y_sG = 0.1018；Y_sC = 0.2271；Y_sN = 0.0209\n−CH₂O − 0.0209 NH₃ + 0.5026 CH₃O₁/₂ + 0.2271 CO₂ + 0.1227 X + 0.1018 CH₈/₃O = 0",
+        "en": "Normalize to |qs|: Yx=0.1227,YE=0.5026,YG=0.1018,YC=0.2271,YN=0.0209. Initial model: −CH₂O−0.0209NH₃+0.5026CH₃O0.5+0.2271CO₂+0.1227X+0.1018CH8/3O=0."
+      },
+      {
+        "zh": "第 4 步 · 一致性检验：碳账先露馅\n碳衡算：−1 + 0.5026 + 0.2271 + 0.1227 + 0.1018 = −0.0458 → 遗漏一种含碳化合物，占总碳 4.58%\n氮衡算：−0.02089 + 0.1227×0.17 = −0.00003 → 氮账几乎完美（遗漏仅占 0.14%）",
+        "en": "Carbon residual=−0.0458, or 4.58% of input carbon; nitrogen residual≈−0.00003, about 0.14% on its basis."
+      },
+      {
+        "zh": "第 5 步 · 还原度账指认遗漏物\n设遗漏物得率 0.0458、还原度 κ_i，列还原度衡算解得 κ_i ≈ 0 → 遗漏物是 CO₂（κ = 0 的含碳物）。修正 Y_sC = 0.2271 + 0.0458 = 0.2729；再由 H、O 两账算水的得率 0.0337 与 0.0324，两路接近，互相印证。修正模型：\n−CH₂O − 0.0209 NH₃ + 0.5026 CH₃O₁/₂ + 0.2729 CO₂ + 0.1227 X + 0.1018 CH₈/₃O + 0.0329 H₂O = 0",
+        "en": "Under the chapter’s assumed missing-term model, the electron ledger assigns the missing carbon term κ≈0, suggesting CO₂. Corrected YC=0.2729; H/O water estimates 0.0337/0.0324 are close, giving mean 0.0329. Add these terms to the normalized model."
+      },
+      {
+        "zh": "第 6 步 · 误差来源推断\nCO₂ 数据来自气体分析仪 + 气体流量计两台仪器：分析仪精度通常很高，而低流速下流量计精度较差 → 误差很可能出在气体流量计。这与思考题 5 的 h 检验将在例 2-9 中被定量证实。\n判读边界：流量计为待核实的原因假说，须回查仪器与流记录。",
+        "en": "The book proposes the low-flow gas meter as a likely instrument cause. Treat this as a hypothesis for instrument/stream checks; the balance alone does not uniquely prove that cause."
+      }
+    ],
+    "referencePoints": [],
+    "rubric": [
+      {
+        "zh": "写出自己的计算结果，核对每一步的量基、单位和假设。",
+        "en": "Write your own result and check the basis, units and assumptions at each step."
+      }
+    ],
+    "hints": [
+      {
+        "zh": "浓度都是「分子」口径，速率要换到 C-mol 口径：葡萄糖乘几？乙醇乘几？甘油乘几？——看各自含碳数。",
+        "en": "Convert molecular rates to C-mol using carbon count: glucose six, ethanol two and glycerol three."
+      },
+      {
+        "zh": "D = 0.1 h⁻¹；CO₂ 走气体式：q_C = π_out × v_G /(V·R·T)。先把六个 q 全算出来再谈检验。",
+        "en": "D=0.1 h⁻¹. CO₂ uses the gas-law conversion; calculate all rates before interpreting residuals."
+      },
+      {
+        "zh": "碳账缺口 −0.0458；给遗漏物设未知还原度 κ_i，用还原度账解出它是谁。",
+        "en": "The carbon gap is −0.0458. Assign the missing term an unknown reduction equivalent and test its identity with the electron ledger."
+      }
+    ],
+    "status": "published",
+    "notice": null
+  },
+  {
+    "id": "e28",
+    "week": 1,
+    "chapter": 2,
+    "level": "extension",
+    "kind": "worked",
+    "type": "worked",
+    "source": {
+      "book": "zh",
+      "chapter": 2,
+      "section": "§2.4.4 黑箱模型的系统分析",
+      "label": "Chinese textbook Ch2; Example 2-8"
+    },
+    "title": {
+      "zh": "例 2-8",
+      "en": "Worked example 2-8"
+    },
+    "stem": {
+      "zh": "例 2-4 的黑箱模型中包括水在内共有 7 种物质，如果仅仅通过实验测量了葡萄糖、生物量和甘油的体积反应速率：−33.33、4.57、2.57 mmol·L⁻¹·h⁻¹，求其余物质的体积反应速率。",
+      "en": "The Example 2-4 black-box model has seven compounds including water. Measured glucose,biomass and glycerol rates are −33.33,4.57,2.57 mmol/L/h. Determine the remaining volumetric rates. Read the original matrix layout in the book; the extracted text flattened the matrices."
+    },
+    "explanation": {
+      "zh": "第 1 步 · 自由度与拆分\n7 种物质、4 个元素平衡 → 自由度 N+M−4 = 3：测 3 个速率，恰好可解其余 4 个。已测向量 q_m =（葡萄糖 −33.33，生物量 4.57，甘油 2.57）；待求 q_c =（CO₂，NH₃，乙醇，水）。\n第 2 步 · 组装元素矩阵\n按式 2-48 把 Eq = 0 拆为 E_m·q_m + E_c·q_c = 0：E 的每一列是一种物质的 C、H、O、N 组成（如葡萄糖列 1, 2, 1, 0；生物量列 1, 1.74, 0.60, 0.12）。矩阵逐格排版以原书为准。\n第 3 步 · 求解\nq_c = −E_c⁻¹ E_m q_m = (9.15, −0.55, 17.04, 1.20) mmol·L⁻¹·h⁻¹（依次为 CO₂、NH₃、乙醇、水）\n第 4 步 · 交叉核对\n与例 2-3/2-4 逐项衡算结果对照：CO₂ 9.16、NH₃ −0.547、乙醇 17、水 1.23 —— 系统方法与逐项衡算一致（仅舍入差），两条路线互证。\n第 5 步 · 退化情形（方法的前提）\n若改测葡萄糖、生物量和氨：生物量与氨是仅有的两种含氮物，氮平衡只约束已测速率、不再约束 q_c，E_c 行列式为 0，系统自由度变为 N+M−3 = 4，必须再多测一个速率才能求解。",
+      "en": "Seven compounds and four independent balances leave three free rates. Measured qm=(−33.33,4.57,2.57); unknown order qc=(CO₂,NH₃,ethanol,water).\nEach element-matrix column contains C,H,O,N composition, e.g. glucose (1,2,1,0) and biomass (1,1.74,0.60,0.12). Consult the original matrix layout.\nSolve the linear system Ec qc=−Em qm, giving the printed rounded vector (9.15,−0.55,17.04,1.20) mmol/L/h.\nCompare with the rounded per-compound balances (9.16,−0.547,17,1.23). Small differences reflect the supplied rounded coefficients.\nIf glucose,biomass and ammonia are measured, the only nitrogen-containing species are already known. The unknown block becomes singular; there are four free rates rather than three and another independent rate measurement is needed."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "量基、灰分或衡算需复核",
+        "en": "Review normalization, ash and balances"
+      },
+      "text": {
+        "zh": "先核对题面与原书的量基和待核标注，再逐项重算。",
+        "en": "Check normalization and source caveats before recomputing each ledger."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "v8",
+      "action": "slider"
+    },
+    "answer": null,
+    "steps": [
+      {
+        "zh": "第 1 步 · 自由度与拆分\n7 种物质、4 个元素平衡 → 自由度 N+M−4 = 3：测 3 个速率，恰好可解其余 4 个。已测向量 q_m =（葡萄糖 −33.33，生物量 4.57，甘油 2.57）；待求 q_c =（CO₂，NH₃，乙醇，水）。",
+        "en": "Seven compounds and four independent balances leave three free rates. Measured qm=(−33.33,4.57,2.57); unknown order qc=(CO₂,NH₃,ethanol,water)."
+      },
+      {
+        "zh": "第 2 步 · 组装元素矩阵\n按式 2-48 把 Eq = 0 拆为 E_m·q_m + E_c·q_c = 0：E 的每一列是一种物质的 C、H、O、N 组成（如葡萄糖列 1, 2, 1, 0；生物量列 1, 1.74, 0.60, 0.12）。矩阵逐格排版以原书为准。",
+        "en": "Each element-matrix column contains C,H,O,N composition, e.g. glucose (1,2,1,0) and biomass (1,1.74,0.60,0.12). Consult the original matrix layout."
+      },
+      {
+        "zh": "第 3 步 · 求解\nq_c = −E_c⁻¹ E_m q_m = (9.15, −0.55, 17.04, 1.20) mmol·L⁻¹·h⁻¹（依次为 CO₂、NH₃、乙醇、水）",
+        "en": "Solve the linear system Ec qc=−Em qm, giving the printed rounded vector (9.15,−0.55,17.04,1.20) mmol/L/h."
+      },
+      {
+        "zh": "第 4 步 · 交叉核对\n与例 2-3/2-4 逐项衡算结果对照：CO₂ 9.16、NH₃ −0.547、乙醇 17、水 1.23 —— 系统方法与逐项衡算一致（仅舍入差），两条路线互证。",
+        "en": "Compare with the rounded per-compound balances (9.16,−0.547,17,1.23). Small differences reflect the supplied rounded coefficients."
+      },
+      {
+        "zh": "第 5 步 · 退化情形（方法的前提）\n若改测葡萄糖、生物量和氨：生物量与氨是仅有的两种含氮物，氮平衡只约束已测速率、不再约束 q_c，E_c 行列式为 0，系统自由度变为 N+M−3 = 4，必须再多测一个速率才能求解。",
+        "en": "If glucose,biomass and ammonia are measured, the only nitrogen-containing species are already known. The unknown block becomes singular; there are four free rates rather than three and another independent rate measurement is needed."
+      }
+    ],
+    "referencePoints": [],
+    "rubric": [
+      {
+        "zh": "写出自己的计算结果，核对每一步的量基、单位和假设。",
+        "en": "Write your own result and check the basis, units and assumptions at each step."
+      }
+    ],
+    "hints": [
+      {
+        "zh": "自由度先算：7 种物质、4 个元素平衡，能容许几个未知量？",
+        "en": "Count seven compounds minus four independent elemental balances."
+      },
+      {
+        "zh": "把速率向量拆成已测 q_m（3 个）与待求 q_c（4 个），方程 Eq = 0 拆成 E_m·q_m + E_c·q_c = 0。",
+        "en": "Partition rates into three measured qm and four unknown qc, then write Em qm+Ec qc=0."
+      },
+      {
+        "zh": "q_c = −E_c⁻¹E_m·q_m；算完拿例 2-3/2-4 的数交叉验：CO₂ 约 9.16、NH₃ 约 −0.55、乙醇 17、水约 1.23。",
+        "en": "Solve Ec qc=−Em qm. Cross-check CO₂≈9.16,NH₃≈−0.55,ethanol≈17 and water≈1.23 against Examples 2-3/2-4."
+      }
+    ],
+    "status": "published",
+    "notice": {
+      "zh": "本题解答含矩阵排版：元素矩阵 E_m / E_c 的逐格排版在文本提取中被扁平化，本页走读以文字步骤与结果向量呈现，矩阵原貌以原书为准。结果向量已与例 2-3 / 2-4 的逐项衡算交叉核对一致。",
+      "en": "The original matrix formatting was flattened in extraction. Consult the original book for its layout; the supplied rounded result vector is retained."
+    }
+  },
+  {
+    "id": "e29",
+    "week": 1,
+    "chapter": 2,
+    "level": "extension",
+    "kind": "worked",
+    "type": "worked",
+    "source": {
+      "book": "zh",
+      "chapter": 2,
+      "section": "§2.4.5 最大似然估计与 h 检验",
+      "label": "Chinese textbook Ch2; Example 2-9"
+    },
+    "title": {
+      "zh": "例 2-9",
+      "en": "Worked example 2-9"
+    },
+    "stem": {
+      "zh": "在例 2-7 的酿酒酵母厌氧恒化培养中，测得葡萄糖（s）、CO₂（C）、生物量（x）、甘油（G）和乙醇（E）5 种物质的体积反应速率分别为：q_s = −76.6、q_C = 17.4、q_x = 9.4、q_G = 7.8、q_E = 38.5 mmol·L⁻¹·h⁻¹，测量数据的标准误差均为测量值的 5%。（1）利用 h 检验确定测量数据是否存在较大的系统误差；（2）对测量数据进行最大似然估计，并计算其它物质的体积反应速率。",
+      "en": "For the Example 2-7 anaerobic yeast chemostat, measured volumetric rates are glucose −76.6,CO₂ 17.4,biomass 9.4,glycerol 7.8,ethanol 38.5 mmol/L/h. Standard errors are 5% of each measured magnitude. (1) Test systematic inconsistency using h; (2) estimate retained rates by maximum likelihood and infer unmeasured rates. The extracted fitted vector in part (2) is omitted because its original layout is ambiguous."
+    },
+    "explanation": {
+      "zh": "第 1 步 · 系统定性：超定才可检验\n共 7 种化合物、4 种元素平衡 → 自由度 df = 3；测了 5 个速率 > 3，系统超定，冗余信息可用于 h 检验。由测量结构构造冗余矩阵 R 并减缩为 R_r（秩为 2）。\n第 2 步 · 算统计量 h\n残差 ε = R_r·q_m = (−3.500, 0.986)ᵀ；由 5% 标准误差构造协方差 F，得 P = R_r·F·R_rᵀ 及其逆：\nh = εᵀ P⁻¹ ε = 8.84\n第 3 步 · 判定：有较大误差\nh = 8.84 > χ²₀.₉₅(自由度 2) = 5.99 → 这组测量数据中很可能含有较大的系统误差或过失误差\n第 4 步 · 逐一剔除，定位误差源\n依次去掉一个测量值重算 h（此时与 χ²₀.₉₅(1) = 3.84 比较）：去掉葡萄糖 → 7.08；去掉 CO₂ → 8.2×10⁻⁵；去掉生物量 → 7.80；去掉甘油 → 8.80；去掉乙醇 → 4.97。只有去掉 CO₂ 后 h 远小于临界值，其余仍超标 → 确信 CO₂ 的测量值含较大系统误差（与例 2-7 对流量计的推断一致）。\n第 5 步 · (2) 最大似然估计\n去掉 CO₂ 数据后，对葡萄糖、生物量、甘油、乙醇 4 个速率作最大似然估计：原书结论为估计值与测量值相差甚微，四个测量值都十分准确（估计值向量逐项数字见本页上方待核对标注，本页不展示）。将估计值代入式 2-51 得未测物质速率：\nq_c = (−1.60, 2.53, 20.86) mmol·L⁻¹·h⁻¹（其中 −1.60 与例 2-7 的 q_N = −1.6 吻合）",
+      "en": "Seven compounds minus four independent balances gives three free rates. Five measurements provide two residual degrees of freedom; form the rank-two reduced redundancy matrix Rr.\nThe printed residual ε=(−3.500,0.986)ᵀ and covariance P=Rr F Rrᵀ give h=8.84.\nSince 8.84>χ²0.95(2)=5.99, reject compatibility under the stated measurement-error model.\nLeaving out glucose,CO₂,biomass,glycerol,ethanol gives h=7.08,8.2×10⁻⁵,7.80,8.80,4.97; compare to χ²0.95(1)=3.84. CO₂ exclusion uniquely removes the inconsistency in this example, flagging it for investigation.\nAfter excluding CO₂, the book states the four retained fitted values differ little from the measurements. The extracted fitted vector is not reproduced. The supplied unmeasured-rate vector is (−1.60,2.53,20.86) mmol/L/h; the first value matches the ammonia rate."
+    },
+    "wrongFeedback": {
+      "tag": {
+        "zh": "量基、灰分或衡算需复核",
+        "en": "Review normalization, ash and balances"
+      },
+      "text": {
+        "zh": "先核对题面与原书的量基和待核标注，再逐项重算。",
+        "en": "Check normalization and source caveats before recomputing each ledger."
+      }
+    },
+    "relearn": {
+      "week": 1,
+      "target": "v8",
+      "action": "slider"
+    },
+    "answer": null,
+    "steps": [
+      {
+        "zh": "第 1 步 · 系统定性：超定才可检验\n共 7 种化合物、4 种元素平衡 → 自由度 df = 3；测了 5 个速率 > 3，系统超定，冗余信息可用于 h 检验。由测量结构构造冗余矩阵 R 并减缩为 R_r（秩为 2）。",
+        "en": "Seven compounds minus four independent balances gives three free rates. Five measurements provide two residual degrees of freedom; form the rank-two reduced redundancy matrix Rr."
+      },
+      {
+        "zh": "第 2 步 · 算统计量 h\n残差 ε = R_r·q_m = (−3.500, 0.986)ᵀ；由 5% 标准误差构造协方差 F，得 P = R_r·F·R_rᵀ 及其逆：\nh = εᵀ P⁻¹ ε = 8.84",
+        "en": "The printed residual ε=(−3.500,0.986)ᵀ and covariance P=Rr F Rrᵀ give h=8.84."
+      },
+      {
+        "zh": "第 3 步 · 判定：有较大误差\nh = 8.84 > χ²₀.₉₅(自由度 2) = 5.99 → 这组测量数据中很可能含有较大的系统误差或过失误差",
+        "en": "Since 8.84>χ²0.95(2)=5.99, reject compatibility under the stated measurement-error model."
+      },
+      {
+        "zh": "第 4 步 · 逐一剔除，定位误差源\n依次去掉一个测量值重算 h（此时与 χ²₀.₉₅(1) = 3.84 比较）：去掉葡萄糖 → 7.08；去掉 CO₂ → 8.2×10⁻⁵；去掉生物量 → 7.80；去掉甘油 → 8.80；去掉乙醇 → 4.97。只有去掉 CO₂ 后 h 远小于临界值，其余仍超标 → 确信 CO₂ 的测量值含较大系统误差（与例 2-7 对流量计的推断一致）。",
+        "en": "Leaving out glucose,CO₂,biomass,glycerol,ethanol gives h=7.08,8.2×10⁻⁵,7.80,8.80,4.97; compare to χ²0.95(1)=3.84. CO₂ exclusion uniquely removes the inconsistency in this example, flagging it for investigation."
+      },
+      {
+        "zh": "第 5 步 · (2) 最大似然估计\n去掉 CO₂ 数据后，对葡萄糖、生物量、甘油、乙醇 4 个速率作最大似然估计：原书结论为估计值与测量值相差甚微，四个测量值都十分准确（估计值向量逐项数字见本页上方待核对标注，本页不展示）。将估计值代入式 2-51 得未测物质速率：\nq_c = (−1.60, 2.53, 20.86) mmol·L⁻¹·h⁻¹（其中 −1.60 与例 2-7 的 q_N = −1.6 吻合）",
+        "en": "After excluding CO₂, the book states the four retained fitted values differ little from the measurements. The extracted fitted vector is not reproduced. The supplied unmeasured-rate vector is (−1.60,2.53,20.86) mmol/L/h; the first value matches the ammonia rate."
+      }
+    ],
+    "referencePoints": [],
+    "rubric": [
+      {
+        "zh": "写出自己的计算结果，核对每一步的量基、单位和假设。",
+        "en": "Write your own result and check the basis, units and assumptions at each step."
+      }
+    ],
+    "hints": [
+      {
+        "zh": "先数账：7 种化合物、4 个元素平衡、测了 5 个速率——超定出多少冗余？",
+        "en": "With seven compounds,four balances and five measurements, distinguish three model degrees of freedom from two residual degrees of freedom."
+      },
+      {
+        "zh": "h = εᵀP⁻¹ε，其中 ε 是冗余矩阵给出的残差，P 是残差的协方差（由 5% 标准误差构造）。算出 h 后和 χ² 比。",
+        "en": "Compute h=εᵀP⁻¹ε with residual ε and covariance P from the 5% standard errors."
+      },
+      {
+        "zh": "定位误差源的方法与例 2-7 的推断对照：逐一去掉一个测量值重算 h，看去掉谁时 h 塌下去。",
+        "en": "Leave out each measurement and recompute h; compare the CO₂ exclusion with the instrument hypothesis from Example 2-7."
+      }
+    ],
+    "status": "published",
+    "notice": {
+      "zh": "第 (2) 问中最大似然估计值向量 q_m 的逐项数字在原文排版提取中粘连，本页不展示该向量数字（以原书为准）；原书的定性结论与未测速率结果完整保留。第 (1) 问 h 检验的全部数字完整、自洽。",
+      "en": "The fitted measurement vector in part (2) is omitted because the extracted original numbers are concatenated. The h-test values and supplied unmeasured rates are retained."
+    }
+  }
+]

@@ -1,0 +1,134 @@
+{
+  "chapter": 8,
+  "docxSha256": "27a68697a17e32108b14977f82f4df1767dab0ad55dc1d638bdb0f7ae03a7253",
+  "displays": [
+    {
+      "paragraph": 21,
+      "section": "2 Core concepts and quantitative foundations",
+      "subsection": "Quantitative Biosensor Physics The Hill Transfer Function",
+      "ref": "",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>y</mi><mrow><mo>(</mo><mrow><mo>[</mo><mi>I</mi><mo>]</mo></mrow><mo>)</mo></mrow><mo>=</mo><msub><mrow><mi>y</mi></mrow><mrow><mtext>min</mtext></mrow></msub><mo>+</mo><mrow><mo>(</mo><mrow><msub><mrow><mi>y</mi></mrow><mrow><mtext>max</mtext></mrow></msub><mo>−</mo><msub><mrow><mi>y</mi></mrow><mrow><mtext>min</mtext></mrow></msub></mrow><mo>)</mo></mrow><mo>⋅</mo><mfrac><mrow><msup><mrow><mo>[</mo><mi>I</mi><mo>]</mo></mrow><mrow><mi>n</mi></mrow></msup></mrow><mrow><msubsup><mrow><mi>K</mi></mrow><mrow><mn>1</mn><mo>/</mo><mn>2</mn></mrow><mrow><mi>n</mi></mrow></msubsup><mo>+</mo><msup><mrow><mo>[</mo><mi>I</mi><mo>]</mo></mrow><mrow><mi>n</mi></mrow></msup></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 26,
+      "section": "2 Core concepts and quantitative foundations",
+      "subsection": "Quantitative Biosensor Physics The Hill Transfer Function",
+      "ref": "",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>y</mi></mrow><mrow><mtext>rep</mtext></mrow></msub><mrow><mo>(</mo><mrow><mo>[</mo><mi>I</mi><mo>]</mo></mrow><mo>)</mo></mrow><mo>=</mo><msub><mrow><mi>y</mi></mrow><mrow><mtext>min</mtext></mrow></msub><mo>+</mo><mrow><mo>(</mo><mrow><msub><mrow><mi>y</mi></mrow><mrow><mtext>max</mtext></mrow></msub><mo>−</mo><msub><mrow><mi>y</mi></mrow><mrow><mtext>min</mtext></mrow></msub></mrow><mo>)</mo></mrow><mo>⋅</mo><mfrac><mrow><msubsup><mrow><mi>K</mi></mrow><mrow><mn>1</mn><mo>/</mo><mn>2</mn></mrow><mrow><mi>n</mi></mrow></msubsup></mrow><mrow><msubsup><mrow><mi>K</mi></mrow><mrow><mn>1</mn><mo>/</mo><mn>2</mn></mrow><mrow><mi>n</mi></mrow></msubsup><mo>+</mo><msup><mrow><mo>[</mo><mi>I</mi><mo>]</mo></mrow><mrow><mi>n</mi></mrow></msup></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 72,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 8.1 Calculus of the Hill Dose Response Function Dynamic Range, Logarithmic Gain, and Switching Bandwidth",
+      "ref": "8.1",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>y</mi><mrow><mo>(</mo><mrow><mi>I</mi></mrow><mo>)</mo></mrow><mo>=</mo><msub><mrow><mi>y</mi></mrow><mrow><mtext>min</mtext></mrow></msub><mo>+</mo><mrow><mo>(</mo><mrow><msub><mrow><mi>y</mi></mrow><mrow><mtext>max</mtext></mrow></msub><mo>−</mo><msub><mrow><mi>y</mi></mrow><mrow><mtext>min</mtext></mrow></msub></mrow><mo>)</mo></mrow><mo>⋅</mo><mi>f</mi><mrow><mo>(</mo><mrow><mi>I</mi></mrow><mo>)</mo></mrow><mo>=</mo><msub><mrow><mi>y</mi></mrow><mrow><mtext>min</mtext></mrow></msub><mo>⋅</mo><mo>[</mo><mn>1</mn><mo>+</mo><mrow><mo>(</mo><mrow><msub><mrow><mi>η</mi></mrow><mrow><mtext>DR</mtext></mrow></msub><mo>−</mo><mn>1</mn></mrow><mo>)</mo></mrow><mo>⋅</mo><mfrac><mrow><msup><mrow><mi>I</mi></mrow><mrow><mi>n</mi></mrow></msup></mrow><mrow><msubsup><mrow><mi>K</mi></mrow><mrow><mn>1</mn><mo>/</mo><mn>2</mn></mrow><mrow><mi>n</mi></mrow></msubsup><mo>+</mo><msup><mrow><mi>I</mi></mrow><mrow><mi>n</mi></mrow></msup></mrow></mfrac><mo>]</mo></math>"
+    },
+    {
+      "paragraph": 76,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 8.1 Calculus of the Hill Dose Response Function Dynamic Range, Logarithmic Gain, and Switching Bandwidth",
+      "ref": "8.2",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mfrac><mrow><msub><mrow><mi>I</mi></mrow><mrow><mn>90</mn></mrow></msub></mrow><mrow><msub><mrow><mi>I</mi></mrow><mrow><mn>10</mn></mrow></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><msup><mrow><mn>9</mn></mrow><mrow><mn>1</mn><mo>/</mo><mi>n</mi></mrow></msup></mrow><mrow><msup><mrow><mrow><mo>(</mo><mrow><mn>1</mn><mo>/</mo><mn>9</mn></mrow><mo>)</mo></mrow></mrow><mrow><mn>1</mn><mo>/</mo><mi>n</mi></mrow></msup></mrow></mfrac><mo>=</mo><msup><mrow><mn>81</mn></mrow><mrow><mn>1</mn><mo>/</mo><mi>n</mi></mrow></msup></math>"
+    },
+    {
+      "paragraph": 80,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 8.1 Calculus of the Hill Dose Response Function Dynamic Range, Logarithmic Gain, and Switching Bandwidth",
+      "ref": "8.3",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msubsup><mrow><mi>S</mi></mrow><mrow><mi>I</mi></mrow><mrow><mi>y</mi></mrow></msubsup><mrow><mo>(</mo><mrow><mi>I</mi></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mi>n</mi><mo>⋅</mo><mrow><mo>(</mo><mrow><msub><mrow><mi>η</mi></mrow><mrow><mtext>DR</mtext></mrow></msub><mo>−</mo><mn>1</mn></mrow><mo>)</mo></mrow><mo>⋅</mo><mi>f</mi><mrow><mo>(</mo><mrow><mi>I</mi></mrow><mo>)</mo></mrow><mo>⋅</mo><mrow><mo>(</mo><mrow><mn>1</mn><mo>−</mo><mi>f</mi><mrow><mo>(</mo><mrow><mi>I</mi></mrow><mo>)</mo></mrow></mrow><mo>)</mo></mrow></mrow><mrow><mn>1</mn><mo>+</mo><mrow><mo>(</mo><mrow><msub><mrow><mi>η</mi></mrow><mrow><mtext>DR</mtext></mrow></msub><mo>−</mo><mn>1</mn></mrow><mo>)</mo></mrow><mo>⋅</mo><mi>f</mi><mrow><mo>(</mo><mrow><mi>I</mi></mrow><mo>)</mo></mrow></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 84,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 8.1 Calculus of the Hill Dose Response Function Dynamic Range, Logarithmic Gain, and Switching Bandwidth",
+      "ref": "8.4",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msubsup><mrow><mi>S</mi></mrow><mrow><mi>I</mi><mo>,</mo><mo> </mo><mtext>max</mtext></mrow><mrow><mi>y</mi></mrow></msubsup><mo>=</mo><mi>n</mi><mo>⋅</mo><mo>[</mo><mfrac><mrow><msqrt><msub><mrow><mi>η</mi></mrow><mrow><mtext>DR</mtext></mrow></msub></msqrt><mo>−</mo><mn>1</mn></mrow><mrow><msqrt><msub><mrow><mi>η</mi></mrow><mrow><mtext>DR</mtext></mrow></msub></msqrt><mo>+</mo><mn>1</mn></mrow></mfrac><mo>]</mo></math>"
+    },
+    {
+      "paragraph": 112,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 8.2 Local linear stability of a three-stage negative loop",
+      "ref": "8.5",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msup><mrow><mi>λ</mi></mrow><mrow><mn>3</mn></mrow></msup><mo>+</mo><msub><mrow><mi>a</mi></mrow><mrow><mn>1</mn></mrow></msub><mo>⋅</mo><msup><mrow><mi>λ</mi></mrow><mrow><mn>2</mn></mrow></msup><mo>+</mo><msub><mrow><mi>a</mi></mrow><mrow><mn>2</mn></mrow></msub><mo>⋅</mo><mi>λ</mi><mo>+</mo><msub><mrow><mi>a</mi></mrow><mrow><mn>3</mn></mrow></msub><mo>=</mo><mn>0</mn></math>"
+    },
+    {
+      "paragraph": 116,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 8.2 Local linear stability of a three-stage negative loop",
+      "ref": "8.6",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>a</mi></mrow><mrow><mn>1</mn></mrow></msub><mo>=</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>I</mi></mrow></msub><mo>+</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>M</mi></mrow></msub><mo>+</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>E</mi></mrow></msub><mo>,</mo><mo> </mo><msub><mrow><mi>a</mi></mrow><mrow><mn>2</mn></mrow></msub><mo>=</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>I</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>M</mi></mrow></msub><mo>+</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>M</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>E</mi></mrow></msub><mo>+</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>E</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>I</mi></mrow></msub><mo>,</mo><mo> </mo><msub><mrow><mi>a</mi></mrow><mrow><mn>3</mn></mrow></msub><mo>=</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>I</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>M</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>E</mi></mrow></msub><mo>+</mo><msub><mrow><mi>K</mi></mrow><mrow><mtext>loop</mtext></mrow></msub></math>"
+    },
+    {
+      "paragraph": 120,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 8.2 Local linear stability of a three-stage negative loop",
+      "ref": "8.7",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>G</mi></mrow><mrow><mtext>loop</mtext></mrow></msub><mo>&lt;</mo><mfrac><mrow><mrow><mo>(</mo><mrow><msub><mrow><mi>γ</mi></mrow><mrow><mi>I</mi></mrow></msub><mo>+</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>M</mi></mrow></msub></mrow><mo>)</mo></mrow><mo>⋅</mo><mrow><mo>(</mo><mrow><msub><mrow><mi>γ</mi></mrow><mrow><mi>M</mi></mrow></msub><mo>+</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>E</mi></mrow></msub></mrow><mo>)</mo></mrow><mo>⋅</mo><mrow><mo>(</mo><mrow><msub><mrow><mi>γ</mi></mrow><mrow><mi>E</mi></mrow></msub><mo>+</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>I</mi></mrow></msub></mrow><mo>)</mo></mrow></mrow><mrow><msub><mrow><mi>γ</mi></mrow><mrow><mi>I</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>M</mi></mrow></msub><mo>⋅</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>E</mi></mrow></msub></mrow></mfrac><mo>≥</mo><mn>8.0</mn></math>"
+    },
+    {
+      "paragraph": 131,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Derivation 8.C Transcription-Factor Titration ('Sponge Effect'), Operator Competition, and Microfluidic Droplet Poisson Statistics",
+      "ref": "8.25",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msubsup><mrow><mi>K</mi></mrow><mrow><mn>1</mn><mo>/</mo><mn>2</mn></mrow><mrow><mtext>app</mtext></mrow></msubsup><mo>=</mo><msub><mrow><mi>K</mi></mrow><mrow><mi>d</mi></mrow></msub><mo>+</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>⋅</mo><msub><mrow><mo>[</mo><mtext>TF</mtext><mo>]</mo></mrow><mrow><mtext>tot</mtext></mrow></msub></math>"
+    },
+    {
+      "paragraph": 137,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Derivation 8.C Transcription-Factor Titration ('Sponge Effect'), Operator Competition, and Microfluidic Droplet Poisson Statistics",
+      "ref": "8.27",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mi>P</mi><mrow><mo>(</mo><mrow><mi>k</mi><mo>;</mo><mi>λ</mi></mrow><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><msup><mrow><mi>λ</mi></mrow><mrow><mi>k</mi></mrow></msup><mo>⋅</mo><mtext>exp</mtext><mrow><mo>(</mo><mrow><mo>−</mo><mi>λ</mi></mrow><mo>)</mo></mrow></mrow><mrow><mi>k</mi><mo>!</mo></mrow></mfrac></math>"
+    },
+    {
+      "paragraph": 141,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Derivation 8.C Transcription-Factor Titration ('Sponge Effect'), Operator Competition, and Microfluidic Droplet Poisson Statistics",
+      "ref": "8.28",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msub><mrow><mi>f</mi></mrow><mrow><mtext>multi</mtext><mo>∣</mo><mi>k</mi><mo>≥</mo><mn>1</mn></mrow></msub><mo>=</mo><mfrac><mrow><mn>1</mn><mo>−</mo><mtext>exp</mtext><mrow><mo>(</mo><mrow><mo>−</mo><mi>λ</mi></mrow><mo>)</mo></mrow><mo>⋅</mo><mrow><mo>(</mo><mrow><mn>1</mn><mo>+</mo><mi>λ</mi></mrow><mo>)</mo></mrow></mrow><mrow><mn>1</mn><mo>−</mo><mtext>exp</mtext><mrow><mo>(</mo><mrow><mo>−</mo><mi>λ</mi></mrow><mo>)</mo></mrow></mrow></mfrac><mo>≈</mo><mfrac><mrow><mi>λ</mi></mrow><mrow><mn>2</mn></mrow></mfrac><mo> </mo><mtext>(for </mtext><mi>λ</mi><mo>≪</mo><mn>1</mn><mtext>)</mtext></math>"
+    },
+    {
+      "paragraph": 166,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 8.D Stochastic Gene Expression Noise (Intrinsic vs. Extrinsic CV2) and Dynamic Circuit Signal Fidelity",
+      "ref": "8.29",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msubsup><mrow><mtext>CV</mtext></mrow><mrow><mi>p</mi><mo>,</mo><mo> </mo><mtext>intrinsic</mtext></mrow><mrow><mn>2</mn></mrow></msubsup><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mo>⟨</mo><mi>p</mi><mo>⟩</mo></mrow></mfrac><mo>+</mo><mfrac><mrow><mi>b</mi></mrow><mrow><mo>⟨</mo><mi>p</mi><mo>⟩</mo><mrow><mo>(</mo><mrow><mn>1</mn><mo>+</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>p</mi></mrow></msub><mo>/</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>m</mi></mrow></msub></mrow><mo>)</mo></mrow></mrow></mfrac><mo>≈</mo><mfrac><mrow><mn>1</mn><mo>+</mo><mi>b</mi></mrow><mrow><mo>⟨</mo><mi>p</mi><mo>⟩</mo></mrow></mfrac><mo> </mo><mtext>only when </mtext><msub><mrow><mi>γ</mi></mrow><mrow><mi>p</mi></mrow></msub><mo>≪</mo><msub><mrow><mi>γ</mi></mrow><mrow><mi>m</mi></mrow></msub><mo>.</mo></math>"
+    },
+    {
+      "paragraph": 176,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 8.E An ideal antithetic-controller balance",
+      "ref": "8.31",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mfrac><mrow><mtext>d</mtext><msub><mrow><mi>Z</mi></mrow><mrow><mn>1</mn></mrow></msub></mrow><mrow><mtext>d</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><msub><mrow><mi>μ</mi></mrow><mrow><mtext>ref</mtext></mrow></msub><mo>−</mo><mi>η</mi><mo>⋅</mo><msub><mrow><mi>Z</mi></mrow><mrow><mn>1</mn></mrow></msub><mo>⋅</mo><msub><mrow><mi>Z</mi></mrow><mrow><mn>2</mn></mrow></msub><mo>,</mo><mo> </mo><mo> </mo><mfrac><mrow><mtext>d</mtext><msub><mrow><mi>Z</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow><mrow><mtext>d</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><mi>θ</mi><mo>⋅</mo><mi>I</mi><mo>−</mo><mi>η</mi><mo>⋅</mo><msub><mrow><mi>Z</mi></mrow><mrow><mn>1</mn></mrow></msub><mo>⋅</mo><msub><mrow><mi>Z</mi></mrow><mrow><mn>2</mn></mrow></msub></math>"
+    },
+    {
+      "paragraph": 180,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 8.E An ideal antithetic-controller balance",
+      "ref": "8.32",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mfrac><mrow><mtext>d</mtext><mrow><mo>(</mo><mrow><msub><mrow><mi>Z</mi></mrow><mrow><mn>1</mn></mrow></msub><mo>−</mo><msub><mrow><mi>Z</mi></mrow><mrow><mn>2</mn></mrow></msub></mrow><mo>)</mo></mrow></mrow><mrow><mtext>d</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><msub><mrow><mi>μ</mi></mrow><mrow><mtext>ref</mtext></mrow></msub><mo>−</mo><mi>θ</mi><mo>⋅</mo><mi>I</mi><mrow><mo>(</mo><mrow><mi>t</mi></mrow><mo>)</mo></mrow><mo>=</mo><mi>θ</mi><mo>⋅</mo><mrow><mo>(</mo><mrow><msub><mrow><mi>I</mi></mrow><mrow><mtext>setpoint</mtext></mrow></msub><mo>−</mo><mi>I</mi><mrow><mo>(</mo><mrow><mi>t</mi></mrow><mo>)</mo></mrow></mrow><mo>)</mo></mrow><mo>,</mo><mo> </mo><mtext>where </mtext><msub><mrow><mi>I</mi></mrow><mrow><mtext>setpoint</mtext></mrow></msub><mo>=</mo><mfrac><mrow><msub><mrow><mi>μ</mi></mrow><mrow><mtext>ref</mtext></mrow></msub></mrow><mrow><mi>θ</mi></mrow></mfrac><mo> </mo><mtext>!</mtext></math>"
+    },
+    {
+      "paragraph": 185,
+      "section": "3 Quantitative foundations and their assumptions",
+      "subsection": "Mathematical Derivation 8.E An ideal antithetic-controller balance",
+      "ref": "8.33",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><msup><mrow><mi>I</mi></mrow><mrow><mi mathvariant=\"normal\">*</mi></mrow></msup><mo>=</mo><mfrac><mrow><msub><mrow><mi>μ</mi></mrow><mrow><mtext>ref</mtext></mrow></msub></mrow><mrow><mi>θ</mi></mrow></mfrac><mo> </mo><mtext>(ideal stable feasible model)</mtext></math>"
+    }
+  ],
+  "inline": {
+    "170": {
+      "paragraph": 358,
+      "section": "5 Worked engineering clinic and validation",
+      "subsection": "A prospective reporter and product validation clinic",
+      "ref": "",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mfrac><mrow><mtext>d</mtext><mi>U</mi></mrow><mrow><mtext>d</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><msub><mrow><mi>k</mi></mrow><mrow><mtext>syn</mtext></mrow></msub><mrow><mo>(</mo><mrow><mi>I</mi></mrow><mo>)</mo></mrow><mo>−</mo><mrow><mo>(</mo><mrow><msub><mrow><mi>k</mi></mrow><mrow><mtext>mat</mtext></mrow></msub><mo>+</mo><mi>μ</mi><mo>+</mo><msub><mrow><mi>k</mi></mrow><mrow><mtext>deg</mtext><mo>,</mo><mi>U</mi></mrow></msub></mrow><mo>)</mo></mrow><mi>U</mi></math>"
+    },
+    "171": {
+      "paragraph": 358,
+      "section": "5 Worked engineering clinic and validation",
+      "subsection": "A prospective reporter and product validation clinic",
+      "ref": "",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><mfrac><mrow><mtext>d</mtext><mi>M</mi></mrow><mrow><mtext>d</mtext><mi>t</mi></mrow></mfrac><mo>=</mo><msub><mrow><mi>k</mi></mrow><mrow><mtext>mat</mtext></mrow></msub><mi>U</mi><mo>−</mo><mrow><mo>(</mo><mrow><mi>μ</mi><mo>+</mo><msub><mrow><mi>k</mi></mrow><mrow><mtext>deg</mtext><mo>,</mo><mi>M</mi></mrow></msub></mrow><mo>)</mo></mrow><mi>M</mi></math>"
+    }
+  }
+}

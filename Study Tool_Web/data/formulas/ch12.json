@@ -1,0 +1,397 @@
+{
+  "groups": [
+    {
+      "id": "feasibility",
+      "level": "core",
+      "title": {
+        "zh": "先检验边界，再读模型预测",
+        "en": "Check feasibility before interpreting predictions"
+      },
+      "entries": [
+        {
+          "id": "fba",
+          "label": {
+            "zh": "守恒、边界与目标",
+            "en": "Balance, bounds and objective"
+          },
+          "refs": [
+            1
+          ],
+          "section": "Canonical Formulation of Flux Balance Analysis (FBA)",
+          "use": {
+            "zh": "判断同一资源预算下哪些产出在数学上可行。",
+            "en": "Assess which outputs are feasible under one resource budget."
+          },
+          "variables": {
+            "zh": "S 是化学计量矩阵，v 是带单位的通量向量，c 指定计入目标的反应。",
+            "en": "S is the stoichiometric matrix, v the flux vector and c the objective weights."
+          },
+          "condition": {
+            "zh": "内部代谢物在选定时间窗内近似稳态。",
+            "en": "Internal pools are approximately at steady state in the selected interval."
+          },
+          "industrial": {
+            "zh": "批次的进料和排出记录给模型设界，最优值表示这些边界下的上限。",
+            "en": "Feed and outlet records constrain a batch model. The optimum is an upper bound within those constraints."
+          },
+          "rules": {
+            "zh": [
+              "把进出物流换为相同时间、干重基准，记录正负方向。",
+              "报告求解状态和目标，再用独立批次的读数检验预测。"
+            ],
+            "en": [
+              "Convert exchange flows to one time and dry-weight basis and record sign conventions.",
+              "Report solver status and objective, then compare the prediction with an independent batch."
+            ]
+          }
+        },
+        {
+          "id": "fva",
+          "label": {
+            "zh": "保留生长要求后的通量范围",
+            "en": "Flux ranges above a growth requirement"
+          },
+          "refs": [],
+          "section": "Flux variability analysis reports what the objective leaves unresolved",
+          "use": {
+            "zh": "找出同一性能约束下仍不确定的通量。",
+            "en": "Find fluxes still undetermined under the performance requirement."
+          },
+          "variables": {
+            "zh": "b 是生物量通量，p 是产品通量，教材例使用缩放通量单位。",
+            "en": "b and p denote biomass and product flux in scaled teaching units."
+          },
+          "condition": {
+            "zh": "沿用教材双变量预算，取正的最大化目标。",
+            "en": "Use the reading’s two-variable budgets and a positive maximization objective."
+          },
+          "industrial": {
+            "zh": "区间下限为零意味着该模型允许无产品状态；上限只能说明有一种可行分配能达到它。",
+            "en": "A zero lower bound permits a state with no product. An upper bound requires only one allocation that attains it."
+          },
+          "rules": {
+            "zh": [
+              "报告保留的目标比例和上下界，注明两端对应的工况约束。",
+              "需同时满足两项交付指标时，在一个解内检查它们能否同时达到。"
+            ],
+            "en": [
+              "Report the retained objective fraction and both bounds under the stated conditions.",
+              "For two delivery targets, test whether one solution can attain both."
+            ]
+          },
+          "latex": "b\\geq0.95(7)=6.65,\\qquad 0\\leq p\\leq0.70"
+        }
+      ]
+    },
+    {
+      "id": "audit",
+      "level": "extension",
+      "title": {
+        "zh": "约束、目标与求解审计",
+        "en": "Audit constraints, objectives and solutions"
+      },
+      "entries": [
+        {
+          "id": "dual",
+          "label": {
+            "zh": "对偶解与局部敏感性",
+            "en": "Dual solutions and local sensitivity"
+          },
+          "refs": [
+            2,
+            3,
+            4
+          ],
+          "section": "Mathematical Derivation 12.1 Primal Dual Linear Programming Theory of FBA Deriving Shadow Prices (πi) and Reduced Costs (ρj)",
+          "use": {
+            "zh": "估计一项约束微调对最优目标的影响。",
+            "en": "Estimate how a small change in a bound affects the optimum."
+          },
+          "variables": {
+            "zh": "π、α 是等式和边界的对偶变量，单位取决于目标和约束。",
+            "en": "π and α are equality and bound multipliers, with units determined by the objective and constraint."
+          },
+          "condition": {
+            "zh": "有限可行的线性问题，符号沿用原书；局部解释依赖活跃约束。",
+            "en": "Assume a feasible, bounded linear problem and the source sign convention. The active constraints determine local validity."
+          },
+          "industrial": {
+            "zh": "资源预算的影子价格可帮助挑选值得复核的测量项；其量纲随模型目标改变。",
+            "en": "A resource shadow price can flag a measurement worth checking. Its units change with the objective."
+          },
+          "rules": {
+            "zh": [
+              "保存基准解及约束的单位、方向。",
+              "在模型内用小扰动重算，若活跃约束改变，重新估计局部敏感性。"
+            ],
+            "en": [
+              "Save the baseline and the units and direction of the bound.",
+              "Resolve a small model perturbation and re-estimate the sensitivity if the active set changes."
+            ]
+          }
+        },
+        {
+          "id": "nested",
+          "label": {
+            "zh": "内外层目标与最优性核验",
+            "en": "Nested objectives and optimality checks"
+          },
+          "refs": [
+            5,
+            6
+          ],
+          "section": "Mathematical Derivation 12.2 Strong-Duality Conditions for Bilevel OptKnock and Enzyme Proteome Constraints",
+          "use": {
+            "zh": "审查两个决策目标如何共同限定一份预测。",
+            "en": "Audit how two objectives jointly qualify a prediction."
+          },
+          "variables": {
+            "zh": "y 是二值变量，v 是通量，K 是模型中允许变化的项数。",
+            "en": "y denotes binary variables, v fluxes and K the allowed number of changes in the model."
+          },
+          "condition": {
+            "zh": "内层线性问题须可行且有界，等式使用原书边界形式。",
+            "en": "The inner linear problem must be feasible and bounded with the boundaries used in the reading."
+          },
+          "industrial": {
+            "zh": "若内层目标有多组最优解，外层输出可能只代表其中一种；这会改变预测的交付范围。",
+            "en": "When the inner problem has several optima, the outer result can describe just one of them, changing the predicted delivery range."
+          },
+          "rules": {
+            "zh": [
+              "把内层目标、外层指标和边界版本一同留档。",
+              "对同一内层最优值检查外层指标的范围，再报告模型结论。"
+            ],
+            "en": [
+              "Archive the inner objective, outer metric and version of the bounds.",
+              "Check the range of the outer metric at the same inner optimum before reporting."
+            ]
+          }
+        },
+        {
+          "id": "capacity",
+          "label": {
+            "zh": "按酶量限制通量预算",
+            "en": "Enzyme-mass flux budget"
+          },
+          "refs": [
+            7
+          ],
+          "section": "Mathematical Derivation 12.2 Strong-Duality Conditions for Bilevel OptKnock and Enzyme Proteome Constraints",
+          "use": {
+            "zh": "检查候选通量需要的酶质量是否超出所设资源池。",
+            "en": "Check whether a flux allocation exceeds the assumed enzyme-mass pool."
+          },
+          "variables": {
+            "zh": "MW 是摩尔质量，周转数按时间计，P 是可分配蛋白质量。",
+            "en": "MW is molar mass, turnover has inverse-time units and P is allocatable protein mass."
+          },
+          "condition": {
+            "zh": "可用催化量和对应方向的周转数须有依据。",
+            "en": "Active catalyst amount and direction-specific turnover need support."
+          },
+          "industrial": {
+            "zh": "在物料收支合格的模型解中，蛋白预算还能排除部分对设备工况过于乐观的产能估计。",
+            "en": "A protein budget can exclude optimistic capacity estimates that pass the material balance."
+          },
+          "rules": {
+            "zh": [
+              "统一反应通量、周转数的时间单位与蛋白质量基准。",
+              "对推定的活性比例给出范围，比较其对产能上限的影响。"
+            ],
+            "en": [
+              "Align time units for flux and turnover and the mass basis for protein.",
+              "Vary the assumed active fraction within a supported range and compare capacity ceilings."
+            ]
+          }
+        },
+        {
+          "id": "distance",
+          "label": {
+            "zh": "通量向量与参考态距离",
+            "en": "Distance to a reference flux state"
+          },
+          "refs": [
+            8,
+            9
+          ],
+          "section": "Derivation 12.C MOMA Quadratic Optimization and a Conceptual Dynamic FBA Coupling",
+          "use": {
+            "zh": "比较新约束下的可行分配与给定参考分配。",
+            "en": "Compare feasible allocations with a reference after a constraint changes."
+          },
+          "variables": {
+            "zh": "v 和参考向量的各列是相同反应的通量。",
+            "en": "v and the reference vector use the same reaction-wise fluxes."
+          },
+          "condition": {
+            "zh": "距离度量依赖坐标、缩放与参考条件。",
+            "en": "The metric depends on coordinates, scaling and the reference condition."
+          },
+          "industrial": {
+            "zh": "离参考批次最近的解体现一个模型偏好；即便距离很小，关键产品支路仍可能变化。",
+            "en": "A solution closest to a reference batch reflects a modeling preference. An important product branch can change despite a small distance."
+          },
+          "rules": {
+            "zh": [
+              "匹配反应顺序、方向和通量归一化。",
+              "分别比较总距离与产品支路的偏差，核对可测交换量。"
+            ],
+            "en": [
+              "Match reaction order, direction and flux normalization.",
+              "Compare overall distance and product-branch deviation separately with measured exchanges."
+            ]
+          }
+        },
+        {
+          "id": "dynamic",
+          "label": {
+            "zh": "外部状态随时间变化",
+            "en": "Time-varying extracellular state"
+          },
+          "refs": [
+            10
+          ],
+          "section": "Derivation 12.C MOMA Quadratic Optimization and a Conceptual Dynamic FBA Coupling",
+          "use": {
+            "zh": "把底物和产品的时间序列同一系列稳态近似相连。",
+            "en": "Relate substrate and product time courses to successive steady-state approximations."
+          },
+          "variables": {
+            "zh": "S、P 为浓度，v 为当前时刻模型通量。",
+            "en": "S and P are concentrations and v denotes modeled flux at the current time."
+          },
+          "condition": {
+            "zh": "细胞内近似稳态要比外部条件变化更快。",
+            "en": "Internal pools must adjust faster than external conditions change."
+          },
+          "industrial": {
+            "zh": "模型批次曲线可与贮罐盘点逐时对照，累积偏差提示交换边界或时间离散化需复核。",
+            "en": "Compare a simulated batch trajectory with time-stamped inventories. Accumulating error warrants a review of exchange bounds or time discretization."
+          },
+          "rules": {
+            "zh": [
+              "按同一时间轴对齐进料、出料和工作体积。",
+              "缩短积分步长复算一次，区分数值误差与测量偏差。"
+            ],
+            "en": [
+              "Align feed, withdrawals and working volume on one timeline.",
+              "Repeat with a shorter numerical step to distinguish numerical error from discrepancy with measurements."
+            ]
+          }
+        },
+        {
+          "id": "scan",
+          "label": {
+            "zh": "目标要求改变后的可行趋势",
+            "en": "Flux trends under alternate objective requirements"
+          },
+          "refs": [
+            11
+          ],
+          "section": "Mathematical Derivation 12.D Flux Scanning Based on Enforced Objective Flux (FSEOF) and Robustness Analysis Equations",
+          "use": {
+            "zh": "检查一系列受限解中的通量趋势。",
+            "en": "Inspect flux trends across solutions with different requirements."
+          },
+          "variables": {
+            "zh": "k 是情景索引，每个情景具有单独的目标要求。",
+            "en": "k indexes scenarios, each with its own objective requirement."
+          },
+          "condition": {
+            "zh": "通量趋势可能依赖多解与其他边界。",
+            "en": "Alternative optima and other bounds can influence the trend."
+          },
+          "industrial": {
+            "zh": "同一预算下，随产品要求上升而改变的通量可列入模型审计，观察到的趋势尚需批次数据支持。",
+            "en": "Fluxes that change with the product requirement under a fixed budget merit a model audit and independent batch evidence."
+          },
+          "rules": {
+            "zh": [
+              "只改变所声明的模型要求，保存每次求解状态。",
+              "比较各点的可行范围，标记由多解造成的趋势歧义。"
+            ],
+            "en": [
+              "Change only the declared requirement and record the solver status at each step.",
+              "Compare feasible ranges at each point and flag ambiguities from alternate optima."
+            ]
+          }
+        },
+        {
+          "id": "parsimony",
+          "label": {
+            "zh": "保留目标的节约解",
+            "en": "A parsimonious solution at a retained objective"
+          },
+          "refs": [
+            12
+          ],
+          "section": "Mathematical Derivation 12.E Parsimonious FBA (pFBA) L1-Norm Minimization and Thermodynamic-Flux Balance Analysis (TMFA) MILP",
+          "use": {
+            "zh": "在满足首要指标的解中挑选总通量较小的一组。",
+            "en": "Select a lower-total-flux allocation after retaining the primary objective."
+          },
+          "variables": {
+            "zh": "正负向通量均非负，合计值反映模型坐标中的总通量。",
+            "en": "Both directional fluxes are nonnegative. Their sum describes total flux in model coordinates."
+          },
+          "condition": {
+            "zh": "反应缩放和拆分影响第二目标。",
+            "en": "Reaction scaling and splitting affect the secondary objective."
+          },
+          "industrial": {
+            "zh": "两份预算得到相同的产品上限时，节约解为进一步检查内部循环提供一个参考。",
+            "en": "When two budgets share the same product ceiling, a parsimonious solution provides a reference for inspecting internal cycling."
+          },
+          "rules": {
+            "zh": [
+              "记录第一目标要保留到什么精度。",
+              "比较反应定义一致的模型；酶成本另用酶量证据评估。"
+            ],
+            "en": [
+              "Record the tolerance used to retain the primary objective.",
+              "Compare models with matching reaction definitions and assess enzyme cost from protein evidence."
+            ]
+          }
+        },
+        {
+          "id": "direction",
+          "label": {
+            "zh": "方向与热力学可行性",
+            "en": "Direction and thermodynamic feasibility"
+          },
+          "refs": [
+            13
+          ],
+          "section": "Mathematical Derivation 12.E Parsimonious FBA (pFBA) L1-Norm Minimization and Thermodynamic-Flux Balance Analysis (TMFA) MILP",
+          "use": {
+            "zh": "核对非零通量的方向是否符合驱动力约束。",
+            "en": "Check whether nonzero flux follows the allowed driving force."
+          },
+          "variables": {
+            "zh": "z 是方向指示变量，ΔG′ 是反应自由能变化。",
+            "en": "z denotes the direction indicator and ΔG′ the reaction free-energy change."
+          },
+          "condition": {
+            "zh": "允许的自由能范围和数值裕量会影响可行性。",
+            "en": "Allowed energy ranges and numerical margins affect feasibility."
+          },
+          "industrial": {
+            "zh": "方向核查可发现物料守恒却需要无依据逆向流动的预测。",
+            "en": "Direction checks can reveal balanced predictions that require unsupported reverse flow."
+          },
+          "rules": {
+            "zh": [
+              "记录浓度范围对应的区室和测量条件。",
+              "若可行性仅由数值容差决定，报告其敏感性。"
+            ],
+            "en": [
+              "Document the compartment and measurement conditions behind concentration ranges.",
+              "Report sensitivity when numerical tolerances determine feasibility."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

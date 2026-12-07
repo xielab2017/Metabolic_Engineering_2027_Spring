@@ -1,0 +1,342 @@
+{
+  "groups": [
+    {
+      "id": "material",
+      "level": "core",
+      "title": {
+        "zh": "进出料与元素收支",
+        "en": "Streams and elemental balances"
+      },
+      "entries": [
+        {
+          "id": "black-box",
+          "label": {
+            "zh": "把工厂作为物料边界",
+            "en": "Draw the process boundary"
+          },
+          "section": "Macroscopic System Boundaries and Elemental Conservation",
+          "use": {
+            "zh": "判断列出的物流能否解释所有输入碳。",
+            "en": "Determine whether the listed streams account for the carbon input."
+          },
+          "variables": {
+            "zh": "系数按每 C-mol 底物归一，出口含菌体、产品、副产物和 CO₂。",
+            "en": "Coefficients are per C-mol substrate; outlets include biomass, product, by-products and CO₂."
+          },
+          "condition": {
+            "zh": "起末库存、排料和气体都属于同一时间窗口。",
+            "en": "Include opening and closing stocks, withdrawals and gas over the same interval."
+          },
+          "industrial": {
+            "zh": "同一份碳若同时记作胞内库存和已收产品，会造成虚高的回收。",
+            "en": "Counting the same carbon both in cell inventory and harvested product inflates recovery."
+          },
+          "rules": {
+            "zh": [
+              "将称重、液相化验和尾气记录换成碳摩尔。",
+              "画出边界端点，每股碳只记一次，再核对合计。"
+            ],
+            "en": [
+              "Convert weighed material, broth assays and off-gas records to carbon moles.",
+              "Draw the boundary endpoints and count each carbon stream once before summing."
+            ]
+          },
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "closure",
+          "label": {
+            "zh": "碳回收率",
+            "en": "Carbon recovery"
+          },
+          "section": "Carbon Recovery (Carbon Closure) as an Experimental Quality Gate",
+          "use": {
+            "zh": "查看实测碳去向与底物消耗是否相符。",
+            "en": "Check whether measured carbon destinations agree with substrate consumption."
+          },
+          "variables": {
+            "zh": "各项为净碳摩尔数，输出除以输入后以百分数报告。",
+            "en": "Use net carbon moles and report accounted output divided by input as a percentage."
+          },
+          "condition": {
+            "zh": "有气体固定或另有含碳进料时须加入输入端。",
+            "en": "Add gas fixation or any additional carbon feed to the input boundary."
+          },
+          "industrial": {
+            "zh": "闭合偏差能暴露遗漏的物流或量测偏差；接近闭合的账仍可对应不同胞内分流。",
+            "en": "A closure gap can reveal missing streams or measurement bias; a closed ledger can accommodate several intracellular splits."
+          },
+          "rules": {
+            "zh": [
+              "逐项检查库存变化、尾气和副产物的取样覆盖范围。",
+              "用分析误差解释闭合偏差，保留原始读数。"
+            ],
+            "en": [
+              "Check temporal coverage of stock changes, off-gas and by-products.",
+              "Interpret closure against measurement uncertainty and retain the original readings."
+            ]
+          },
+          "refs": [
+            3
+          ]
+        },
+        {
+          "id": "mixed-yield",
+          "label": {
+            "zh": "双原料得率分母",
+            "en": "Yield on a mixed feed"
+          },
+          "section": "Compare the two reported acetate strategies on matched ledgers",
+          "use": {
+            "zh": "复核同时消耗葡萄糖与乙酸的批次得率。",
+            "en": "Audit batch yield when glucose and acetate are both consumed."
+          },
+          "variables": {
+            "zh": "分子为产品质量，分母为两种已消耗原料的质量之和，单位 g/g。",
+            "en": "Divide product mass by the combined mass of the two feeds consumed, in g/g."
+          },
+          "condition": {
+            "zh": "同一批次，沿用原文报告的共同体积基准。",
+            "en": "Use the same batch and the common volume basis reported in the reading."
+          },
+          "industrial": {
+            "zh": "只按糖计适合核算糖利用；总耗料的分母适合比较原料换得的产品。",
+            "en": "A glucose denominator tracks glucose use; the combined denominator tracks overall feed conversion."
+          },
+          "rules": {
+            "zh": [
+              "将两种原料的投入和残留分别记账。",
+              "复核报告中分母的组成，再按相同口径重排批次。"
+            ],
+            "en": [
+              "Balance the input and residual of each feed separately.",
+              "Inspect the report’s denominator and rerank batches on a common basis."
+            ]
+          },
+          "inline": [
+            210
+          ],
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "electrons",
+      "level": "core",
+      "title": {
+        "zh": "还原度与产率上限",
+        "en": "Electron balance and yield ceilings"
+      },
+      "entries": [
+        {
+          "id": "reduction",
+          "label": {
+            "zh": "化合物的还原度",
+            "en": "Degree of reduction"
+          },
+          "section": "Degree of Reduction (γ) and Electron Conservation",
+          "use": {
+            "zh": "将不同物质换算到每 C-mol 的电子当量。",
+            "en": "Convert compounds to electron equivalents per C-mol."
+          },
+          "variables": {
+            "zh": "C、H、O、N 为分子式的原子数；γ 为可用电子当量/C-mol。",
+            "en": "C, H, O and N are atom counts. γ is available electron equivalents per C-mol."
+          },
+          "condition": {
+            "zh": "采用原书的中性 CHON 物种与氨参考态。",
+            "en": "Use the reading’s neutral CHON species and ammonia reference."
+          },
+          "industrial": {
+            "zh": "相同碳质量可以携带不同数量的电子，因此仅看碳收支可能低估耗氧或还原需求。",
+            "en": "Equal amounts of carbon may carry different electron equivalents, so a carbon ledger alone can miss oxygen or reducing demand."
+          },
+          "rules": {
+            "zh": [
+              "核对报告物质是游离酸、盐还是水合物。",
+              "统一化学形态后再折算碳与电子两套账。"
+            ],
+            "en": [
+              "Check whether assays report free acid, salt or hydrate.",
+              "Convert to one chemical form before preparing carbon and electron balances."
+            ]
+          },
+          "refs": [
+            4
+          ]
+        },
+        {
+          "id": "redox-bound",
+          "label": {
+            "zh": "由电子供给限制得率",
+            "en": "Electron-limited yield"
+          },
+          "section": "The Macroscopic Available-Electron Balance and Maximum Redox Yield",
+          "use": {
+            "zh": "判断声称的产品碳得率是否超出理论边界。",
+            "en": "Check whether a claimed carbon yield exceeds its theoretical boundary."
+          },
+          "variables": {
+            "zh": "γ 为每 C-mol 电子数；各碳流以消耗底物的 C-mol 为基准，氧按 mol O₂ 计。",
+            "en": "γ is electrons per C-mol. Carbon flows are normalized to substrate C-mol and oxygen is in mol O₂."
+          },
+          "condition": {
+            "zh": "采用给定电子供体和受体，碳上限 1 还要求无额外固定碳。",
+            "en": "The chosen donor and acceptor define the electron bound. A carbon ceiling of one assumes no additional fixed carbon."
+          },
+          "industrial": {
+            "zh": "上限用于预审生产数据；接近上限仍需说明菌体、能量和其他电子去向。",
+            "en": "A ceiling screens production claims. A near-ceiling claim also needs evidence for biomass, energy and other electron destinations."
+          },
+          "rules": {
+            "zh": [
+              "列出所有额外供碳、供电子和受电子物流。",
+              "超过上限时先核对单位与遗漏输入，再判断机理解释。"
+            ],
+            "en": [
+              "List additional carbon inputs, donors and acceptors.",
+              "If the ceiling is exceeded, audit units and missing inputs before attributing a mechanism."
+            ]
+          },
+          "refs": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audit",
+      "level": "extension",
+      "title": {
+        "zh": "热负荷与测量不确定度",
+        "en": "Heat and measurement uncertainty"
+      },
+      "entries": [
+        {
+          "id": "ceilings",
+          "label": {
+            "zh": "推导中的边界与最低碳损失",
+            "en": "Boundaries and minimum carbon loss"
+          },
+          "section": "Mathematical Derivation 3.1 First-Principles Derivation of Generalized Degree of Reduction (γ) and the Roels Yield Ceiling",
+          "use": {
+            "zh": "解释为什么高还原度产品在特定边界下需要消耗部分碳供电子。",
+            "en": "Explain why a highly reduced product can require carbon loss to supply electrons under the stated boundary."
+          },
+          "variables": {
+            "zh": "组成式按一个碳归一；菌体、产品与 CO₂ 系数均为碳分数。",
+            "en": "Composition is normalized to one carbon; biomass, product and CO₂ coefficients are carbon fractions."
+          },
+          "condition": {
+            "zh": "原书简化反应指定产物、氮源和电子来源，求理论界限时另有限定。",
+            "en": "The simplified reaction specifies products, nitrogen source and donors, with additional restrictions for the theoretical bound."
+          },
+          "industrial": {
+            "zh": "把实际批次放在不同边界下计算，会得到不同的理论改进空间。",
+            "en": "Theoretical headroom for a batch changes when its boundary changes."
+          },
+          "rules": {
+            "zh": [
+              "先标记求上限时置零的消耗项。",
+              "逐个恢复实测菌体和副产物项，再与实际得率比较。"
+            ],
+            "en": [
+              "Mark which sinks were set to zero when deriving the ceiling.",
+              "Restore measured biomass and by-product terms before comparing with actual yield."
+            ]
+          },
+          "refs": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "id": "heat",
+          "label": {
+            "zh": "从耗氧推算热负荷",
+            "en": "Infer heat duty from oxygen uptake"
+          },
+          "section": "Mathematical Derivation 3.2 Thornton's Oxycaloric Law and Bioreactor Thermal Energy Balance",
+          "use": {
+            "zh": "估计代谢放热与搅拌功率合计是否接近冷却能力。",
+            "en": "Estimate whether metabolic and agitation heat approach available cooling duty."
+          },
+          "variables": {
+            "zh": "耗氧速率须换算到模型的每体积每小时口径，热负荷最终用 kW/m³。",
+            "en": "Convert oxygen uptake to the model’s volumetric hourly basis and report heat duty in kW/m³."
+          },
+          "condition": {
+            "zh": "耗氧与代谢热使用近似换算；换热面积和温差应对应同一设备状态。",
+            "en": "The oxygen-to-heat conversion is approximate; heat-transfer area and driving temperature difference must describe the same vessel state."
+          },
+          "industrial": {
+            "zh": "冷却负荷中包含机械功率，耗氧相近的两罐仍可能有不同的制冷负担。",
+            "en": "Cooling duty includes mechanical power, so similar oxygen uptake can entail different cooling loads."
+          },
+          "rules": {
+            "zh": [
+              "对齐耗氧、功率和冷却记录，先统一总量或体积口径。",
+              "用冷却介质热收支核对估计，记录未建模的热源与散热。"
+            ],
+            "en": [
+              "Align oxygen uptake, power and cooling records on a total or volumetric basis.",
+              "Cross-check with the coolant heat balance and record unmodeled gains and losses."
+            ]
+          },
+          "refs": [
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "id": "reconcile",
+          "label": {
+            "zh": "带误差的物料账调和",
+            "en": "Reconcile a noisy material balance"
+          },
+          "section": "Mathematical Derivation 3.3 Weighted Least-Squares Data Reconciliation and Chi-Square (χ²) Gross Error Detection",
+          "use": {
+            "zh": "判断测量偏差是否与给定的守恒和噪声模型一致。",
+            "en": "Assess whether discrepancies are consistent with conservation and the assumed noise."
+          },
+          "variables": {
+            "zh": "速率向量、协方差和守恒矩阵使用匹配单位；检验量无量纲。",
+            "en": "Match units in the rate vector, covariance and conservation matrix; the test statistic is dimensionless."
+          },
+          "condition": {
+            "zh": "独立约束、可解协方差和合理误差模型；卡方判断依赖相应分布假设。",
+            "en": "Independent constraints, usable covariance and an appropriate error model are needed; the chi-square interpretation adds distributional assumptions."
+          },
+          "industrial": {
+            "zh": "调和给出满足守恒的估计；大的标准化残差提示回查仪器、物流或模型边界。",
+            "en": "Reconciliation gives balance-consistent estimates. Large standardized residuals warrant checking instruments, streams and boundaries."
+          },
+          "rules": {
+            "zh": [
+              "先用原始读数计算残差，并记录误差协方差的依据。",
+              "同时保留原始值和调和值；异常时回查数据来源后再判断。"
+            ],
+            "en": [
+              "Calculate residuals from raw measurements and document the covariance basis.",
+              "Retain raw and reconciled values and trace anomalous results to their sources."
+            ]
+          },
+          "refs": [
+            16,
+            17,
+            18
+          ]
+        }
+      ]
+    }
+  ]
+}

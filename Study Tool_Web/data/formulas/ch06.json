@@ -1,0 +1,292 @@
+{
+  "groups": [
+    {
+      "id": "pools",
+      "level": "core",
+      "title": {
+        "zh": "资源池与生产负荷",
+        "en": "Resource pools and production load"
+      },
+      "entries": [
+        {
+          "id": "red-pool",
+          "label": {
+            "zh": "还原型库存的净变化",
+            "en": "Net change in reduced-carrier inventory"
+          },
+          "section": "A. A cofactor is a cycling chemical species, not a free source of electrons",
+          "use": {
+            "zh": "由再生和消耗的差额判断还原型池的变化方向。",
+            "en": "Infer the trend in the reduced pool from regeneration minus consumption."
+          },
+          "variables": {
+            "zh": "氧化型与还原型用相同浓度基准，速率用浓度/时间。",
+            "en": "Express oxidized and reduced forms on the same concentration basis and rates in concentration/time."
+          },
+          "condition": {
+            "zh": "短时封闭池近似，忽略新合成、降解、外运与增长稀释。",
+            "en": "Short closed-pool approximation, neglecting synthesis, degradation, export and growth dilution."
+          },
+          "industrial": {
+            "zh": "起始库存较大的批次可暂时承受净消耗，持续供给能力则取决于收支差。",
+            "en": "A larger starting inventory can absorb a temporary deficit. Sustained supply depends on the rate balance."
+          },
+          "rules": {
+            "zh": [
+              "先确认两项速率对应同一种辅因子，并对齐采样时段。",
+              "将预测的净变化与连续池量读数对照；误差随时间扩大时复查封闭池假设。"
+            ],
+            "en": [
+              "Confirm that both rates refer to the same carrier and observation interval.",
+              "Compare predicted net change with a pool time series. Revisit the closed-pool assumption if error accumulates."
+            ]
+          },
+          "inline": [
+            68,
+            69,
+            70
+          ],
+          "refs": []
+        },
+        {
+          "id": "energy-charge",
+          "label": {
+            "zh": "腺苷酸能荷",
+            "en": "Adenylate energy charge"
+          },
+          "section": "D. Adenylate energy charge a useful summary with a correct equilibrium calculation",
+          "use": {
+            "zh": "比较 ATP、ADP 和 AMP 在已测总池中的分配。",
+            "en": "Compare the distribution of ATP, ADP and AMP in the measured adenylate pool."
+          },
+          "variables": {
+            "zh": "三者用同一浓度单位，能荷无量纲，范围为 0–1。",
+            "en": "Use the same concentration unit for all three species. Charge is dimensionless and ranges from zero to one."
+          },
+          "condition": {
+            "zh": "在同一条件与采样时刻测得三项非负浓度，总池大于零。",
+            "en": "Measure all three nonnegative concentrations in the same sample with a positive total pool."
+          },
+          "industrial": {
+            "zh": "能荷相同的两批可能具有不同总池量和 ATP 周转。因此能荷适合作状态读数，供应速率须另测。",
+            "en": "Equal charge can coexist with different total pools and ATP turnover. Charge describes state; supply rate needs separate evidence."
+          },
+          "rules": {
+            "zh": [
+              "按相同样品处理和归一基准汇总三种读数。",
+              "同时报告能荷与三项总量；用独立的速率读数检验能量供应解释。"
+            ],
+            "en": [
+              "Combine all three assays on a common sample-processing and normalization basis.",
+              "Report both charge and total adenylates. Test supply hypotheses with independent rate measurements."
+            ]
+          },
+          "inline": [
+            82
+          ],
+          "refs": []
+        },
+        {
+          "id": "sectors",
+          "label": {
+            "zh": "蛋白分配预算",
+            "en": "Proteome allocation budget"
+          },
+          "section": "Conditional proteome-allocation model",
+          "use": {
+            "zh": "核对划分的蛋白组分是否占满同一总预算。",
+            "en": "Check whether the defined proteome sectors close on the same total."
+          },
+          "variables": {
+            "zh": "各蛋白组分为全体蛋白的质量分数，合计为 1。",
+            "en": "Each sector is a fraction of total protein mass; fractions sum to one."
+          },
+          "condition": {
+            "zh": "四类互斥且覆盖模型的全部蛋白。",
+            "en": "The four sectors are mutually exclusive and exhaustive within the model."
+          },
+          "industrial": {
+            "zh": "投入通路蛋白的比例上升时，其余组分的总份额随之缩小。分类方式决定预算怎样被解释。",
+            "en": "Increasing the pathway fraction leaves a smaller combined fraction for the other sectors. Interpretation depends on the classification."
+          },
+          "rules": {
+            "zh": [
+              "对照蛋白测量表，统一分母并排除重叠分类。",
+              "将组分占比变化同活性酶量、菌体和产品记录并列。"
+            ],
+            "en": [
+              "Reconcile the protein table to a common denominator and remove overlap between sectors.",
+              "Compare sector shifts alongside active enzyme abundance, biomass and product records."
+            ]
+          },
+          "refs": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "constraints",
+      "level": "extension",
+      "title": {
+        "zh": "热力学与容量约束",
+        "en": "Thermodynamic and capacity constraints"
+      },
+      "entries": [
+        {
+          "id": "redox-ratio",
+          "label": {
+            "zh": "氧化还原比与电位",
+            "en": "Redox ratio and potential"
+          },
+          "section": "Mathematical Derivation 6.1 Nernst Redox Potentials and Thermodynamic Driving Force of NADH vs. NADPH Pools",
+          "use": {
+            "zh": "判断不同载体的还原型/氧化型比值怎样影响反应驱动力。",
+            "en": "Relate reduced-to-oxidized ratios to the driving force supplied by different carriers."
+          },
+          "variables": {
+            "zh": "比值按同一活度基准，电位用 V 或 mV；自由能用 kJ/mol。",
+            "en": "Use ratios on a consistent activity basis, potential in V or mV and free energy in kJ/mol."
+          },
+          "condition": {
+            "zh": "采用指定 pH、温度和半反应方向，细胞总量近似自由活度需要另作说明。",
+            "en": "Specify pH, temperature and half-reaction orientation. Using total pools to approximate free activities requires justification."
+          },
+          "industrial": {
+            "zh": "一个载体总量增加，并不直接给出还原电位变化；比值和环境条件同样影响结果。",
+            "en": "More total carrier does not determine the potential shift, which also depends on the ratio and environment."
+          },
+          "rules": {
+            "zh": [
+              "由同一时点的还原型和氧化型读数计算比值。",
+              "保留所用标准态与电位符号，比较过程中的变化范围。"
+            ],
+            "en": [
+              "Compute each ratio from matched reduced and oxidized readings.",
+              "Retain the standard state and potential sign when comparing process conditions."
+            ]
+          },
+          "refs": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "id": "allocation-growth",
+          "label": {
+            "zh": "有限蛋白预算下的生长与分配",
+            "en": "Growth and allocation under a finite protein budget"
+          },
+          "section": "Mathematical Derivation 6.2 Scott Hwa Coarse-Grained Proteome Allocation Model and Expression optimum under an assumed productivity function",
+          "use": {
+            "zh": "检查模型中的蛋白再分配对生长与剩余催化份额的影响。",
+            "en": "Check how model reallocation changes growth and residual catalytic capacity."
+          },
+          "variables": {
+            "zh": "蛋白分数无量纲，生长率和模型容量参数用相容的倒时间单位。",
+            "en": "Fractions are dimensionless; growth rate and capacity parameters use compatible inverse-time units."
+          },
+          "condition": {
+            "zh": "使用原书线性增长关系和固定预算；产品最优点还依赖额外的产出函数。",
+            "en": "Assumes the stated linear growth laws and fixed budget. A product optimum requires an additional output function."
+          },
+          "industrial": {
+            "zh": "模型中生长代价相同的投入方案，仍可因活性产出函数不同而有不同的最佳排序。",
+            "en": "Two allocations with the same modeled growth cost can rank differently under different productive-capacity functions."
+          },
+          "rules": {
+            "zh": [
+              "先用实际组分和生长记录检查模型预算。",
+              "比较产出预测时列明使用的产出函数，并与产品时间曲线对照。"
+            ],
+            "en": [
+              "Check the budget against measured fractions and growth.",
+              "State the output function used and compare the prediction with a product time course."
+            ]
+          },
+          "refs": [
+            5,
+            6
+          ]
+        },
+        {
+          "id": "preference",
+          "label": {
+            "zh": "酶偏好与混合载体下的速率",
+            "en": "Enzyme preference and rate with mixed carriers"
+          },
+          "section": "Derivation 6.C Thermodynamic and Kinetic Equations of Rossmann-Fold Cofactor Specificity Swapping (NADPH→NADH)",
+          "use": {
+            "zh": "区分体外催化效率比与多种载体共同存在时的净反应表现。",
+            "en": "Separate an in vitro efficiency ratio from the rate when multiple carriers are present."
+          },
+          "variables": {
+            "zh": "分别测得的催化效率用相同浓度与时间单位，两载体浓度进入竞争模型。",
+            "en": "Express catalytic efficiencies in matching concentration and time units and use both carrier concentrations in the competition model."
+          },
+          "condition": {
+            "zh": "适用性受酶活性比例、竞争或抑制模型及测量条件限制。",
+            "en": "Applicability depends on active enzyme fraction, competition or inhibition assumptions and assay conditions."
+          },
+          "industrial": {
+            "zh": "体外偏好倍数上升，可能来自某一种活性下降。批次评价需要保留各自的绝对活性和可用载体浓度。",
+            "en": "A higher preference ratio may result from lower activity with one carrier. Batch interpretation needs the absolute activities and available carrier concentrations."
+          },
+          "rules": {
+            "zh": [
+              "先分开记录各载体的动力学读数、单位和条件。",
+              "用实际载体范围评估混合体系预测，并以独立反应速率复核。"
+            ],
+            "en": [
+              "Record each carrier’s kinetic measurements, units and conditions separately.",
+              "Evaluate mixed-system predictions over the observed carrier range and check them against an independent reaction rate."
+            ]
+          },
+          "refs": [
+            7,
+            8
+          ]
+        },
+        {
+          "id": "coupling",
+          "label": {
+            "zh": "载体比例与跨膜能量的耦联",
+            "en": "Carrier ratios coupled to membrane energy"
+          },
+          "section": "Mathematical Derivation 6.E Chemiosmotic Proton-Translocating Transhydrogenase (PntAB) Thermodynamics and Cofactor-Coupled Yield Limits",
+          "use": {
+            "zh": "判断在指定方向上，载体转化所需的能量能否由跨膜过程支持。",
+            "en": "Assess whether the specified carrier conversion can be supported by membrane energy in the chosen direction."
+          },
+          "variables": {
+            "zh": "氧化还原比无量纲，跨膜质子项和化学项用同一每摩尔自由能单位。",
+            "en": "Redox ratios are dimensionless; express proton and chemical terms on one molar free-energy basis."
+          },
+          "condition": {
+            "zh": "膜内外方向及质子计量已指定，平衡比对应净驱动力为零的边界。",
+            "en": "Fix membrane orientation and proton stoichiometry. The equilibrium ratio corresponds to zero net driving force."
+          },
+          "industrial": {
+            "zh": "两个载体池联动时，一侧获得还原力可能消耗已有的跨膜能量，路线账要同时记录这笔代价。",
+            "en": "When carrier pools are coupled, reducing one pool can draw on an existing membrane energy gradient. The route ledger must include that cost."
+          },
+          "rules": {
+            "zh": [
+              "核对同一条件下两组氧化还原比及跨膜能量项的符号。",
+              "将热力学允许范围与实际净流分开报告，以测量判断可达性。"
+            ],
+            "en": [
+              "Check both redox ratios and the sign of membrane energy under matching conditions.",
+              "Report thermodynamic feasibility separately from measured net flux and use observations to judge attainment."
+            ]
+          },
+          "refs": [
+            9,
+            10
+          ]
+        }
+      ]
+    }
+  ]
+}

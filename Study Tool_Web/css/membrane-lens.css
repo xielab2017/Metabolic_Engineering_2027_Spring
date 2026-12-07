@@ -1,0 +1,25 @@
+.membrane-preview { display:grid; grid-template-columns:88px 1fr; width:100%; align-items:center; padding:0; overflow:hidden; gap:10px; background:#102427; color:#f2e3bd; border:1px solid #51635b; border-radius:3px; margin-block:12px; text-align:left; }
+.membrane-preview img { display:block; width:88px; height:49px; object-fit:cover; }
+.membrane-preview span { display:flex; justify-content:space-between; gap:4px; padding-right:10px; font-size:.84rem; }
+.membrane-preview i { font-style:normal; }
+.membrane-dialog { width:min(880px,94vw); max-height:93dvh; overflow:auto; color:#f3efdd; background:#101f20; border:1px solid #69796a; border-radius:5px; padding:clamp(14px,2.3vw,28px); }
+.membrane-dialog::backdrop { background:#06100ee6; }
+.membrane-dialog header { display:flex; align-items:flex-start; gap:12px; justify-content:space-between; margin-bottom:14px; }
+.membrane-dialog header small,.membrane-credit { color:#c1cbbf; font-size:.77rem; }
+.membrane-dialog h2 { margin:4px 0 0; color:#f9efda; font:500 clamp(1.5rem,3.2vw,2.8rem)/1.17 Georgia,"Songti SC",serif; }
+.membrane-dialog header button { font-size:.8rem; min-width:65px; }
+.membrane-image { position:relative; aspect-ratio:16/9; overflow:hidden; background:#0a1720; border:1px solid #42574c; }
+.membrane-image img { display:block; width:100%; height:100%; object-fit:cover; }
+.membrane-image [data-lens-point] { position:absolute; transform:translate(-50%,-50%); padding:0; width:33px; height:33px; min-height:0; border:1px solid #e1dbc3; border-radius:50%; color:white; background:#061715c9; box-shadow:0 0 0 5px #05181138; }
+.membrane-image [data-lens-point][aria-pressed=true] { background:#edc48b; color:#1b2a20; box-shadow:0 0 0 6px #efcfa04a; }
+.membrane-dialog nav { display:flex; gap:6px; margin-block:13px; flex-wrap:wrap; }
+.membrane-dialog nav button { padding:5px 10px; min-height:36px; font-size:.82rem; }
+.membrane-detail { padding-left:12px; border-left:2px solid #dfb97c; }
+.membrane-detail p { margin:3px 0 8px; }
+.membrane-credit { margin:12px 0 0; }
+
+.membrane-plane { position:absolute; inset:0; transition:transform .35s ease; }
+.membrane-plane[data-zoomed=true] { transform:scale(2); }
+.membrane-plane[data-zoomed=true] [data-lens-point] { transform:translate(-50%,-50%) scale(.5); }
+.membrane-image [data-lens-zoom] { position:absolute; bottom:8px; right:8px; min-height:31px; padding:5px 9px; border-color:#b1c4b4; color:white; background:#122325dc; border-radius:3px; font-size:.78rem; }
+@media(prefers-reduced-motion:reduce) { .membrane-plane { transition:none; } }

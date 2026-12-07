@@ -1,0 +1,522 @@
+{
+  "schema": 1,
+  "recorded_at": "2026-12-06T09:16:59.370631+00:00",
+  "course_repository": {
+    "url": "https://github.com/xielab2017/Metabolic_Engineering_2027_Spring",
+    "reference_inspected_during_planning": "8385e00571a50060803060a5ddfeb7c9d3e1b9bd5c560a0d24a77721d0a79afd",
+    "note": "Recorded reference from planning; no live-source replacement is performed at runtime."
+  },
+  "source_policy": {
+    "schedule": "新增课程设计表，交期与课程仓库核对",
+    "scientific_questions_and_core_extension": "QCD深化表",
+    "formula_and_case_values": "教材原件与明确标注的教学模型",
+    "assessment_weights": "Conflicting; not displayed",
+    "teacher_workbooks_in_student_build": false
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4481,
+      "sha256": "decf7fa620955acec3caa88091beaaf1927975d49895630e6ac08421f3c72821",
+      "student_distribution": false
+    },
+    {
+      "path": "TASKS.md",
+      "bytes": 4996,
+      "sha256": "92998a47cf9e577dd3339020f87c0dd0217a3407b39c844a9a0177017f4ac49b",
+      "student_distribution": false
+    },
+    {
+      "path": "assets/ASSETS.md",
+      "bytes": 4239,
+      "sha256": "1a6cb8dd10566d62bf74bdd7f652c04d4d9e747cdc9bf54e18354e518304e30a",
+      "student_distribution": false
+    },
+    {
+      "path": "docs/00-多页架构与生产设计方案.md",
+      "bytes": 10016,
+      "sha256": "49970a3221c36895280fadb14c2f57d7e8e2935ab5eed3d8f42e79e87cc5fc06",
+      "student_distribution": false
+    },
+    {
+      "path": "docs/content-map-weeks2-8.md",
+      "bytes": 51872,
+      "sha256": "f1079af5d472c2662281d1997235cce47d7e08ad2862c6c5df12bdb2a0367553",
+      "student_distribution": false
+    },
+    {
+      "path": "docs/exercise-lab-spec-v1.md",
+      "bytes": 16847,
+      "sha256": "7c4d3d340eb5d9fe516e0d377fa06e9abe26e929c03c26af47e9f79e98e3b5a6",
+      "student_distribution": false
+    },
+    {
+      "path": "docs/import-report-en-exercises.md",
+      "bytes": 6341,
+      "sha256": "3a14e85f4bb55de5fa1bc4b3c78cb0903fcf1e5d9c8951d6c11adedd22a17c30",
+      "student_distribution": false
+    },
+    {
+      "path": "docs/代谢工程学习伴侣-设计方案-v1.md",
+      "bytes": 30486,
+      "sha256": "24171b9a312ebbce6eb404f8c2acf3bd8f5c9c4bb82395e0c9e24955e01be26a",
+      "student_distribution": false
+    },
+    {
+      "path": "golden/week1-reference.html",
+      "bytes": 5678,
+      "sha256": "25bdcc19a3b8fd57022bfcdeb0e006c6e8f68b878d2a9901c379602a029889ca",
+      "student_distribution": false
+    },
+    {
+      "path": "sources/2027Spring-QCD.xlsx",
+      "bytes": 24983,
+      "sha256": "20e87e770518d0d99747ffcf6e50a6fccb2b4b670bb282356c8d3ad204f5a008",
+      "student_distribution": false
+    },
+    {
+      "path": "sources/SOURCES.md",
+      "bytes": 3791,
+      "sha256": "8fa333a11feb76e04da5ca757c6d876453127028106cd08e05dd4d4a272c6b4a",
+      "student_distribution": false
+    },
+    {
+      "path": "sources/reading-en/Chapter_03_Reading_Material_Equations_Revised.docx",
+      "bytes": 2952904,
+      "sha256": "345d5dd3ab194ff54333f0df76129aaa69d319e8d444b49265e137b2573e16f0",
+      "student_distribution": false
+    },
+    {
+      "path": "sources/reading-en/Chapter_04_Reading_Material_Equations_Revised.docx",
+      "bytes": 5918378,
+      "sha256": "86365d61212b66281230e6645a6643ed11a8937b462ced885324538168d9bc78",
+      "student_distribution": false
+    },
+    {
+      "path": "sources/reading-en/Chapter_05_Reading_Material_Equations_Revised.docx",
+      "bytes": 4461638,
+      "sha256": "a9b5d7c4325f4e5c4c0271963888b94ad319c602250e6a314b069f0e817fdee0",
+      "student_distribution": false
+    },
+    {
+      "path": "sources/reading-en/Chapter_06_Reading_Material_Equations_Revised.docx",
+      "bytes": 6543798,
+      "sha256": "bbe5b53c9667277c725a471de4df931608b656a697754aec750007bffa930989",
+      "student_distribution": false
+    },
+    {
+      "path": "sources/reading-en/Chapter_07_Reading_Material_Equations_Revised.docx",
+      "bytes": 2725763,
+      "sha256": "fad02f8bb28b7f3986075d35f627f2c2ec49fbda42a83cc0f5bab96dcbb28af6",
+      "student_distribution": false
+    },
+    {
+      "path": "sources/reading-en/Chapter_08_Reading_Material_Equations_Revised.docx",
+      "bytes": 5843740,
+      "sha256": "27a68697a17e32108b14977f82f4df1767dab0ad55dc1d638bdb0f7ae03a7253",
+      "student_distribution": false
+    },
+    {
+      "path": "sources/reading-en/Chapter_09_Reading_Material_Equations_Revised.docx",
+      "bytes": 4673459,
+      "sha256": "3b5232f44749d3ae9a1c85fad9af9ff8e46a8ae410035c365c67328ba7231c90",
+      "student_distribution": false
+    },
+    {
+      "path": "sources/reading-en/Chapter_10_Reading_Material_Equations_Revised.docx",
+      "bytes": 8403673,
+      "sha256": "bd24a8f8a1bc5d98bf85a89735bba4c84655d1585dc16779223f814a0f233b8a",
+      "student_distribution": false
+    },
+    {
+      "path": "sources/reading-en/Chapter_11_Reading_Material_Equations_Revised.docx",
+      "bytes": 3097412,
+      "sha256": "7c67876eaeb94ab58423fc205fa7caed7106caa6c5a69839a25c03170b6268ec",
+      "student_distribution": false
+    },
+    {
+      "path": "sources/reading-en/Chapter_12_Reading_Material_Equations_Revised.docx",
+      "bytes": 4354410,
+      "sha256": "23565d68037e11c224c0570c57b752939c127d928a3b03b71991cdb1cbf30cb2",
+      "student_distribution": false
+    },
+    {
+      "path": "sources/reading-en/Chapter_13_Reading_Material_Equations_Revised.docx",
+      "bytes": 5670249,
+      "sha256": "e3741015b783e100be5581ba966458df12a050ae2dc868a71404d42d2eae9e19",
+      "student_distribution": false
+    },
+    {
+      "path": "sources/reading-en/Chapter_14_Reading_Material_Equations_Revised.docx",
+      "bytes": 10480139,
+      "sha256": "52e3670f26ad9596d42769f31459cbbceadc2424d0836ab800830f1f529ad558",
+      "student_distribution": false
+    },
+    {
+      "path": "sources/reading-en/Chapter_15_Reading_Material_Equations_Revised.docx",
+      "bytes": 9093403,
+      "sha256": "3d98db9880b8f9e37804de3316ea171cf2248e280f46957d34c8a5a444d4b0fb",
+      "student_distribution": false
+    },
+    {
+      "path": "sources/reading-en/Chapter_16_Reading_Material_Equations_Revised.docx",
+      "bytes": 8450493,
+      "sha256": "aba2b860d82ad1a7089f05b9356837efff4d95cc7ca810e702956903ed90b169",
+      "student_distribution": false
+    },
+    {
+      "path": "sources/reading-zh/zh-第01章-绪论.docx",
+      "bytes": 1061076,
+      "sha256": "ef40388ebdce1ab804d72b86adb88ad853b9ea0dcff6ede7e11057cafa9dbb79",
+      "student_distribution": false
+    },
+    {
+      "path": "sources/reading-zh/zh-第02章-细胞代谢反应与黑箱模型.docx",
+      "bytes": 815390,
+      "sha256": "75bf7ca36c07b5aa19aa721bf918c5574de7b31df1629fee3449c0883f484fbf",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week1/CONTENT.md",
+      "bytes": 2171,
+      "sha256": "acaa043c37e6ac186f777fc1ca0f3c3b71c55d656c197bb86dd890a63880f40a",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week1/exercises.json",
+      "bytes": 23707,
+      "sha256": "d682bfdd58c676864bda7258309adb5cac3b39781ba0bf607f404c2b71897383",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week1/quiz.json",
+      "bytes": 7481,
+      "sha256": "bef7d59354bae08444a40ab292684e0a0059fafd5424ff5aa13a3e10391bfe24",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week1/zh-source.json",
+      "bytes": 36130,
+      "sha256": "c034dfa36e5dbdf64c19bfa5889ca0f97caa3c420dbe8b6432c843e6fc728e7c",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week2/CONTENT.md",
+      "bytes": 9059,
+      "sha256": "4387b6ea9234b77d8201c0cf5517bae45860659547bcfc48211517a75c8bffce",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week2/exercises.json",
+      "bytes": 24747,
+      "sha256": "c6ef4301d563a55a294439875dddb643a38d2edcfb768b7bd72a0d3e48d9da86",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week2/quiz.json",
+      "bytes": 2080,
+      "sha256": "d138edf9cbd772cfdf7d4e574c78ddc9d965ff2399aac920a934bf962c74e440",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week3/CONTENT.md",
+      "bytes": 7481,
+      "sha256": "3a5bb61bbc66eba90f28696fff00954bbaac17f00d999a165f12cb8ff45945b9",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week3/exercises.json",
+      "bytes": 23324,
+      "sha256": "988fc775ca72397c15bf3d1a709fc1f2d770f8695f860b952810047b7d54ae6a",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week3/quiz.json",
+      "bytes": 2179,
+      "sha256": "5077cafae42db48215d4c9e854e80801d8c2ebd0606790f8bc38311c87279150",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week4/CONTENT.md",
+      "bytes": 7885,
+      "sha256": "3f5cebb97a1e978c5f121d9836345b5b4398c895a6e89c27c70c980ed29069f1",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week4/exercises.json",
+      "bytes": 24849,
+      "sha256": "eec2a4b3c3313fc93e0076eda832a56389c00f744356b2dc17448e182eda09bc",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week4/quiz.json",
+      "bytes": 2157,
+      "sha256": "36d6660077fc403867a8d06067f1033c92e3fec9536369f0de46df70cf3c79a2",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week5/CONTENT.md",
+      "bytes": 8458,
+      "sha256": "408de066188c6680b9013d2a7425963b9d7d57a0a1c8c4d5c386d3c5a5e11858",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week5/exercises.json",
+      "bytes": 23076,
+      "sha256": "763bce8c881a5d6217d0ed338eb282cc2eef6c0638a8d02effd7418b66893460",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week5/quiz.json",
+      "bytes": 2319,
+      "sha256": "5ed5e592c42ebaa022731a7e768fff41bc5b2d19c8fb48f1c1ff7f4706b10ddc",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week6/CONTENT.md",
+      "bytes": 7554,
+      "sha256": "0ee3dfa63633c3c00f4a5213d151c25282d01ac1fa4545c51ad82fa87040c3b3",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week6/exercises.json",
+      "bytes": 23783,
+      "sha256": "73bea25bf7aac57de1a83ae4bd1c16b77965197c73e09d3c3f1236fe7030825e",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week6/quiz.json",
+      "bytes": 2380,
+      "sha256": "504bab570b394d0d2d37c6b455221685e58fd3be71c7d8175bbaf3264cfeca21",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week7/CONTENT.md",
+      "bytes": 7916,
+      "sha256": "7e0de2704273eac43517829f7ec93bdebdc3b393bc3a8af12b0475e60c6d79c7",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week7/exercises.json",
+      "bytes": 24023,
+      "sha256": "186255c3d4f00a30432abc2d32b7071e078544aca6c92a9fb92b2b52e78dc7f7",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week7/quiz.json",
+      "bytes": 2379,
+      "sha256": "4382f65c8a07aa3b1418aa69076b536810b086862c496f3c26a6f97156466d00",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week8/CONTENT.md",
+      "bytes": 8705,
+      "sha256": "fe0bc9ec193c73618eb2418642645a67c8a0b29142e22c1d083bd903ac49411d",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week8/exercises.json",
+      "bytes": 25048,
+      "sha256": "bd97d962750a0bec87665b5ef6508f3d3f886fc903cce54d4b7dbd3c689c94ff",
+      "student_distribution": false
+    },
+    {
+      "path": "weeks/week8/quiz.json",
+      "bytes": 2327,
+      "sha256": "02a48703052b983c0bdf4393ecc5d33386d7a041fb1e2ddd099ab43839123a9a",
+      "student_distribution": false
+    },
+    {
+      "path": "课程设计/2027Spring_Metabolic_Engineering_8Week_Plan.xlsx",
+      "bytes": 20365,
+      "sha256": "103824fc453992bcb36e6829deae0835fa7bee6635816583cab0eb80a7901644",
+      "student_distribution": false
+    },
+    {
+      "path": "课程设计/中文版/第00章 前置部分（封面·版权·序言·目录）.docx",
+      "bytes": 1113716,
+      "sha256": "a679b0928471eb74293e29d14d2f548fd29091a1f61ea75c5a8a4b515ede245f",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/中文版/第01章 绪论.docx",
+      "bytes": 1061076,
+      "sha256": "ef40388ebdce1ab804d72b86adb88ad853b9ea0dcff6ede7e11057cafa9dbb79",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/中文版/第02章 细胞代谢反应与黑箱模型.docx",
+      "bytes": 815390,
+      "sha256": "75bf7ca36c07b5aa19aa721bf918c5574de7b31df1629fee3449c0883f484fbf",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/中文版/第03章 代谢通量分析与代谢控制分析.docx",
+      "bytes": 1135588,
+      "sha256": "de588ce2875b66cc60704cae5d9d5e7653a2fd6ae220da674586c2efa20025c8",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/中文版/第04章 基因组学与基因组尺度代谢网络模型.docx",
+      "bytes": 2080483,
+      "sha256": "0a6e80db5287d468f5dfa91c1db03627e12b9c6080c3b96d2f615f4ef00eaa2d",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/中文版/第05章 转录组学.docx",
+      "bytes": 2945076,
+      "sha256": "bd8240ce13809410bf5fb80e74e2e5926578a4fb26dfbc39bcbd10521472c81c",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/中文版/第06章 蛋白质组学.docx",
+      "bytes": 3154436,
+      "sha256": "a9f6e71ecee2814fc03f45a019040d4303de6e904225b50c3a8f6cde08658759",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/中文版/第07章 代谢通量组学.docx",
+      "bytes": 1699514,
+      "sha256": "f6276dde09c70186a063ab030c1103d0e400ff5bcc29740f972e3fed9f7d69e8",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/中文版/第08章 代谢组学.docx",
+      "bytes": 2378163,
+      "sha256": "df7aa4319b2d3a7297a718d37f098f8ad76376924028ccfc6691538a01ca0098",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/中文版/第09章 基因组编辑与途径组装.docx",
+      "bytes": 3612529,
+      "sha256": "e93d5b0c65bd376effea723e81a55bdebb8edb139b8ad5a4df0cb061209c0c2f",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/中文版/第10章 基因表达调控与优化.docx",
+      "bytes": 2382235,
+      "sha256": "e0216338563614f7d1eeaee6e99984dc5f0cd7e324930477311fcdbad4ced379",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/中文版/第11章 人工合成基因组.docx",
+      "bytes": 3015036,
+      "sha256": "86fac81a58b1c1e288a4c710d802f0f139c7eeefc01dd64199b8d4a13592a599",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/中文版/第12章 人工混菌体系.docx",
+      "bytes": 2066436,
+      "sha256": "7d74d3c93b025ab85810f0ef777a2d8995d8c861f3f0a8bebef4381d0daae967",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/中文版/第13章 进化工程.docx",
+      "bytes": 2524030,
+      "sha256": "c542c0e0eaf28b3ad263c9335fe148194f21214feb66e08597e9acb95949a42f",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/中文版/第14章 索引.docx",
+      "bytes": 988622,
+      "sha256": "a1b4d4cb8a6bfcf028f48032d24ee790cb01d868a48d84f0b51452f18f639010",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/英文版/Chapter_01_Reading_Material_Equations_Revised.docx",
+      "bytes": 9931986,
+      "sha256": "eff5c75d194e3b2e6aac36848600291959e93ec6847f4b0f356bfc87f610e6f7",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/英文版/Chapter_02_Reading_Material_Equations_Revised.docx",
+      "bytes": 7557403,
+      "sha256": "7950620cd0c86ec78678d84da817e6c3dd2fbd659270e5e89aa78f1af4e8cec0",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/英文版/Chapter_03_Reading_Material_Equations_Revised.docx",
+      "bytes": 2952904,
+      "sha256": "345d5dd3ab194ff54333f0df76129aaa69d319e8d444b49265e137b2573e16f0",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/英文版/Chapter_04_Reading_Material_Equations_Revised.docx",
+      "bytes": 5918378,
+      "sha256": "86365d61212b66281230e6645a6643ed11a8937b462ced885324538168d9bc78",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/英文版/Chapter_05_Reading_Material_Equations_Revised.docx",
+      "bytes": 4461638,
+      "sha256": "a9b5d7c4325f4e5c4c0271963888b94ad319c602250e6a314b069f0e817fdee0",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/英文版/Chapter_06_Reading_Material_Equations_Revised.docx",
+      "bytes": 6543798,
+      "sha256": "bbe5b53c9667277c725a471de4df931608b656a697754aec750007bffa930989",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/英文版/Chapter_07_Reading_Material_Equations_Revised.docx",
+      "bytes": 2725763,
+      "sha256": "fad02f8bb28b7f3986075d35f627f2c2ec49fbda42a83cc0f5bab96dcbb28af6",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/英文版/Chapter_08_Reading_Material_Equations_Revised.docx",
+      "bytes": 5843740,
+      "sha256": "27a68697a17e32108b14977f82f4df1767dab0ad55dc1d638bdb0f7ae03a7253",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/英文版/Chapter_09_Reading_Material_Equations_Revised.docx",
+      "bytes": 4673459,
+      "sha256": "3b5232f44749d3ae9a1c85fad9af9ff8e46a8ae410035c365c67328ba7231c90",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/英文版/Chapter_10_Reading_Material_Equations_Revised.docx",
+      "bytes": 8403673,
+      "sha256": "bd24a8f8a1bc5d98bf85a89735bba4c84655d1585dc16779223f814a0f233b8a",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/英文版/Chapter_11_Reading_Material_Equations_Revised.docx",
+      "bytes": 3097412,
+      "sha256": "7c67876eaeb94ab58423fc205fa7caed7106caa6c5a69839a25c03170b6268ec",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/英文版/Chapter_12_Reading_Material_Equations_Revised.docx",
+      "bytes": 4354410,
+      "sha256": "23565d68037e11c224c0570c57b752939c127d928a3b03b71991cdb1cbf30cb2",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/英文版/Chapter_13_Reading_Material_Equations_Revised.docx",
+      "bytes": 5670249,
+      "sha256": "e3741015b783e100be5581ba966458df12a050ae2dc868a71404d42d2eae9e19",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/英文版/Chapter_14_Reading_Material_Equations_Revised.docx",
+      "bytes": 10480139,
+      "sha256": "52e3670f26ad9596d42769f31459cbbceadc2424d0836ab800830f1f529ad558",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/英文版/Chapter_15_Reading_Material_Equations_Revised.docx",
+      "bytes": 9093403,
+      "sha256": "3d98db9880b8f9e37804de3316ea171cf2248e280f46957d34c8a5a444d4b0fb",
+      "student_distribution": true
+    },
+    {
+      "path": "课程设计/英文版/Chapter_16_Reading_Material_Equations_Revised.docx",
+      "bytes": 8450493,
+      "sha256": "aba2b860d82ad1a7089f05b9356837efff4d95cc7ca810e702956903ed90b169",
+      "student_distribution": true
+    }
+  ]
+}

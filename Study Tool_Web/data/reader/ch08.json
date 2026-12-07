@@ -1,0 +1,342 @@
+{
+  "chapter": 8,
+  "week": 4,
+  "title": {
+    "zh": "让传感信号形成反馈",
+    "en": "Closing the loop around a sensor"
+  },
+  "sourceTitle": "Dynamic Metabolic Engineering and Biosensors",
+  "question": {
+    "zh": "中间体升高后荧光变亮。要证明系统确实在纠正偏差，还需要看到什么？",
+    "en": "Fluorescence rises after an intermediate accumulates. What else would show that the system corrects the deviation?"
+  },
+  "concepts": [
+    {
+      "term": {
+        "zh": "从配体到可读信号",
+        "en": "From ligand to readout"
+      },
+      "body": {
+        "zh": "细胞内可被传感器结合的游离配体影响读出。结合、启动子响应和荧光蛋白成熟各占用时间。读一个荧光值时，应先确认校准范围、背景和取样时刻。",
+        "en": "The free ligand available to the sensor affects its output. Binding, promoter response and fluorescent-protein maturation contribute different delays. Interpret a fluorescence value against its calibration range, background and sampling time."
+      }
+    },
+    {
+      "term": {
+        "zh": "沿完整回路判断方向",
+        "en": "Tracing the sign of a loop"
+      },
+      "body": {
+        "zh": "假定中间体 I 暂时升高，沿传感器、执行酶、再回到 I 走一圈。如果响应加快消耗 I，偏差会缩小；如果响应加快生成 I，偏差会扩大。一个“激活”箭头可以属于其中任一种回路。",
+        "en": "Imagine a transient rise in intermediate I. Follow the sensor to the enzyme and back to I. Faster consumption counteracts the rise, while faster formation reinforces it. An activating arrow can participate in either loop."
+      }
+    },
+    {
+      "term": {
+        "zh": "独立验证闭环效果",
+        "en": "Checking the effect of closing the loop"
+      },
+      "body": {
+        "zh": "定时打开一条通路也能产生动态曲线。要检验反馈的作用，可以让开环对照重放相近的执行轨迹，施加相同扰动后比较恢复过程，并分别测量中间体与最终产品。",
+        "en": "A timed switch can also produce a dynamic trace. To test the contribution of feedback, use an open-loop comparator with a similar actuation trajectory. Compare recovery after the same disturbance and measure the intermediate and final product independently."
+      }
+    }
+  ],
+  "figure": {
+    "number": "8.1",
+    "caption": {
+      "zh": "同一个中间体可通过四种连接方式影响自身",
+      "en": "Four wiring patterns let an intermediate affect its own level"
+    },
+    "guide": {
+      "zh": "把 I 暂时上调。左列找到“抑制供给”和“激活消耗”两行，各跟一次返回箭头，看下一步会把 I 往哪个方向推。再对照下面两行找出符号翻转的位置。",
+      "en": "Perturb I upward. Follow the return arrow once for supply repression and once for sink activation. Predict the next change in I, then inspect the two lower rows to locate the sign reversal."
+    }
+  },
+  "example": {
+    "title": {
+      "zh": "停止生长后的荧光记忆",
+      "en": "Reporter memory after growth arrest"
+    },
+    "inputs": {
+      "zh": "教学算例假设成熟报告蛋白按一级动力学降解，速率常数 0.020 h⁻¹。生长期比生长速率为 0.30 h⁻¹，停止生长后为 0。只跟踪先前已有的成熟蛋白。",
+      "en": "The teaching example assigns a first-order degradation constant of 0.020 h⁻¹ to mature reporter. Growth dilution is 0.30 h⁻¹ during growth and zero after arrest. Follow only the cohort of mature reporter already present."
+    },
+    "reasoning": {
+      "zh": "生长期总清除常数为 0.32 h⁻¹，已有信号减半所需时间为 ln(2)/0.32 ≈ 2.17 h。停止生长后，减半时间为 ln(2)/0.020 ≈ 34.7 h。",
+      "en": "During growth, the combined clearance constant is 0.32 h⁻¹. The pre-existing signal halves in ln(2)/0.32 ≈ 2.17 h. After arrest, its half-time becomes ln(2)/0.020 ≈ 34.7 h."
+    },
+    "interpretation": {
+      "zh": "切换后数小时内的荧光仍可能主要来自旧蛋白。用传感器输入的独立测量、报告蛋白动态和产品时间序列区分持续输入、延迟清除与实际生产。",
+      "en": "Fluorescence several hours after a switch may largely reflect old protein. Separate persistent input, slow clearance and actual production using an independent ligand measurement, reporter dynamics and a product time course."
+    },
+    "source": {
+      "zh": "英文第 8 章 §5，报告器与产品的前瞻验证算例。",
+      "en": "English Ch 8, §5, reporter and product validation clinic."
+    }
+  },
+  "pause": {
+    "prompt": {
+      "zh": "I 升高会激活下游耗 I 酶，报告器在切换后仍持续发亮。仅凭这一条荧光曲线，能判断负反馈已失效吗？",
+      "en": "I activates a downstream enzyme that consumes I, but fluorescence persists after switching. Can that trace alone establish that negative feedback failed?"
+    },
+    "feedback": {
+      "zh": "不能。箭头给出预期的负反馈方向，而稳定的报告蛋白可以在 I 已回落后继续发光。追踪 I 的独立读数、执行酶活性和旧信号清除时间，再与开环对照比较。",
+      "en": "No. The arrows predict negative feedback, and a stable reporter can still fluoresce after I falls. Track an independent measurement of I, actuator activity and reporter clearance, then compare with the open-loop response."
+    }
+  },
+  "chinese": {
+    "chapter": 10,
+    "section": "§10.3.4",
+    "note": {
+      "zh": "阅读“基于基因回路的动态调控技术及应用”，选一个回路写出输入、调控元件和作用对象，再用图 8.1 的方法补上作用对象返回输入的那条箭头。",
+      "en": "In the section on dynamic regulation by genetic circuits, identify the input, regulator and target in one example. Use Fig. 8.1 to draw the return path from the target to the input."
+    }
+  },
+  "connection": {
+    "zh": "将 W4 的定时方案与闭环方案并排放在 A3。注明观测什么、动作影响哪一步、产品用什么独立读数验证，并标出第 7 章讨论的响应延迟。",
+    "en": "Place the timed and closed-loop designs side by side in A3. Mark the sensed variable, the step affected by actuation, the independent product readout and the response delay introduced in Chapter 7."
+  },
+  "foundations": {
+    "overview": {
+      "zh": "闭环控制把测量连回执行动作。传感器饱和、报告蛋白更新慢，都会使信号和实际生产错开；将信号曲线与独立的产品读数对齐才能判断响应。",
+      "en": "Feedback connects a measurement to an action that affects the sensed process. Saturation or slow reporter turnover can separate the signal from production. Compare signal and product on the same time axis."
+    },
+    "topics": [
+      {
+        "term": {
+          "zh": "可用的测量范围",
+          "en": "Usable measurement range"
+        },
+        "body": {
+          "zh": "标定曲线中段的信号随输入明显改变。到了高端平台，同样大的输入改变只引起很小的读数变化。选传感器要看工况落在哪一段。",
+          "en": "In the middle of a calibration curve, input changes produce a clear signal. On the upper plateau the same change has little effect. Locate the expected operating range on the curve."
+        },
+        "book": "en",
+        "chapter": 8,
+        "section": "An operational transfer function is more than a binding constant"
+      },
+      {
+        "term": {
+          "zh": "均值下的细胞差异",
+          "en": "Cell variation behind a mean"
+        },
+        "body": {
+          "zh": "两罐平均荧光相同，一罐可能全是中等亮度，另一罐可能由亮、暗两群组成。单细胞分布能揭示受控程度是否一致。",
+          "en": "Two vessels with the same mean fluorescence can contain uniformly intermediate cells or a mixture of bright and dim cells. A single-cell distribution reveals how evenly the population responds."
+        },
+        "book": "en",
+        "chapter": 8,
+        "section": "Single-cell heterogeneity changes screening and control in different ways"
+      },
+      {
+        "term": {
+          "zh": "回路的响应时间",
+          "en": "Response time of the loop"
+        },
+        "body": {
+          "zh": "配体结合、转录、翻译和执行器起效各需时间。判断能否跟上发酵波动，可比较扰动持续多久，以及执行器多久才改变代谢读数。",
+          "en": "Ligand binding, transcription, translation and actuator action each take time. Compare the duration of a fermentation disturbance with the time until actuation changes a metabolic readout."
+        },
+        "book": "en",
+        "chapter": 8,
+        "section": "Dynamic response and local stability require separate measurements"
+      },
+      {
+        "term": {
+          "zh": "启动子与转录",
+          "en": "Promoters and transcription"
+        },
+        "body": {
+          "zh": "启动子是转录起始的区域。调节蛋白与相关 DNA 位点结合，改变转录起始的频率，随后才可能改变产酶量。",
+          "en": "A promoter is the region where transcription starts. Regulators bind associated DNA sites and alter initiation frequency. The effect on enzyme abundance follows later."
+        },
+        "book": "zh",
+        "chapter": 10,
+        "section": "10.2.1"
+      },
+      {
+        "term": {
+          "zh": "蛋白质更新与读数记忆",
+          "en": "Protein turnover and signal memory"
+        },
+        "body": {
+          "zh": "翻译提供新蛋白，降解移除已有蛋白。即使转录已经下降，稳定的报告蛋白仍会继续发光，读数中保留了先前的状态。",
+          "en": "Translation supplies new protein and degradation removes existing protein. A stable reporter can remain fluorescent after transcription falls, so the reading retains a record of earlier activity."
+        },
+        "book": "zh",
+        "chapter": 10,
+        "section": "10.2.2"
+      }
+    ],
+    "numeracy": {
+      "zh": "成熟报告蛋白的信号半衰期从 2.17 h 延长到 34.7 h，约为原来的 16 倍。先比较两个时间尺度，再解释停长后的荧光。",
+      "en": "The half-life of the existing mature reporter signal rises from 2.17 h to 34.7 h, about sixteenfold. Compare these timescales before interpreting fluorescence after growth stops."
+    },
+    "takeaway": {
+      "zh": "停长使生长稀释消失，先前形成的报告蛋白因而保留更久。一次较亮的终点读数可能来自先前的信号，需要产品测量辅助解释。",
+      "en": "When growth stops, dilution by growth disappears and old reporter molecules persist. A bright endpoint may reflect earlier activity. Check it against a product measurement."
+    },
+    "support": [
+      {
+        "term": {
+          "zh": "沿回路判断作用方向",
+          "en": "Tracing feedback direction"
+        },
+        "body": {
+          "zh": "从被控物质出发，沿感知、执行、生成或消耗逐段标出促进和抑制，最后检查动作能否回到最初的物质。",
+          "en": "Start with the controlled substance. Mark activation or inhibition at sensing, actuation and production or consumption, then trace the effect back to the starting substance."
+        },
+        "book": "en",
+        "chapter": 8,
+        "section": "Dynamic control begins with a controlled variable"
+      },
+      {
+        "term": {
+          "zh": "总配体与游离配体",
+          "en": "Total and free ligand"
+        },
+        "body": {
+          "zh": "把已结合和游离的配体分别记账。结合位点的数量会影响传感器可接触到的游离浓度。",
+          "en": "Account separately for bound and free ligand. The number of available binding sites can change the free concentration accessible to a sensor."
+        },
+        "book": "en",
+        "chapter": 8,
+        "section": "Binding capacity, compartmentation"
+      },
+      {
+        "term": {
+          "zh": "回路增益与局部稳定性",
+          "en": "Loop gain and local stability"
+        },
+        "body": {
+          "zh": "在选定工作点附近施加小扰动，跟踪它是衰减还是放大。回路响应的时间尺度和反馈强度都会影响这个判断。",
+          "en": "Near a chosen operating point, follow whether a small perturbation shrinks or grows. Both response times and feedback strength affect local stability."
+        },
+        "book": "en",
+        "chapter": 8,
+        "section": "Mathematical Derivation 8.2"
+      },
+      {
+        "term": {
+          "zh": "结构与功能的证据层次",
+          "en": "Evidence for structure and function"
+        },
+        "body": {
+          "zh": "标明结合位点来自实测结构还是计算模型，再用独立的结合或细胞读数检验解释。蛋白表达量也可能影响输出。",
+          "en": "Identify whether a binding site comes from a measured structure or a model. Test the interpretation using an independent binding or cellular readout, accounting for protein abundance."
+        },
+        "book": "en",
+        "chapter": 8,
+        "section": "Structural evidence must be separated"
+      },
+      {
+        "term": {
+          "zh": "检验信号能否预测产出",
+          "en": "Testing a signal against product"
+        },
+        "body": {
+          "zh": "用相同培养条件对比受调节与恒定表达的记录，同时测信号、执行器活性与产品，明确哪些量可独立验证判断。",
+          "en": "Compare regulated and fixed-expression runs under matched conditions. Record the signal, actuator activity and product to identify independent checks on the claim."
+        },
+        "book": "en",
+        "chapter": 8,
+        "section": "A prospective reporter and product validation clinic"
+      },
+      {
+        "term": {
+          "zh": "液滴的装载与判读",
+          "en": "Droplet occupancy and interpretation"
+        },
+        "body": {
+          "zh": "先确认分母是全部液滴还是已有细胞的液滴，再区分空滴、单细胞滴和多细胞滴。独立的产品测量用于检验筛选结果。",
+          "en": "Specify whether the denominator is all droplets or occupied droplets. Distinguish empty, single-cell and multicell droplets, then check selected hits with an independent product assay."
+        },
+        "book": "en",
+        "chapter": 8,
+        "section": "Droplet occupancy is not the same"
+      },
+      {
+        "term": {
+          "zh": "积分控制的条件",
+          "en": "Conditions for integral action"
+        },
+        "body": {
+          "zh": "理想积分调节将持续偏差累积为校正。检查控制分子的其他损失，以及系统能否在所考虑的范围内稳定运行。",
+          "en": "An ideal integral controller accumulates persistent error into a correction. Check for other controller losses and whether a stable operating state is feasible."
+        },
+        "book": "en",
+        "chapter": 8,
+        "section": "Integral action is a conditional property"
+      },
+      {
+        "term": {
+          "zh": "一个信号的多种解释",
+          "en": "Several explanations for one signal"
+        },
+        "body": {
+          "zh": "中心代谢物的浓度受到多条生成和消耗途径影响。对每个候选传感读数写下它直接测了什么，哪一项独立读数能够区分可能的原因。",
+          "en": "Several production and consumption routes shape a central metabolite pool. For each candidate sensor, identify its observable and an independent readout that could distinguish the possible causes."
+        },
+        "book": "en",
+        "chapter": 8,
+        "section": "Pyruvate sensing illustrates"
+      }
+    ]
+  },
+  "application": {
+    "site": {
+      "zh": "发酵过程信号复核 · 教材报告蛋白清除模型，追踪原有成熟蛋白",
+      "en": "Fermentation signal review · teaching model of clearance of an existing pool of mature reporter"
+    },
+    "readings": [
+      {
+        "station": {
+          "zh": "生长期荧光记录",
+          "en": "Growth-phase fluorescence record"
+        },
+        "value": {
+          "zh": "半衰期 2.17 h",
+          "en": "Half-life 2.17 h"
+        }
+      },
+      {
+        "station": {
+          "zh": "停长后荧光记录",
+          "en": "Post-growth fluorescence record"
+        },
+        "value": {
+          "zh": "半衰期 34.7 h",
+          "en": "Half-life 34.7 h"
+        }
+      }
+    ],
+    "formula": {
+      "zh": "记忆时间倍数 = 34.7 h ÷ 2.17 h",
+      "en": "Fold change in signal half-life = 34.7 h ÷ 2.17 h"
+    },
+    "result": {
+      "zh": "约 16 倍",
+      "en": "About 16-fold"
+    },
+    "decision": {
+      "zh": "停长后遇到高荧光，先对照独立产品检测，再决定是否调整控制。",
+      "en": "After growth stops, check an elevated fluorescence reading against an independent product assay before adjusting control."
+    }
+  },
+  "questionCards": {
+    "EN08-Q01": 5,
+    "EN08-Q02": 0,
+    "EN08-Q03": 0,
+    "EN08-Q04": 6,
+    "EN08-Q05": 7,
+    "EN08-Q06": 8,
+    "EN08-Q07": 9,
+    "EN08-Q08": 12,
+    "EN08-Q09": 10,
+    "EN08-Q10": 11,
+    "w4q1": 0,
+    "w4core1": 5,
+    "w4core3": 9
+  }
+}

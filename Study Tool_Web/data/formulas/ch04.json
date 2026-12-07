@@ -1,0 +1,216 @@
+{
+  "groups": [
+    {
+      "id": "time",
+      "level": "core",
+      "title": {
+        "zh": "响应、延迟与产出",
+        "en": "Response, delay and output"
+      },
+      "entries": [
+        {
+          "id": "protein",
+          "label": {
+            "zh": "蛋白存量与清除时间",
+            "en": "Protein inventory and clearance time"
+          },
+          "section": "Mathematical Derivation 4.2 One-Pool Protein Clearance after an Assumed Synthesis Step",
+          "use": {
+            "zh": "判断转录变化后蛋白读数需要多久才响应。",
+            "en": "Estimate the lag between a transcriptional change and a protein readout."
+          },
+          "variables": {
+            "zh": "蛋白浓度 E，生长稀释率与降解常数用相同倒时间单位，半衰期用时间。",
+            "en": "E is protein concentration, growth dilution and degradation have the same inverse-time unit, and half-life is a time."
+          },
+          "condition": {
+            "zh": "单一蛋白池，合成速率发生阶跃，在观察窗口内清除率恒定。",
+            "en": "One protein pool, a step in synthesis and constant clearance during observation."
+          },
+          "industrial": {
+            "zh": "批次末端残留蛋白可来自早期积累；比较不同生长阶段需要考虑各阶段稀释速度。",
+            "en": "Residual protein at harvest may reflect earlier accumulation. Different growth phases dilute protein at different rates."
+          },
+          "rules": {
+            "zh": [
+              "将转录、蛋白和批次生长曲线对齐到同一时钟。",
+              "用实测蛋白衰减核对模型半衰期，再解释产品响应的先后。"
+            ],
+            "en": [
+              "Align transcript, protein and growth curves on one batch clock.",
+              "Check the model half-life against observed protein decay before interpreting the product-response sequence."
+            ]
+          },
+          "refs": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "id": "allocation",
+          "label": {
+            "zh": "表达投入与相对产出",
+            "en": "Expression allocation and relative output"
+          },
+          "section": "Problem 4.6 Genetic Control, Dynamic Stability, and Subpopulation Takeover Proof",
+          "use": {
+            "zh": "在给定资源模型中比较两种蛋白分配设定。",
+            "en": "Compare two allocations in the stated resource model."
+          },
+          "variables": {
+            "zh": "a 为蛋白分数，K 为同基准容量参数，j 为归一化产出。",
+            "en": "a is protein fraction, K is a capacity parameter on the same scale, and j is normalized output."
+          },
+          "condition": {
+            "zh": "图 4.6 为教学模型，参数与允许的分配区间须一致。",
+            "en": "Figure 4.6 is a teaching model; compare allocations using the same parameter and permitted range."
+          },
+          "industrial": {
+            "zh": "投入比例提高可能挤占其他生产能力。曲线上的峰值反映这一个模型的权衡。",
+            "en": "Additional allocation can displace other capacity. The peak describes the trade-off in this particular model."
+          },
+          "rules": {
+            "zh": [
+              "在相同 K 下读取两个候选点，按同一基准计算相对产出。",
+              "用同批的活性酶、菌体和产品记录检验预测的排序。"
+            ],
+            "en": [
+              "Read both candidates at the same K and calculate output relative to one baseline.",
+              "Check the predicted ranking against active enzyme, biomass and product from matched batches."
+            ]
+          },
+          "inline": [
+            138
+          ],
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "states",
+      "level": "extension",
+      "title": {
+        "zh": "状态占比与群体变化",
+        "en": "Occupancy and population change"
+      },
+      "entries": [
+        {
+          "id": "occupancy",
+          "label": {
+            "zh": "状态占比与相对响应",
+            "en": "Occupancy and relative response"
+          },
+          "section": "Mathematical Derivation 4.1 Effective Three-State Occupancy Model Inspired by Shea and Ackers",
+          "use": {
+            "zh": "由不同状态的权重预测归一化读数。",
+            "en": "Predict a normalized readout from model-state weights."
+          },
+          "variables": {
+            "zh": "结合物浓度与各自的 K 使用相同单位，状态权重及抑制倍数无量纲。",
+            "en": "Match concentration units to each K. State weights and fold repression are dimensionless."
+          },
+          "condition": {
+            "zh": "三态近似和给定协同性，读数须反映模型中的转录过程。",
+            "en": "The three-state approximation and specified cooperativity apply; the readout must represent transcription in the model."
+          },
+          "industrial": {
+            "zh": "相同的终点信号可对应不同背景或状态占比。把相对信号与产物浓度分开汇报，才能判断证据层级。",
+            "en": "The same endpoint can result from different background signals or occupancy. Report relative signal separately from product concentration to show what was measured."
+          },
+          "rules": {
+            "zh": [
+              "按相同检测区间与参照归一化信号。",
+              "若模型预测与转录读数吻合，再独立核对酶活和产品表现。"
+            ],
+            "en": [
+              "Normalize the signal using the same readout interval and reference.",
+              "If model and transcript agree, check enzyme activity and product independently."
+            ]
+          },
+          "refs": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "generations",
+          "label": {
+            "zh": "累计倍增数",
+            "en": "Cumulative doublings"
+          },
+          "section": "Mathematical Derivation 4.3 Population Genetics of Evolutionary Escape Across Industrial Seed-Train Generations",
+          "use": {
+            "zh": "将模型的起末总生物量换算为倍增数。",
+            "en": "Convert starting and final total biomass into model doublings."
+          },
+          "variables": {
+            "zh": "起末质量使用相同单位，质量比及以 2 为底的对数无量纲。",
+            "en": "Use matching mass units; the ratio and its base-two logarithm are dimensionless."
+          },
+          "condition": {
+            "zh": "等效倍增的解释依赖近似指数增长，并正确处理转移和取样。",
+            "en": "Interpreting equivalent doublings requires approximate exponential growth and accounting for transfers and samples."
+          },
+          "industrial": {
+            "zh": "相同的日历时长可能经历不同的世代数，影响跨批稳定性比较。",
+            "en": "Batches of equal duration can span different numbers of generations, affecting stability comparisons."
+          },
+          "rules": {
+            "zh": [
+              "从菌体浓度和实际体积恢复各段起末质量。",
+              "将有转移损失的阶段分别计算并记录对应时段。"
+            ],
+            "en": [
+              "Recover starting and ending biomass in each segment from concentration and actual volume.",
+              "Evaluate stages with transfer losses separately and record their time windows."
+            ]
+          },
+          "refs": [
+            7
+          ]
+        },
+        {
+          "id": "mixture",
+          "label": {
+            "zh": "两类细胞的比例与总体读数",
+            "en": "Two population fractions and the bulk readout"
+          },
+          "section": "Mathematical Derivation 4.3 Population Genetics of Evolutionary Escape Across Industrial Seed-Train Generations",
+          "use": {
+            "zh": "判断总体产量变化能否由群体组成变化解释。",
+            "en": "Test whether a change in population composition can explain a bulk production change."
+          },
+          "variables": {
+            "zh": "两类菌体用同一质量基准，生长率和转变率用倒时间单位，比例无量纲。",
+            "en": "Use a common biomass basis, inverse-time growth and transition rates, and dimensionless fractions."
+          },
+          "condition": {
+            "zh": "两类群体和常参数模型适用于规定区间，单向转变与相对增长差按原书定义。",
+            "en": "The two-class, constant-parameter model applies over its stated interval, with the reading’s transition direction and growth-rate difference."
+          },
+          "industrial": {
+            "zh": "群体平均读数下降，既可能是单细胞表现变化，也可能是两类细胞的比例发生变化。",
+            "en": "A drop in the population mean may reflect a per-cell change or a shift in the mixture."
+          },
+          "rules": {
+            "zh": [
+              "对齐总菌量、各类相对丰度和总体产品的采样时间。",
+              "将独立测得的终点比例与模型范围对照，注明未测的转换或增长参数。"
+            ],
+            "en": [
+              "Align sampling times for total biomass, class proportions and total product.",
+              "Compare independently observed final proportions with the model range and identify unmeasured transition or growth parameters."
+            ]
+          },
+          "refs": [
+            8,
+            9,
+            10
+          ]
+        }
+      ]
+    }
+  ]
+}

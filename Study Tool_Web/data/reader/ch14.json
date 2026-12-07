@@ -1,0 +1,303 @@
+{
+  "chapter": 14,
+  "week": 7,
+  "title": {
+    "zh": "模型选中的候选，值得怎样验证？",
+    "en": "How should a model-ranked candidate be tested?"
+  },
+  "sourceTitle": "Artificial Intelligence for Metabolic Engineering",
+  "question": {
+    "zh": "三个候选各有一个预测均值和一个不确定度。如果试验名额有限，“最值得验证”取决于什么？",
+    "en": "Three candidates have predicted means and uncertainty estimates. With a limited test budget, what makes a candidate worth testing?"
+  },
+  "concepts": [
+    {
+      "term": {
+        "zh": "预测目标与观测终点",
+        "en": "Prediction target and measured endpoint"
+      },
+      "body": {
+        "zh": "模型可能预测序列相似性、酶活性或反应得率。批准一项主张前，先写出目标的单位、测量体系和对照。试管中的相对活性还需要经过表达、宿主资源和回收等环节，才能与最终交付量建立联系。",
+        "en": "A predictor may target sequence similarity, enzyme activity or reaction yield. State the unit, assay system and comparator before assessing a claim. Relative activity measured in a tube must still be linked to expression, host resources and recovery before it can support a claim about delivered product."
+      }
+    },
+    {
+      "term": {
+        "zh": "面向迁移任务的验证",
+        "en": "Validation for the intended transfer"
+      },
+      "body": {
+        "zh": "随机将相似候选分到训练集和测试集，主要检验模型在已见邻域内的预测。若要把模型交给新家族或新宿主使用，就应按相应家族或宿主留出测试，并公开每组样本数。训练与测试共享近似样本，会让外推能力看起来过强。",
+        "en": "A random split that separates closely related examples mainly tests prediction within familiar neighborhoods. For deployment on an unfamiliar family or host, hold out that unit and disclose how many samples it contains. Near duplicates on both sides can make transfer performance look better than it is."
+      }
+    },
+    {
+      "term": {
+        "zh": "不确定性与选择规则",
+        "en": "Uncertainty and selection rules"
+      },
+      "body": {
+        "zh": "均值最高、保守得分最高和对区分机制最有帮助，是三种不同目标。先定目标与同分规则，再开候选名单。还要用预先留出的观测检查误差大小是否和预测不确定度相称。",
+        "en": "Selecting the highest mean, selecting the strongest conservative score and choosing an informative experiment serve different goals. Set the objective and tie policy before inspecting the candidates. Check on held-out observations whether the size of actual errors is consistent with the reported uncertainty."
+      }
+    }
+  ],
+  "figure": {
+    "number": "14.6",
+    "caption": {
+      "zh": "三个假设候选的预测均值、给定不确定度和减去不确定度后的得分。",
+      "en": "Predicted means, supplied uncertainty and a mean-minus-uncertainty score for three hypothetical candidates."
+    },
+    "guide": {
+      "zh": "先只读紫色圆点，再转向青色方块。两次排序用的是同一批输入。图上的上下线段来自给定的预测不确定度，没有实验重复或覆盖率验证，不能读成实验误差或置信区间。",
+      "en": "Read the purple circles first, then the teal squares. The two rankings use the same inputs. The whiskers depict supplied model uncertainty. Experimental replication and interval coverage were not established."
+    }
+  },
+  "example": {
+    "title": {
+      "zh": "一张候选表，两种排序",
+      "en": "Two rankings from one candidate table"
+    },
+    "inputs": {
+      "zh": "A、B、C 的预测均值依次为 1.20、1.35、1.50，相应不确定度为 0.05、0.20、0.50，均按相对活性单位计。系数设为 1。",
+      "en": "Predicted mean activities for A, B and C are 1.20, 1.35 and 1.50. Supplied uncertainties are 0.05, 0.20 and 0.50 in the same relative activity units. Use a coefficient of one."
+    },
+    "reasoning": {
+      "zh": "按均值排序为 C、B、A。若用均值减去不确定度，A 为 1.20−0.05 = 1.15，B 为 1.35−0.20 = 1.15，C 为 1.50−0.50 = 1.00。A 与 B 并列第一。",
+      "en": "Ranking by mean gives C, B, A. Subtract the uncertainty once and A gives 1.20−0.05 = 1.15, B gives 1.35−0.20 = 1.15, and C gives 1.50−0.50 = 1.00. A and B tie for first."
+    },
+    "interpretation": {
+      "zh": "一个名额不足以靠这条保守规则唯一决定 A 或 B。若目的是减少损失，可使用预先声明的次要标准；若目的是检验模型，可把能区分两个解释的候选放进验证批次。三者的真实活性仍待测量。",
+      "en": "With one slot, the conservative rule alone cannot choose between A and B. When avoiding loss matters, apply a prespecified secondary criterion. When testing the model matters, consider which candidate can separate rival explanations. The actual activities of all three remain unmeasured."
+    },
+    "source": {
+      "zh": "英文第 14 章图 14.6、§5 Worked clinic 3。按给出的输入重新计算，保留 A 与 B 的并列。",
+      "en": "English Chapter 14, Figure 14.6 and §5 Worked clinic 3. Recalculation from the supplied inputs retains the A–B tie."
+    }
+  },
+  "pause": {
+    "prompt": {
+      "zh": "有人说“C 的预测活性最高，因此它能提高工厂的产品滴度”。哪个环节需要直接证据？你会怎样使比较公平？",
+      "en": "Someone says “C has the highest predicted activity, so it will improve the plant’s product titer.” Which link requires direct evidence, and how would you make the comparison fair?"
+    },
+    "feedback": {
+      "zh": "先核验活性排名，再独立测目标产品滴度，说明宿主、采样时刻和计量体积。让 AI 与人工或模型基线使用同样的起始信息、候选名额和确认标准。若独立测量不支持该结论，保留否决记录。",
+      "en": "Check the activity ranking, then independently measure target-product titer with a specified host, time and volume. Give AI and a human or mechanistic baseline the same initial information, candidate budget and confirmation criteria. Record a rejection if the independent result contradicts the claim."
+    }
+  },
+  "chinese": {
+    "chapter": 6,
+    "section": "§6.4.1",
+    "note": {
+      "zh": "阅读例 6-3 的游离脂肪酸案例，区分蛋白质组学筛出的候选与后续干预所得的生产表型。审计 AI 名单时也为每个候选留出这两栏。",
+      "en": "In the free-fatty-acid example (Example 6-3), distinguish candidates suggested by proteomics from production phenotypes observed after intervention. Use the same two columns to audit AI-ranked candidates."
+    }
+  },
+  "connection": {
+    "zh": "接着第 13 章的证据表，为 A5 保留至少三条原始 AI 主张，并逐条写下预测对象、支持依据、适用边界和接受或否决理由。W8 将用同一目标比较人工、模型和 AI 三条路线。",
+    "en": "Use Chapter 13’s evidence table to audit at least three original AI claims for A5. Record the prediction target, supporting evidence, scope and reason for accepting or rejecting each claim. W8 compares the human, model and AI routes against one shared objective."
+  },
+  "foundations": {
+    "overview": {
+      "zh": "AI 分数只对定义过的预测目标有意义。候选优先级要结合不确定性、守恒和对照；能否迁移到新家族或新批次，还要靠独立数据检验。",
+      "en": "An AI score is meaningful for a defined prediction target. Prioritization weighs uncertainty, conservation and a comparison baseline. Generalization to new families or batches requires an independent test."
+    },
+    "topics": [
+      {
+        "book": "en",
+        "chapter": 14,
+        "section": "Sequence probability and structural confidence are not activity measurements",
+        "term": {
+          "zh": "分清模型评分的含义",
+          "en": "Read the meaning of a model score"
+        },
+        "body": {
+          "zh": "序列模型可给出某个位置对氨基酸的偏好，结构模型可估计折叠预测的可信度。要回答催化速度是否提高，仍需在声明的条件下测活性。",
+          "en": "A sequence model can score residue preference and a structure model can estimate confidence in a predicted fold. Testing whether catalysis is faster requires an activity measurement under stated conditions."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 14,
+        "section": "Mechanistic constraints require a declared mathematical boundary",
+        "term": {
+          "zh": "用物料守恒检查预测",
+          "en": "Check predictions against material balance"
+        },
+        "body": {
+          "zh": "先核对每种物质的输入和输出，再查每股流的方向和设备上限。账面收支相等的方案仍可能要求设备提供超过上限的进料。",
+          "en": "Check material inputs and outputs, then examine the direction and capacity of each flow. Even a balanced prediction can demand feed beyond the allowed capacity."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 14,
+        "section": "Prospective benchmarks connect algorithmic value to biological value",
+        "term": {
+          "zh": "给模型和人工选择同等机会",
+          "en": "Make a fair prospective comparison"
+        },
+        "body": {
+          "zh": "在看到新结果之前固定候选池、名额、测量终点和成功标准。让模型和人工规则在同一预算下选，再比较独立确认的命中数。",
+          "en": "Before new outcomes arrive, fix the pool, number of slots, measured endpoint and success rule. Compare independently confirmed hits from the model and a manual rule under the same budget."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 8,
+        "section": "8.2.4",
+        "term": {
+          "zh": "代谢组特征从哪里来",
+          "en": "Where metabolomic features come from"
+        },
+        "body": {
+          "zh": "比较代谢谱前需要对齐不同样本的峰并校正信号尺度。若两个批次的同一峰被当成不同特征，模型排序也会跟着改变。",
+          "en": "Peaks must be aligned across samples and their signal scales adjusted. If one peak is treated as two different features in different batches, the model’s ranking can change."
+        }
+      },
+      {
+        "book": "zh",
+        "chapter": 6,
+        "section": "6.4.1",
+        "term": {
+          "zh": "用蛋白组证据提出候选",
+          "en": "Nominate candidates from protein evidence"
+        },
+        "body": {
+          "zh": "比较生产表现不同的菌株，可找出丰度也有差异的蛋白。将其中与产物相关的反应列为待查对象，再用独立测量检验解释。",
+          "en": "Compare strains with different production phenotypes to identify proteins that also differ in abundance. Prioritize product-related reactions and test the proposed explanation with an independent measurement."
+        }
+      }
+    ],
+    "numeracy": {
+      "zh": "保守评分取预测均值减去一次给定的不确定度。候选 C 得 1.50 − 0.50 = 1.00 个相对活性单位。",
+      "en": "Subtract the stated uncertainty once from the predicted mean. Candidate C scores 1.50 − 0.50 = 1.00 relative activity units."
+    },
+    "takeaway": {
+      "zh": "C 的均值最高，按保守规则则由 A 与 B 并列第一。下一名额可依据检测成本或最想消除的疑问决定，并预先记录理由。",
+      "en": "C has the highest predicted mean. A and B tie under the conservative rule. Record whether assay cost or the uncertainty you want to resolve determines the next slot."
+    },
+    "support": [
+      {
+        "book": "en",
+        "chapter": 14,
+        "section": "Predictions become engineering decisions only through a defined measurement",
+        "term": {
+          "zh": "给预测标签写测量定义",
+          "en": "Give the prediction label a measurement definition"
+        },
+        "body": {
+          "zh": "给训练标签写明化学对象、仪器读数、单位与取样时刻。若记录的是代理信号，注明它和最终目标之间还隔着哪一步测量。",
+          "en": "Specify the chemical entity, instrument readout, unit and sampling time of the label. For a proxy signal, identify the measurement between proxy and final endpoint."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 14,
+        "section": "Honest model evaluation follows the information available at decision time",
+        "term": {
+          "zh": "按未来使用情境检验模型",
+          "en": "Evaluate for the intended transfer"
+        },
+        "body": {
+          "zh": "列出未来要遇到的新家族、化合物或工况。检查同一对象是否以不同名字进入多个组，以及预处理用了哪些记录。",
+          "en": "List the new families, compounds or conditions expected at deployment. Check where alternative names for one object and records used in preprocessing ended up."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 14,
+        "section": "Kinetic prediction requires unit and state conversions before model integration",
+        "term": {
+          "zh": "酶容量的使用条件",
+          "en": "Conditions behind catalytic capacity"
+        },
+        "body": {
+          "zh": "把质量浓度换算为摩尔量并统一时间单位。标记可工作的酶比例和底物饱和程度，检查它们各自影响哪一步解释。",
+          "en": "Convert enzyme mass to amount and use a consistent time unit. Mark active fraction and substrate saturation, then identify which inference each affects."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 14,
+        "section": "Biologically meaningful uncertainty changes the next experiment",
+        "term": {
+          "zh": "比较候选时怎样用不确定度",
+          "en": "Using uncertainty in a comparison"
+        },
+        "body": {
+          "zh": "先说明预测区间或分数反映哪类不确定性，再固定选择规则。比较平均表现与较保守设定下的名次是否一致。",
+          "en": "Define what the uncertainty measure represents, then fix the decision rule. Compare the rankings under mean performance and a conservative setting."
+        }
+      },
+      {
+        "book": "en",
+        "chapter": 14,
+        "section": "Why Large Language Models (LLMs) Fail in Metabolic Design and How to Audit Them",
+        "term": {
+          "zh": "沿引用核对主张",
+          "en": "Trace a claim to its source"
+        },
+        "body": {
+          "zh": "把引用拆成文献身份、实验对象和实际测量三项。逐项与原始记录对照，记下支持该主张的图表或值得追问的缺口。",
+          "en": "Break a citation into source identity, experimental subject and measured outcome. Check each against the original and record the supporting figure or an open question."
+        }
+      }
+    ]
+  },
+  "application": {
+    "site": {
+      "zh": "候选验证排程台 · 教学预测表",
+      "en": "Candidate validation desk · teaching predictions"
+    },
+    "readings": [
+      {
+        "station": {
+          "zh": "候选 C 的预测记录",
+          "en": "Candidate C prediction record"
+        },
+        "value": {
+          "zh": "均值 1.50 个相对活性单位",
+          "en": "Mean 1.50 relative activity units"
+        }
+      },
+      {
+        "station": {
+          "zh": "同一候选的不确定度栏",
+          "en": "Uncertainty field for the same candidate"
+        },
+        "value": {
+          "zh": "0.50 个相对活性单位",
+          "en": "0.50 relative activity units"
+        }
+      }
+    ],
+    "formula": {
+      "zh": "保守评分 = 1.50 − 0.50",
+      "en": "Conservative score = 1.50 − 0.50"
+    },
+    "result": {
+      "zh": "1.00 个相对活性单位",
+      "en": "1.00 relative activity units"
+    },
+    "decision": {
+      "zh": "若采用这个保守规则，先评估得 1.15 分的 A 与 B。两者并列，实际活性要由验证实验给出。",
+      "en": "Under this conservative rule, consider A and B first at 1.15 each. They tie, and actual activity still requires an assay."
+    }
+  },
+  "questionCards": {
+    "EN14-Q01": 5,
+    "EN14-Q02": 0,
+    "EN14-Q03": 7,
+    "EN14-Q04": 1,
+    "EN14-Q05": 6,
+    "EN14-Q06": 2,
+    "EN14-Q07": 0,
+    "EN14-Q08": 5,
+    "EN14-Q09": 8,
+    "EN14-Q10": 9,
+    "w7q2": 7,
+    "w7core2": 9,
+    "w7core3": 6
+  }
+}

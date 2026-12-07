@@ -1,0 +1,2181 @@
+[
+  {
+    "week": 1,
+    "title": {
+      "zh": "接管一座细胞工厂",
+      "en": "Take charge of a cell factory"
+    },
+    "location": {
+      "zh": "01号发酵车间 · 从罐体进入细胞",
+      "en": "Fermentation hall 01 · from vessel to cell"
+    },
+    "brief": {
+      "zh": "生产罐已经启动。你能看见糖进入，却不能只凭罐里的颜色决定菌株是否优秀。进入细胞，追踪碳到底去了哪里。",
+      "en": "The fermenter is running. You can see substrate entering, but the vessel colour alone cannot identify a good strain. Enter the cell and follow where the carbon goes."
+    },
+    "missionLabel": {
+      "zh": "今天由你负责这批培养",
+      "en": "You are responsible for this batch"
+    },
+    "controls": [
+      "feed",
+      "oxygen",
+      "allocation"
+    ],
+    "focusObjects": [
+      {
+        "id": "vessel",
+        "label": {
+          "zh": "生产发酵罐",
+          "en": "Production fermenter"
+        },
+        "role": {
+          "zh": "控制过程边界",
+          "en": "Defines the process boundary"
+        },
+        "phenomenon": {
+          "zh": "观察罐内液体、气泡与出料方向。",
+          "en": "Inspect liquid, bubbles and the harvest route."
+        },
+        "knowledge": {
+          "zh": "浓度、时间与底物必须在同一边界下比较。",
+          "en": "Compare concentration, duration and substrate within the same boundary."
+        }
+      },
+      {
+        "id": "feed",
+        "label": {
+          "zh": "碳源进料",
+          "en": "Carbon feed"
+        },
+        "role": {
+          "zh": "给代谢网络供碳",
+          "en": "Supplies carbon to the network"
+        },
+        "phenomenon": {
+          "zh": "泵开大后，不是每一份碳都进入产品。",
+          "en": "Increasing the pump does not send every carbon unit to product."
+        },
+        "knowledge": {
+          "zh": "摄取能力和供氧会限制进料的收益。",
+          "en": "Uptake capacity and oxygen can limit the benefit of feed."
+        }
+      },
+      {
+        "id": "oxygen",
+        "label": {
+          "zh": "供氧支路",
+          "en": "Oxygen supply"
+        },
+        "role": {
+          "zh": "支撑模型中的需氧转化",
+          "en": "Supports modeled oxygen-dependent conversion"
+        },
+        "phenomenon": {
+          "zh": "供氧跟不上时，旁路增加并出现积累。",
+          "en": "Insufficient support increases side flow and accumulation."
+        },
+        "knowledge": {
+          "zh": "供氧支持指数为教学量，不是实测溶氧。",
+          "en": "The support index is a teaching quantity, not measured dissolved oxygen."
+        }
+      },
+      {
+        "id": "chassis",
+        "label": {
+          "zh": "底盘细胞",
+          "en": "Chassis cell"
+        },
+        "role": {
+          "zh": "把碳转成生长与产品",
+          "en": "Converts carbon into growth and product"
+        },
+        "phenomenon": {
+          "zh": "进入细胞可观察生长与产品分支。",
+          "en": "Enter the cell to inspect growth and product branches."
+        },
+        "knowledge": {
+          "zh": "底盘也是资源需求者，不是装通路的空盒。",
+          "en": "The chassis consumes resources; it is not an empty container."
+        }
+      },
+      {
+        "id": "product",
+        "label": {
+          "zh": "产品出口",
+          "en": "Product outlet"
+        },
+        "role": {
+          "zh": "定义产品形成的结果",
+          "en": "Defines product formation"
+        },
+        "phenomenon": {
+          "zh": "金色粒子流量和积累量是不同概念。",
+          "en": "The golden-particle flow and accumulated amount are different quantities."
+        },
+        "knowledge": {
+          "zh": "浓度、生产率与产率回答不同问题。",
+          "en": "Titer, productivity and yield answer different questions."
+        }
+      }
+    ],
+    "missions": [
+      {
+        "id": "w1-carbon",
+        "title": {
+          "zh": "进入细胞，分配一份碳",
+          "en": "Enter the cell and allocate carbon"
+        },
+        "brief": {
+          "zh": "这一批培养需要产品，也需要维持催化它的细胞。",
+          "en": "This batch needs product and the cells that catalyse its formation."
+        },
+        "goal": {
+          "zh": "观察产品分配提高后，生长分支如何变化。",
+          "en": "Observe the growth branch after increasing product allocation."
+        },
+        "steps": [
+          {
+            "id": "enter",
+            "instruction": {
+              "zh": "进入细胞视角。",
+              "en": "Enter the cell view."
+            },
+            "action": "switch",
+            "control": "view",
+            "target": "cell",
+            "tolerance": 0,
+            "observation": {
+              "zh": "罐体的边界缩放成了一个活跃的代谢空间。",
+              "en": "The vessel boundary has become an active metabolic space."
+            },
+            "explanation": {
+              "zh": "宏观浓度来自细胞内许多反应，不是一个孤立基因。",
+              "en": "Macroscopic concentration emerges from many intracellular reactions, not one isolated gene."
+            }
+          },
+          {
+            "id": "allocate",
+            "instruction": {
+              "zh": "把产品分配调到65%以上，观察两条分支。",
+              "en": "Raise product allocation to at least 65% and watch both branches."
+            },
+            "action": "adjust",
+            "control": "allocation",
+            "target": {
+              "min": 65,
+              "max": 90
+            },
+            "tolerance": 0,
+            "observation": {
+              "zh": "产品分支变强，同时留给生长的份额减少。",
+              "en": "The product branch strengthens while growth receives a smaller share."
+            },
+            "explanation": {
+              "zh": "同一份碳不能同时完整用于生长和产品。该分配是教学假设，不是某菌株实测。",
+              "en": "The same carbon cannot be fully allocated to both growth and product. These shares are illustrative, not a strain measurement."
+            }
+          },
+          {
+            "id": "outlet",
+            "instruction": {
+              "zh": "点击产品出口，查看产品形成与积累。",
+              "en": "Click the product outlet to inspect formation and accumulation."
+            },
+            "action": "observe",
+            "control": "product",
+            "target": "product",
+            "tolerance": 0,
+            "observation": {
+              "zh": "你追踪到了碳从输入到产品的路径。",
+              "en": "You traced carbon from input to product."
+            },
+            "explanation": {
+              "zh": "接下来比较TRY，并写出一个可以推翻当前设计的测量。",
+              "en": "Next compare TRY and identify a measurement that could overturn the design."
+            }
+          }
+        ],
+        "source": "QCD W1; en Ch1–2; carbon allocation is an explicitly illustrative model.",
+        "startState": {}
+      },
+      {
+        "id": "w1-overfeed",
+        "title": {
+          "zh": "把泵开大，代价在哪里？",
+          "en": "Turn up the pump. Where is the cost?"
+        },
+        "brief": {
+          "zh": "同事建议“糖越多越好”。你可以直接在这批虚拟培养里试。",
+          "en": "A colleague says more substrate is always better. Test the claim in this virtual batch."
+        },
+        "goal": {
+          "zh": "制造一次过量进料，再通过降低进料恢复资源匹配。",
+          "en": "Create an overfeeding condition, then restore a better match by lowering feed."
+        },
+        "steps": [
+          {
+            "id": "push-feed",
+            "instruction": {
+              "zh": "把进料指令提高到90%以上。",
+              "en": "Raise the feed command to at least 90%."
+            },
+            "action": "adjust",
+            "control": "feed",
+            "target": {
+              "min": 90,
+              "max": 100
+            },
+            "tolerance": 0,
+            "observation": {
+              "zh": "流入增加，但供氧与摄取没有自动同步增加。",
+              "en": "Input increases, but oxygen support and uptake do not automatically match it."
+            },
+            "explanation": {
+              "zh": "先看系统约束，再判断多加底物是否有效。",
+              "en": "Inspect system constraints before deciding whether more substrate helps."
+            }
+          },
+          {
+            "id": "inspect-o2",
+            "instruction": {
+              "zh": "点击供氧支路，观察旁路与底物积累。",
+              "en": "Click the oxygen branch and inspect side flow and substrate accumulation."
+            },
+            "action": "observe",
+            "control": "oxygen",
+            "target": "oxygen",
+            "tolerance": 0,
+            "observation": {
+              "zh": "旁路粒子提示碳没有全部进入目标产品。",
+              "en": "Side-stream particles show that carbon is not all reaching the product."
+            },
+            "explanation": {
+              "zh": "这些动画表达模型因果关系，不是实测氧传递轨迹。",
+              "en": "The animation depicts model causality, not measured oxygen-transfer trajectories."
+            }
+          },
+          {
+            "id": "recover-feed",
+            "instruction": {
+              "zh": "把进料降到45–55%，保持其他条件。",
+              "en": "Lower feed to 45–55%, keeping the other controls unchanged."
+            },
+            "action": "adjust",
+            "control": "feed",
+            "target": {
+              "min": 45,
+              "max": 55
+            },
+            "tolerance": 0,
+            "observation": {
+              "zh": "供需重新接近，旁路份额下降。",
+              "en": "Supply and demand move closer and the side-stream share falls."
+            },
+            "explanation": {
+              "zh": "高浓度不等于高效率；比较时还要保留相同培养时间和产品边界。",
+              "en": "High titer is not high efficiency. Keep culture duration and product boundary matched when comparing."
+            }
+          }
+        ],
+        "source": "en Ch2 carbon/energy resources; qualitative overfeeding scenario, not an industrial operating law.",
+        "startState": {}
+      }
+    ],
+    "sceneCaption": {
+      "zh": "可操作的教学仿真；场景、粒子与归一化旋钮用于解释机制，不是工业现场实测或经标定的数字孪生。",
+      "en": "An interactive teaching simulation. Scenes, particles and normalized controls explain mechanisms; they are not on-site measurements or a calibrated industrial digital twin."
+    }
+  },
+  {
+    "week": 2,
+    "title": {
+      "zh": "在细胞里改一条生产线",
+      "en": "Edit a production line inside the cell"
+    },
+    "location": {
+      "zh": "遗传设计工位 · 前体到产品",
+      "en": "Genetic design station · precursor to product"
+    },
+    "brief": {
+      "zh": "你拿到一个“全部过表达”的建议。先让细胞展示代价，再决定哪些干预值得做。",
+      "en": "You receive an “overexpress everything” suggestion. Let the cell reveal the costs before choosing interventions."
+    },
+    "missionLabel": {
+      "zh": "在收益与负担之间找可验证方案",
+      "en": "Find a testable balance of benefit and burden"
+    },
+    "controls": [
+      "intervention",
+      "allocation"
+    ],
+    "focusObjects": [
+      {
+        "id": "precursor",
+        "label": {
+          "zh": "前体汇合点",
+          "en": "Precursor junction"
+        },
+        "role": {
+          "zh": "连接供给和目标支路",
+          "en": "Connects supply and the product branch"
+        },
+        "phenomenon": {
+          "zh": "前体积累并不证明目标通量已经提高。",
+          "en": "Precursor accumulation does not prove higher product flux."
+        },
+        "knowledge": {
+          "zh": "Push要与Pull、Block、Export共同看边界。",
+          "en": "Consider Push with Pull, Block and Export."
+        }
+      },
+      {
+        "id": "enzyme",
+        "label": {
+          "zh": "催化节点",
+          "en": "Catalytic node"
+        },
+        "role": {
+          "zh": "把表达变成可能的催化容量",
+          "en": "Turns expression into potential capacity"
+        },
+        "phenomenon": {
+          "zh": "强干预会同时增加负担。",
+          "en": "Strong intervention also increases burden."
+        },
+        "knowledge": {
+          "zh": "表达量、活性和通量是不同证据。",
+          "en": "Expression, activity and flux are different evidence."
+        }
+      },
+      {
+        "id": "transport",
+        "label": {
+          "zh": "跨膜出口",
+          "en": "Membrane outlet"
+        },
+        "role": {
+          "zh": "决定产品能否离开细胞",
+          "en": "Controls product export"
+        },
+        "phenomenon": {
+          "zh": "上游变强时，出口不一定同步跟上。",
+          "en": "An improved upstream pathway does not automatically improve export."
+        },
+        "knowledge": {
+          "zh": "靶点必须对应具体控制目标和验证测量。",
+          "en": "Each target needs a specific objective and validation measurement."
+        }
+      },
+      {
+        "id": "product",
+        "label": {
+          "zh": "产品收集线",
+          "en": "Product collection line"
+        },
+        "role": {
+          "zh": "承接系统的最终结果",
+          "en": "Receives the system-level result"
+        },
+        "phenomenon": {
+          "zh": "温和干预可能比极强干预保留更好的资源平衡。",
+          "en": "Moderate intervention may preserve a better resource balance."
+        },
+        "knowledge": {
+          "zh": "任何排名都必须说明底物分母和产品身份。",
+          "en": "Any ranking needs an explicit substrate denominator and product identity."
+        }
+      }
+    ],
+    "missions": [
+      {
+        "id": "w2-burden",
+        "title": {
+          "zh": "拒绝“越强越好”",
+          "en": "Reject “stronger is always better”"
+        },
+        "brief": {
+          "zh": "先把一个干预推到极端，再把它调回来。",
+          "en": "Push an intervention to an extreme, then back it off."
+        },
+        "goal": {
+          "zh": "观察强表达的负担并用适度干预恢复生产。",
+          "en": "Inspect the burden of strong expression and recover with a moderate intervention."
+        },
+        "steps": [
+          {
+            "id": "extreme",
+            "instruction": {
+              "zh": "把干预强度推到90%以上。",
+              "en": "Raise intervention intensity to at least 90%."
+            },
+            "action": "adjust",
+            "control": "intervention",
+            "target": {
+              "min": 90,
+              "max": 100
+            },
+            "tolerance": 0,
+            "observation": {
+              "zh": "催化收益与资源负担同时改变。",
+              "en": "Catalytic benefit and resource burden change together."
+            },
+            "explanation": {
+              "zh": "模型中的负担项是明确的教学假设，不代表某启动子的实际响应。",
+              "en": "The burden term is an explicit teaching assumption, not a measured promoter response."
+            }
+          },
+          {
+            "id": "inspect-enzyme",
+            "instruction": {
+              "zh": "点击催化节点，追踪负担与产品出口。",
+              "en": "Click the catalytic node and follow burden and the product outlet."
+            },
+            "action": "observe",
+            "control": "enzyme",
+            "target": "enzyme",
+            "tolerance": 0,
+            "observation": {
+              "zh": "你看到的不是单一“表达越强通量越大”的旋钮。",
+              "en": "This is not a single “more expression means more flux” dial."
+            },
+            "explanation": {
+              "zh": "干预需要方向、程度、时机和对照。",
+              "en": "An intervention needs direction, degree, timing and controls."
+            }
+          },
+          {
+            "id": "moderate",
+            "instruction": {
+              "zh": "把干预回调到40–55%。",
+              "en": "Back off to 40–55% intervention."
+            },
+            "action": "adjust",
+            "control": "intervention",
+            "target": {
+              "min": 40,
+              "max": 55
+            },
+            "tolerance": 0,
+            "observation": {
+              "zh": "负担回落，比较同边界的产品与碳账。",
+              "en": "Burden falls; compare product and carbon on the same boundary."
+            },
+            "explanation": {
+              "zh": "将适度与极强方案带入A2，写明预期收益、代价与失败标准。",
+              "en": "Carry moderate and extreme proposals into A2 with benefits, costs and failure criteria."
+            }
+          }
+        ],
+        "source": "QCD W2; en Ch4 §2 controllable genetic design and burden.",
+        "startState": {}
+      },
+      {
+        "id": "w2-path",
+        "title": {
+          "zh": "沿着产品路线找缺口",
+          "en": "Find the gap along the product route"
+        },
+        "brief": {
+          "zh": "碳被推向产品之前，先看清前体、反应与出口。",
+          "en": "Before pushing carbon toward product, inspect precursors, reactions and export."
+        },
+        "goal": {
+          "zh": "在通路视角观察产品分配与出口的连接。",
+          "en": "Inspect the link between product allocation and export in pathway view."
+        },
+        "steps": [
+          {
+            "id": "pathway",
+            "instruction": {
+              "zh": "切到通路视角。",
+              "en": "Switch to pathway view."
+            },
+            "action": "switch",
+            "control": "view",
+            "target": "pathway",
+            "tolerance": 0,
+            "observation": {
+              "zh": "上下游边界被放到同一张空间图里。",
+              "en": "Upstream and downstream boundaries share one spatial view."
+            },
+            "explanation": {
+              "zh": "不能把“靶基因”直接等同于“靶反应”。",
+              "en": "A target gene is not automatically a target reaction."
+            }
+          },
+          {
+            "id": "more-product",
+            "instruction": {
+              "zh": "将产品分配提高到70–85%。",
+              "en": "Raise product allocation to 70–85%."
+            },
+            "action": "adjust",
+            "control": "allocation",
+            "target": {
+              "min": 70,
+              "max": 85
+            },
+            "tolerance": 0,
+            "observation": {
+              "zh": "产品分支与生长分支重新分配同一份碳。",
+              "en": "Product and growth branches redistribute the same carbon."
+            },
+            "explanation": {
+              "zh": "分配改变是情景假说，仍需测量活性、表型和资源代价。",
+              "en": "The allocation change is a scenario hypothesis that still needs activity, phenotype and resource measurements."
+            }
+          },
+          {
+            "id": "check-export",
+            "instruction": {
+              "zh": "点击跨膜出口，审视出口能力是否也需要验证。",
+              "en": "Click the membrane outlet and consider whether export capacity also needs validation."
+            },
+            "action": "observe",
+            "control": "transport",
+            "target": "transport",
+            "tolerance": 0,
+            "observation": {
+              "zh": "出口成为需要独立证据的候选靶点。",
+              "en": "Export becomes a candidate target requiring independent evidence."
+            },
+            "explanation": {
+              "zh": "把至少一条没有证据的AI干预建议否决，并保留理由。",
+              "en": "Reject at least one unsupported AI intervention and keep the reason."
+            }
+          }
+        ],
+        "source": "QCD W2; en Ch4 §2; PPBE spatial teaching representation.",
+        "startState": {}
+      }
+    ],
+    "sceneCaption": {
+      "zh": "可操作的教学仿真；场景、粒子与归一化旋钮用于解释机制，不是工业现场实测或经标定的数字孪生。",
+      "en": "An interactive teaching simulation. Scenes, particles and normalized controls explain mechanisms; they are not on-site measurements or a calibrated industrial digital twin."
+    }
+  },
+  {
+    "week": 3,
+    "title": {
+      "zh": "追踪堵住生产线的那一本账",
+      "en": "Trace the resource that blocks production"
+    },
+    "location": {
+      "zh": "细胞内诊断台 · 竞争解释",
+      "en": "Intracellular diagnostic station · competing explanations"
+    },
+    "brief": {
+      "zh": "前体堆积了。是酶不够，还是辅因子和出口跟不上？逐个扰动，别同时改一切。",
+      "en": "Precursors are accumulating. Is enzyme lacking, or are cofactors and export lagging? Perturb one thing at a time."
+    },
+    "missionLabel": {
+      "zh": "先定位，再干预",
+      "en": "Locate before intervening"
+    },
+    "controls": [
+      "cofactor",
+      "intervention",
+      "bottleneck"
+    ],
+    "focusObjects": [
+      {
+        "id": "precursor",
+        "label": {
+          "zh": "积累的前体",
+          "en": "Accumulating precursor"
+        },
+        "role": {
+          "zh": "提供瓶颈线索",
+          "en": "Provides a bottleneck clue"
+        },
+        "phenomenon": {
+          "zh": "上游积累可对应多种竞争解释。",
+          "en": "Upstream accumulation can fit several competing explanations."
+        },
+        "knowledge": {
+          "zh": "积累位置本身不能唯一定位控制步骤。",
+          "en": "Accumulation alone cannot uniquely identify the controlling step."
+        }
+      },
+      {
+        "id": "cofactor",
+        "label": {
+          "zh": "辅因子再生池",
+          "en": "Cofactor regeneration pool"
+        },
+        "role": {
+          "zh": "为反应提供可循环的支持",
+          "en": "Provides regenerating reaction support"
+        },
+        "phenomenon": {
+          "zh": "缺少再生支持时，更多酶不一定有用。",
+          "en": "More enzyme may not help when regeneration is insufficient."
+        },
+        "knowledge": {
+          "zh": "NADH与NADPH不能随意互换；动画指数不是实测池量。",
+          "en": "NADH and NADPH are not freely interchangeable; the animation index is not a measured pool."
+        }
+      },
+      {
+        "id": "enzyme",
+        "label": {
+          "zh": "催化容量",
+          "en": "Catalytic capacity"
+        },
+        "role": {
+          "zh": "给出反应可能的容量",
+          "en": "Provides potential reaction capacity"
+        },
+        "phenomenon": {
+          "zh": "提高容量可能把控制转移到其他资源。",
+          "en": "Increasing capacity can shift control to another resource."
+        },
+        "knowledge": {
+          "zh": "控制分布随状态变化，不是永久的单一限速步。",
+          "en": "Control can redistribute with state; it is not a permanently fixed bottleneck."
+        }
+      },
+      {
+        "id": "transport",
+        "label": {
+          "zh": "外排关口",
+          "en": "Export gate"
+        },
+        "role": {
+          "zh": "形成另一层限制",
+          "en": "Creates another possible limitation"
+        },
+        "phenomenon": {
+          "zh": "修复辅因子后可再注入外排限制，观察控制转移。",
+          "en": "After improving regeneration, inject an export restriction and inspect control migration."
+        },
+        "knowledge": {
+          "zh": "新瓶颈需要新的测量，而不是重复同一改造。",
+          "en": "A new limitation needs new measurements, not repeated editing of the same target."
+        }
+      },
+      {
+        "id": "product",
+        "label": {
+          "zh": "产品输出轨道",
+          "en": "Product output rail"
+        },
+        "role": {
+          "zh": "连接资源干预与产品形成",
+          "en": "Connects resource intervention to product formation"
+        },
+        "phenomenon": {
+          "zh": "恢复再生支持后，沿产品粒子与时间曲线检查输出；外排限制仍可改变结果。",
+          "en": "After restoring regeneration support, follow product particles and the time course; an export restriction can still change the outcome."
+        },
+        "knowledge": {
+          "zh": "同边界产品输出可检验资源解释，但单次改善不能证明完整机制。",
+          "en": "Matched-boundary product output can test the resource explanation, but one improvement does not establish the complete mechanism."
+        }
+      }
+    ],
+    "missions": [
+      {
+        "id": "w3-diagnose",
+        "title": {
+          "zh": "先试酶，为什么没有解决？",
+          "en": "Try enzyme first. Why does the problem remain?"
+        },
+        "brief": {
+          "zh": "这个情景从低辅因子支持开始。你先检验“只是酶不够”的解释。",
+          "en": "This scenario starts with weak cofactor support. First test the enzyme-only explanation."
+        },
+        "goal": {
+          "zh": "观察再生池后提高干预强度，识别仍未解决的资源差。",
+          "en": "Inspect the regeneration pool, increase intervention, and identify the unresolved resource gap."
+        },
+        "steps": [
+          {
+            "id": "pool",
+            "instruction": {
+              "zh": "点击辅因子池，记录支持与需求的方向。",
+              "en": "Click the cofactor pool and inspect the support–demand direction."
+            },
+            "action": "observe",
+            "control": "cofactor",
+            "target": "cofactor",
+            "tolerance": 0,
+            "observation": {
+              "zh": "再生支持低于当前需求。",
+              "en": "Regeneration support is below current demand."
+            },
+            "explanation": {
+              "zh": "这是情景中的资源限制，不是从前体积累唯一推断出的真实机制。",
+              "en": "This is the injected scenario limitation, not a uniquely established mechanism from precursor accumulation."
+            }
+          },
+          {
+            "id": "test-enzyme",
+            "instruction": {
+              "zh": "把干预强度提高到80%以上，单独测试催化解释。",
+              "en": "Raise intervention to at least 80% to test the catalytic explanation alone."
+            },
+            "action": "adjust",
+            "control": "intervention",
+            "target": {
+              "min": 80,
+              "max": 100
+            },
+            "tolerance": 0,
+            "observation": {
+              "zh": "酶的改变没有免费补齐辅因子。",
+              "en": "Changing enzyme does not supply cofactors for free."
+            },
+            "explanation": {
+              "zh": "负结果可帮助排除过于简单的解释，但还需要区分性实验。",
+              "en": "A negative result can reject an overly simple explanation, but a discriminating experiment is still needed."
+            }
+          },
+          {
+            "id": "accumulation",
+            "instruction": {
+              "zh": "点击前体积累点，追踪未疏通的碳。",
+              "en": "Click the precursor accumulation to follow the unresolved carbon flow."
+            },
+            "action": "observe",
+            "control": "precursor",
+            "target": "precursor",
+            "tolerance": 0,
+            "observation": {
+              "zh": "前体、催化与资源需要放在同一条因果链里。",
+              "en": "Precursor, catalysis and resources belong in one causal chain."
+            },
+            "explanation": {
+              "zh": "为A3保留至少两种解释，并写出能够区分它们的测量。",
+              "en": "Keep at least two explanations in A3 and specify measurements that distinguish them."
+            }
+          }
+        ],
+        "source": "QCD W3; en Ch5–6; cofactor shortage is an explicitly injected teaching condition.",
+        "startState": {
+          "view": "cell"
+        }
+      },
+      {
+        "id": "w3-repair",
+        "title": {
+          "zh": "补上资源，再看瓶颈迁移",
+          "en": "Restore the resource and watch control move"
+        },
+        "brief": {
+          "zh": "修复一处限制之后，生产线是否就此完美？",
+          "en": "Does repairing one limitation make the production line perfect?"
+        },
+        "goal": {
+          "zh": "恢复再生支持，再注入外排限制，观察需要改变的诊断。",
+          "en": "Restore regeneration, then inject an export restriction and reconsider the diagnosis."
+        },
+        "steps": [
+          {
+            "id": "regenerate",
+            "instruction": {
+              "zh": "把辅因子再生支持调到70–85%。",
+              "en": "Raise cofactor regeneration support to 70–85%."
+            },
+            "action": "adjust",
+            "control": "cofactor",
+            "target": {
+              "min": 70,
+              "max": 85
+            },
+            "tolerance": 0,
+            "observation": {
+              "zh": "产品分支获得更多再生支持。",
+              "en": "The product branch receives greater regeneration support."
+            },
+            "explanation": {
+              "zh": "这不是凭空制造电子；完整实验仍须核对碳、电子与ATP账。",
+              "en": "This does not create electrons from nothing; a real experiment still needs carbon, electron and ATP ledgers."
+            }
+          },
+          {
+            "id": "product",
+            "instruction": {
+              "zh": "点击产品出口，观察形成量与时间曲线。",
+              "en": "Click the product outlet and inspect formation and the time course."
+            },
+            "action": "observe",
+            "control": "product",
+            "target": "product",
+            "tolerance": 0,
+            "observation": {
+              "zh": "同边界输出可以检验这一资源解释。",
+              "en": "Matched-boundary output can test the resource explanation."
+            },
+            "explanation": {
+              "zh": "不要把改善当作已经证明全部机制。",
+              "en": "An improvement does not establish the complete mechanism."
+            }
+          },
+          {
+            "id": "move-control",
+            "instruction": {
+              "zh": "把注入故障切换为“外排限制”。",
+              "en": "Change the injected fault to “transport”."
+            },
+            "action": "select",
+            "control": "bottleneck",
+            "target": "transport",
+            "tolerance": 0,
+            "observation": {
+              "zh": "新的限制出现在出口，原来的修复不再足够。",
+              "en": "The new restriction appears at export; the earlier repair is no longer sufficient."
+            },
+            "explanation": {
+              "zh": "瓶颈诊断是迭代过程，每一轮都要更新证据与下一实验。",
+              "en": "Bottleneck diagnosis is iterative; update evidence and the next experiment after each round."
+            }
+          }
+        ],
+        "source": "QCD W3; en Ch5 control redistribution and en Ch6 resource engineering.",
+        "startState": {
+          "view": "cell"
+        }
+      }
+    ],
+    "sceneCaption": {
+      "zh": "可操作的教学仿真；场景、粒子与归一化旋钮用于解释机制，不是工业现场实测或经标定的数字孪生。",
+      "en": "An interactive teaching simulation. Scenes, particles and normalized controls explain mechanisms; they are not on-site measurements or a calibrated industrial digital twin."
+    }
+  },
+  {
+    "week": 4,
+    "title": {
+      "zh": "让细胞知道什么时候生产",
+      "en": "Let the cell know when to produce"
+    },
+    "location": {
+      "zh": "动态控制室 · 感测到执行",
+      "en": "Dynamic control room · sensing to action"
+    },
+    "brief": {
+      "zh": "一直生长与一直生产都可能浪费资源。你可以改变切换时刻，也可以给进料加一个反馈环。",
+      "en": "Continuous growth and continuous production can both waste resources. Change the switching time or add a feedback loop to feeding."
+    },
+    "missionLabel": {
+      "zh": "把时间变成设计变量",
+      "en": "Make time a design variable"
+    },
+    "controls": [
+      "switchTime",
+      "sensor",
+      "feed"
+    ],
+    "focusObjects": [
+      {
+        "id": "sensor",
+        "label": {
+          "zh": "感测器",
+          "en": "Sensor"
+        },
+        "role": {
+          "zh": "把状态变成控制输入",
+          "en": "Converts state into a control input"
+        },
+        "phenomenon": {
+          "zh": "闭环依据模型中的催化需求调整实际进料。",
+          "en": "The loop adjusts actual feed using modeled catalytic demand."
+        },
+        "knowledge": {
+          "zh": "有传感器不等于已经证明反馈值得增加。",
+          "en": "A sensor does not establish that feedback adds value."
+        }
+      },
+      {
+        "id": "feed",
+        "label": {
+          "zh": "受控进料阀",
+          "en": "Controlled feed valve"
+        },
+        "role": {
+          "zh": "连接指令与实际供给",
+          "en": "Connects the command to actual supply"
+        },
+        "phenomenon": {
+          "zh": "闭环时，指令与实际进料可以不同。",
+          "en": "In closed loop, commanded and actual feed can differ."
+        },
+        "knowledge": {
+          "zh": "控制器必须有静态或开环对照。",
+          "en": "A controller needs a static or open-loop comparator."
+        }
+      },
+      {
+        "id": "chassis",
+        "label": {
+          "zh": "两阶段底盘",
+          "en": "Two-stage chassis"
+        },
+        "role": {
+          "zh": "在生长与生产间切换",
+          "en": "Switches between growth and production"
+        },
+        "phenomenon": {
+          "zh": "切换时刻改变同一批培养的时间分配。",
+          "en": "Switching time changes time allocation within the same batch."
+        },
+        "knowledge": {
+          "zh": "生长停滞不等于催化活性被保留。",
+          "en": "Growth arrest does not prove retained catalytic activity."
+        }
+      },
+      {
+        "id": "product",
+        "label": {
+          "zh": "分阶段产品",
+          "en": "Phase-dependent product"
+        },
+        "role": {
+          "zh": "汇总时序干预的结果",
+          "en": "Summarizes the timing intervention"
+        },
+        "phenomenon": {
+          "zh": "比较整条时间曲线，不只看一个终点。",
+          "en": "Compare the whole time course, not just one endpoint."
+        },
+        "knowledge": {
+          "zh": "快感测、快执行与稳定闭环是不同性质。",
+          "en": "Fast sensing, fast action and stable feedback are different properties."
+        }
+      }
+    ],
+    "missions": [
+      {
+        "id": "w4-switch",
+        "title": {
+          "zh": "早一点或晚一点切换",
+          "en": "Switch earlier or later"
+        },
+        "brief": {
+          "zh": "同一批培养的48小时，可以怎样分配？",
+          "en": "How should this illustrative 48-hour batch be divided?"
+        },
+        "goal": {
+          "zh": "改变开关时刻并观察生长与产品的时间分配。",
+          "en": "Change the switch timing and inspect growth–product time allocation."
+        },
+        "steps": [
+          {
+            "id": "late",
+            "instruction": {
+              "zh": "把切换时刻推迟到30小时。",
+              "en": "Delay the switch to 30 hours."
+            },
+            "action": "adjust",
+            "control": "switchTime",
+            "target": 30,
+            "tolerance": 1,
+            "observation": {
+              "zh": "生长阶段变长，生产阶段被压缩。",
+              "en": "The growth phase expands while the production window shrinks."
+            },
+            "explanation": {
+              "zh": "30小时只是教学输入，不能推广成工业切换规律。",
+              "en": "Thirty hours is a teaching input, not a general industrial switching rule."
+            }
+          },
+          {
+            "id": "read-time",
+            "instruction": {
+              "zh": "点击产品线，观察整条情景曲线。",
+              "en": "Click the product line and inspect the full scenario curve."
+            },
+            "action": "observe",
+            "control": "product",
+            "target": "product",
+            "tolerance": 0,
+            "observation": {
+              "zh": "终点变化来自整段历史，而不是一处按钮。",
+              "en": "The endpoint depends on the full history, not one button."
+            },
+            "explanation": {
+              "zh": "比较时保留相同总时长和初始条件。",
+              "en": "Keep total duration and initial conditions matched."
+            }
+          },
+          {
+            "id": "earlier",
+            "instruction": {
+              "zh": "再把切换移到14–18小时，比较两种时间分配。",
+              "en": "Move the switch to 14–18 hours and compare the schedules."
+            },
+            "action": "adjust",
+            "control": "switchTime",
+            "target": {
+              "min": 14,
+              "max": 18
+            },
+            "tolerance": 0,
+            "observation": {
+              "zh": "你完成了一次有对照的时间变量探索。",
+              "en": "You completed a controlled exploration of a timing variable."
+            },
+            "explanation": {
+              "zh": "将时序、静态对照和失效模式加入Sense–Decide–Act图。",
+              "en": "Add timing, a static comparator and failure modes to the Sense–Decide–Act diagram."
+            }
+          }
+        ],
+        "source": "QCD W4; en Ch7 two-stage process; timing values are illustrative.",
+        "startState": {}
+      },
+      {
+        "id": "w4-loop",
+        "title": {
+          "zh": "给进料接上反馈",
+          "en": "Close the loop around feeding"
+        },
+        "brief": {
+          "zh": "进料指令不该永远不变地强加给细胞。",
+          "en": "A fixed command need not be imposed on the cell regardless of state."
+        },
+        "goal": {
+          "zh": "接通反馈并观察指令进料和实际进料的区别。",
+          "en": "Enable feedback and inspect commanded versus actual feed."
+        },
+        "steps": [
+          {
+            "id": "enable",
+            "instruction": {
+              "zh": "接通反馈控制器。",
+              "en": "Enable the feedback controller."
+            },
+            "action": "switch",
+            "control": "sensor",
+            "target": true,
+            "tolerance": 0,
+            "observation": {
+              "zh": "实际供给开始受模型中的需求约束。",
+              "en": "Actual supply is now constrained by modeled demand."
+            },
+            "explanation": {
+              "zh": "闭环改变了干预与测量的因果关系。",
+              "en": "Feedback changes the causal relation between measurement and intervention."
+            }
+          },
+          {
+            "id": "challenge",
+            "instruction": {
+              "zh": "把进料指令提高到85%以上。",
+              "en": "Raise the feed command to at least 85%."
+            },
+            "action": "adjust",
+            "control": "feed",
+            "target": {
+              "min": 85,
+              "max": 100
+            },
+            "tolerance": 0,
+            "observation": {
+              "zh": "控制器没有把所有指令直接变成实际输入。",
+              "en": "The controller does not turn the full command into actual input."
+            },
+            "explanation": {
+              "zh": "这一需求模型只是示意，真实控制器需要标定、延迟和失效测试。",
+              "en": "This demand model is illustrative; a real controller needs calibration, delay and failure testing."
+            }
+          },
+          {
+            "id": "sensor",
+            "instruction": {
+              "zh": "点击感测器，沿信号追踪到进料阀。",
+              "en": "Click the sensor and follow the signal to the feed valve."
+            },
+            "action": "observe",
+            "control": "sensor",
+            "target": "sensor",
+            "tolerance": 0,
+            "observation": {
+              "zh": "感测、决策和执行形成了闭环。",
+              "en": "Sensing, decision and action form a closed loop."
+            },
+            "explanation": {
+              "zh": "继续比较同等资源的静态对照，才能判断反馈是否值得。",
+              "en": "Compare an equal-resource static control before judging the value of feedback."
+            }
+          }
+        ],
+        "source": "QCD W4; en Ch8 Sense–Decide–Act. Feed controller is an illustrative demand rule.",
+        "startState": {}
+      }
+    ],
+    "sceneCaption": {
+      "zh": "可操作的教学仿真；场景、粒子与归一化旋钮用于解释机制，不是工业现场实测或经标定的数字孪生。",
+      "en": "An interactive teaching simulation. Scenes, particles and normalized controls explain mechanisms; they are not on-site measurements or a calibrated industrial digital twin."
+    }
+  },
+  {
+    "week": 5,
+    "title": {
+      "zh": "为同一条路线选择底盘",
+      "en": "Choose a chassis for the same route"
+    },
+    "location": {
+      "zh": "底盘展台 · 整细胞与无细胞",
+      "en": "Chassis gallery · whole-cell and cell-free"
+    },
+    "brief": {
+      "zh": "杆菌、酵母和无细胞反应器都有边界。观察它们需要什么，而不是寻找一张通用性能排行榜。",
+      "en": "Rods, yeast and cell-free reactors each have boundaries. Inspect their requirements rather than looking for a universal performance ranking."
+    },
+    "missionLabel": {
+      "zh": "选择必须允许被实验推翻",
+      "en": "A choice must be open to experimental reversal"
+    },
+    "controls": [
+      "chassis",
+      "cofactor"
+    ],
+    "focusObjects": [
+      {
+        "id": "chassis",
+        "label": {
+          "zh": "底盘形态",
+          "en": "Chassis form"
+        },
+        "role": {
+          "zh": "承载通路与资源需求",
+          "en": "Hosts the pathway and its resource demands"
+        },
+        "phenomenon": {
+          "zh": "切换细胞形态不代表自动得到性能排名。",
+          "en": "Switching morphology does not establish a performance ranking."
+        },
+        "knowledge": {
+          "zh": "先定义产品、底物和过程边界，再选底盘。",
+          "en": "Define product, feedstock and process boundaries before choosing a host."
+        }
+      },
+      {
+        "id": "cofactor",
+        "label": {
+          "zh": "资源供给",
+          "en": "Resource supply"
+        },
+        "role": {
+          "zh": "连接反应与再生能力",
+          "en": "Connects reactions to regeneration"
+        },
+        "phenomenon": {
+          "zh": "无细胞依然要付辅因子与能量账。",
+          "en": "Cell-free conversion still needs cofactors and energy."
+        },
+        "knowledge": {
+          "zh": "取消生长不等于取消资源代价。",
+          "en": "Removing growth does not remove resource costs."
+        }
+      },
+      {
+        "id": "transport",
+        "label": {
+          "zh": "区室边界",
+          "en": "Compartment boundary"
+        },
+        "role": {
+          "zh": "改变物质进入与保留",
+          "en": "Changes entry and retention"
+        },
+        "phenomenon": {
+          "zh": "整细胞有膜，无细胞也需要考虑催化剂与辅因子保留。",
+          "en": "Cells have membranes; cell-free operation still needs catalyst and cofactor retention."
+        },
+        "knowledge": {
+          "zh": "空间组织改变边界，不保证增加通量。",
+          "en": "Spatial organization changes boundaries but does not guarantee higher flux."
+        }
+      },
+      {
+        "id": "product",
+        "label": {
+          "zh": "共同产品边界",
+          "en": "Shared product boundary"
+        },
+        "role": {
+          "zh": "避免跨边界排名",
+          "en": "Prevents mismatched rankings"
+        },
+        "phenomenon": {
+          "zh": "同一产物和回收范围才可比较。",
+          "en": "Compare the same product and recovery boundary."
+        },
+        "knowledge": {
+          "zh": "主选与备选都应有可推翻选择的实验。",
+          "en": "Both primary and backup choices need a reversal experiment."
+        }
+      }
+    ],
+    "missions": [
+      {
+        "id": "w5-host",
+        "title": {
+          "zh": "在不同细胞里走同一条路",
+          "en": "Walk the same route in different cells"
+        },
+        "brief": {
+          "zh": "先认识底盘的形态与区室，而不是从物种名字猜产率。",
+          "en": "Start with morphology and compartments rather than guessing yield from a species name."
+        },
+        "goal": {
+          "zh": "切换底盘并进入细胞，观察通路与边界。",
+          "en": "Switch chassis, enter the cell, and inspect pathway boundaries."
+        },
+        "steps": [
+          {
+            "id": "yeast",
+            "instruction": {
+              "zh": "把底盘切换为酵母。",
+              "en": "Switch the chassis to yeast."
+            },
+            "action": "select",
+            "control": "chassis",
+            "target": "yeast",
+            "tolerance": 0,
+            "observation": {
+              "zh": "杆状细胞变为出芽酵母的空间表达。",
+              "en": "The rod view changes to a budding-yeast representation."
+            },
+            "explanation": {
+              "zh": "画面是教学形态，不是分类鉴定或性能证据。",
+              "en": "The visual is a teaching morphology, not taxonomic or performance evidence."
+            }
+          },
+          {
+            "id": "cell-view",
+            "instruction": {
+              "zh": "进入细胞视角，追踪到产品边界。",
+              "en": "Enter cell view and follow the product boundary."
+            },
+            "action": "switch",
+            "control": "view",
+            "target": "cell",
+            "tolerance": 0,
+            "observation": {
+              "zh": "你把物种选择转成了具体边界问题。",
+              "en": "You translated a species choice into concrete boundary questions."
+            },
+            "explanation": {
+              "zh": "保留主选、备选和能够推翻偏好的实验。",
+              "en": "Keep a primary choice, a backup and an experiment that could overturn the preference."
+            }
+          },
+          {
+            "id": "inspect-host",
+            "instruction": {
+              "zh": "点击底盘本体，检查其资源与区室需求。",
+              "en": "Click the chassis body and inspect its resource and compartment requirements."
+            },
+            "action": "observe",
+            "control": "chassis",
+            "target": "chassis",
+            "tolerance": 0,
+            "observation": {
+              "zh": "“装同一条通路”不等于“提供同样的环境”。",
+              "en": "Hosting the same pathway does not provide the same environment."
+            },
+            "explanation": {
+              "zh": "底盘决策应先排除硬性不相容条件。",
+              "en": "Start chassis selection with hard incompatibilities."
+            }
+          }
+        ],
+        "source": "QCD W5; en Ch9 chassis selection. Morphology changes do not imply empirical species ranking.",
+        "startState": {
+          "view": "plant"
+        }
+      },
+      {
+        "id": "w5-cellfree",
+        "title": {
+          "zh": "拿掉细胞，不会拿掉账本",
+          "en": "Removing the cell does not remove the ledger"
+        },
+        "brief": {
+          "zh": "无细胞少了生长竞争，也少了完整细胞的再生体系。",
+          "en": "Cell-free operation removes growth competition and the intact cell’s regeneration system."
+        },
+        "goal": {
+          "zh": "进入无细胞情景，观察资源再生和催化活性。",
+          "en": "Enter the cell-free scenario and inspect regeneration and catalyst activity."
+        },
+        "steps": [
+          {
+            "id": "cellfree",
+            "instruction": {
+              "zh": "把底盘切换为无细胞体系。",
+              "en": "Switch to the cell-free system."
+            },
+            "action": "select",
+            "control": "chassis",
+            "target": "cellfree",
+            "tolerance": 0,
+            "observation": {
+              "zh": "生长分支不再分配新碳，催化活性却会随教学时间衰减。",
+              "en": "New carbon is no longer allocated to growth, but activity decays over illustrative time."
+            },
+            "explanation": {
+              "zh": "无细胞酶寿命在这里是情景假设，不是实测。",
+              "en": "The cell-free enzyme lifetime here is a scenario assumption, not a measurement."
+            }
+          },
+          {
+            "id": "resource",
+            "instruction": {
+              "zh": "点击资源池，观察再生需求仍然存在。",
+              "en": "Click the resource pool and inspect the remaining regeneration demand."
+            },
+            "action": "observe",
+            "control": "cofactor",
+            "target": "cofactor",
+            "tolerance": 0,
+            "observation": {
+              "zh": "没有细胞膜并不意味着反应所需资源免费。",
+              "en": "The absence of a cell membrane does not make reaction resources free."
+            },
+            "explanation": {
+              "zh": "酶保留与辅因子保留需要不同测量。",
+              "en": "Catalyst retention and cofactor retention require different measurements."
+            }
+          },
+          {
+            "id": "restore",
+            "instruction": {
+              "zh": "把再生支持调到80%以上，比较同一产品边界。",
+              "en": "Raise regeneration support to at least 80% and keep the product boundary fixed."
+            },
+            "action": "adjust",
+            "control": "cofactor",
+            "target": {
+              "min": 80,
+              "max": 100
+            },
+            "tolerance": 0,
+            "observation": {
+              "zh": "输出对资源条件敏感，不能只凭“无细胞”三个字判优。",
+              "en": "Output depends on resources, not simply the label “cell-free”."
+            },
+            "explanation": {
+              "zh": "把寿命、再生和回收一并写入底盘决策。",
+              "en": "Include lifetime, regeneration and recovery in the chassis decision."
+            }
+          }
+        ],
+        "source": "QCD W5; en Ch10 cell-free boundaries. Activity decay is explicitly illustrative.",
+        "startState": {}
+      }
+    ],
+    "sceneCaption": {
+      "zh": "可操作的教学仿真；场景、粒子与归一化旋钮用于解释机制，不是工业现场实测或经标定的数字孪生。",
+      "en": "An interactive teaching simulation. Scenes, particles and normalized controls explain mechanisms; they are not on-site measurements or a calibrated industrial digital twin."
+    }
+  },
+  {
+    "week": 6,
+    "title": {
+      "zh": "进入模型允许的世界",
+      "en": "Enter the world allowed by a model"
+    },
+    "location": {
+      "zh": "虚拟细胞工厂 · 约束与目标",
+      "en": "Virtual cell factory · constraints and objectives"
+    },
+    "brief": {
+      "zh": "这里每条发光支路都必须服从同一组约束。你可以改变目标，也可以收紧预算，看清模型到底承诺了什么。",
+      "en": "Every illuminated branch must obey the same constraints. Change the objective or tighten the budget to inspect what the model actually promises."
+    },
+    "missionLabel": {
+      "zh": "区分可行、最优与实验",
+      "en": "Distinguish feasible, optimal and measured"
+    },
+    "controls": [
+      "feed",
+      "allocation"
+    ],
+    "focusObjects": [
+      {
+        "id": "balance",
+        "label": {
+          "zh": "稳态与预算门",
+          "en": "Steady-state and budget gate"
+        },
+        "role": {
+          "zh": "决定哪些流量被允许",
+          "en": "Defines which fluxes are permitted"
+        },
+        "phenomenon": {
+          "zh": "三个资源约束必须同时满足。",
+          "en": "All three resource constraints must hold simultaneously."
+        },
+        "knowledge": {
+          "zh": "外部碳闭合不能替代胞内Sv=0。",
+          "en": "External carbon closure cannot replace intracellular Sv=0."
+        }
+      },
+      {
+        "id": "flux",
+        "label": {
+          "zh": "允许的通量",
+          "en": "Allowed flux"
+        },
+        "role": {
+          "zh": "显示模型选择的解",
+          "en": "Shows a model-selected solution"
+        },
+        "phenomenon": {
+          "zh": "换目标可改变最优点而不改变可行域。",
+          "en": "Changing the objective can change the optimum without changing feasibility."
+        },
+        "knowledge": {
+          "zh": "最优解不是细胞的实测状态。",
+          "en": "An optimum is not a measured cellular state."
+        }
+      },
+      {
+        "id": "product",
+        "label": {
+          "zh": "模型产品排放",
+          "en": "Modeled product drain"
+        },
+        "role": {
+          "zh": "报告给定条件的预测",
+          "en": "Reports a conditional prediction"
+        },
+        "phenomenon": {
+          "zh": "收紧底物预算可降低产品上界。",
+          "en": "A tighter substrate budget can lower the product bound."
+        },
+        "knowledge": {
+          "zh": "模型数值不直接等于g/L或真实发酵得率。",
+          "en": "Model units are not directly g/L or measured fermentation yield."
+        }
+      },
+      {
+        "id": "chassis",
+        "label": {
+          "zh": "模型外的细胞",
+          "en": "The cell outside the model"
+        },
+        "role": {
+          "zh": "提醒模型省略的生理",
+          "en": "Reminds us of omitted physiology"
+        },
+        "phenomenon": {
+          "zh": "最大产品目标甚至允许模型生物量排放为零。",
+          "en": "The product-only objective can permit zero biomass drain."
+        },
+        "knowledge": {
+          "zh": "可行的数学点不保证能制造的细胞。",
+          "en": "A feasible mathematical point does not establish a manufacturable cell."
+        }
+      }
+    ],
+    "missions": [
+      {
+        "id": "w6-objective",
+        "title": {
+          "zh": "换目标，不是换细胞事实",
+          "en": "Changing an objective is not changing a biological fact"
+        },
+        "brief": {
+          "zh": "同一套约束里，增长和产品目标会给出不同选择。",
+          "en": "The same constraints can select different solutions for growth and product objectives."
+        },
+        "goal": {
+          "zh": "切换目标并观察最优分配。",
+          "en": "Switch the objective and inspect the optimal allocation."
+        },
+        "steps": [
+          {
+            "id": "constraints",
+            "instruction": {
+              "zh": "点击预算门，先看三条约束。",
+              "en": "Click the budget gate and inspect all three constraints."
+            },
+            "action": "observe",
+            "control": "balance",
+            "target": "balance",
+            "tolerance": 0,
+            "observation": {
+              "zh": "b+p≤10、2b+p≤14、b+2p≤18共同定义可行域。",
+              "en": "b+p≤10, 2b+p≤14 and b+2p≤18 jointly define feasibility."
+            },
+            "explanation": {
+              "zh": "不能漏掉第一条预算约束。",
+              "en": "Do not omit the first budget constraint."
+            }
+          },
+          {
+            "id": "growth-objective",
+            "instruction": {
+              "zh": "把产品目标分配调到0%，选择模型增长目标。",
+              "en": "Set product-objective allocation to 0% to select modeled growth."
+            },
+            "action": "adjust",
+            "control": "allocation",
+            "target": 0,
+            "tolerance": 1,
+            "observation": {
+              "zh": "同一可行域中选中了增长端的最优解。",
+              "en": "The growth-side optimum is selected within the same feasible set."
+            },
+            "explanation": {
+              "zh": "这是目标函数的改变，不是证明细胞一定优先增长。",
+              "en": "This changes the objective; it does not prove that a cell prioritizes growth."
+            }
+          },
+          {
+            "id": "solution",
+            "instruction": {
+              "zh": "点击通量支路，观察选中的模型流量。",
+              "en": "Click the flux branch and inspect the selected model flows."
+            },
+            "action": "observe",
+            "control": "flux",
+            "target": "flux",
+            "tolerance": 0,
+            "observation": {
+              "zh": "你把约束、目标和输出分开了。",
+              "en": "You separated constraints, objective and output."
+            },
+            "explanation": {
+              "zh": "将这三个部分分别记入模型审计卡。",
+              "en": "Record these three parts separately in the model audit."
+            }
+          }
+        ],
+        "source": "en Ch12 §2 / EN12-Q02, complete two-variable toy model.",
+        "startState": {}
+      },
+      {
+        "id": "w6-budget",
+        "title": {
+          "zh": "收紧预算，重算承诺",
+          "en": "Tighten the budget and recalculate the promise"
+        },
+        "brief": {
+          "zh": "最大产品预测需要怎样的底物预算？",
+          "en": "What substrate budget does the product prediction require?"
+        },
+        "goal": {
+          "zh": "先比较目标，再把第一预算从10收紧至8。",
+          "en": "Compare the objective, then tighten the first budget from 10 to 8."
+        },
+        "steps": [
+          {
+            "id": "first-growth",
+            "instruction": {
+              "zh": "先把产品目标分配降到0%。",
+              "en": "First lower product-objective allocation to 0%."
+            },
+            "action": "adjust",
+            "control": "allocation",
+            "target": 0,
+            "tolerance": 1,
+            "observation": {
+              "zh": "增长目标提供了一个对照。",
+              "en": "The growth objective provides a comparator."
+            },
+            "explanation": {
+              "zh": "对照与产品目标仍使用同一可行域。",
+              "en": "The comparator and product objective still use the same feasible set."
+            }
+          },
+          {
+            "id": "budget-eight",
+            "instruction": {
+              "zh": "把底物预算旋钮调到80%，即模型预算8。",
+              "en": "Set the substrate-budget control to 80%, meaning budget 8."
+            },
+            "action": "adjust",
+            "control": "feed",
+            "target": 80,
+            "tolerance": 1,
+            "observation": {
+              "zh": "可行域收缩；改变的是约束，不只是目标。",
+              "en": "The feasible set contracts; a constraint has changed, not only the objective."
+            },
+            "explanation": {
+              "zh": "10与8来自教材玩具模型的预算比较，不是实际进料浓度。",
+              "en": "Ten and eight are budgets in the teaching model, not feed concentrations."
+            }
+          },
+          {
+            "id": "product-objective",
+            "instruction": {
+              "zh": "再把目标切到100%产品。",
+              "en": "Now select the 100% product objective."
+            },
+            "action": "adjust",
+            "control": "allocation",
+            "target": 100,
+            "tolerance": 1,
+            "observation": {
+              "zh": "产品上界从默认预算的9降为8。",
+              "en": "The product bound falls from the default-budget value 9 to 8."
+            },
+            "explanation": {
+              "zh": "这个差异是条件性模型预测，下一步仍需实验验证。",
+              "en": "The difference is a conditional model prediction that still needs experimental validation."
+            }
+          }
+        ],
+        "source": "en Ch12 §2 / EN12-Q02; same constraints and objective as the supplied R example.",
+        "startState": {}
+      }
+    ],
+    "sceneCaption": {
+      "zh": "可操作的教学仿真；场景、粒子与归一化旋钮用于解释机制，不是工业现场实测或经标定的数字孪生。",
+      "en": "An interactive teaching simulation. Scenes, particles and normalized controls explain mechanisms; they are not on-site measurements or a calibrated industrial digital twin."
+    }
+  },
+  {
+    "week": 7,
+    "title": {
+      "zh": "穿过组学层，找到证据断点",
+      "en": "Move through omics layers to find the evidence gap"
+    },
+    "location": {
+      "zh": "证据观测台 · RNA、蛋白与通量",
+      "en": "Evidence observatory · RNA, protein and flux"
+    },
+    "brief": {
+      "zh": "一个AI建议把“蛋白升高”直接写成“通量提高”。你可以把不同证据层分开，看见这一步推断缺了什么。",
+      "en": "An AI suggestion turns “more protein” directly into “more flux”. Separate the evidence layers and inspect what that inference is missing."
+    },
+    "missionLabel": {
+      "zh": "让每一条主张找到它的测量",
+      "en": "Match every claim to its measurement"
+    },
+    "controls": [
+      "layer",
+      "cofactor",
+      "intervention"
+    ],
+    "focusObjects": [
+      {
+        "id": "rna",
+        "label": {
+          "zh": "RNA层",
+          "en": "RNA layer"
+        },
+        "role": {
+          "zh": "报告转录相关丰度",
+          "en": "Reports transcript abundance"
+        },
+        "phenomenon": {
+          "zh": "丰度变化不是反应速率。",
+          "en": "An abundance change is not a reaction rate."
+        },
+        "knowledge": {
+          "zh": "RNA、蛋白、活性和通量之间都有需要验证的环节。",
+          "en": "RNA, protein, activity and flux are connected by steps that require validation."
+        }
+      },
+      {
+        "id": "protein",
+        "label": {
+          "zh": "蛋白层",
+          "en": "Protein layer"
+        },
+        "role": {
+          "zh": "报告潜在催化资源",
+          "en": "Reports potential catalytic resources"
+        },
+        "phenomenon": {
+          "zh": "相同蛋白量可以有不同活性。",
+          "en": "The same protein amount can have different activity."
+        },
+        "knowledge": {
+          "zh": "丰度不等于活性，也不等于通量。",
+          "en": "Abundance is neither activity nor flux."
+        }
+      },
+      {
+        "id": "cofactor",
+        "label": {
+          "zh": "功能资源",
+          "en": "Functional resources"
+        },
+        "role": {
+          "zh": "改变潜在容量能否实现",
+          "en": "Affects whether potential capacity is realized"
+        },
+        "phenomenon": {
+          "zh": "资源条件改变时，丰度可以保持不变。",
+          "en": "Resource conditions can change while abundance remains constant."
+        },
+        "knowledge": {
+          "zh": "竞争机制需要独立测量。",
+          "en": "Competing mechanisms need independent measurements."
+        }
+      },
+      {
+        "id": "flux",
+        "label": {
+          "zh": "通量假说",
+          "en": "Flux hypothesis"
+        },
+        "role": {
+          "zh": "显示假定模型的功能结果",
+          "en": "Shows assumed model function"
+        },
+        "phenomenon": {
+          "zh": "这里的通量动画是模型假说，不是新增测量。",
+          "en": "The flux animation is a model hypothesis, not a new measurement."
+        },
+        "knowledge": {
+          "zh": "对AI建议需要单位、边界、守恒与原始证据审计。",
+          "en": "Audit AI suggestions for units, boundaries, balances and primary evidence."
+        }
+      }
+    ],
+    "missions": [
+      {
+        "id": "w7-layers",
+        "title": {
+          "zh": "逐层看，不跨层跳结论",
+          "en": "Inspect each layer without jumping to a conclusion"
+        },
+        "brief": {
+          "zh": "同一靶点在不同组学层有什么证据？",
+          "en": "What evidence does the same target have at different omics layers?"
+        },
+        "goal": {
+          "zh": "分别观察RNA与蛋白，保留它们的证据层级。",
+          "en": "Inspect RNA and protein separately, retaining their evidence levels."
+        },
+        "steps": [
+          {
+            "id": "rna-layer",
+            "instruction": {
+              "zh": "切换到RNA层。",
+              "en": "Switch to the RNA layer."
+            },
+            "action": "select",
+            "control": "layer",
+            "target": "rna",
+            "tolerance": 0,
+            "observation": {
+              "zh": "当前显示的是模拟RNA丰度。",
+              "en": "The view shows simulated RNA abundance."
+            },
+            "explanation": {
+              "zh": "这些数值没有重复或显著性检验，不能当作真实组学结果。",
+              "en": "These values have no replicates or significance tests and are not real omics results."
+            }
+          },
+          {
+            "id": "rna",
+            "instruction": {
+              "zh": "点击RNA对象。",
+              "en": "Click the RNA object."
+            },
+            "action": "observe",
+            "control": "rna",
+            "target": "rna",
+            "tolerance": 0,
+            "observation": {
+              "zh": "RNA信息被单独定位。",
+              "en": "RNA evidence is located independently."
+            },
+            "explanation": {
+              "zh": "下一层需要独立证据，而不是把RNA改名为通量。",
+              "en": "The next layer needs independent evidence rather than relabeling RNA as flux."
+            }
+          },
+          {
+            "id": "protein-layer",
+            "instruction": {
+              "zh": "再切换到蛋白层。",
+              "en": "Switch to the protein layer."
+            },
+            "action": "select",
+            "control": "layer",
+            "target": "protein",
+            "tolerance": 0,
+            "observation": {
+              "zh": "你看到了另一个丰度层，而非通量验证。",
+              "en": "You see another abundance layer, not a flux validation."
+            },
+            "explanation": {
+              "zh": "保持层级区别，才能设计区分性测量。",
+              "en": "Preserving layer distinctions enables discriminating measurements."
+            }
+          },
+          {
+            "id": "protein",
+            "instruction": {
+              "zh": "点击蛋白对象。",
+              "en": "Click the protein object."
+            },
+            "action": "observe",
+            "control": "protein",
+            "target": "protein",
+            "tolerance": 0,
+            "observation": {
+              "zh": "蛋白丰度与功能输出可以被分别讨论。",
+              "en": "Protein abundance and functional output can be discussed separately."
+            },
+            "explanation": {
+              "zh": "把“支持什么”与“不支持什么”分别写进证据链。",
+              "en": "Record both what the evidence supports and what it does not support."
+            }
+          }
+        ],
+        "source": "QCD W7; en Ch13–14; RNA/protein numbers are fixed explicit teaching simulations.",
+        "startState": {}
+      },
+      {
+        "id": "w7-counterexample",
+        "title": {
+          "zh": "同样的丰度，不同的功能",
+          "en": "The same abundance, different function"
+        },
+        "brief": {
+          "zh": "制造一个反例：丰度不变，但功能条件改变。",
+          "en": "Construct a counterexample: keep abundance fixed while changing functional conditions."
+        },
+        "goal": {
+          "zh": "降低辅因子支持，观察通量假说与丰度分离。",
+          "en": "Lower cofactor support and inspect the separation of assumed flux from abundance."
+        },
+        "steps": [
+          {
+            "id": "flux-layer",
+            "instruction": {
+              "zh": "切换到通量层。",
+              "en": "Switch to the flux layer."
+            },
+            "action": "select",
+            "control": "layer",
+            "target": "flux",
+            "tolerance": 0,
+            "observation": {
+              "zh": "动画明确标为模型假说。",
+              "en": "The animation is explicitly a model hypothesis."
+            },
+            "explanation": {
+              "zh": "不能把动画当作额外的通量实验。",
+              "en": "Do not treat animation as an additional flux experiment."
+            }
+          },
+          {
+            "id": "restrict-resource",
+            "instruction": {
+              "zh": "把辅因子支持降到20–30%。",
+              "en": "Lower cofactor support to 20–30%."
+            },
+            "action": "adjust",
+            "control": "cofactor",
+            "target": {
+              "min": 20,
+              "max": 30
+            },
+            "tolerance": 0,
+            "observation": {
+              "zh": "假设通量下降，而RNA和蛋白比值仍相同。",
+              "en": "Assumed flux falls while the RNA and protein ratios stay the same."
+            },
+            "explanation": {
+              "zh": "这是证明“丰度足以确定通量”不成立的模型反例，不是某真实菌株机制证明。",
+              "en": "This is a model counterexample to abundance determining flux, not proof of a mechanism in a real strain."
+            }
+          },
+          {
+            "id": "functional",
+            "instruction": {
+              "zh": "点击通量支路，检查需要的独立验证。",
+              "en": "Click the flux branch and inspect the need for independent validation."
+            },
+            "action": "observe",
+            "control": "flux",
+            "target": "flux",
+            "tolerance": 0,
+            "observation": {
+              "zh": "一条跨层跳跃的AI断言已暴露证据缺口。",
+              "en": "The evidence gap in an AI claim that jumps across layers is now visible."
+            },
+            "explanation": {
+              "zh": "至少审计三条AI输出，保留工具、来源、接受／拒绝理由与下一实验。",
+              "en": "Audit at least three AI outputs and retain tools, sources, decisions and the next experiment."
+            }
+          }
+        ],
+        "source": "en Ch13–14; fixed abundance and variable functional support are an illustrative counterexample.",
+        "startState": {
+          "layer": "protein"
+        }
+      }
+    ],
+    "sceneCaption": {
+      "zh": "可操作的教学仿真；场景、粒子与归一化旋钮用于解释机制，不是工业现场实测或经标定的数字孪生。",
+      "en": "An interactive teaching simulation. Scenes, particles and normalized controls explain mechanisms; they are not on-site measurements or a calibrated industrial digital twin."
+    }
+  },
+  {
+    "week": 8,
+    "title": {
+      "zh": "把发酵成果送到产品终点",
+      "en": "Carry the fermentation result to the final product"
+    },
+    "location": {
+      "zh": "回收生产线 · DBTL终局",
+      "en": "Recovery line · the DBTL finale"
+    },
+    "brief": {
+      "zh": "发酵罐里有40 kg产品，不代表仓库能收到40 kg。跟着这一批物料走过回收链，决定下一轮应该改哪里。",
+      "en": "Forty kilograms in the fermenter does not mean forty kilograms reaches storage. Follow the batch through recovery and choose the next improvement."
+    },
+    "missionLabel": {
+      "zh": "在同一产品边界下完成最后一轮判断",
+      "en": "Make the final judgment on the same product boundary"
+    },
+    "controls": [
+      "recovery"
+    ],
+    "focusObjects": [
+      {
+        "id": "vessel",
+        "label": {
+          "zh": "发酵终点",
+          "en": "Fermentation endpoint"
+        },
+        "role": {
+          "zh": "定义回收链的起点",
+          "en": "Defines the start of recovery"
+        },
+        "phenomenon": {
+          "zh": "发酵量与回收量不是同一个数字。",
+          "en": "Fermented and recovered amounts are different numbers."
+        },
+        "knowledge": {
+          "zh": "先定义产品身份、纯度和量基。",
+          "en": "Define product identity, purity and amount basis first."
+        }
+      },
+      {
+        "id": "recovery",
+        "label": {
+          "zh": "回收级联",
+          "en": "Recovery cascade"
+        },
+        "role": {
+          "zh": "追踪逐级损失",
+          "en": "Tracks stagewise losses"
+        },
+        "phenomenon": {
+          "zh": "三段回收率相乘，不是相加。",
+          "en": "Three recovery fractions multiply; they do not add."
+        },
+        "knowledge": {
+          "zh": "放大、纯度与成本需要另外的证据。",
+          "en": "Scale, purity and cost need additional evidence."
+        }
+      },
+      {
+        "id": "product",
+        "label": {
+          "zh": "最终产品罐",
+          "en": "Final product tank"
+        },
+        "role": {
+          "zh": "对应可交付的产品量",
+          "en": "Represents deliverable product"
+        },
+        "phenomenon": {
+          "zh": "改变一段回收，会改变整条链的最终量。",
+          "en": "Changing one stage changes the amount at the end of the chain."
+        },
+        "knowledge": {
+          "zh": "人工、模型与AI路线必须使用同一产品和边界。",
+          "en": "Human, model and AI-assisted routes need the same product and boundary."
+        }
+      },
+      {
+        "id": "sensor",
+        "label": {
+          "zh": "停止与返工关口",
+          "en": "Stop and rework gate"
+        },
+        "role": {
+          "zh": "把证据转成下一步决策",
+          "en": "Turns evidence into the next decision"
+        },
+        "phenomenon": {
+          "zh": "高回收率不自动回答是否值得继续。",
+          "en": "High recovery does not automatically answer whether to continue."
+        },
+        "knowledge": {
+          "zh": "停止标准要在结果出来之前声明。",
+          "en": "State stopping criteria before seeing the outcome."
+        }
+      }
+    ],
+    "missions": [
+      {
+        "id": "w8-loss",
+        "title": {
+          "zh": "跟随损失，走到产品终点",
+          "en": "Follow the losses to the product endpoint"
+        },
+        "brief": {
+          "zh": "第二段回收出现了问题。看看同一批产品最后还剩多少。",
+          "en": "The second recovery stage is underperforming. Inspect what remains from the same batch."
+        },
+        "goal": {
+          "zh": "降低一段回收率，观察连乘损失。",
+          "en": "Reduce one recovery fraction and inspect compounded losses."
+        },
+        "steps": [
+          {
+            "id": "cascade",
+            "instruction": {
+              "zh": "点击回收级联。",
+              "en": "Click the recovery cascade."
+            },
+            "action": "observe",
+            "control": "recovery",
+            "target": "recovery",
+            "tolerance": 0,
+            "observation": {
+              "zh": "默认算例从40 kg依次经过三段回收。",
+              "en": "The default example sends 40 kg through three stages."
+            },
+            "explanation": {
+              "zh": "95%、90%、92%来自教材条件算例，不是现场实测。",
+              "en": "The 95%, 90% and 92% fractions are textbook example inputs, not on-site measurements."
+            }
+          },
+          {
+            "id": "loss",
+            "instruction": {
+              "zh": "把第二段回收率降低到70%。",
+              "en": "Lower the second recovery fraction to 70%."
+            },
+            "action": "adjust",
+            "control": "recovery",
+            "target": 0.7,
+            "tolerance": 0.01,
+            "observation": {
+              "zh": "损失沿后续阶段继续传递。",
+              "en": "The loss propagates through subsequent stages."
+            },
+            "explanation": {
+              "zh": "发酵产率与最终回收产率必须分开。",
+              "en": "Distinguish fermentation yield from final recovered yield."
+            }
+          },
+          {
+            "id": "final",
+            "instruction": {
+              "zh": "点击最终产品罐。",
+              "en": "Click the final product tank."
+            },
+            "action": "observe",
+            "control": "product",
+            "target": "product",
+            "tolerance": 0,
+            "observation": {
+              "zh": "你定位到了真正的交付边界。",
+              "en": "You located the actual delivery boundary."
+            },
+            "explanation": {
+              "zh": "所有路线都必须在这一边界比较。",
+              "en": "Compare all routes at this boundary."
+            }
+          }
+        ],
+        "source": "en Ch16 worked clinic / EN16-Q02, recovery-chain example.",
+        "startState": {}
+      },
+      {
+        "id": "w8-improve",
+        "title": {
+          "zh": "改哪里，何时停？",
+          "en": "What should change, and when should we stop?"
+        },
+        "brief": {
+          "zh": "修复回收后，仍需判断收益是否值得代价。",
+          "en": "After improving recovery, judge whether the benefit justifies its costs."
+        },
+        "goal": {
+          "zh": "提高一段回收，保留边界与停止标准。",
+          "en": "Improve one recovery stage while retaining boundaries and stopping criteria."
+        },
+        "steps": [
+          {
+            "id": "improve",
+            "instruction": {
+              "zh": "把第二段回收率提高到96–98%。",
+              "en": "Raise the second-stage recovery to 96–98%."
+            },
+            "action": "adjust",
+            "control": "recovery",
+            "target": {
+              "min": 0.96,
+              "max": 0.98
+            },
+            "tolerance": 0,
+            "observation": {
+              "zh": "最终回收量增加，但经济结论仍未自动成立。",
+              "en": "Recovered amount rises, but an economic conclusion does not follow automatically."
+            },
+            "explanation": {
+              "zh": "改善工艺必须同时报告纯度、成本和资源条件。",
+              "en": "A process improvement also needs purity, cost and resource conditions."
+            }
+          },
+          {
+            "id": "stop",
+            "instruction": {
+              "zh": "点击停止与返工关口。",
+              "en": "Click the stop and rework gate."
+            },
+            "action": "observe",
+            "control": "sensor",
+            "target": "sensor",
+            "tolerance": 0,
+            "observation": {
+              "zh": "下一轮应由证据和预先声明的标准决定。",
+              "en": "Evidence and prespecified criteria should determine the next round."
+            },
+            "explanation": {
+              "zh": "不要因为已经投入很多轮实验，就自动继续。",
+              "en": "Past investment does not automatically justify another round."
+            }
+          },
+          {
+            "id": "same-boundary",
+            "instruction": {
+              "zh": "再次点击回收链，确认三条路线比较的共同边界。",
+              "en": "Click recovery again and confirm the common boundary for three-route comparison."
+            },
+            "action": "observe",
+            "control": "recovery",
+            "target": "recovery",
+            "tolerance": 0,
+            "observation": {
+              "zh": "发酵、回收和最终产品证据被连成一条可追踪的链。",
+              "en": "Fermentation, recovery and final-product evidence form one traceable chain."
+            },
+            "explanation": {
+              "zh": "将人工、模型、AI建议及其接受／拒绝理由汇入最终DBTL档案。",
+              "en": "Bring human, model and AI-assisted proposals and decisions into the final DBTL dossier."
+            }
+          }
+        ],
+        "source": "QCD W8; en Ch15–16; stopping and matched-boundary route comparison.",
+        "startState": {}
+      }
+    ],
+    "sceneCaption": {
+      "zh": "可操作的教学仿真；场景、粒子与归一化旋钮用于解释机制，不是工业现场实测或经标定的数字孪生。",
+      "en": "An interactive teaching simulation. Scenes, particles and normalized controls explain mechanisms; they are not on-site measurements or a calibrated industrial digital twin."
+    }
+  }
+]
