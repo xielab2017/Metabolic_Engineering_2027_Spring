@@ -9,6 +9,14 @@ Thursday periods 3–4 · proposed dates 25 February–15 April 2027, pending th
 课程页面会按网络所在国家或地区自动选择中文或英文，也可以手动切换：  
 **<https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/>**
 
+## 网页学习工具 · FluxLab Companion V2.0.0
+
+[打开学习工具](https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/Study%20Tool_Web/index.html) · [班级入口与使用流程](https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/Study%20Tool_Web/account.html) · [V2.0.0 版本与完整说明](https://github.com/xielab2017/Metabolic_Engineering_2027_Spring/tree/V2.0.0)
+
+公开站可体验八周双语模拟与自测。私有班级支持教师授权学号、发放个人登录码、首次登记四项个人资料、按周记录学习活动、A2 跨设备续写与提交回执。教师可将正式版本与按周学习计数归档到私有 GitHub 仓库。微信扫码需在班级服务上配置微信应用。选课学生使用教师单独发放的私有班级网址。
+
+The public site presents eight weeks of bilingual simulations. The private classroom supports roster-based sign-in, optional WeChat authorisation, weekly activity, A2 drafts, submission receipts and a private GitHub archive. [教师部署与授权 · Instructor setup](https://github.com/xielab2017/Metabolic_Engineering_2027_Spring/blob/V2.0.0/docs/班级登记与A2试点.md)
+
 ![A teaching illustration of a microbial cell factory feeding a collected product, with a bioreactor in the background.](assets/img/hero-cell-factory.jpg)
 
 能合成，不等于能制造。这门课从产物倒推碳源、前体、能量和还原力，再进入通路设计、辅因子、动态调控、底盘、基因组尺度模型、多组学和 DBTL。人工智能可以参与检索、候选生成和代码解释；关键科学陈述要由人核对，并留下来源和取舍理由。
@@ -16,14 +24,6 @@ Thursday periods 3–4 · proposed dates 25 February–15 April 2027, pending th
 Being able to make a molecule is not the same as being able to manufacture it. The course works backward from a product to carbon, precursor, energy and reducing power, then moves through pathway design, cofactors, dynamic control, chassis choice, genome-scale models, multi-omics and DBTL. AI may help with search, candidates and code. A person still checks the scientific claims and keeps the source and the reason for each choice.
 
 课堂不把矩阵推导当主线。TRY、物料守恒、辅因子收支、稳态 `S·v = 0` 和目标函数要会用。Matrix derivation is not the spine of class.
-
-## 网页学习工具 · Web study tool V1.0.0
-
-[打开学习工具 · Launch FluxLab Companion](https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/Study%20Tool_Web/) · [第一周 · Week 1](https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/Study%20Tool_Web/week1.html) · [使用说明 · User guide](Study%20Tool_Web/README.md)
-
-八周共 16 章。课前可从教材原图和双语选段入手，课堂中先预测、再改变工况，把观察存入作业工作台。课后可在习题实验室自测，按错题回到对应知识点。学习进度保存在当前浏览器，可导出备份。
-
-Each week pairs two chapters with an interactive case. Read the figure, predict an outcome, change a condition and save the evidence to your assignment. The online study guide recommends textbook passages using your practice record. The user guide also explains how to enable optional local AI reading selection.
 
 ## 八周 Eight weeks
 
