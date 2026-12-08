@@ -24,10 +24,25 @@ const copy = {
   studyRecord:['我的学习记录','My learning record'],refreshRecord:['刷新记录与归档状态','Refresh activity and archive status'],
   skip:['跳至班级','Skip to class'],overview:['学习总览','Course overview'],
   title:['我的班级','My class'],course:['代谢工程 · 2027 春季','Metabolic Engineering · Spring 2027'],
-  join:['首次使用 · 微信扫码登录','First visit · Sign in with WeChat'],joinDesc:['用微信确认身份后，自己填写姓名、学号、邮箱和电话。教师核对后，同一微信可直接进入班级。','Sign in with WeChat, then enter your name, student number, email and phone. Once your instructor approves your enrolment, return with the same WeChat account.'],
-  login:['微信登录','Sign in with WeChat'],demoLogin:['进入本机演示','Open local demo'],
+  scanTitle:['用微信扫码进入班级','Sign in with WeChat'],
+  scanInfo:['点击下方按钮打开微信官方二维码。用手机微信扫一扫并确认后，回到这里填写首次登记资料。','Open the official WeChat QR code below. Scan it in WeChat and confirm on your phone to continue to registration.'],
+  scanAction:['显示微信登录二维码','Show WeChat sign-in QR code'],
+  mobileTitle:['微信授权登录','Sign in within WeChat'],
+  mobileInfo:['点击下方按钮，在微信中确认授权后即可继续。','Continue below and authorise access in WeChat.'],
+  mobileAction:['在微信中授权','Continue in WeChat'],
+  portalTitle:['进入私有班级','Enter your private class'],
+  portalInfo:['前往班级服务，使用微信完成身份确认。','Open the class portal to sign in with WeChat.'],
+  portalAction:['前往班级登录','Open class sign-in'],
+  publicTitle:['公开课程 · 班级登录尚未开放','Public course · Class sign-in is not open yet'],
+  publicInfo:['八周课程和自测可直接浏览。正式入班请使用任课教师发放的班级登录网址。','Browse all eight weeks and their self-checks. To enrol, use the class sign-in link from your instructor.'],
+  unavailableTitle:['此入口暂未开通微信登录','WeChat sign-in is unavailable here'],
+  unavailableInfo:['首次登记需等待微信登录开通。已入班且持有个人登录码的学生可以使用下方的学号登录入口。','First-time registration opens when WeChat sign-in is connected. Returning students with a personal access code can use the student-number sign-in below.'],
+  offlineTitle:['暂时无法连接班级服务','The class service is unavailable'],
+  offlineInfo:['请稍后刷新，或使用教师提供的班级网址。你仍然可以浏览公开课程。','Refresh later or use the class link from your instructor. The public course is available below.'],
+  demoTitle:['体验首次入班','Preview first-time registration'],
+  demoInfo:['进入演示后可填写四项虚构资料，体验首次登记。演示记录仅保存在这台电脑上。','Enter the demo and use fictional details to try the four-field registration form. Demo records stay on this computer.'],
+  demoLogin:['进入本机演示','Open local demo'],
   guest:['以游客身份浏览课程','Browse the course as a guest'],returning:['已入班学生 · 使用个人登录码','Returning students · Use a personal access code'],
-  unavailable:['此入口尚未接通微信登录。你现在可以进入公开课程，浏览八周内容和自测。','WeChat sign-in is not connected at this address. You can explore all eight weeks and their self-checks in the public course.'],
   demo:['本机演示 · 请使用虚构资料','Local demo · Use fictitious details'],
   enrol:['首次登录登记','First-time registration'],
   enrolDesc:['请填写选课时使用的姓名、学号，以及本人可以接收课程通知的邮箱和电话。所有项目均为必填。','Enter your name and student number as enrolled, and an email address and phone number where course staff can reach you. All fields are required.'],
@@ -141,7 +156,7 @@ function language() {
   document.querySelectorAll('[data-lang]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.lang===lang)));
   for(const [id,notice] of notices) say(id,notice.key,notice.error);
   $('switch-link').textContent=tr($('link-form').hidden?'showLink':'showEnrol');
-  if(session?.demo) $('login').textContent=tr('demoLogin');
+  if (!$('guest').hidden) renderGuest();
   if(importTexts) $('preview-text').textContent = importTexts[lang];
   if(remote) $('remote-text').textContent = remote.draft.text || tr('emptyRemote');
   renderPersonal();renderAssignment();
@@ -157,13 +172,32 @@ function reveal(status) {
   }
   $('demo').hidden = !session?.demo;
 }
+function guestContent() {
+  if (externalPortal) return ['portalTitle','portalInfo','portalAction',ownPortal.href];
+  if (session?.demo) return ['demoTitle','demoInfo','demoLogin',apiBase+'/login'];
+  if (session?.ready) {
+    return /MicroMessenger/i.test(navigator.userAgent)
+      ? ['mobileTitle','mobileInfo','mobileAction',apiBase+'/login']
+      : ['scanTitle','scanInfo','scanAction',apiBase+'/login'];
+  }
+  if (session?.studentLogin) return ['unavailableTitle','unavailableInfo'];
+  if (location.hostname.endsWith('.github.io') || location.protocol==='file:') return ['publicTitle','publicInfo'];
+  return ['offlineTitle','offlineInfo'];
+}
+function renderGuest() {
+  const [title, instructions, action, url] = guestContent();
+  $('join-title').textContent=tr(title);
+  $('join-instructions').textContent=tr(instructions);
+  const login=$('login');
+  login.hidden=!url;
+  login.textContent=action ? tr(action) : '';
+  if(url) login.href=url;
+  else login.removeAttribute('href');
+  $('returning').hidden=!session?.studentLogin;
+}
 function guest() {
   reveal('guest');
-  $('login').hidden = !session?.ready && !externalPortal;
-  $('login').href = externalPortal ? ownPortal.href : apiBase+'/login';
-  $('login').textContent = session?.demo ? tr('demoLogin') : tr('login');
-  $('returning').hidden=!session?.studentLogin;
-  $('unavailable').hidden = !$('login').hidden;
+  renderGuest();
 }
 async function api(path,method='GET',data) {
   let response;
