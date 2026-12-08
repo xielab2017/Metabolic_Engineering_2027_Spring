@@ -4,6 +4,7 @@ from http.cookies import SimpleCookie
 from http.server import ThreadingHTTPServer
 import json
 import os
+import re
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from threading import Thread
@@ -24,7 +25,7 @@ class ClassroomHTTPTest(unittest.TestCase):
         self.addCleanup(server.server_close)
         self.host, self.port = server.server_address
         self.origin = f"http://{self.host}:{self.port}"
-        self.ident = app.Identity(db, self.origin, app.ACCOUNT, env={"FLUXLAB_DEV_LOGIN": "1"})
+        self.ident = app.Identity(db, self.origin, app.ACCOUNT, env={"FLUXLAB_DEV_LOGIN": "1", "FLUXLAB_PRIVATE_CLASS": "1"})
         with app.connection(db) as conn:
             learning.init_db(conn)
         self.db = db
@@ -85,7 +86,7 @@ class ClassroomHTTPTest(unittest.TestCase):
         self.api("GET", "a2", expect=403)
         profile = {"studentId": "HTTP-QA-271", "name": "课堂测试姓名", "phone": "+12025550174",
                    "email": "fluxlab-e2e-271@example.invalid"}
-        form = dict(profile, inviteCode=self.ident.invite(profile["studentId"]))
+        form = profile
         for field in profile:
             with self.subTest(missing=field):
                 incomplete = form.copy()
@@ -96,6 +97,13 @@ class ClassroomHTTPTest(unittest.TestCase):
         self.api("POST", "register", invalid, 422)
         self.api("POST", "register", dict(form, phone="not-a-phone"), 422)
         session = self.api("POST", "register", form)
+        self.assertEqual(session["status"], "pending_approval")
+        self.api("POST", "register", form)
+        self.assertEqual(len(self.ident.pending_report()), 1)
+        self.api("GET", "a2", expect=403)
+        self.api("GET", "progress", expect=403)
+        self.ident.review(self.ident.pending_report()[0]["requestId"], approve=True)
+        session = self.api("GET", "session")
         self.assertEqual((session["status"], session["profile"]), ("registered", profile))
         self.csrf = session["csrf"]
         self.assertEqual(self.api("GET", "a2")["draft"]["revision"], 0)
@@ -113,11 +121,40 @@ class ClassroomHTTPTest(unittest.TestCase):
         self.assertEqual((session["status"], session["profile"]), ("registered", profile))
         self.assertEqual(self.api("GET", "a2"), receipt)
         self.assertEqual(self.ident.login_report()[0]["loginCount"], 2)
+        for assignment in ['a1', 'a3', 'a4', 'a5']:
+            with self.subTest(assignment=assignment):
+                new_work = dict(text=assignment+" work", revision=0, submissionId=submit["submissionId"])
+                self.assertEqual(self.api("GET", assignment)["draft"]["revision"], 0)
+                item = self.api("POST", assignment+"/submit", new_work)
+                self.assertEqual(item["receipt"]["version"], 1)
+                self.assertEqual(self.api("POST", assignment+"/submit", new_work), item)
+        self.api("POST", "a6/submit", new_work, 404)
+        with app.connection(self.db) as conn:
+            from unittest.mock import Mock
+            target = Mock(repo="instructor/private")
+            app.github_archive.sync(conn, target)
+            exported = {path: item for (path, item), _ in target.put_once.call_args_list}
+            self.assertEqual(len(exported), 6)
+            folder = next(path for path in exported if path.endswith("/profile.json")).rsplit("/",1)[0]
+            alias = folder.split("/")[-1]
+            self.assertEqual(exported[folder+"/profile.json"], dict(profile, courseAlias=alias))
+            for assignment in learning.ASSIGNMENTS:
+                item = exported[folder+"/"+assignment+"/v1.json"]
+                self.assertEqual((item["courseAlias"],item["assignment"]), (alias,assignment))
+            app.github_archive.sync(conn, target)
+            self.assertEqual(target.put_once.call_count, 6)
+
 
         self.api("POST", "logout", {})
         self.api("GET", "a2", expect=401)
         code, _, public_page = self.request("GET", "/companion/account.html")
         self.assertEqual(code, 200)
+        guest_targets = re.findall(r'<a href="([^"]+)"[^>]*data-copy="guest"', public_page)
+        self.assertTrue(guest_targets)
+        self.assertEqual(set(guest_targets), {
+            "https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/Study%20Tool_Web/index.html"})
+        code, headers, _ = self.request("GET", "/companion/week1.html")
+        self.assertEqual((code, headers["Location"]), (303, "/companion/account.html"))
         with app.connection(self.db) as conn:
             summary = learning.teacher_report(conn)
             target = self.private / "archive"

@@ -15,15 +15,15 @@ Thursday periods 3–4 · proposed dates 25 February–15 April 2027, pending th
 
 | V2 功能 | 学生与教师怎样使用 |
 | --- | --- |
-| 私有班级与登录 | 教师逐个授权学号，学生凭学号和个人登录码进入。配置了微信应用的班级也支持电脑扫码、微信内授权。 |
-| 首次登记 | 核对姓名、学号、电子邮件和联系电话。再次登录可取回个人班级档案。 |
+| 私有班级与登录 | 首次用微信登录。电脑端扫码，微信内授权。游客可直接打开八周公开课程。 |
+| 首次登记 | 学生自行登记姓名、学号、电子邮件和联系电话。教师核对选课身份后开通班级，同一微信下次直接取回学习记录。 |
 | 学习记录 | 登录后按周记录课程访问和形成性练习作答次数，学生可查看个人记录。 |
-| A2 提交 | 保存草稿、换设备续写、正式提交，获取版本号与服务器时间。 |
-| 教师私有归档 | 后台将正式提交和按周学习计数按随机课程编号写入教师私有 GitHub 仓库，班级页可刷新查看归档状态。 |
+| 作业 A1–A5 | 保存草稿、换设备续写、正式提交，获取版本号与服务器时间。 |
+| 教师私有归档 | 后台将获准新生的四项登记资料、正式提交版本和按周学习计数写入教师私有 GitHub 仓库中该学生的独立目录，班级页可刷新查看归档状态。 |
 
-GitHub Pages 提供公开学习体验。班级账号和学生数据由独立的班级服务管理。教师向获准的学生单独发放私有班级网址与登录码。[私有配套仓库（限获授权的管理人员）](https://github.com/xielab2017/Metabolic_Engineering_2027_Spring_Classroom)
+GitHub Pages 提供公开学习体验。班级账号和学生数据由独立的班级服务管理。教师向学生发放私有班级网址，在服务端查看登记并授权。[私有配套仓库（限获授权的管理人员）](https://github.com/xielab2017/Metabolic_Engineering_2027_Spring_Classroom)
 
-The public site includes eight bilingual lab weeks. In the private classroom, students sign in with an admitted student number and personal code, register once, review weekly activity and submit A2. The school can also configure WeChat sign-in. Teachers can archive submissions and weekly counts in their private GitHub repository.
+The public site includes eight bilingual lab weeks. At a configured class portal, students sign in with WeChat and register their name, student number, email and phone once. After instructor approval, they can review weekly activity and submit A1–A5. A private repository stores each student’s registration profile, submitted versions and weekly counts together under their course alias.
 
 ![A teaching illustration of a microbial cell factory feeding a collected product, with a bioreactor in the background.](assets/img/hero-cell-factory.jpg)
 

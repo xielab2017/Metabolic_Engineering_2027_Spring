@@ -6,7 +6,7 @@
 
 ## V2 班级功能 · Private classroom
 
-学生可凭教师授权的学号和个人登录码入班。接通微信后也支持扫码授权。首次登记姓名、学号、邮箱与电话，后续可查看按周访问和自测次数、A2 草稿、提交回执及私有 GitHub 归档状态。公开 Pages 入口可查看班级流程，真实登记与提交在班级服务中进行。
+游客从班级入口即可进入八周公开课程。接通微信的私有班级中，学生先扫码或在微信内授权，再自行填写姓名、学号、邮箱与电话。教师审核后，学生可查看每周学习记录、A1–A5 草稿、提交回执及归档状态。教师私有 GitHub 仓库按学生课程编号归集四项登记资料和各作业的正式版本。公开 Pages 入口可查看班级流程，真实登记与提交在班级服务中进行。
 
 [打开班级入口](https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/Study%20Tool_Web/account.html) · [教师授权、撤销和私有归档说明](../docs/班级登记与A2试点.md)
 
@@ -22,9 +22,9 @@
 
 ## 我的班级 · My class
 
-「我的班级」和第二周 A2 工作台可进入班级页。首次微信登录后，学生凭专属选课邀请码登记姓名、学号、电子邮件和联系电话，后续登录直接取回个人档案。学生可以预览自己的本机 A2 记录，保存班级草稿，或正式提交并获得含版本号和时间的回执。
+「我的班级」和各周 A1–A5 工作台可进入班级页。首次微信登录后，学生自行填写姓名、学号、电子邮件和联系电话，提交后可先浏览公开课程。教师审核通过后，同一微信可直接进入个人班级。学生可以预览对应作业的本机记录，保存班级草稿，或正式提交并获得含版本号和时间的回执。
 
-The classroom service stores enrolment details, sign-in records and A2 work in a private database. A returning student can continue a saved draft on another device. Instructors can issue personal codes, review login and submission reports, and export submitted versions on their own server. [班级试用与部署 · Classroom setup](../docs/班级登记与A2试点.md)
+The class service stores registration, sign-ins and coursework in a private database. Approved profiles and A1–A5 submission versions are archived under each student’s course alias in the private GitHub repository. A returning student can continue a saved draft on another device. Instructors can approve registration requests, review login and submission reports, and export submitted versions on their own server. [班级试用与部署 · Classroom setup](../docs/班级登记与A2试点.md)
 
 ## 本机使用 · Run locally
 

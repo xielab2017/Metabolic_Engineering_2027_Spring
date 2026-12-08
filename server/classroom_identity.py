@@ -44,6 +44,13 @@ CREATE TABLE IF NOT EXISTS classroom_roster (
     student_id TEXT PRIMARY KEY, pass_digest TEXT NOT NULL, active INTEGER NOT NULL,
     account_id INTEGER NOT NULL UNIQUE REFERENCES classroom_accounts(id)
 );
+CREATE TABLE IF NOT EXISTS classroom_profile_exports (
+    student_fk INTEGER PRIMARY KEY REFERENCES classroom_students(id)
+);
+CREATE TABLE IF NOT EXISTS classroom_applications (
+    request_id TEXT PRIMARY KEY, account_id INTEGER NOT NULL UNIQUE REFERENCES classroom_accounts(id) ON DELETE CASCADE,
+    student_id TEXT NOT NULL, name TEXT NOT NULL, email TEXT NOT NULL, phone TEXT NOT NULL, created_at INTEGER NOT NULL
+);
 CREATE TABLE IF NOT EXISTS classroom_invites (
     student_id TEXT PRIMARY KEY, token_key TEXT NOT NULL UNIQUE, purpose TEXT NOT NULL, expires INTEGER NOT NULL
 );
@@ -98,7 +105,7 @@ def _registration(data):
     phone = re.sub(r"[ ()-]", "", _text(data, "phone", 40, "invalid_phone"))
     if not PHONE.fullmatch(phone):
         raise ApiError(422, "invalid_phone")
-    return name, student_id, email, phone, _text(data, "inviteCode", 128, "invalid_invite")
+    return name, student_id, email, phone
 
 
 def _loopback(addr):
@@ -235,17 +242,19 @@ class Identity:
     def _status(self, headers, peer):
         with self._db() as db:
             row = self._session(db, headers)
-            roster = db.execute("SELECT student_id FROM classroom_roster WHERE account_id=? AND active=1",
-                                (row["account_id"],)).fetchone() if row else None
+            pending = False
+            if row and row["student_fk"] is None:
+                account = (row["account_id"],)
+                pending = db.execute("SELECT 1 FROM classroom_applications WHERE account_id=?", account).fetchone()
+                if not db.execute("SELECT 1 FROM classroom_identities WHERE account_id=?", account).fetchone():
+                    row = None
             if row and self.private_class and row["student_fk"] and not db.execute(
                     "SELECT 1 FROM classroom_roster WHERE student_id=? AND active=1",(row["student_id"],)).fetchone():
                 row = None
         demo = self.demo and _loopback(peer)
         result = {"ready": demo or self._kind(headers) in self.providers, "demo": demo, "status": "guest", "studentLogin": True, "privateClass": self.private_class}
         if row:
-            result.update(status="needs_registration", csrf=row["csrf"])
-            if roster:
-                result["rosterNumber"] = roster[0]
+            result.update(status="pending_approval" if pending else "needs_registration", csrf=row["csrf"])
             if row["student_fk"] is not None:
                 if self.private_class:
                     result["storageScope"] = self.storage_scope(headers)
@@ -322,6 +331,10 @@ class Identity:
                 db.execute("UPDATE classroom_identities SET account_id=? WHERE account_id=?", (target, current))
                 db.execute("UPDATE classroom_logins SET account_id=? WHERE account_id=?", (target, current))
                 db.execute("DELETE FROM classroom_sessions WHERE account_id=?", (current,))
+                if enrolled or union["student_fk"]:
+                    db.execute("DELETE FROM classroom_applications WHERE account_id IN (?,?)", (current, target))
+                elif not db.execute("SELECT 1 FROM classroom_applications WHERE account_id=?", (target,)).fetchone():
+                    db.execute("UPDATE classroom_applications SET account_id=? WHERE account_id=?", (target, current))
                 db.execute("DELETE FROM classroom_accounts WHERE id=?", (current,))
                 return target
             if union_key and not existing["union_key"]:
@@ -389,12 +402,12 @@ class Identity:
         key = _text(data,"accessCode",128,"invalid_login")
         token, csrf = secrets.token_urlsafe(32), secrets.token_urlsafe(32)
         with self._db(write=True) as db:
-            row = db.execute("SELECT account_id,pass_digest FROM classroom_roster WHERE student_id=? AND active=1",
-                             (number,)).fetchone()
+            row = db.execute("""SELECT r.account_id,r.pass_digest,s.id FROM classroom_roster r
+                                JOIN classroom_students s ON s.student_id=r.student_id
+                                WHERE r.student_id=? AND r.active=1""", (number,)).fetchone()
             if not hmac.compare_digest(_hash(key), row[1] if row else "0"*64) or not row:
                 raise ApiError(401, "invalid_login")
-            db.execute("""UPDATE classroom_accounts SET student_fk=(SELECT id FROM classroom_students WHERE student_id=?)
-                          WHERE id=?""",(number,row[0]))
+            db.execute("UPDATE classroom_accounts SET student_fk=? WHERE id=?", (row[2], row[0]))
             self._issue_session(db,headers,row[0],token,csrf,int(time.time()))
         return 200, {"Set-Cookie":self._cookie(self.cookie_name,token,SESSION_SECONDS)}, {"signedIn":True}
 
@@ -423,17 +436,24 @@ class Identity:
             row = self._authorise(db, headers, True)
             if row["student_fk"] is not None:
                 raise ApiError(409, "already_registered")
-            roster = db.execute("SELECT student_id,active FROM classroom_roster WHERE account_id=?",
-                                (row["account_id"],)).fetchone()
-            if roster:
-                if not roster[1] or purpose != "enrol" or data.get("studentId") != roster[0]:
-                    raise ApiError(403,"not_admitted")
-                data = dict(data, inviteCode="verified")
+            account = row["account_id"]
+            if not db.execute("SELECT 1 FROM classroom_identities WHERE account_id=?", (account,)).fetchone():
+                raise ApiError(403, "wechat_required")
             if purpose == "link":
                 number = _student_number(_text(data, "studentId", 40, "invalid_student_id"))
-                code = _text(data, "inviteCode", 128, "invalid_invite")
             else:
-                name, number, email, phone, code = _registration(data)
+                name, number, email, phone = _registration(data)
+                if "inviteCode" not in data:
+                    previous = db.execute("SELECT student_id,name,email,phone FROM classroom_applications WHERE account_id=?",
+                                          (account,)).fetchone()
+                    details = (number, name, email, phone)
+                    if previous and tuple(previous) != details:
+                        raise ApiError(409, "pending_approval")
+                    if not previous:
+                        db.execute("""INSERT INTO classroom_applications(request_id,account_id,student_id,name,email,phone,created_at)
+                                      VALUES(?,?,?,?,?,?,?)""", (secrets.token_urlsafe(16), account, *details, int(time.time())))
+                    return
+            code = _text(data, "inviteCode", 128, "invalid_invite")
             if self.private_class and not db.execute(
                     "SELECT 1 FROM classroom_roster WHERE student_id=? AND active=1",(number,)).fetchone():
                 raise ApiError(403,"not_admitted")
@@ -444,8 +464,6 @@ class Identity:
                 raise ApiError(429, "too_many_attempts")
             invite = db.execute("SELECT 1 FROM classroom_invites WHERE student_id=? AND purpose=? AND expires>? AND token_key=?",
                                 (number, purpose, now, _hash(code))).fetchone()
-            if roster:
-                invite = True
             if not invite:
                 count = failures["failure_count"] + 1 if recent else 1
                 db.execute("UPDATE classroom_accounts SET failure_count=?,failure_at=? WHERE id=?", (count, now, account))
@@ -461,9 +479,40 @@ class Identity:
                         (number, name, email, phone, now)).lastrowid
                 db.execute("UPDATE classroom_accounts SET student_fk=?, failure_count=0,failure_at=0 WHERE id=?", (student, account))
                 db.execute("DELETE FROM classroom_invites WHERE student_id=?", (number,))
+                db.execute("DELETE FROM classroom_applications WHERE account_id=?", (account,))
         # Raise after committing the failure counter.
         if not invite:
             raise ApiError(422, "invalid_invite")
+
+    def pending_report(self):
+        with self._db() as db:
+            return [dict(row) for row in db.execute(
+                """SELECT request_id AS requestId,student_id AS studentId,name,email,phone,created_at AS submittedAt
+                   FROM classroom_applications ORDER BY created_at,request_id""")]
+
+    def review(self, request_id, approve):
+        with self._db(write=True) as db:
+            item = db.execute("SELECT * FROM classroom_applications WHERE request_id=?", (request_id,)).fetchone()
+            if not item:
+                raise ValueError("This registration has already been reviewed or does not exist.")
+            if approve:
+                number = item["student_id"]
+                if db.execute("SELECT 1 FROM classroom_students WHERE student_id=?", (number,)).fetchone():
+                    raise ValueError("Student number already bound. Verify identity and use the existing-account link flow.")
+                roster = db.execute("SELECT active FROM classroom_roster WHERE student_id=?", (number,)).fetchone()
+                if roster and not roster["active"]:
+                    raise ValueError("Access was revoked. Readmit the student before approving.")
+                if not roster:
+                    login_id = db.execute("INSERT INTO classroom_accounts DEFAULT VALUES").lastrowid
+                    db.execute("INSERT INTO classroom_roster VALUES(?,?,1,?)",
+                               (number, _hash(secrets.token_urlsafe(32)), login_id))
+                student = db.execute("""INSERT INTO classroom_students(student_id,name,email,phone,created_at)
+                                       VALUES(?,?,?,?,?)""", (number, item["name"], item["email"], item["phone"],
+                                                              int(time.time()))).lastrowid
+                db.execute("INSERT INTO classroom_profile_exports(student_fk) VALUES(?)", (student,))
+                db.execute("UPDATE classroom_accounts SET student_fk=? WHERE id=?", (student, item["account_id"]))
+                db.execute("DELETE FROM classroom_invites WHERE student_id=?", (number,))
+            db.execute("DELETE FROM classroom_applications WHERE request_id=?", (request_id,))
 
     def login_report(self):
         with self._db() as db:

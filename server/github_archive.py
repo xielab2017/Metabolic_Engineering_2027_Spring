@@ -13,6 +13,8 @@ from urllib.error import HTTPError
 from urllib.parse import quote
 from urllib.request import build_opener, HTTPRedirectHandler, Request
 
+from .classroom_learning import alias_for
+
 
 class NoRedirect(HTTPRedirectHandler):
     def redirect_request(self, *args):
@@ -74,12 +76,27 @@ class PrivateArchive:
 
 def pending(db, repo):
     saved = {r[0] for r in db.execute('SELECT path FROM github_archives WHERE repo=?',(repo,))}
-    submissions = db.execute("""SELECT d.archive_id,s.version,s.submitted_at,s.text FROM a2_submissions s
-                                JOIN a2_drafts d USING(owner) ORDER BY s.submitted_at""").fetchall()
-    for alias, version, at, text in submissions:
-        path = f'spring2027/{alias}/A2/v{version}.json'
+    has_profiles = db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='classroom_profile_exports'").fetchone()
+    if has_profiles:
+        # Approvals may precede the first lesson visit or assignment.
+        profiles = db.execute("""SELECT s.id,s.student_id,s.name,s.email,s.phone,a.alias
+                                 FROM classroom_profile_exports q JOIN classroom_students s ON s.id=q.student_fk
+                                 LEFT JOIN course_aliases a ON a.owner=CAST(s.id AS TEXT)
+                                 WHERE NOT EXISTS (SELECT 1 FROM github_archives g WHERE g.repo=? AND
+                                     g.path='spring2027/' || a.alias || '/profile.json')""",(repo,)).fetchall()
+        for uid, number, name, email, phone, alias in profiles:
+            if alias is None:
+                alias = alias_for(db, uid)
+                db.commit()
+            path = f'spring2027/{alias}/profile.json'
+            if path not in saved:
+                yield path, dict(courseAlias=alias, studentId=number, name=name, email=email, phone=phone)
+    submissions = db.execute("""SELECT a.alias,s.assignment,s.version,s.submitted_at,s.text FROM assignment_submissions s
+                                JOIN course_aliases a USING(owner) ORDER BY s.submitted_at""").fetchall()
+    for alias, assignment, version, at, text in submissions:
+        path = f'spring2027/{alias}/{assignment}/v{version}.json'
         if path not in saved:
-            yield path, dict(assignment='A2', courseAlias=alias, version=version, submittedAt=at, text=text)
+            yield path, dict(assignment=assignment, courseAlias=alias, version=version, submittedAt=at, text=text)
     weeks = db.execute("""SELECT a.alias,e.week,SUM(activity='visit'),SUM(activity='practice'),MAX(at)
                           FROM course_events e JOIN course_aliases a USING(owner) GROUP BY a.alias,e.week""").fetchall()
     for alias, week, visits, attempts, at in weeks:

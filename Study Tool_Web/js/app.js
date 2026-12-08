@@ -6,7 +6,7 @@ import {mountFocusLesson} from './focus-lesson.js';
 import {flipCard,cardsOf,mountFlipCards,legacyActivity,recordObservation} from './learning-cards.js';
 import {assignmentCards} from './assignment-cards.js';
 import {readerShell,mountReader,chapterFromHash} from './week-reader.js';
-import {academyHome,mountFaculty,mountProjection} from './academy.js?v=2.0.0-classroom2';
+import {academyHome,mountFaculty,mountProjection} from './academy.js?v=2.0.0-enrol3';
 import {mountMembraneLens} from './membrane-lens.js';
 import {openDispatch} from './dispatch.js';
 import {chapterShell,mountChapter} from './chapter-studio.js';
@@ -20,7 +20,7 @@ const h=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt
 const storage=courseStorage();
 const store=createStore(storage,window);
 let lang=chooseLanguage(storage,navigator),curriculum,practice=[],exercises=[],zhLab=[],allQuestions=[],cleanupSim=null;
-let selftestIds=null,activeAssignment=null,labTab='bank',labSelected=null,markedVisit=false;
+let selftestIds=null,activeAssignment=new URLSearchParams(location.search).get('assignment'),labTab='bank',labSelected=null,markedVisit=false;
 let labFilters={week:new URLSearchParams(location.search).get('week')||'',chapter:'',level:'',type:'',status:'',search:''};
 let hintUsed={};let currentObjectUrl=null;let missions=[],cleanupExperience=null,renderEpoch=0,experienceModule,pendingFactorySnapshot=null;
 let chapters=[],plates=[],readerRows=[],readerPlates=[],chapterController=null,readerController=null;
@@ -291,11 +291,13 @@ function mountWorkbench(){const host=$('#workbench-host');const w=curriculum.wee
     evidence.innerHTML=`<h4>${b('已带入的教材观察','Saved chapter observations')}</h4><ol>${saved.chapterEvidence.map(note=>`<li><b>W${h(note.week)} · ${h(v(note.chapter))}</b><br>${h(v(note.observation))}</li>`).join('')}</ol>`;
     host.querySelector('.bench-grid').before(evidence);
   }
-  if(a.id==='A2') {
+  if(a.id!=='TEAM') {
     const entry=document.createElement('a');
     entry.className='button primary';
-    entry.href=classroomUrl();
-    entry.textContent=b('进入我的班级，提交 A2','Open my class to submit A2');
+    const url=new URL(classroomUrl(), location.href);
+    url.searchParams.set('assignment',a.id);
+    entry.href=url.href;
+    entry.textContent=b('进入我的班级，提交 '+a.id,'Open my class to submit '+a.id);
     host.querySelector('.bench-footer .actions').prepend(entry);
   }
   if(a.id==='A1')mountA1Map(host);

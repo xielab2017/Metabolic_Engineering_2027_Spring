@@ -118,25 +118,31 @@ class CourseHTTP(BaseHTTPRequestHandler):
         auth = self.identity.handle(self.command, self.path, self.headers, payload, peer=self.client_address[0])
         if auth is not None:
             return self.reply(*auth)
-        routes = {('GET','/progress'): progress.summary, ('POST','/progress'): progress.record,
-                  ('GET', '/a2'): learning.get_a2,
-                  ('PUT', '/a2/draft'): learning.save_draft,
-                  ('POST', '/a2/submit'): learning.submit_a2}
-        action = routes.get((self.command, path[len(API):]))
-        if action is None:
-            raise ApiError(404, 'not_found')
+        parts = path[len(API)+1:].split('/')
+        assignment = parts[0].upper()
         uid = self.identity.require_student(self.headers, write=writing)
         with connection(self.db) as conn:
-            result = action(conn, uid, payload) if writing else action(conn, uid)
-            if 'receipt' in result:
+            if parts == ['progress'] and self.command in ('GET', 'POST'):
+                result = progress.record(conn, uid, payload) if writing else progress.summary(conn, uid)
+            elif assignment in learning.ASSIGNMENTS:
+                if self.command == 'GET' and len(parts) == 1:
+                    result = learning.get_work(conn, uid, assignment)
+                elif self.command == 'PUT' and parts[1:] == ['draft']:
+                    result = learning.save_draft(conn, uid, payload, assignment)
+                elif self.command == 'POST' and parts[1:] == ['submit']:
+                    result = learning.submit_work(conn, uid, payload, assignment)
+                else:
+                    raise ApiError(404, 'not_found')
                 archive = getattr(self.server, 'archive_target', None)
                 result['archiveStatus'] = 'unconfigured' if archive is None else 'ready'
                 if archive and result['receipt']:
-                    row = conn.execute('SELECT archive_id FROM a2_drafts WHERE owner=?',(str(uid),)).fetchone()
-                    path = f"spring2027/{row[0]}/A2/v{result['receipt']['version']}.json"
+                    alias = conn.execute("SELECT alias FROM course_aliases WHERE owner=?", (str(uid),)).fetchone()[0]
+                    path = f"spring2027/{alias}/{assignment}/v{result['receipt']['version']}.json"
                     synced = conn.execute('SELECT 1 FROM github_archives WHERE repo=? AND path=?',
                                           (archive.repo,path)).fetchone()
                     result['archiveStatus'] = 'archived' if synced else 'pending'
+            else:
+                raise ApiError(404, 'not_found')
         return self.reply(200, result=result)
 
     def static(self, route):
@@ -231,6 +237,9 @@ def main():
     sub.add_parser('serve-private', help='Require an admitted student for lessons and readings')
     for cmd in ('invite', 'link', 'admit', 'revoke'):
         sub.add_parser(cmd).add_argument('student_id')
+    sub.add_parser('pending', help='List registration requests for instructor review')
+    for cmd in ('approve', 'decline'):
+        sub.add_parser(cmd).add_argument('request_id')
     sub.add_parser('logins')
     sub.add_parser('progress')
     args = parser.parse_args()
@@ -248,6 +257,13 @@ def main():
             return
         if args.action in ('invite','link'):
             print((ident.invite if args.action=='invite' else ident.link_code)(args.student_id))
+            return
+        if args.action == 'pending':
+            print(json.dumps(ident.pending_report(), ensure_ascii=False, indent=2))
+            return
+        if args.action in ('approve', 'decline'):
+            ident.review(args.request_id, args.action == 'approve')
+            print('Approved' if args.action == 'approve' else 'Declined')
             return
         if args.action == 'progress':
             with connection(db) as conn:

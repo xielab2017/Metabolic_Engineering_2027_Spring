@@ -28,28 +28,17 @@ class LearningError(Exception):
 
 def init_db(conn):
     conn.executescript("""
-        CREATE TABLE IF NOT EXISTS a2_drafts (
-            owner TEXT PRIMARY KEY NOT NULL,
-            archive_id TEXT UNIQUE NOT NULL,
-            text TEXT NOT NULL DEFAULT '',
-            revision INTEGER NOT NULL DEFAULT 0 CHECK (revision >= 0)
-        );
-        CREATE TABLE IF NOT EXISTS a2_submissions (
-            owner TEXT NOT NULL REFERENCES a2_drafts(owner),
-            version INTEGER NOT NULL CHECK (version > 0),
-            request_key TEXT NOT NULL,
-            base_revision INTEGER NOT NULL,
-            submitted_at TEXT NOT NULL,
-            text TEXT NOT NULL,
-            PRIMARY KEY (owner, version),
-            UNIQUE (owner, request_key)
-        );
-    """)
-
-    conn.executescript("""
         CREATE TABLE IF NOT EXISTS course_aliases (
           owner TEXT PRIMARY KEY, alias TEXT NOT NULL UNIQUE);
-        INSERT OR IGNORE INTO course_aliases SELECT owner, archive_id FROM a2_drafts;
+        CREATE TABLE IF NOT EXISTS assignment_drafts (
+            owner TEXT NOT NULL REFERENCES course_aliases(owner), assignment TEXT NOT NULL,
+            text TEXT NOT NULL DEFAULT '', revision INTEGER NOT NULL DEFAULT 0 CHECK(revision>=0),
+            PRIMARY KEY(owner, assignment));
+        CREATE TABLE IF NOT EXISTS assignment_submissions (
+            owner TEXT NOT NULL, assignment TEXT NOT NULL, version INTEGER NOT NULL CHECK(version>0),
+            request_key TEXT NOT NULL, base_revision INTEGER NOT NULL, submitted_at TEXT NOT NULL, text TEXT NOT NULL,
+            PRIMARY KEY(owner,assignment,version), UNIQUE(owner,assignment,request_key),
+            FOREIGN KEY(owner,assignment) REFERENCES assignment_drafts(owner,assignment));
         CREATE TABLE IF NOT EXISTS course_events (
           owner TEXT NOT NULL, event_key TEXT NOT NULL, week INTEGER NOT NULL,
           activity TEXT NOT NULL, at TEXT NOT NULL, PRIMARY KEY(owner,event_key));
@@ -57,6 +46,20 @@ def init_db(conn):
         CREATE TABLE IF NOT EXISTS github_archives (
           repo TEXT NOT NULL, path TEXT NOT NULL, PRIMARY KEY(repo,path));
     """)
+
+    with _write(conn):
+        # Upgrade legacy A2 records in one transaction and preserve their original tables.
+        if conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='a2_drafts'").fetchone():
+            conn.execute("INSERT OR IGNORE INTO course_aliases SELECT owner,archive_id FROM a2_drafts")
+            conn.execute("INSERT INTO assignment_drafts SELECT owner,'A2',text,revision FROM a2_drafts")
+            conn.execute("""INSERT INTO assignment_submissions
+                            SELECT owner,'A2',version,request_key,base_revision,submitted_at,text FROM a2_submissions""")
+            conn.execute("ALTER TABLE a2_submissions RENAME TO legacy_a2_submissions")
+            conn.execute("ALTER TABLE a2_drafts RENAME TO legacy_a2_drafts")
+        conn.execute("""CREATE VIEW IF NOT EXISTS a2_drafts AS SELECT d.owner,a.alias AS archive_id,d.text,d.revision
+                        FROM assignment_drafts d JOIN course_aliases a USING(owner) WHERE assignment='A2'""")
+        conn.execute("""CREATE VIEW IF NOT EXISTS a2_submissions AS SELECT owner,version,request_key,base_revision,submitted_at,text
+                        FROM assignment_submissions WHERE assignment='A2'""")
 
 
 def alias_for(db, owner):
@@ -109,60 +112,65 @@ def _response(text, revision, version, submitted_at):
     return {"draft": {"text": text, "revision": revision}, "receipt": receipt}
 
 
-def get_a2(conn, user_id):
+ASSIGNMENTS = ('A1', 'A2', 'A3', 'A4', 'A5')
+
+
+def get_work(conn, user_id, assignment='A2'):
     owner = _owner(user_id)
     row = conn.execute("""
-        SELECT d.text, d.revision, s.version, s.submitted_at
-        FROM a2_drafts d LEFT JOIN a2_submissions s ON d.owner=s.owner
-        WHERE d.owner=? ORDER BY s.version DESC LIMIT 1
-    """, (owner,)).fetchone()
+        SELECT d.text,d.revision,s.version,s.submitted_at FROM assignment_drafts d
+        LEFT JOIN assignment_submissions s USING(owner,assignment)
+        WHERE d.owner=? AND d.assignment=? ORDER BY s.version DESC LIMIT 1
+    """, (owner, assignment)).fetchone()
     return _response(*row) if row else _response("", 0, None, None)
 
 
-def _replace_draft(conn, owner, text, revision):
-    conn.execute("""
-        INSERT INTO a2_drafts (owner, archive_id) VALUES (?, ?)
-        ON CONFLICT (owner) DO NOTHING
-    """, (owner, alias_for(conn, owner)))
+def _replace_draft(conn, owner, assignment, text, revision):
+    alias_for(conn, owner)
+    conn.execute("INSERT OR IGNORE INTO assignment_drafts(owner,assignment) VALUES(?,?)", (owner, assignment))
     cursor = conn.execute("""
-        UPDATE a2_drafts SET text=?, revision=revision+1
-        WHERE owner=? AND revision=?
-    """, (text, owner, revision))
+        UPDATE assignment_drafts SET text=?, revision=revision+1
+        WHERE owner=? AND assignment=? AND revision=?
+    """, (text, owner, assignment, revision))
     if cursor.rowcount != 1:
         raise LearningError(409, "revision_conflict")
 
 
-def save_draft(conn, user_id, payload):
+def save_draft(conn, user_id, payload, assignment='A2'):
     owner = _owner(user_id)
     text, revision, _ = _payload(payload)
     with _write(conn):
-        _replace_draft(conn, owner, text, revision)
-        return get_a2(conn, owner)
+        _replace_draft(conn, owner, assignment, text, revision)
+        return get_work(conn, owner, assignment)
 
 
-def submit_a2(conn, user_id, payload):
+def submit_work(conn, user_id, payload, assignment='A2'):
     owner = _owner(user_id)
     text, revision, key = _payload(payload, submitting=True)
     with _write(conn):
         prior = conn.execute("""
-            SELECT text, base_revision, version, submitted_at
-            FROM a2_submissions WHERE owner=? AND request_key=?
-        """, (owner, key)).fetchone()
+            SELECT text,base_revision,version,submitted_at FROM assignment_submissions
+            WHERE owner=? AND assignment=? AND request_key=?
+        """, (owner, assignment, key)).fetchone()
         if prior:
             if prior[0] != text or prior[1] != revision:
                 raise LearningError(409, "submission_conflict")
-            # Replay the immutable original response, even after a later edit.
             return _response(text, revision + 1, prior[2], prior[3])
-        _replace_draft(conn, owner, text, revision)
+        _replace_draft(conn, owner, assignment, text, revision)
         version = conn.execute("""
-            SELECT COALESCE(MAX(version), 0)+1 FROM a2_submissions WHERE owner=?
-        """, (owner,)).fetchone()[0]
+            SELECT COALESCE(MAX(version),0)+1 FROM assignment_submissions WHERE owner=? AND assignment=?
+        """, (owner, assignment)).fetchone()[0]
         submitted_at = datetime.now(timezone.utc).isoformat(timespec="milliseconds")
         conn.execute("""
-            INSERT INTO a2_submissions (owner, version, request_key, base_revision, submitted_at, text)
-            VALUES (?, ?, ?, ?, ?, ?)
-        """, (owner, version, key, revision, submitted_at, text))
+            INSERT INTO assignment_submissions(owner,assignment,version,request_key,base_revision,submitted_at,text)
+            VALUES(?,?,?,?,?,?,?)
+        """, (owner, assignment, version, key, revision, submitted_at, text))
         return _response(text, revision + 1, version, submitted_at)
+
+
+# Public Python entry points used by the earlier A2 classroom.
+get_a2 = get_work
+submit_a2 = submit_work
 
 
 def teacher_report(conn, with_roster=False):

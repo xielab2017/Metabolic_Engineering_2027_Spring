@@ -123,6 +123,23 @@ class IdentityTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             Identity(self.db, self.origin, env={"FLUXLAB_DEV_LOGIN":"1"})
 
+    def test_pending_applicants_cannot_claim_another_students_work(self):
+        legitimate, _ = self.signin(("web-app", "legitimate", None))
+        second, _ = self.signin(("web-app", "other", None))
+        form = self.form("unused")
+        del form["inviteCode"]
+        self.call("POST", BASE+"/register", legitimate, form)
+        self.call("POST", BASE+"/register", second, dict(form, email="other@example.invalid"))
+        self.assertEqual(len(self.auth.pending_report()), 2)
+        applicants = {row["email"]: row["requestId"] for row in self.auth.pending_report()}
+        self.auth.review(applicants[form["email"]], approve=True)
+        self.assertIsNotNone(self.auth.require_student(legitimate))
+        with self.assertRaises(ValueError):
+            self.auth.review(applicants["other@example.invalid"], approve=True)
+        self.error("registration_required", self.auth.require_student, second)
+        self.auth.review(applicants["other@example.invalid"], approve=False)
+        self.assertEqual(self.auth._status(second, "127.0.0.1")["status"], "needs_registration")
+
     def test_concurrent_code_only_used_once(self):
         clients = [self.signin(("web-app", oid, None))[0] for oid in ("o1", "o2")]
         form = self.form(self.auth.invite("S01"))

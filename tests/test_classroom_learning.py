@@ -73,6 +73,23 @@ class A2Test(unittest.TestCase):
         self.assertCountEqual(results, [1, "revision_conflict"])
         self.assertEqual(self.db.execute("SELECT COUNT(*) FROM a2_submissions").fetchone()[0], 1)
 
+    def test_upgrade_keeps_existing_a2_work_receipt_and_directory(self):
+        with sqlite3.connect(":memory:") as db:
+            db.executescript("""
+                CREATE TABLE a2_drafts(owner TEXT PRIMARY KEY,archive_id TEXT,text TEXT,revision INTEGER);
+                CREATE TABLE a2_submissions(owner TEXT,version INTEGER,request_key TEXT,base_revision INTEGER,submitted_at TEXT,text TEXT);
+                INSERT INTO a2_drafts VALUES('7','old-course-alias','draft after submission',2);
+                INSERT INTO a2_submissions VALUES('7',1,'first-submission-key',0,'2026-01-01','submitted text');
+            """)
+            for _ in range(2):
+                a2.init_db(db)
+            self.assertEqual(a2.alias_for(db, 7), 'old-course-alias')
+            db.commit()
+            self.assertEqual(a2.get_work(db, 7, 'A2')['draft']['revision'], 2)
+            self.assertEqual(a2.get_work(db, 7, 'A4')['draft']['revision'], 0)
+            self.assertEqual(a2.submit_work(db, 7, mutation('second', 2, 'x'*24))['receipt']['version'], 2)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM legacy_a2_submissions').fetchone()[0], 1)
+
     def test_invalid_mutation_does_not_create_records(self):
         self.problem(400, "invalid_revision", a2.save_draft, 1, mutation("okay", True))
         self.problem(400, "invalid_revision", a2.save_draft, 1, mutation("okay", -1))
