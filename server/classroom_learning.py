@@ -46,6 +46,24 @@ def init_db(conn):
         );
     """)
 
+    conn.executescript("""
+        CREATE TABLE IF NOT EXISTS course_aliases (
+          owner TEXT PRIMARY KEY, alias TEXT NOT NULL UNIQUE);
+        INSERT OR IGNORE INTO course_aliases SELECT owner, archive_id FROM a2_drafts;
+        CREATE TABLE IF NOT EXISTS course_events (
+          owner TEXT NOT NULL, event_key TEXT NOT NULL, week INTEGER NOT NULL,
+          activity TEXT NOT NULL, at TEXT NOT NULL, PRIMARY KEY(owner,event_key));
+        CREATE INDEX IF NOT EXISTS course_week ON course_events(owner,week);
+        CREATE TABLE IF NOT EXISTS github_archives (
+          repo TEXT NOT NULL, path TEXT NOT NULL, PRIMARY KEY(repo,path));
+    """)
+
+
+def alias_for(db, owner):
+    db.execute("INSERT OR IGNORE INTO course_aliases VALUES (?,?)",
+               (str(owner), secrets.token_hex(12)))
+    return db.execute("SELECT alias FROM course_aliases WHERE owner=?", (str(owner),)).fetchone()[0]
+
 
 def _owner(user_id):
     if type(user_id) not in (int, str) or not str(user_id).strip():
@@ -105,7 +123,7 @@ def _replace_draft(conn, owner, text, revision):
     conn.execute("""
         INSERT INTO a2_drafts (owner, archive_id) VALUES (?, ?)
         ON CONFLICT (owner) DO NOTHING
-    """, (owner, secrets.token_hex(12)))
+    """, (owner, alias_for(conn, owner)))
     cursor = conn.execute("""
         UPDATE a2_drafts SET text=?, revision=revision+1
         WHERE owner=? AND revision=?

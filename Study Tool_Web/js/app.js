@@ -1,10 +1,12 @@
+import {courseStorage} from './course-storage.js';
+import {classEvents} from './classroom-events.js';
 import {classroomUrl} from './classroom-entry.js';
 import {createLearningTutor,markTutorActivity} from './learning-tutor.js';
 import {mountFocusLesson} from './focus-lesson.js';
 import {flipCard,cardsOf,mountFlipCards,legacyActivity,recordObservation} from './learning-cards.js';
 import {assignmentCards} from './assignment-cards.js';
 import {readerShell,mountReader,chapterFromHash} from './week-reader.js';
-import {academyHome,mountFaculty,mountProjection} from './academy.js';
+import {academyHome,mountFaculty,mountProjection} from './academy.js?v=2.0.0-classroom2';
 import {mountMembraneLens} from './membrane-lens.js';
 import {openDispatch} from './dispatch.js';
 import {chapterShell,mountChapter} from './chapter-studio.js';
@@ -15,7 +17,7 @@ import {mountSimulators} from './simulators.js';
 
 const $=s=>document.querySelector(s);
 const h=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let storage;try{storage=window.localStorage;}catch{}
+const storage=courseStorage();
 const store=createStore(storage,window);
 let lang=chooseLanguage(storage,navigator),curriculum,practice=[],exercises=[],zhLab=[],allQuestions=[],cleanupSim=null;
 let selftestIds=null,activeAssignment=null,labTab='bank',labSelected=null,markedVisit=false;
@@ -30,6 +32,12 @@ const tutor=createLearningTutor({store,context:()=>{
   const currentWeek=week||active?.week||Number(labFilters.week)||state().lastWeek||1;
   return {week:currentWeek,chapter:active?.chapter||state().sims[currentWeek]?.reader?.chapter,lang};
 }});
+const sendClassEvent = (page==='week'||page==='lab') ? classEvents() : () => {};
+document.addEventListener('classroom-progress-offline',()=>toast(b('本机已保留作答，班级活动记录暂未同步。','Your work is saved on this device. Class activity could not be synced.')));
+function savePractice(q, correct, details) {
+  recordAnswer(store,q,correct,details);
+  void sendClassEvent('practice',Number(q.week));
+}
 const coreQs=n=>practice.filter(q=>q.level==='core'&&(!n||q.week===n));
 function toast(message){const el=document.createElement('div');el.className='toast';el.setAttribute('role','status');el.textContent=message;$('#toast-host').replaceChildren(el);setTimeout(()=>el.remove(),4500);}
 function download(name,data,type='application/json'){const blob=new Blob([typeof data==='string'?data:JSON.stringify(data,null,2)],{type});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);}
@@ -38,7 +46,7 @@ function questionUrl(q){return `${q.id.startsWith('w')?'week'+q.week+'.html':'la
 function sourceText(q){return typeof q.source==='string'?q.source:q.source?.label||[q.source?.book,q.source?.chapter,q.source?.section].filter(Boolean).join(' · ');}
 function statusLabel(q){return q.status==='pending'?t('pending'):t(entryFor(state(),q).status);}
 function makeHeader(){
-  $('#header').innerHTML=`<div class="container header-inner"><a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true">f</span><span><strong>FLUXLAB</strong><small>METABOLIC ENGINEERING STUDIO</small></span></a><nav class="global-nav" aria-label="${h(b('主导航','Main navigation'))}"><a href="index.html" class="${page==='home'?'current':''}">${t('home')}</a><a href="${h(classroomUrl())}">${b('我的班级','My class')}</a><a href="index.html#faculty">${b('授课准备','For instructors')}</a><a href="lab.html" class="${page==='lab'?'current':''}">${t('lab')}</a><a href="https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/">${t('course')}</a></nav><div class="header-actions">${page==='week'?'<button type="button" data-projector></button>':''}<button type="button" data-tutor-launch></button><span class="header-note">SUAT / XIE LAB<br>SPRING 2027</span><div class="language-switch" aria-label="Language"><button type="button" data-language="zh" aria-pressed="${lang==='zh'}">中文</button><button type="button" data-language="en" aria-pressed="${lang==='en'}">EN</button></div></div></div>`;
+  $('#header').innerHTML=`<div class="container header-inner"><a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true">f</span><span><strong>FluxLab <span style="font-size:.72em;color:#91e4ce">V2.0.0</span></strong><small>METABOLIC ENGINEERING STUDIO</small></span></a><nav class="global-nav" aria-label="${h(b('主导航','Main navigation'))}"><a href="index.html" class="${page==='home'?'current':''}">${t('home')}</a><a href="${h(classroomUrl())}">${b('我的班级','My class')}</a><a href="index.html#faculty">${b('授课准备','For instructors')}</a><a href="lab.html" class="${page==='lab'?'current':''}">${t('lab')}</a><a href="https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/">${t('course')}</a></nav><div class="header-actions">${page==='week'?'<button type="button" data-projector></button>':''}<button type="button" data-tutor-launch></button><span class="header-note">SUAT / XIE LAB<br>SPRING 2027</span><div class="language-switch" aria-label="Language"><button type="button" data-language="zh" aria-pressed="${lang==='zh'}">中文</button><button type="button" data-language="en" aria-pressed="${lang==='en'}">EN</button></div></div></div>`;
   document.querySelectorAll('[data-language]').forEach(btn=>btn.onclick=()=>{
     const y=scrollY;lang=btn.dataset.language;
     try{storage?.setItem('me2027-lang',lang);}catch{}
@@ -207,7 +215,7 @@ function mountWeek(){
   $('#selftest').onclick=()=>{selftestIds=shuffledIndices(coreQs(week).length).slice(0,3).map(i=>coreQs(week)[i].id);store.update(s=>{for(const id of selftestIds){const entry=s.loop[id];if(entry?.phase==='done')Object.assign(entry,{phase:'ask',selectedChoice:null,reason:'',choiceOrder:shuffledIndices(practice.find(q=>q.id===id).options.length,entry.choiceOrder)});}});renderPractice();$('#practice').scrollIntoView();};
   $('#all-practice').onclick=()=>{selftestIds=null;renderPractice();$('#practice').scrollIntoView();};
   renderRelearnBanner();
-  if(!markedVisit){markedVisit=true;store.update(s=>{s.visits[week]=Date.now();s.lastWeek=week;});}
+  if(!markedVisit){markedVisit=true;void sendClassEvent('visit',week);store.update(s=>{s.visits[week]=Date.now();s.lastWeek=week;});}
 }
 function mountGate(){const host=$('#prediction-gate'),saved=state().gates[week];
   if(saved?.submitted){host.innerHTML=`<div class="gate-saved"><div><strong>${t('gateSaved')}</strong><p class="muted">${h(saved.reason)}</p></div>${badge(b('预测已记录','Prediction recorded'))}</div>`;mountSims();return;}
@@ -250,7 +258,7 @@ function paintQuestion(card,q){let e=entryFor(state(),q);const choice=q.kind==='
     const ref=walking?`<strong>${t('steps')} · ${shown}/${total}</strong><ol>${q.steps.slice(0,shown).map(s=>`<li>${h(v(s))}</li>`).join('')}</ol><button class="small" data-next-step>${b('展开下一步','Reveal next step')} →</button>`:questionReferences(q);
     card.innerHTML=head+`<div class="feedback"><strong>${t('revealed')}</strong><div class="reference-list">${ref}</div></div>${walking?'':`<p class="small muted">${t('selfRate')}</p><div class="actions">${['yes','part','no'].map(key=>`<button data-rate="${key}" class="${key==='yes'?'primary':''}">${t(key)}</button>`).join('')}</div>`}`+source;
     const next=card.querySelector('[data-next-step]');if(next)next.onclick=()=>{store.update(s=>{s.lab.stepsShown={...s.lab.stepsShown,[q.id]:shown+1};});paintQuestion(card,q);};
-    card.querySelectorAll('[data-rate]').forEach(btn=>btn.onclick=()=>{recordAnswer(store,q,btn.dataset.rate==='yes',{selfRating:btn.dataset.rate});paintQuestion(card,q);refreshWrong();});return;
+    card.querySelectorAll('[data-rate]').forEach(btn=>btn.onclick=()=>{savePractice(q,btn.dataset.rate==='yes',{selfRating:btn.dataset.rate});paintQuestion(card,q);refreshWrong();});return;
   }
   let order=e.choiceOrder;if(choice&&!Array.isArray(order)){order=e.phase==='retest'?shuffledIndices(q.options.length,e.previousOrder||Array.from({length:q.options.length},(_,i)=>i)):q.options.map((_,i)=>i);patchQuestion(q,{choiceOrder:order});}
   const hints=q.hints||[],used=hintUsed[q.id]??state().lab.hintUsed?.[q.id]??0;

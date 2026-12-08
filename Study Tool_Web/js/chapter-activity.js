@@ -1,3 +1,4 @@
+import {courseStorage} from './course-storage.js';
 import {createLearningTutor,noteActivity} from './learning-tutor.js';
 import {createStore} from './state.js';
 import {chooseLanguage} from './i18n.js';
@@ -13,8 +14,7 @@ const kind=document.body.dataset.activity;
 const raw=new URLSearchParams(location.search).get('chapter');
 const chapter=Number(raw),week=weekFor(chapter);
 const main=document.getElementById('main');
-let storage;
-try{storage=window.localStorage;}catch{}
+const storage=courseStorage();
 const store=createStore(storage,window);
 let lang=chooseLanguage(storage,navigator);
 try{if(!storage?.getItem('me2027-lang')&&store.get().prefs.lang)lang=store.get().prefs.lang;}catch{}

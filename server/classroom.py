@@ -13,6 +13,8 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 from . import classroom_learning as learning
+from . import classroom_progress as progress
+from . import github_archive
 from .classroom_identity import ApiError, Identity
 
 PROJECT = Path(__file__).resolve().parents[1]
@@ -116,7 +118,8 @@ class CourseHTTP(BaseHTTPRequestHandler):
         auth = self.identity.handle(self.command, self.path, self.headers, payload, peer=self.client_address[0])
         if auth is not None:
             return self.reply(*auth)
-        routes = {('GET', '/a2'): learning.get_a2,
+        routes = {('GET','/progress'): progress.summary, ('POST','/progress'): progress.record,
+                  ('GET', '/a2'): learning.get_a2,
                   ('PUT', '/a2/draft'): learning.save_draft,
                   ('POST', '/a2/submit'): learning.submit_a2}
         action = routes.get((self.command, path[len(API):]))
@@ -125,6 +128,15 @@ class CourseHTTP(BaseHTTPRequestHandler):
         uid = self.identity.require_student(self.headers, write=writing)
         with connection(self.db) as conn:
             result = action(conn, uid, payload) if writing else action(conn, uid)
+            if 'receipt' in result:
+                archive = getattr(self.server, 'archive_target', None)
+                result['archiveStatus'] = 'unconfigured' if archive is None else 'ready'
+                if archive and result['receipt']:
+                    row = conn.execute('SELECT archive_id FROM a2_drafts WHERE owner=?',(str(uid),)).fetchone()
+                    path = f"spring2027/{row[0]}/A2/v{result['receipt']['version']}.json"
+                    synced = conn.execute('SELECT 1 FROM github_archives WHERE repo=? AND path=?',
+                                          (archive.repo,path)).fetchone()
+                    result['archiveStatus'] = 'archived' if synced else 'pending'
         return self.reply(200, result=result)
 
     def static(self, route):
@@ -148,20 +160,40 @@ class CourseHTTP(BaseHTTPRequestHandler):
             root = (self.web_root / 'reading').resolve()
         else:
             raise ApiError(404, 'not_found')
+        if self.identity.private_class:
+            entry_assets = {'/companion/account.html', '/companion/js/classroom.js', '/companion/js/classroom-entry.js',
+                            '/companion/js/course-storage.js', '/companion/js/i18n.js', '/companion/js/state.js', '/companion/css/site.css',
+                            '/companion/css/classroom.css', '/companion/assets/atlas/w02.webp'}
+            if path not in entry_assets:
+                try:
+                    self.identity.require_student(self.headers)
+                except ApiError:
+                    if path.endswith('.html'):
+                        return self.reply(303, {'Location': ACCOUNT})
+                    raise
         file = root.joinpath(*tail).resolve()
         if root not in file.parents or not file.is_file():
             raise ApiError(404, 'not_found')
         kind = mimetypes.guess_type(file.name)[0] or 'application/octet-stream'
         with file.open('rb') as stream:
+            private_html = self.identity.private_class and path.endswith('.html') and path != ACCOUNT
+            content = None
+            if private_html:
+                scope = self.identity.storage_scope(self.headers)
+                marker = f'<meta name="fluxlab-session" content="{scope}">'.encode()
+                content = stream.read().replace(b'<head>',b'<head>'+marker,1)
             self.send_response(200)
             self.send_header('Content-Type', kind)
-            self.send_header('Content-Length', str(os.fstat(stream.fileno()).st_size))
+            self.send_header('Content-Length', str(len(content) if content is not None else os.fstat(stream.fileno()).st_size))
             self.send_header('Referrer-Policy', 'no-referrer')
             self.send_header('X-Content-Type-Options', 'nosniff')
-            self.send_header('Cache-Control', 'no-cache')
+            self.send_header('Cache-Control', 'private, no-store' if self.identity.private_class else 'no-cache')
             self.end_headers()
             if self.command != 'HEAD':
-                shutil.copyfileobj(stream, self.wfile)
+                if content is not None:
+                    self.wfile.write(content)
+                else:
+                    shutil.copyfileobj(stream, self.wfile)
 
     def dispatch(self):
         try:
@@ -196,19 +228,31 @@ def main():
     parser.add_argument('--web-root', type=Path, default=PROJECT, help='Course repository root containing Study Tool_Web/ and reading/')
     sub = parser.add_subparsers(dest='action',required=True)
     sub.add_parser('serve')
-    for cmd in ('invite', 'link'):
+    sub.add_parser('serve-private', help='Require an admitted student for lessons and readings')
+    for cmd in ('invite', 'link', 'admit', 'revoke'):
         sub.add_parser(cmd).add_argument('student_id')
     sub.add_parser('logins')
+    sub.add_parser('progress')
     args = parser.parse_args()
     os.umask(0o077)
     try:
         origin = origin_for(args.origin or f'http://127.0.0.1:{args.port}')
         db = private_database(args.data_dir, os.environ.get('FLUXLAB_DEV_LOGIN') == '1')
         ident = Identity(str(db), origin, classroom_path=ACCOUNT)
+        if args.action == 'serve-private' or (PROJECT / '.fluxlab-private').is_file():
+            ident.private_class = True
         with connection(db) as conn:
             learning.init_db(conn)
+        if args.action in ('admit','revoke'):
+            print(ident.roster(args.student_id,args.action=='admit'))
+            return
         if args.action in ('invite','link'):
             print((ident.invite if args.action=='invite' else ident.link_code)(args.student_id))
+            return
+        if args.action == 'progress':
+            with connection(db) as conn:
+                rows = conn.execute('SELECT owner,alias FROM course_aliases ORDER BY alias').fetchall()
+                print(json.dumps([dict(courseAlias=a, **progress.summary(conn,u)) for u,a in rows],indent=2))
             return
         if args.action == 'logins':
             print(json.dumps(ident.login_report(), ensure_ascii=False, indent=2))
@@ -221,7 +265,15 @@ def main():
         handler = partial(CourseHTTP, identity=ident, db=db, origin=origin, web_root=root)
         with ThreadingHTTPServer(('127.0.0.1', args.port), handler) as http:
             print(f'FluxLab classroom: {origin}{ACCOUNT}',flush=True)
-            http.serve_forever()
+            http.archive_target = github_archive.PrivateArchive.configured()
+            if http.archive_target and ident.demo:
+                raise ValueError('Use a separate production configuration for GitHub archiving.')
+            stop = github_archive.start_worker(db,http.archive_target) if http.archive_target else None
+            try:
+                http.serve_forever()
+            finally:
+                if stop:
+                    stop.set()
     except (ValueError, OSError, ApiError) as err:
         parser.exit(1, f'Classroom: {err}\n')
 

@@ -9,6 +9,22 @@ Thursday periods 3–4 · proposed dates 25 February–15 April 2027, pending th
 课程页面会按网络所在国家或地区自动选择中文或英文，也可以手动切换：  
 **<https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/>**
 
+## FluxLab Companion V2.0.0 · 班级与学习记录
+
+[打开网页版学习工具](https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/Study%20Tool_Web/index.html) · [班级入口与使用流程](https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/Study%20Tool_Web/account.html) · [教师部署与授权](docs/班级登记与A2试点.md)
+
+| V2 功能 | 学生与教师怎样使用 |
+| --- | --- |
+| 私有班级与登录 | 教师逐个授权学号，学生凭学号和个人登录码进入。配置了微信应用的班级也支持电脑扫码、微信内授权。 |
+| 首次登记 | 核对姓名、学号、电子邮件和联系电话。再次登录可取回个人班级档案。 |
+| 学习记录 | 登录后按周记录课程访问和形成性练习作答次数，学生可查看个人记录。 |
+| A2 提交 | 保存草稿、换设备续写、正式提交，获取版本号与服务器时间。 |
+| 教师私有归档 | 后台将正式提交和按周学习计数按随机课程编号写入教师私有 GitHub 仓库，班级页可刷新查看归档状态。 |
+
+GitHub Pages 提供公开学习体验。班级账号和学生数据由独立的班级服务管理。教师向获准的学生单独发放私有班级网址与登录码。[私有配套仓库（限获授权的管理人员）](https://github.com/xielab2017/Metabolic_Engineering_2027_Spring_Classroom)
+
+The public site includes eight bilingual lab weeks. In the private classroom, students sign in with an admitted student number and personal code, register once, review weekly activity and submit A2. The school can also configure WeChat sign-in. Teachers can archive submissions and weekly counts in their private GitHub repository.
+
 ![A teaching illustration of a microbial cell factory feeding a collected product, with a bioreactor in the background.](assets/img/hero-cell-factory.jpg)
 
 能合成，不等于能制造。这门课从产物倒推碳源、前体、能量和还原力，再进入通路设计、辅因子、动态调控、底盘、基因组尺度模型、多组学和 DBTL。人工智能可以参与检索、候选生成和代码解释；关键科学陈述要由人核对，并留下来源和取舍理由。
@@ -16,18 +32,6 @@ Thursday periods 3–4 · proposed dates 25 February–15 April 2027, pending th
 Being able to make a molecule is not the same as being able to manufacture it. The course works backward from a product to carbon, precursor, energy and reducing power, then moves through pathway design, cofactors, dynamic control, chassis choice, genome-scale models, multi-omics and DBTL. AI may help with search, candidates and code. A person still checks the scientific claims and keeps the source and the reason for each choice.
 
 课堂不把矩阵推导当主线。TRY、物料守恒、辅因子收支、稳态 `S·v = 0` 和目标函数要会用。Matrix derivation is not the spine of class.
-
-## 网页学习工具 · FluxLab Companion V2.0.0
-
-[公开课程入口 · Public study tool](https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/Study%20Tool_Web/) · [第一周 · Week 1](https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/Study%20Tool_Web/week1.html) · [使用说明 · User guide](Study%20Tool_Web/README.md) · [V2 班级试点 · Classroom setup](docs/班级登记与A2试点.md)
-
-八周共 16 章。课前可从教材原图和双语选段入手，课堂中先预测、再改变工况，把观察存入作业工作台。课后可在习题实验室自测，按错题回到对应知识点。学习进度保存在当前浏览器，可导出备份。
-
-Each week pairs two chapters with an interactive case. Read the figure, predict an outcome, change a condition and save the evidence to your assignment. The online study guide recommends textbook passages using your practice record. The user guide also explains how to enable optional local AI reading selection.
-
-本分支提供「我的班级」。学生首次用微信登录后，凭个人选课邀请码登记姓名、学号、电子邮件和联系电话。第二周起可保存 A2 草稿、跨设备续写，并获取正式提交回执。公开课程入口指向当前发布的 GitHub Pages，班级试点可在本机或学校配置的服务上使用。
-
-In this branch, students enrol once with their personal invitation code after WeChat sign-in. They can save an A2 draft and retrieve their submission receipt across devices. Use the classroom setup guide to try the local demo or connect a school-hosted service.
 
 ## 八周 Eight weeks
 

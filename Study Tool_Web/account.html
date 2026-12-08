@@ -5,12 +5,12 @@
 <meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
 <meta name="theme-color" content="#102b25"><title>我的班级 · FluxLab</title>
 <link rel="icon" href="data:,"><link rel="stylesheet" href="./css/site.css"><link rel="stylesheet" href="./css/classroom.css">
-<script type="module" src="./js/classroom.js"></script>
+<script type="module" src="./js/classroom.js?v=2.0.0-classroom2"></script>
 </head>
 <body>
 <a class="skip-link" href="#workspace" data-copy="skip"></a>
 <header class="class-header">
-  <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true">ƒ</span><strong>FluxLab</strong></a>
+  <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true">ƒ</span><strong>FluxLab V2.0.0</strong></a>
   <nav><a href="index.html" data-copy="overview"></a><div class="language-switch" aria-label="Language / 语言"><button type="button" data-lang="zh">中文</button><button type="button" data-lang="en">EN</button></div></nav>
 </header>
 <main id="workspace" tabindex="-1">
@@ -21,7 +21,15 @@
     <section id="guest" hidden>
       <h2 data-copy="join"></h2><p data-copy="joinDesc"></p>
       <a id="login" class="button primary" data-copy="login"></a>
+      <form id="number-login" hidden autocomplete="off">
+        <label><span data-copy="studentId"></span><input name="studentId" maxlength="40" required></label>
+        <label><span data-copy="accessCode"></span><input name="accessCode" type="password" maxlength="128" required></label>
+        <button class="primary" type="submit" data-copy="numberLogin"></button>
+      </form>
       <p id="unavailable" data-copy="unavailable" hidden></p>
+      <details class="class-preview"><summary data-copy="previewFlow"></summary>
+        <ol><li data-copy="flowIdentity"></li><li data-copy="flowStudy"></li><li data-copy="flowArchive"></li></ol>
+      </details>
       <a href="index.html" class="text-link" data-copy="guest"></a>
     </section>
     <section id="enrolment" hidden>
@@ -49,6 +57,8 @@
     </section>
     <section id="registered" hidden>
       <div class="title-line"><h2 id="welcome"></h2><button type="button" class="quiet" data-logout data-copy="logout"></button></div>
+      <h3 data-copy="studyRecord"></h3><p id="my-progress"></p>
+      <p id="archive-status" class="privacy"></p><button id="refresh-record" type="button" data-copy="refreshRecord"></button>
       <p id="receipt" class="receipt" hidden></p>
       <h3 data-copy="assignment"></h3><p data-copy="task"></p>
       <a class="text-link" href="week2.html#workbench" data-copy="workbench"></a>

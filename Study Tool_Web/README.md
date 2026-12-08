@@ -4,6 +4,12 @@
 
 [公开课程入口 · Public study tool](https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/Study%20Tool_Web/) · [习题实验室 · Exercise lab](https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/Study%20Tool_Web/lab.html)
 
+## V2 班级功能 · Private classroom
+
+学生可凭教师授权的学号和个人登录码入班。接通微信后也支持扫码授权。首次登记姓名、学号、邮箱与电话，后续可查看按周访问和自测次数、A2 草稿、提交回执及私有 GitHub 归档状态。公开 Pages 入口可查看班级流程，真实登记与提交在班级服务中进行。
+
+[打开班级入口](https://xielab2017.github.io/Metabolic_Engineering_2027_Spring/Study%20Tool_Web/account.html) · [教师授权、撤销和私有归档说明](../docs/班级登记与A2试点.md)
+
 ## 从哪里开始 · Getting started
 
 | 用途 | 学生可以做什么 | In the tool |

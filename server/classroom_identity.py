@@ -40,6 +40,10 @@ CREATE TABLE IF NOT EXISTS classroom_identities (
     app_id TEXT NOT NULL, open_key TEXT NOT NULL, account_id INTEGER NOT NULL REFERENCES classroom_accounts(id),
     PRIMARY KEY(app_id,open_key)
 );
+CREATE TABLE IF NOT EXISTS classroom_roster (
+    student_id TEXT PRIMARY KEY, pass_digest TEXT NOT NULL, active INTEGER NOT NULL,
+    account_id INTEGER NOT NULL UNIQUE REFERENCES classroom_accounts(id)
+);
 CREATE TABLE IF NOT EXISTS classroom_invites (
     student_id TEXT PRIMARY KEY, token_key TEXT NOT NULL UNIQUE, purpose TEXT NOT NULL, expires INTEGER NOT NULL
 );
@@ -145,6 +149,7 @@ class Identity:
         self.secure = parsed.scheme == "https"
         self.cookie_name = ("__Host-" if self.secure else "") + "fluxlab_session"
         self.state_cookie = ("__Host-" if self.secure else "") + "fluxlab_oauth"
+        self.private_class = config.get("FLUXLAB_PRIVATE_CLASS") == "1"
         self.providers = {}
         for kind in ("web", "h5"):
             prefix = "FLUXLAB_WECHAT_" + kind.upper() + "_APP_"
@@ -216,19 +221,34 @@ class Identity:
             row = self._authorise(db, headers, write)
             if row["student_fk"] is None:
                 raise ApiError(403, "registration_required")
+            if self.private_class and not db.execute(
+                    "SELECT 1 FROM classroom_roster WHERE student_id=? AND active=1", (row["student_id"],)).fetchone():
+                raise ApiError(403, "not_admitted")
             return row["student_fk"]
 
     def _kind(self, headers):
         return "h5" if "micromessenger" in _header(headers, "User-Agent").lower() else "web"
 
+    def storage_scope(self, headers):
+        return _hash("course-storage:" + self._read_cookie(headers,self.cookie_name))[:32]
+
     def _status(self, headers, peer):
         with self._db() as db:
             row = self._session(db, headers)
+            roster = db.execute("SELECT student_id FROM classroom_roster WHERE account_id=? AND active=1",
+                                (row["account_id"],)).fetchone() if row else None
+            if row and self.private_class and row["student_fk"] and not db.execute(
+                    "SELECT 1 FROM classroom_roster WHERE student_id=? AND active=1",(row["student_id"],)).fetchone():
+                row = None
         demo = self.demo and _loopback(peer)
-        result = {"ready": demo or self._kind(headers) in self.providers, "demo": demo, "status": "guest"}
+        result = {"ready": demo or self._kind(headers) in self.providers, "demo": demo, "status": "guest", "studentLogin": True, "privateClass": self.private_class}
         if row:
             result.update(status="needs_registration", csrf=row["csrf"])
+            if roster:
+                result["rosterNumber"] = roster[0]
             if row["student_fk"] is not None:
+                if self.private_class:
+                    result["storageScope"] = self.storage_scope(headers)
                 result.update(status="registered", profile={
                     "studentId": row["student_id"], "name": row["name"], "email": row["email"], "phone": row["phone"]})
         return result
@@ -336,12 +356,47 @@ class Identity:
         token, csrf = secrets.token_urlsafe(32), secrets.token_urlsafe(32)
         with self._db(write=True) as db:
             account = self._account(db, *identity)
-            old = self._read_cookie(headers, self.cookie_name)
-            if old:
-                db.execute("DELETE FROM classroom_sessions WHERE token_key=?", (_hash(old),))
-            db.execute("INSERT INTO classroom_sessions VALUES(?,?,?,?)", (_hash(token), account, csrf, now + SESSION_SECONDS))
-            db.execute("INSERT INTO classroom_logins(account_id,at) VALUES(?,?)", (account, now))
+            self._issue_session(db,headers,account,token,csrf,now)
         return 303, {"Location": self.classroom_path, "Set-Cookie": self._cookie(self.cookie_name, token, SESSION_SECONDS)}, None
+
+    def _issue_session(self, db, headers, account, token, csrf, now):
+        old = self._read_cookie(headers, self.cookie_name)
+        if old:
+            db.execute("DELETE FROM classroom_sessions WHERE token_key=?", (_hash(old),))
+        db.execute("INSERT INTO classroom_sessions VALUES(?,?,?,?)", (_hash(token), account, csrf, now + SESSION_SECONDS))
+        db.execute("INSERT INTO classroom_logins(account_id,at) VALUES(?,?)", (account, now))
+
+    def roster(self, number, enable):
+        number = _student_number(number)
+        key = secrets.token_urlsafe(24)
+        with self._db(write=True) as db:
+            row = db.execute("SELECT account_id FROM classroom_roster WHERE student_id=?", (number,)).fetchone()
+            if not row and not enable:
+                raise ValueError("Unknown roster entry.")
+            account = row[0] if row else db.execute("INSERT INTO classroom_accounts DEFAULT VALUES").lastrowid
+            db.execute("INSERT OR REPLACE INTO classroom_roster VALUES(?,?,?,?)",
+                       (number, _hash(key), int(enable), account))
+            db.execute("""DELETE FROM classroom_sessions WHERE account_id=? OR account_id IN
+                          (SELECT a.id FROM classroom_accounts a JOIN classroom_students s ON s.id=a.student_fk
+                           WHERE s.student_id=?)""",(account,number))
+            db.execute("DELETE FROM classroom_invites WHERE student_id=?", (number,))
+        return key if enable else "Revoked"
+
+    def _number_login(self, headers, data):
+        if _header(headers, "Origin") != self.origin:
+            raise ApiError(403, "invalid_origin")
+        number = _student_number(_text(data,"studentId",40,"invalid_login"))
+        key = _text(data,"accessCode",128,"invalid_login")
+        token, csrf = secrets.token_urlsafe(32), secrets.token_urlsafe(32)
+        with self._db(write=True) as db:
+            row = db.execute("SELECT account_id,pass_digest FROM classroom_roster WHERE student_id=? AND active=1",
+                             (number,)).fetchone()
+            if not hmac.compare_digest(_hash(key), row[1] if row else "0"*64) or not row:
+                raise ApiError(401, "invalid_login")
+            db.execute("""UPDATE classroom_accounts SET student_fk=(SELECT id FROM classroom_students WHERE student_id=?)
+                          WHERE id=?""",(number,row[0]))
+            self._issue_session(db,headers,row[0],token,csrf,int(time.time()))
+        return 200, {"Set-Cookie":self._cookie(self.cookie_name,token,SESSION_SECONDS)}, {"signedIn":True}
 
     def _invite(self, student_id, purpose, ttl):
         student_id = _student_number(student_id)
@@ -368,11 +423,20 @@ class Identity:
             row = self._authorise(db, headers, True)
             if row["student_fk"] is not None:
                 raise ApiError(409, "already_registered")
+            roster = db.execute("SELECT student_id,active FROM classroom_roster WHERE account_id=?",
+                                (row["account_id"],)).fetchone()
+            if roster:
+                if not roster[1] or purpose != "enrol" or data.get("studentId") != roster[0]:
+                    raise ApiError(403,"not_admitted")
+                data = dict(data, inviteCode="verified")
             if purpose == "link":
                 number = _student_number(_text(data, "studentId", 40, "invalid_student_id"))
                 code = _text(data, "inviteCode", 128, "invalid_invite")
             else:
                 name, number, email, phone, code = _registration(data)
+            if self.private_class and not db.execute(
+                    "SELECT 1 FROM classroom_roster WHERE student_id=? AND active=1",(number,)).fetchone():
+                raise ApiError(403,"not_admitted")
             now, account = int(time.time()), row["account_id"]
             failures = db.execute("SELECT failure_count,failure_at FROM classroom_accounts WHERE id=?", (account,)).fetchone()
             recent = failures["failure_at"] > now - 900
@@ -380,6 +444,8 @@ class Identity:
                 raise ApiError(429, "too_many_attempts")
             invite = db.execute("SELECT 1 FROM classroom_invites WHERE student_id=? AND purpose=? AND expires>? AND token_key=?",
                                 (number, purpose, now, _hash(code))).fetchone()
+            if roster:
+                invite = True
             if not invite:
                 count = failures["failure_count"] + 1 if recent else 1
                 db.execute("UPDATE classroom_accounts SET failure_count=?,failure_at=? WHERE id=?", (count, now, account))
@@ -411,8 +477,10 @@ class Identity:
     def handle(self, method, path, headers, data=None, peer=""):
         parsed = urlsplit(path)
         route = parsed.path
-        if route not in {BASE + "/" + k for k in ("session", "login", "dev-login", "callback", "register", "link", "logout")}:
+        if route not in {BASE + "/" + k for k in ("session", "student-login", "login", "dev-login", "callback", "register", "link", "logout")}:
             return None
+        if method == "POST" and route == BASE + "/student-login":
+            return self._number_login(headers,data)
         if method == "GET" and route == BASE + "/session":
             return 200, {}, self._status(headers, peer)
         if method == "GET" and route == BASE + "/login":
